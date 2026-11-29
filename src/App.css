@@ -14,30 +14,27 @@
     box-shadow: 0 4px 8px rgba(13, 0, 248, 0.1);
 }
 
-.btn{
-    margin-top: 10%;
+.image-home{
+    width: 100px;
+    height: 80px;
+    margin-bottom: 5%;
 }
 
 .card{
+    background-color: var(--bs-light);
     border-radius: 10px;
     padding: 2%;
     margin: 2%;
     justify-items: center;
     justify-content: center;
-    box-shadow: 0 4px 8px rgba(13, 0, 248, 0.1);
-}
-
-.home .image{
-    width: 50%;
-    height: 50%;
-    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(139, 135, 206, 0.1);
 }
 
 .card .image{
     width: 200px;
-    height: auto;
-    border-radius: 10px;
+    height: 150px;
 }
+
 .footer-container{
     width: 100%;
 }

@@ -10,16 +10,7 @@ import Privacy from './components/Footer/Privacy';
 import Terms from './components/Footer/Terms';
 
 import Home from './components/Home/Home';
-/* Import your language components here. You can add as many languages as you want. */
-import En from './components/Languages/En/Home';
-import Alphabet from './components/Languages/En/Alphabet';
-
-
-import It from './components/Languages/It';
-import Bg from './components/Languages/Bg';
-import De from './components/Languages/De';
-
-
+import EnglishHome from './components/Languages/En/Home';
 
 function App() {
   return (
@@ -27,27 +18,16 @@ function App() {
       <Navigation /> 
       <div className="mt-5 mb-5"></div>
       <div className="container">
+        {/**Home section */}
         <Routes>
           <Route path='/' element={<Home />} />
         </Routes>
-
+        {/**Home language chosen section*/}
+        
         <Routes>
-          {/* Add your language options here. You can add as many languages as you want.*/}
-          <Route path='/en' element={<En />} />
-          <Route path='/it' element={<It />} />
-          <Route path='/bg' element={<Bg />} />
-          <Route path='/de' element={<De />} />
-        </Routes>
 
-        <Routes>
-          <Route path='/en/alphabet' element={<Alphabet />} />
-          {/* Add more routes for other components as needed */}
-          {/* Example: <Route path='en/animals' element={<Animals/>}/> */}
-          {/* Example: <Route path='en/plants' element={<Plants/>}/> */}
-          {/* Example: <Route path='en/numbers' element={<Numbers/>}/> */}
-          {/* Example: <Route path='en/clothes' element={<Clothes/>}/> */}
-          {/* Example: <Route path='en/bodyparts' element={<BodyParts/>}/> */}
         </Routes>
+        {/**Footer section */}
         <Routes>
           <Route path='/contributing' element={<Contributing />} />
           <Route path='/license' element={<License />} />

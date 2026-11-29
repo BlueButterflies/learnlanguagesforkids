@@ -44,7 +44,7 @@ const Contributing = () => {
                         <li>New ideals for project aspect</li>
                         <li>Bugs</li>
                         <li>
-                            <a href=''>
+                            <a href='./addNewLanguage.md' target='_blank'>
                                 Add language
                             </a>
                         </li>
@@ -67,7 +67,7 @@ const Contributing = () => {
                              your way is correct.
                         </li>
                         <li>
-                            Lear With Me are released with a <a href='CODE_OF_CONDUCT.md'>Contributor Code of Conduct</a>. 
+                            Lear With Me are released with a <a href="https://github.com/BlueButterflies/learnlanguagesforkids/blob/main/CODE_OF_CONDUCT.md">Contributor Code of Conduct</a>. 
                             By participating in this project, you agree to abide by its terms.
                         </li>
                         <li>
