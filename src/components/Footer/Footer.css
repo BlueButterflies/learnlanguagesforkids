@@ -1,0 +1,207 @@
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.learning-footer {
+    width: 100%;
+    padding: 48px 24px 24px;
+    background: #F0EEE8;
+    border-top: 1px solid #E8E6E0;
+    color: #334155;
+    font-family: 'Nunito', system-ui, sans-serif;
+}
+
+.learning-footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.learning-footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+
+/* ========================================
+   ABOUT AND BRAND
+======================================== */
+
+.learning-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+.learning-footer-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: #E7E8FA;
+    font-size: 30px;
+}
+
+.learning-footer-brand h2 {
+    margin: 0 0 4px;
+    color: #454780;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.learning-footer-brand div > span {
+    color: #365B40;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.learning-footer-about p {
+    max-width: 360px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+/* ========================================
+   FOOTER LINKS
+======================================== */
+
+.learning-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.learning-footer-links h3 {
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.learning-footer-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 36px;
+    color: #475569;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.learning-footer-links a:hover {
+    color: #454780;
+    text-decoration: underline;
+}
+
+/* ========================================
+   MISSION
+======================================== */
+
+.learning-footer-mission {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 32px;
+    padding: 22px;
+    border-radius: 18px;
+    background: #E3EDDF;
+}
+
+.learning-footer-mission-icon {
+    font-size: 36px;
+}
+
+.learning-footer-mission h3 {
+    margin-bottom: 6px;
+    color: #365B40;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.learning-footer-mission p {
+    margin: 0;
+    color: #365B40;
+    font-size: 0.95rem;
+}
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
+.learning-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #D6D3CD;
+}
+
+.learning-footer-bottom p {
+    margin: 0;
+    color: #64748B;
+    font-size: 0.85rem;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.learning-footer a:focus-visible {
+    outline: 3px solid #454780;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 768px) {
+
+    .learning-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+
+    .learning-footer-about {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .learning-footer {
+        padding: 32px 20px 20px;
+    }
+
+    .learning-footer-grid {
+        gap: 24px;
+    }
+
+    .learning-footer-brand h2 {
+        font-size: 1.05rem;
+    }
+
+    .learning-footer-mission {
+        padding: 16px;
+    }
+
+    .learning-footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+}

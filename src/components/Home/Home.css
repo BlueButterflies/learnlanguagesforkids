@@ -1,0 +1,359 @@
+
+/* ========================================
+   DESIGN TOKENS
+======================================== */
+
+.learning-home {
+    --learning-background: #FAF9F6;
+    --learning-primary: #6264A5;
+    --learning-primary-dark: #454780;
+    --learning-text: #334155;
+    --learning-muted: #64748B;
+    --learning-lavender: #E7E8FA;
+    --learning-radius: 24px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px 40px;
+    background: var(--learning-background);
+    border-radius: var(--learning-radius);
+    color: var(--learning-text);
+    font-family: 'Nunito', system-ui, sans-serif;
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.learning-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 48px;
+    background: var(--learning-lavender);
+    border-radius: var(--learning-radius);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 620px;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--learning-primary-dark);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    margin-bottom: 20px;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--learning-primary-dark);
+}
+
+.hero-content p {
+    margin-bottom: 28px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 26px;
+    border-radius: 16px;
+    background: var(--learning-primary);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+}
+
+.hero-button:hover {
+    background: var(--learning-primary-dark);
+    color: #FFFFFF;
+}
+
+/* ========================================
+   HERO ILLUSTRATION
+======================================== */
+
+.hero-illustration {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: #D5D9F0;
+}
+
+.hero-globe {
+    font-size: 130px;
+    line-height: 1;
+}
+
+.hero-sparkle {
+    position: absolute;
+    top: 5px;
+    left: 10px;
+    font-size: 36px;
+}
+
+.hero-plant {
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    font-size: 40px;
+}
+
+/* ========================================
+   LANGUAGE SECTION
+======================================== */
+
+.language-section {
+    margin-top: 48px;
+    scroll-margin-top: 100px;
+}
+
+.section-heading {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: var(--learning-muted);
+    font-size: 1.05rem;
+}
+
+.language-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* ========================================
+   LANGUAGE CARDS
+======================================== */
+
+.language-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 16px;
+    min-height: 290px;
+    border-radius: var(--learning-radius);
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(51, 65, 85, 0.06);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.language-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(51, 65, 85, 0.1);
+}
+
+.language-flag {
+    width: 110px;
+    height: 75px;
+    margin-bottom: 22px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.language-name {
+    margin-bottom: 6px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.language-translation {
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.language-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    margin-top: auto;
+    padding: 12px 18px;
+    background: #FFFFFF;
+    border-radius: 14px;
+    color: var(--learning-primary-dark);
+    font-weight: 800;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.language-button:hover {
+    background: var(--learning-primary);
+    color: #FFFFFF;
+}
+
+.language-coming-soon {
+    display: inline-block;
+    margin-top: auto;
+    padding: 12px 18px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.6);
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* ========================================
+   LEARNING MESSAGE
+======================================== */
+
+.learning-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #475569;
+    font-weight: 600;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.learning-home a:focus-visible {
+    outline: 3px solid var(--learning-primary-dark);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learning-home *,
+    .learning-home *::before,
+    .learning-home *::after {
+        transition: none;
+        animation: none;
+    }
+
+    .language-card:hover {
+        transform: none;
+    }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 991px) {
+    .language-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-hero {
+        padding: 32px;
+    }
+
+    .hero-illustration {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-globe {
+        font-size: 100px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+    .learning-home {
+        padding: 12px 8px 24px;
+    }
+
+    .learning-hero {
+        flex-direction: column-reverse;
+        padding: 28px 20px;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .hero-illustration {
+        width: 140px;
+        height: 140px;
+    }
+
+    .hero-globe {
+        font-size: 80px;
+    }
+
+    .hero-sparkle,
+    .hero-plant {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .language-section {
+        margin-top: 32px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.6rem;
+    }
+
+    .language-grid {
+        gap: 12px;
+    }
+
+    .language-card {
+        min-height: 250px;
+        padding: 20px 10px;
+    }
+
+    .language-flag {
+        width: 85px;
+        height: 60px;
+    }
+
+    .language-name {
+        font-size: 1.15rem;
+    }
+
+    .language-button,
+    .language-coming-soon {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .language-grid {
+        grid-template-columns: 1fr;
+    }
+}

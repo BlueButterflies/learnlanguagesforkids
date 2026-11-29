@@ -1,0 +1,218 @@
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.learning-navbar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E8E6E0;
+    padding: 16px 0;
+    font-family: 'Nunito', system-ui, sans-serif;
+}
+
+.learning-navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* ========================================
+   BRAND
+======================================== */
+
+.learning-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.learning-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    background: #E7E8FA;
+    border-radius: 16px;
+    font-size: 30px;
+}
+
+.learning-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.learning-brand-title {
+    color: #454780;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.learning-brand-subtitle {
+    color: #365B40;
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+/* ========================================
+   NAVIGATION ACTIONS
+======================================== */
+
+.learning-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.learning-nav-home {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 18px;
+    border-radius: 12px;
+    color: #454780;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.learning-nav-home:hover {
+    background: #FAF9F6;
+    color: #454780;
+}
+
+/* ========================================
+   LANGUAGE DROPDOWN
+======================================== */
+
+.learning-navbar .learning-language-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 14px;
+    background: #E7E8FA;
+    color: #454780;
+    font-weight: 700;
+}
+
+.learning-navbar .learning-language-toggle:hover,
+.learning-navbar .learning-language-toggle:focus,
+.learning-navbar .learning-language-toggle:active,
+.learning-navbar .learning-language-toggle.show {
+    background: #D5D9F0;
+    color: #454780;
+}
+
+.learning-navbar .learning-dropdown-menu {
+    min-width: 220px;
+    padding: 8px;
+    margin-top: 10px;
+    border: 1px solid #E8E6E0;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(51, 65, 85, 0.1);
+}
+
+.learning-navbar .learning-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 12px;
+    border-radius: 10px;
+    color: #334155;
+    font-weight: 600;
+}
+
+.learning-navbar .learning-dropdown-item:not(.disabled):hover,
+.learning-navbar .learning-dropdown-item:not(.disabled):focus {
+    background: #E7E8FA;
+    color: #454780;
+}
+
+.learning-navbar .learning-dropdown-item.disabled {
+    color: #64748B;
+    cursor: default;
+}
+
+.learning-dropdown-flag {
+    width: 30px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 3px;
+}
+
+.learning-dropdown-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.learning-dropdown-text small {
+    color: #64748B;
+    font-size: 0.75rem;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.learning-navbar a:focus-visible,
+.learning-navbar button:focus-visible {
+    outline: 3px solid #454780;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .learning-navbar {
+        padding: 12px 0;
+    }
+
+    .learning-navbar-container {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .learning-brand {
+        gap: 8px;
+    }
+
+    .learning-brand-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+        border-radius: 12px;
+    }
+
+    .learning-brand-title {
+        font-size: 0.95rem;
+    }
+
+    .learning-brand-subtitle {
+        font-size: 0.8rem;
+    }
+
+    .learning-nav-home {
+        display: none;
+    }
+
+    .learning-nav-actions {
+        gap: 6px;
+    }
+
+    .learning-navbar .learning-language-toggle {
+        padding: 10px;
+        font-size: 0.85rem;
+    }
+}

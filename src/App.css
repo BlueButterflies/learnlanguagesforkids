@@ -1,26 +1,9 @@
-.navigation .link{
-    color: var(--bs-primary);
-    text-decoration: none;
 
-}
+/* ========================================
+   LEARNING CATEGORY CARDS
+======================================== */
 
-.home{
-    background: var(--bs-light);
-    border-radius: 10px;
-    padding: 2%;
-    margin: 2%;
-    justify-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 8px rgba(13, 0, 248, 0.1);
-}
-
-.image-home{
-    width: 100px;
-    height: 80px;
-    margin-bottom: 5%;
-}
-
-.card{
+.card {
     background-color: var(--bs-light);
     border-radius: 10px;
     padding: 2%;
@@ -30,53 +13,24 @@
     box-shadow: 0 4px 8px rgba(139, 135, 206, 0.1);
 }
 
-.card .image{
+.card .image {
     width: 200px;
     height: 150px;
 }
 
-.footer-container{
-    width: 100%;
-}
+/* ========================================
+   INFORMATION PAGES
+======================================== */
 
-.footer{
-    background: var(--bs-primary);
-    justify-content: center;
-    text-align: center;
-    justify-items: center;
-    padding: 5% 0;
-}
-
-.footer .icons{
-    color: white;
-    margin: 0 2%;
-}
-.footer .icons svg{
-    margin: 3% 0;
-    transform: 1s;
-}
-
-.footer .icons svg:hover{
-    color: var(--bs-info-bg-subtle);
-    transform: scale(1.1);
-}
-
-.footer .link{
-    color: white;
-    text-decoration: none;
-    margin: 0 2%;
-}
-
-.footer .link:hover{
-    color: rgb(81, 81, 207);
-}
-
-.contributing, .license{
+.contributing,
+.license {
     justify-content: center;
     text-align: center;
     margin-bottom: 5%;
 }
-.contributing a, .license a{
+
+.contributing a,
+.license a {
     color: var(--bs-primary);
     text-decoration: none;
 }
