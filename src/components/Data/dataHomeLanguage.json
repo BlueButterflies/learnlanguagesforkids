@@ -1,1 +1,15 @@
-[]
+
+[
+  {
+    "id": "alphabet",
+    "title": "Alphabet",
+    "icon": "🔤",
+    "path": "alphabet"
+  },
+  {
+    "id": "animals",
+    "title": "Animals",
+    "icon": "🐶",
+    "path": "animals"
+  }
+]
