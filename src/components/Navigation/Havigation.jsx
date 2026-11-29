@@ -2,11 +2,13 @@
 import { Navbar, Container, Dropdown } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
-import languages from '../Data/dataChoiceLanguage.json';
+import { getLanguages } from '../Data/languages';
 
 import './Navigation.css';
 
 const Havigation = () => {
+    const languages = getLanguages();
+
     return (
         <Navbar className="learning-navbar">
 

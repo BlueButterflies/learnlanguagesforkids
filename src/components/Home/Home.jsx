@@ -2,11 +2,13 @@
 import Hero from './Hero';
 import LanguageCard from './LanguageCard';
 
-import Data from '../Data/dataChoiceLanguage.json';
+import { getLanguages } from '../Data/languages';
 
 import './Home.css';
 
 const Home = () => {
+    const languages = getLanguages();
+
     return (
         <main className="learning-home">
 
@@ -30,7 +32,7 @@ const Home = () => {
 
                 <div className="language-grid">
 
-                    {Data.map(language => (
+                    {languages.map(language => (
                         <LanguageCard
                             key={language.id}
                             language={language}

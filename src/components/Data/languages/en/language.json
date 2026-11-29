@@ -1,0 +1,30 @@
+
+{
+    "code": "en",
+    "locale": "en-GB",
+    "title": "Learn English",
+    "description": "Choose your next adventure.",
+    "categories": [
+        {
+            "id": "alphabet",
+            "title": "Alphabet",
+            "icon": "🔤",
+            "color": "#DFEAF6",
+            "type": "alphabet"
+        },
+        {
+            "id": "animals",
+            "title": "Animals",
+            "icon": "🐶",
+            "color": "#E3EDDF",
+            "type": "vocabulary"
+        }
+    ],
+    "stories": {
+        "title": "Fairy Tales",
+        "description": "Listen, read and discover magical stories in English.",
+        "icon": "📖",
+        "color": "#E7E8FA",
+        "available": false
+    }
+}

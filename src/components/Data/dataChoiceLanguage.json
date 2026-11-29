@@ -2,38 +2,38 @@
 [
     {
         "id": 1,
+        "code": "en",
         "language": "English",
         "nativeName": "English",
         "folder": "/en",
         "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Flag_of_the_United_Kingdom.svg/500px-Flag_of_the_United_Kingdom.svg.png",
-        "color": "#DFEAF6",
-        "available": true
+        "color": "#DFEAF6"
     },
     {
         "id": 2,
+        "code": "bg",
         "language": "Bulgarian",
         "nativeName": "Български",
         "folder": "/bg",
         "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/500px-Flag_of_Bulgaria.svg.png",
-        "color": "#F2E0E5",
-        "available": false
+        "color": "#F2E0E5"
     },
     {
         "id": 3,
+        "code": "it",
         "language": "Italian",
         "nativeName": "Italiano",
         "folder": "/it",
         "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/500px-Flag_of_Italy.svg.png",
-        "color": "#E3EDDF",
-        "available": false
+        "color": "#E3EDDF"
     },
     {
         "id": 4,
+        "code": "de",
         "language": "German",
         "nativeName": "Deutsch",
         "folder": "/de",
         "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/500px-Flag_of_Germany.svg.png",
-        "color": "#F5E9CE",
-        "available": false
+        "color": "#F5E9CE"
     }
 ]

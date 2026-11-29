@@ -1,6 +1,7 @@
 
 import Navigation from './components/Navigation/Havigation';
 import Footer from './components/Footer/Footer';
+
 import { Routes, Route } from 'react-router-dom';
 
 import './App.css';
@@ -12,43 +13,73 @@ import Terms from './components/Footer/Terms';
 
 import Home from './components/Home/Home';
 
-// English
-import EnglishHome from './components/Languages/En/Home';
-import EnglishAlphabet from './components/Languages/En/Alphabet';
-import EnglishAnimals from './components/Languages/En/Animals';
+import LanguageHome from './components/Languages/LanguageHome';
+import CategoryPage from './components/Learning/CategoryPage';
+import LanguageNotFound from './components/Languages/LanguageNotFound';
 
 function App() {
-  return (
-    <div className="App">
-      <Navigation />
+    return (
+        <div className="App">
 
-      <div className="mt-5 mb-5"></div>
+            <Navigation />
 
-      <div className="container">
-        <Routes>
+            <div className="mt-5 mb-5"></div>
 
-          {/* Home */}
-          <Route path="/" element={<Home />} />
+            <div className="container">
 
-          {/* English */}
-          <Route path="/en" element={<EnglishHome />} />
-          <Route path="/en/alphabet" element={<EnglishAlphabet />} />
-          <Route path="/en/animals" element={<EnglishAnimals />} />
+                <Routes>
 
-          {/* Footer */}
-          <Route path="/contributing" element={<Contributing />} />
-          <Route path="/license" element={<License />} />
-          <Route path="/privacy" element={<Privacy />} />
-          <Route path="/terms" element={<Terms />} />
+                    {/* Home */}
+                    <Route path="/" element={<Home />} />
 
-        </Routes>
+                    {/* Footer pages */}
+                    <Route
+                        path="/contributing"
+                        element={<Contributing />}
+                    />
 
-        <div className="mt-5 mb-5"></div>
-      </div>
+                    <Route
+                        path="/license"
+                        element={<License />}
+                    />
 
-      <Footer />
-    </div>
-  );
+                    <Route
+                        path="/privacy"
+                        element={<Privacy />}
+                    />
+
+                    <Route
+                        path="/terms"
+                        element={<Terms />}
+                    />
+
+                    {/* Universal language routes */}
+                    <Route
+                        path="/:language"
+                        element={<LanguageHome />}
+                    />
+
+                    <Route
+                        path="/:language/:category"
+                        element={<CategoryPage />}
+                    />
+
+                    {/* Fallback */}
+                    <Route
+                        path="*"
+                        element={<LanguageNotFound />}
+                    />
+
+                </Routes>
+
+                <div className="mt-5 mb-5"></div>
+
+            </div>
+
+            <Footer />
+
+        </div>
+    );
 }
 
 export default App;

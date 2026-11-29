@@ -1,0 +1,179 @@
+
+/* Category hero */
+
+.learning-category-hero {
+    padding: 40px 24px;
+    border-radius: 32px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.learning-category-hero-icon {
+    font-size: 72px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.learning-category-hero h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #454780;
+    margin-bottom: 12px;
+}
+
+.learning-category-hero p {
+    font-size: 1.1rem;
+    color: #475569;
+    margin: 0;
+}
+
+/* Universal learning grid */
+
+.learning-items-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.learning-grid-alphabet {
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(min(100%, 150px), 1fr)
+    );
+}
+
+.learning-grid-vocabulary {
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(min(100%, 210px), 1fr)
+    );
+}
+
+/* Universal cards */
+
+.learning-item-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 24px 16px;
+    border-radius: 24px;
+    text-align: center;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.learning-item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Alphabet cards */
+
+.learning-alphabet-card {
+    min-height: 180px;
+}
+
+.learning-uppercase {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #454780;
+}
+
+.learning-lowercase {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #475569;
+    margin-top: 8px;
+}
+
+/* Vocabulary cards */
+
+.learning-vocabulary-card {
+    min-height: 220px;
+}
+
+.learning-vocabulary-icon {
+    font-size: 80px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.learning-vocabulary-word {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #334155;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .learning-category-hero {
+        padding: 28px 16px;
+        border-radius: 24px;
+    }
+
+    .learning-category-hero-icon {
+        font-size: 56px;
+    }
+
+    .learning-items-grid {
+        gap: 12px;
+    }
+
+    .learning-grid-alphabet {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .learning-grid-vocabulary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-item-card {
+        padding: 16px 8px;
+        border-radius: 20px;
+    }
+
+    .learning-alphabet-card {
+        min-height: 130px;
+    }
+
+    .learning-uppercase {
+        font-size: 3rem;
+    }
+
+    .learning-lowercase {
+        font-size: 1.5rem;
+    }
+
+    .learning-vocabulary-card {
+        min-height: 170px;
+    }
+
+    .learning-vocabulary-icon {
+        font-size: 56px;
+    }
+
+    .learning-vocabulary-word {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .learning-grid-alphabet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learning-item-card {
+        transition: none;
+    }
+
+    .learning-item-card:hover {
+        transform: none;
+    }
+}

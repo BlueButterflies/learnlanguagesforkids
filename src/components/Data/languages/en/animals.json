@@ -1,0 +1,53 @@
+
+[
+    {
+        "id": "dog",
+        "word": "Dog",
+        "icon": "🐶"
+    },
+    {
+        "id": "cat",
+        "word": "Cat",
+        "icon": "🐱"
+    },
+    {
+        "id": "elephant",
+        "word": "Elephant",
+        "icon": "🐘"
+    },
+    {
+        "id": "lion",
+        "word": "Lion",
+        "icon": "🦁"
+    },
+    {
+        "id": "tiger",
+        "word": "Tiger",
+        "icon": "🐯"
+    },
+    {
+        "id": "bear",
+        "word": "Bear",
+        "icon": "🐻"
+    },
+    {
+        "id": "giraffe",
+        "word": "Giraffe",
+        "icon": "🦒"
+    },
+    {
+        "id": "zebra",
+        "word": "Zebra",
+        "icon": "🦓"
+    },
+    {
+        "id": "monkey",
+        "word": "Monkey",
+        "icon": "🐵"
+    },
+    {
+        "id": "kangaroo",
+        "word": "Kangaroo",
+        "icon": "🦘"
+    }
+]
