@@ -13,6 +13,9 @@ import CategoryNotFound from './CategoryNotFound';
 import AlphabetCard from './AlphabetCard';
 import VocabularyCard from './VocabularyCard';
 
+import AudioSettings from '../Audio/AudioSettings';
+import useAudioPreferences from '../../hooks/useAudioPreferences';
+
 import '../Languages/Languages.css';
 import './Learning.css';
 
@@ -30,10 +33,16 @@ const categoryComponents = {
 };
 
 const CategoryPage = () => {
+
     const {
         language: languageCode,
         category: categoryId
     } = useParams();
+
+    const {
+        hoverEnabled,
+        setHoverEnabled
+    } = useAudioPreferences();
 
     const language = getLanguage(languageCode);
 
@@ -90,6 +99,7 @@ const CategoryPage = () => {
                     backgroundColor: category.color
                 }}
             >
+
                 <div
                     className="learning-category-hero-icon"
                     aria-hidden="true"
@@ -102,9 +112,16 @@ const CategoryPage = () => {
                 <p>
                     {category.type === 'alphabet'
                         ? 'Discover letters and have fun learning!'
-                        : 'Discover new words!'}
+                        : 'Discover new words!'
+                    }
                 </p>
+
             </header>
+
+            <AudioSettings
+                hoverEnabled={hoverEnabled}
+                onHoverChange={setHoverEnabled}
+            />
 
             <div
                 className={`learning-items-grid learning-grid-${category.type}`}
@@ -112,10 +129,14 @@ const CategoryPage = () => {
             >
                 {content.map((item, index) => (
                     <CardComponent
-                        key={item.id}
+                        key={`${languageCode}-${categoryId}-${item.id}`}
                         item={item}
+                        locale={language.locale}
+                        hoverEnabled={hoverEnabled}
                         color={
-                            cardColors[index % cardColors.length]
+                            cardColors[
+                                index % cardColors.length
+                            ]
                         }
                     />
                 ))}

@@ -1,9 +1,19 @@
 
-const VocabularyCard = ({ item, color }) => {
+import PronunciationCard from '../Audio/PronunciationCard';
+
+const VocabularyCard = ({
+    item,
+    color,
+    locale,
+    hoverEnabled
+}) => {
     return (
-        <article
-            className="learning-item-card learning-vocabulary-card"
-            style={{ backgroundColor: color }}
+        <PronunciationCard
+            text={item.pronunciation ?? item.word}
+            locale={locale}
+            color={color}
+            className="learning-vocabulary-card"
+            hoverEnabled={hoverEnabled}
         >
             {item.icon && (
                 <div
@@ -17,7 +27,7 @@ const VocabularyCard = ({ item, color }) => {
             <h2 className="learning-vocabulary-word">
                 {item.word}
             </h2>
-        </article>
+        </PronunciationCard>
     );
 };
 

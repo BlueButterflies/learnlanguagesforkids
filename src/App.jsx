@@ -16,13 +16,14 @@ import Home from './components/Home/Home';
 import LanguageHome from './components/Languages/LanguageHome';
 import CategoryPage from './components/Learning/CategoryPage';
 import LanguageNotFound from './components/Languages/LanguageNotFound';
+import AudioRouteCleanup from './components/Audio/AudioRouteCleanup';
 
 function App() {
     return (
         <div className="App">
 
             <Navigation />
-
+            <AudioRouteCleanup />
             <div className="mt-5 mb-5"></div>
 
             <div className="container">
