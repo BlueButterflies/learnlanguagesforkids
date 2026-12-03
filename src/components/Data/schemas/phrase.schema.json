@@ -1,0 +1,43 @@
+
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Phrase Content",
+    "description": "Sentences and everyday expressions.",
+    "type": "array",
+    "items": {
+        "type": "object",
+        "required": [
+            "id",
+            "phrase"
+        ],
+        "additionalProperties": false,
+        "properties": {
+            "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "phrase": {
+                "type": "string",
+                "minLength": 1
+            },
+            "icon": {
+                "type": "string",
+                "minLength": 1
+            },
+            "image": {
+                "type": "string",
+                "minLength": 1
+            },
+            "level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5,
+                "default": 1
+            },
+            "pronunciation": {
+                "type": "string",
+                "minLength": 1
+            }
+        }
+    }
+}

@@ -1,0 +1,21 @@
+
+{
+    "code": "de",
+    "locale": "de-DE",
+    "language": "German",
+    "nativeName": "Deutsch",
+    "title": "Learn German",
+    "description": "Choose your next adventure.",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/500px-Flag_of_Germany.svg.png",
+    "color": "#F5E9CE",
+    "direction": "ltr",
+    "enabled": false,
+    "order": 4,
+    "stories": {
+        "title": "Fairy Tales",
+        "description": "Listen, read and discover magical stories in German.",
+        "icon": "📖",
+        "color": "#E7E8FA",
+        "available": false
+    }
+}

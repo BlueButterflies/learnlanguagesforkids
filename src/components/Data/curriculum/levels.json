@@ -1,0 +1,43 @@
+
+[
+    {
+        "id": "beginner",
+        "level": 1,
+        "title": "Beginner",
+        "description": "Discover your first words.",
+        "icon": "🌱",
+        "color": "#E3EDDF"
+    },
+    {
+        "id": "explorer",
+        "level": 2,
+        "title": "Explorer",
+        "description": "Explore new words and ideas.",
+        "icon": "🌿",
+        "color": "#DFEAF6"
+    },
+    {
+        "id": "adventurer",
+        "level": 3,
+        "title": "Adventurer",
+        "description": "Discover expressions and word combinations.",
+        "icon": "🌷",
+        "color": "#F5E9CE"
+    },
+    {
+        "id": "discoverer",
+        "level": 4,
+        "title": "Discoverer",
+        "description": "Learn complete sentences and everyday expressions.",
+        "icon": "🌳",
+        "color": "#F2E0E5"
+    },
+    {
+        "id": "expert",
+        "level": 5,
+        "title": "Expert",
+        "description": "Expand your vocabulary and communication skills.",
+        "icon": "⭐",
+        "color": "#E7E8FA"
+    }
+]

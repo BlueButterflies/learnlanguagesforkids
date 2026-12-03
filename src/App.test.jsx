@@ -7,11 +7,40 @@ import {
 } from '@testing-library/react';
 
 import { MemoryRouter } from 'react-router-dom';
-import { describe, test, expect } from 'vitest';
+
+import {
+    describe,
+    test,
+    expect,
+    vi,
+    beforeEach
+} from 'vitest';
 
 import App from './App';
 
+import { createAppFixtures } from
+    './test/fixtures/appFixtures';
+
+vi.mock('./components/Data/languages', async () => {
+
+    const { createLanguageRegistry } = await import(
+        './components/Data/languages/createLanguageRegistry'
+    );
+
+    const { createAppFixtures } = await import(
+        './test/fixtures/appFixtures'
+    );
+
+    const fixtures = createAppFixtures();
+
+    return {
+        default: fixtures,
+        ...createLanguageRegistry(fixtures)
+    };
+});
+
 const renderApp = (path = '/') => {
+
     return render(
         <MemoryRouter initialEntries={[path]}>
             <App />
@@ -19,9 +48,17 @@ const renderApp = (path = '/') => {
     );
 };
 
-describe('Learn Languages for Kids', () => {
+describe('Learn Languages for Kids - App Integration', () => {
+
+    let fixtures;
+
+    beforeEach(() => {
+        localStorage.clear();
+        fixtures = createAppFixtures();
+    });
 
     test('renders the homepage', () => {
+
         renderApp('/');
 
         expect(
@@ -31,65 +68,96 @@ describe('Learn Languages for Kids', () => {
         ).toBeInTheDocument();
     });
 
-    test('renders English categories', () => {
+    test('renders available learning categories', () => {
+
         renderApp('/en');
 
-        expect(screen.getByText('Alphabet'))
-            .toBeInTheDocument();
+        const main = screen.getByRole('main');
 
-        expect(screen.getByText('Animals'))
-            .toBeInTheDocument();
+        expect(
+            within(main).getByText('Alphabet')
+        ).toBeInTheDocument();
+
+        expect(
+            within(main).getByText('Animals')
+        ).toBeInTheDocument();
     });
 
-    test('renders the animals page', () => {
+    test('renders vocabulary content', () => {
+
         renderApp('/en/animals');
 
-        expect(screen.getByText('Dog'))
-            .toBeInTheDocument();
+        const main = screen.getByRole('main');
 
-        expect(screen.getByText('Cat'))
-            .toBeInTheDocument();
+        fixtures.en.content.animals.forEach(item => {
 
-        expect(screen.getByText('Elephant'))
-            .toBeInTheDocument();
+            expect(
+    within(main).getByRole('heading', {
+        name: item.word,
+        level: 2
+    })
+).toBeVisible();
+        });
     });
 
-    test('renders all ten animal cards', () => {
+    test('renders every vocabulary card', () => {
+
         renderApp('/en/animals');
 
         const main = screen.getByRole('main');
 
         expect(
             within(main).getAllByRole('article')
-        ).toHaveLength(10);
+        ).toHaveLength(
+            fixtures.en.content.animals.length
+        );
     });
 
-    test('renders all 26 alphabet cards', () => {
+    test('renders every alphabet card', () => {
+
         renderApp('/en/alphabet');
 
         const main = screen.getByRole('main');
 
         expect(
             within(main).getAllByRole('article')
-        ).toHaveLength(26);
+        ).toHaveLength(
+            fixtures.en.content.alphabet.length
+        );
 
-        expect(within(main).getByText('A'))
-            .toBeInTheDocument();
+        fixtures.en.content.alphabet.forEach(item => {
 
-        expect(within(main).getByText('z'))
-            .toBeInTheDocument();
+           expect(
+    within(main).getByText(item.letter, {
+        exact: true,
+        selector: '.learning-uppercase'
+    })
+).toBeVisible();
+            if (item.lowercase) {
+
+    expect(
+        within(main).getByText(item.lowercase, {
+            exact: true,
+            selector: '.learning-lowercase'
+        })
+    ).toBeVisible();
+
+}
+        });
     });
 
     test('handles an unknown language', () => {
-        renderApp('/xyz');
+
+        renderApp('/unknown-language');
 
         expect(
             screen.getByText('Language not available')
         ).toBeInTheDocument();
     });
 
-    test('handles an unavailable language', () => {
-        renderApp('/bg');
+    test('handles a disabled language', () => {
+
+        renderApp('/fr');
 
         expect(
             screen.getByText('Language not available')
@@ -97,14 +165,16 @@ describe('Learn Languages for Kids', () => {
     });
 
     test('handles an unknown category', () => {
-        renderApp('/en/unknown');
+
+        renderApp('/en/unknown-category');
 
         expect(
             screen.getByText('Adventure not found')
         ).toBeInTheDocument();
     });
 
-    test('navigates from English to Animals', () => {
+    test('navigates from a language to a category', () => {
+
         renderApp('/en');
 
         fireEvent.click(
@@ -120,47 +190,175 @@ describe('Learn Languages for Kids', () => {
             })
         ).toBeInTheDocument();
 
-        expect(screen.getByText('Dog'))
-            .toBeInTheDocument();
-    });
-
-    test('shows English as available', () => {
-        renderApp('/');
-
         expect(
-            screen.getByRole('link', {
-                name: 'Start learning English'
-            })
-        ).toHaveAttribute('href', '/en');
+    screen.getByRole('heading', {
+        name: 'Dog',
+        level: 2
+    })
+).toBeVisible();
     });
 
-    test('shows unavailable languages as coming soon', () => {
+    test('shows enabled languages as available', () => {
+
         renderApp('/');
 
         const main = screen.getByRole('main');
 
-        expect(
-            within(main).getAllByText('Coming soon')
-        ).toHaveLength(3);
+        Object.values(fixtures)
+            .filter(language => language.enabled)
+            .forEach(language => {
+
+                expect(
+                    within(main).getByRole('link', {
+                        name: `Start learning ${language.language}`
+                    })
+                ).toHaveAttribute(
+                    'href',
+                    `/${language.code}`
+                );
+            });
     });
 
-    test('shows fairy tales as coming soon', () => {
-        renderApp('/en');
+    test('shows disabled languages as coming soon', () => {
 
-        expect(screen.getByText('Fairy Tales'))
-            .toBeInTheDocument();
+        renderApp('/');
+
+        const main = screen.getByRole('main');
+
+        const disabledLanguages =
+            Object.values(fixtures).filter(
+                language => !language.enabled
+            );
 
         expect(
-            screen.getByText('Coming soon')
+            within(main).getAllByText('Coming soon')
+        ).toHaveLength(
+            disabledLanguages.length
+        );
+    });
+
+    test('shows unavailable fairy tales as coming soon', () => {
+
+        renderApp('/en');
+
+        const main = screen.getByRole('main');
+
+        expect(
+            within(main).getByText('Fairy Tales')
+        ).toBeInTheDocument();
+
+        expect(
+            within(main).getByText('Coming soon')
         ).toBeInTheDocument();
     });
 
     test('handles an unknown nested route', () => {
+
         renderApp('/en/animals/unknown');
 
         expect(
             screen.getByText('Language not available')
         ).toBeInTheDocument();
+    });
+
+    test('renders every registered language card', () => {
+
+        renderApp('/');
+
+        const main = screen.getByRole('main');
+
+        expect(
+            within(main).getAllByRole('article')
+        ).toHaveLength(
+            Object.keys(fixtures).length
+        );
+    });
+
+    test('navigates from the homepage to a language', () => {
+
+        renderApp('/');
+
+        const main = screen.getByRole('main');
+
+        fireEvent.click(
+            within(main).getByRole('link', {
+                name: 'Start learning English'
+            })
+        );
+
+        expect(
+            screen.getByRole('heading', {
+                name: 'Learn English',
+                level: 1
+            })
+        ).toBeInTheDocument();
+    });
+
+    test('navigates back from a category to its language', () => {
+
+        renderApp('/en/animals');
+
+        fireEvent.click(
+            screen.getByRole('link', {
+                name: /Back to learning/i
+            })
+        );
+
+        expect(
+            screen.getByRole('heading', {
+                name: 'Learn English',
+                level: 1
+            })
+        ).toBeInTheDocument();
+    });
+
+    test('renders learning groups from available content', () => {
+
+        renderApp('/en');
+
+        expect(
+            screen.getByRole('heading', {
+                name: 'Foundations'
+            })
+        ).toBeInTheDocument();
+
+        expect(
+            screen.getByRole('heading', {
+                name: 'Nature and Environment'
+            })
+        ).toBeInTheDocument();
+    });
+
+    test('does not render empty learning groups', () => {
+
+        renderApp('/en');
+
+        expect(
+            screen.queryByRole('heading', {
+                name: 'Food and Drinks'
+            })
+        ).not.toBeInTheDocument();
+    });
+
+    test('supports languages with different writing systems', () => {
+
+        renderApp('/ar');
+
+        expect(
+            screen.getByRole('heading', {
+                name: 'Learn Arabic',
+                level: 1
+            })
+        ).toBeInTheDocument();
+
+        expect(
+            screen.getByRole('link', {
+                name: 'Start learning Greetings'
+            })
+        ).toHaveAttribute(
+            'href',
+            '/ar/greetings'
+        );
     });
 
 });

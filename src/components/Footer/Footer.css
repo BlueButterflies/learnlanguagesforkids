@@ -7,9 +7,9 @@
     width: 100%;
     padding: 48px 24px 24px;
     background: #F0EEE8;
-    border-top: 1px solid #E8E6E0;
+    border-block-start: 1px solid #E8E6E0;
     color: #334155;
-    font-family: 'Nunito', system-ui, sans-serif;
+    font-family: var(--learning-font-family);
 }
 
 .learning-footer-container {
@@ -31,7 +31,7 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 20px;
+    margin-block-end: 20px;
     text-decoration: none;
 }
 
@@ -78,7 +78,7 @@
 }
 
 .learning-footer-links h3 {
-    margin-bottom: 8px;
+    margin-block-end: 8px;
     color: #334155;
     font-size: 1.05rem;
     font-weight: 800;
@@ -108,7 +108,7 @@
     display: flex;
     align-items: center;
     gap: 16px;
-    margin-top: 32px;
+    margin-block-start: 32px;
     padding: 22px;
     border-radius: 18px;
     background: #E3EDDF;
@@ -119,7 +119,7 @@
 }
 
 .learning-footer-mission h3 {
-    margin-bottom: 6px;
+    margin-block-end: 6px;
     color: #365B40;
     font-size: 1.15rem;
     font-weight: 800;
@@ -139,9 +139,9 @@
     display: flex;
     justify-content: space-between;
     gap: 16px;
-    margin-top: 32px;
-    padding-top: 24px;
-    border-top: 1px solid #D6D3CD;
+    margin-block-start: 32px;
+    padding-block-start: 24px;
+    border-block-start: 1px solid #D6D3CD;
 }
 
 .learning-footer-bottom p {

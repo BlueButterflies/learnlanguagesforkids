@@ -1,0 +1,353 @@
+
+[
+    {
+        "id": "alphabet",
+        "groupId": "foundations",
+        "title": "Alphabet",
+        "icon": "🔤",
+        "type": "alphabet"
+    },
+    {
+        "id": "numbers",
+        "groupId": "foundations",
+        "title": "Numbers",
+        "icon": "🔢",
+        "type": "vocabulary"
+    },
+    {
+        "id": "colors",
+        "groupId": "foundations",
+        "title": "Colors",
+        "icon": "🎨",
+        "type": "vocabulary"
+    },
+    {
+        "id": "shapes",
+        "groupId": "foundations",
+        "title": "Shapes",
+        "icon": "🔺",
+        "type": "vocabulary"
+    },
+    {
+        "id": "counting",
+        "groupId": "foundations",
+        "title": "Counting",
+        "icon": "🧮",
+        "type": "vocabulary"
+    },
+    {
+        "id": "animals",
+        "groupId": "nature",
+        "title": "Animals",
+        "icon": "🐶",
+        "type": "vocabulary"
+    },
+    {
+        "id": "insects",
+        "groupId": "nature",
+        "title": "Insects",
+        "icon": "🐝",
+        "type": "vocabulary"
+    },
+    {
+        "id": "nature",
+        "groupId": "nature",
+        "title": "Nature",
+        "icon": "🌳",
+        "type": "vocabulary"
+    },
+    {
+        "id": "weather",
+        "groupId": "nature",
+        "title": "Weather",
+        "icon": "☀️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "seasons",
+        "groupId": "nature",
+        "title": "Seasons",
+        "icon": "🍂",
+        "type": "vocabulary"
+    },
+    {
+        "id": "family",
+        "groupId": "daily-life",
+        "title": "Family",
+        "icon": "👨‍👩‍👧‍👦",
+        "type": "vocabulary"
+    },
+    {
+        "id": "body-parts",
+        "groupId": "daily-life",
+        "title": "Body Parts",
+        "icon": "👀",
+        "type": "vocabulary"
+    },
+    {
+        "id": "clothes",
+        "groupId": "daily-life",
+        "title": "Clothes",
+        "icon": "👕",
+        "type": "vocabulary"
+    },
+    {
+        "id": "house",
+        "groupId": "daily-life",
+        "title": "House",
+        "icon": "🏡",
+        "type": "vocabulary"
+    },
+    {
+        "id": "toys",
+        "groupId": "daily-life",
+        "title": "Toys",
+        "icon": "🧸",
+        "type": "vocabulary"
+    },
+    {
+        "id": "fruits",
+        "groupId": "food-and-drinks",
+        "title": "Fruits",
+        "icon": "🍎",
+        "type": "vocabulary"
+    },
+    {
+        "id": "vegetables",
+        "groupId": "food-and-drinks",
+        "title": "Vegetables",
+        "icon": "🥕",
+        "type": "vocabulary"
+    },
+    {
+        "id": "food",
+        "groupId": "food-and-drinks",
+        "title": "Food",
+        "icon": "🍞",
+        "type": "vocabulary"
+    },
+    {
+        "id": "drinks",
+        "groupId": "food-and-drinks",
+        "title": "Drinks",
+        "icon": "🥛",
+        "type": "vocabulary"
+    },
+    {
+        "id": "meals",
+        "groupId": "food-and-drinks",
+        "title": "Meals",
+        "icon": "🍽️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "transport",
+        "groupId": "society",
+        "title": "Transport",
+        "icon": "🚗",
+        "type": "vocabulary"
+    },
+    {
+        "id": "professions",
+        "groupId": "society",
+        "title": "Professions",
+        "icon": "👩‍🚒",
+        "type": "vocabulary"
+    },
+    {
+        "id": "buildings",
+        "groupId": "society",
+        "title": "Buildings",
+        "icon": "🏢",
+        "type": "vocabulary"
+    },
+    {
+        "id": "city",
+        "groupId": "society",
+        "title": "City",
+        "icon": "🏙️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "school",
+        "groupId": "society",
+        "title": "School",
+        "icon": "🎒",
+        "type": "vocabulary"
+    },
+    {
+        "id": "days-of-the-week",
+        "groupId": "time",
+        "title": "Days of the Week",
+        "icon": "📅",
+        "type": "vocabulary"
+    },
+    {
+        "id": "months",
+        "groupId": "time",
+        "title": "Months",
+        "icon": "🗓️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "clock",
+        "groupId": "time",
+        "title": "Clock",
+        "icon": "🕒",
+        "type": "vocabulary"
+    },
+    {
+        "id": "daily-routine",
+        "groupId": "time",
+        "title": "Daily Routine",
+        "icon": "🛏️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "celebrations",
+        "groupId": "time",
+        "title": "Celebrations",
+        "icon": "🎂",
+        "type": "vocabulary"
+    },
+    {
+        "id": "countries",
+        "groupId": "science",
+        "title": "Countries",
+        "icon": "🌍",
+        "type": "vocabulary"
+    },
+    {
+        "id": "continents",
+        "groupId": "science",
+        "title": "Continents",
+        "icon": "🗺️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "oceans",
+        "groupId": "science",
+        "title": "Oceans",
+        "icon": "🌊",
+        "type": "vocabulary"
+    },
+    {
+        "id": "space",
+        "groupId": "science",
+        "title": "Space",
+        "icon": "🪐",
+        "type": "vocabulary"
+    },
+    {
+        "id": "dinosaurs",
+        "groupId": "science",
+        "title": "Dinosaurs",
+        "icon": "🦕",
+        "type": "vocabulary"
+    },
+    {
+        "id": "sports",
+        "groupId": "creativity",
+        "title": "Sports",
+        "icon": "⚽",
+        "type": "vocabulary"
+    },
+    {
+        "id": "instruments",
+        "groupId": "creativity",
+        "title": "Instruments",
+        "icon": "🎸",
+        "type": "vocabulary"
+    },
+    {
+        "id": "music",
+        "groupId": "creativity",
+        "title": "Music",
+        "icon": "🎵",
+        "type": "vocabulary"
+    },
+    {
+        "id": "art",
+        "groupId": "creativity",
+        "title": "Art",
+        "icon": "🖌️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "hobbies",
+        "groupId": "creativity",
+        "title": "Hobbies",
+        "icon": "🧩",
+        "type": "vocabulary"
+    },
+    {
+        "id": "greetings",
+        "groupId": "communication",
+        "title": "Greetings",
+        "icon": "👋",
+        "type": "phrase"
+    },
+    {
+        "id": "emotions",
+        "groupId": "communication",
+        "title": "Emotions",
+        "icon": "😊",
+        "type": "vocabulary"
+    },
+    {
+        "id": "questions",
+        "groupId": "communication",
+        "title": "Questions",
+        "icon": "❓",
+        "type": "phrase"
+    },
+    {
+        "id": "common-phrases",
+        "groupId": "communication",
+        "title": "Common Phrases",
+        "icon": "💬",
+        "type": "phrase"
+    },
+    {
+        "id": "good-manners",
+        "groupId": "communication",
+        "title": "Good Manners",
+        "icon": "🤝",
+        "type": "phrase"
+    },
+    {
+        "id": "verbs",
+        "groupId": "grammar",
+        "title": "Verbs",
+        "icon": "🏃",
+        "type": "vocabulary"
+    },
+    {
+        "id": "adjectives",
+        "groupId": "grammar",
+        "title": "Adjectives",
+        "icon": "📏",
+        "type": "vocabulary"
+    },
+    {
+        "id": "opposites",
+        "groupId": "grammar",
+        "title": "Opposites",
+        "icon": "↔️",
+        "type": "vocabulary"
+    },
+    {
+        "id": "prepositions",
+        "groupId": "grammar",
+        "title": "Prepositions",
+        "icon": "📦",
+        "type": "vocabulary"
+    },
+    {
+        "id": "sentences",
+        "groupId": "grammar",
+        "title": "Sentences",
+        "icon": "📝",
+        "type": "phrase"
+    }
+]

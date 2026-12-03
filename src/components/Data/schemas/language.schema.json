@@ -1,0 +1,107 @@
+
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Language Configuration",
+    "description": "Configuration for a language in Learn Languages for Kids.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "code",
+        "locale",
+        "language",
+        "nativeName",
+        "title",
+        "description",
+        "flag",
+        "color",
+        "enabled"
+    ],
+    "properties": {
+        "code": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$",
+            "description": "Unique language identifier matching the folder name."
+        },
+        "locale": {
+            "type": "string",
+            "minLength": 2,
+            "description": "Language locale used for pronunciation."
+        },
+        "language": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Language name in English."
+        },
+        "nativeName": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Language name in its native writing system."
+        },
+        "title": {
+            "type": "string",
+            "minLength": 1
+        },
+        "description": {
+            "type": "string",
+            "minLength": 1
+        },
+        "flag": {
+            "type": "string",
+            "minLength": 1
+        },
+        "color": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "direction": {
+            "type": "string",
+            "enum": [
+                "ltr",
+                "rtl"
+            ],
+            "default": "ltr"
+        },
+        "enabled": {
+            "type": "boolean",
+            "default": false
+        },
+        "order": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 999
+        },
+        "stories": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "title",
+                "description",
+                "icon",
+                "color",
+                "available"
+            ],
+            "properties": {
+                "title": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "description": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "icon": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "color": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                "available": {
+                    "type": "boolean",
+                    "default": false
+                }
+            }
+        }
+    }
+}

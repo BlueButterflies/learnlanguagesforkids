@@ -1,0 +1,21 @@
+
+{
+    "code": "it",
+    "locale": "it-IT",
+    "language": "Italian",
+    "nativeName": "Italiano",
+    "title": "Learn Italian",
+    "description": "Choose your next adventure.",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/500px-Flag_of_Italy.svg.png",
+    "color": "#E3EDDF",
+    "direction": "ltr",
+    "enabled": false,
+    "order": 3,
+    "stories": {
+        "title": "Fairy Tales",
+        "description": "Listen, read and discover magical stories in Italian.",
+        "icon": "📖",
+        "color": "#E7E8FA",
+        "available": false
+    }
+}

@@ -1,0 +1,27 @@
+
+[
+    {
+        "id": "hello",
+        "phrase": "Hello!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "good-morning",
+        "phrase": "Good morning!",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "good-night",
+        "phrase": "Good night!",
+        "icon": "🌙",
+        "level": 1
+    },
+    {
+        "id": "goodbye",
+        "phrase": "Goodbye!",
+        "icon": "👋",
+        "level": 1
+    }
+]

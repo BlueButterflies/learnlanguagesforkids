@@ -1,0 +1,21 @@
+
+[
+    {
+        "id": "a",
+        "letter": "A",
+        "lowercase": "a",
+        "level": 1
+    },
+    {
+        "id": "b",
+        "letter": "B",
+        "lowercase": "b",
+        "level": 1
+    },
+    {
+        "id": "c",
+        "letter": "C",
+        "lowercase": "c",
+        "level": 1
+    }
+]

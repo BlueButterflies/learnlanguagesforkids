@@ -18,7 +18,7 @@
     background: var(--learning-background);
     border-radius: var(--learning-radius);
     color: var(--learning-text);
-    font-family: 'Nunito', system-ui, sans-serif;
+    font-family: var(--learning-font-family);
 }
 
 /* ========================================
@@ -42,7 +42,7 @@
 
 .hero-eyebrow {
     display: inline-block;
-    margin-bottom: 16px;
+    margin-block-end: 16px;
     color: var(--learning-primary-dark);
     font-size: 0.85rem;
     font-weight: 800;
@@ -51,7 +51,7 @@
 }
 
 .hero-content h1 {
-    margin-bottom: 20px;
+    margin-block-end: 20px;
     font-size: clamp(2rem, 4vw, 3.2rem);
     font-weight: 800;
     line-height: 1.15;
@@ -59,7 +59,7 @@
 }
 
 .hero-content p {
-    margin-bottom: 28px;
+    margin-block-end: 28px;
     font-size: 1.15rem;
     line-height: 1.7;
 }
@@ -123,17 +123,17 @@
 ======================================== */
 
 .language-section {
-    margin-top: 48px;
-    scroll-margin-top: 100px;
+    margin-block-start: 48px;
+    scroll-margin-block-start: 100px;
 }
 
 .section-heading {
-    margin-bottom: 28px;
+    margin-block-end: 28px;
     text-align: center;
 }
 
 .section-heading h2 {
-    margin-bottom: 10px;
+    margin-block-end: 10px;
     font-size: 2rem;
     font-weight: 800;
 }
@@ -174,21 +174,21 @@
 .language-flag {
     width: 110px;
     height: 75px;
-    margin-bottom: 22px;
+    margin-block-end: 22px;
     object-fit: cover;
     border-radius: 12px;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
 }
 
 .language-name {
-    margin-bottom: 6px;
+    margin-block-end: 6px;
     font-size: 1.4rem;
     font-weight: 800;
     overflow-wrap: anywhere;
 }
 
 .language-translation {
-    margin-bottom: 20px;
+    margin-block-end: 20px;
     font-size: 0.95rem;
     color: #475569;
 }
@@ -198,7 +198,7 @@
     align-items: center;
     justify-content: center;
     min-height: 48px;
-    margin-top: auto;
+    margin-block-start: auto;
     padding: 12px 18px;
     background: #FFFFFF;
     border-radius: 14px;
@@ -215,7 +215,7 @@
 
 .language-coming-soon {
     display: inline-block;
-    margin-top: auto;
+    margin-block-start: auto;
     padding: 12px 18px;
     border-radius: 14px;
     background: rgba(255, 255, 255, 0.6);
@@ -233,7 +233,7 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
-    margin-top: 40px;
+    margin-block-start: 40px;
     padding: 20px;
     text-align: center;
     color: #475569;
@@ -320,7 +320,7 @@
     }
 
     .language-section {
-        margin-top: 32px;
+        margin-block-start: 32px;
     }
 
     .section-heading h2 {

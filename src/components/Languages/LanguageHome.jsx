@@ -6,12 +6,16 @@ import {
     getLanguageMetadata
 } from '../Data/languages';
 
-import CategoryCard from './CategoryCard';
+import { getLearningGroups } from
+    '../Data/languages/learningGroups';
+
+import LearningGroup from './LearningGroup';
 import LanguageNotFound from './LanguageNotFound';
 
 import './Languages.css';
 
 const LanguageHome = () => {
+
     const { language: languageCode } = useParams();
 
     const language = getLanguage(languageCode);
@@ -21,6 +25,8 @@ const LanguageHome = () => {
     }
 
     const languageInfo = getLanguageMetadata(languageCode);
+
+    const learningGroups = getLearningGroups(language);
 
     return (
         <main className="learning-language-page">
@@ -48,16 +54,21 @@ const LanguageHome = () => {
 
             </header>
 
-            <section className="learning-categories">
+            <section
+                className="learning-categories"
+                aria-labelledby="learning-categories-heading"
+            >
 
-                <h2>Let's learn!</h2>
+                <h2 id="learning-categories-heading">
+                    Let's learn!
+                </h2>
 
-                <div className="learning-categories-grid">
+                <div className="learning-groups">
 
-                    {language.categories.map(category => (
-                        <CategoryCard
-                            key={category.id}
-                            category={category}
+                    {learningGroups.map(group => (
+                        <LearningGroup
+                            key={group.id}
+                            group={group}
                             languageCode={languageCode}
                         />
                     ))}
@@ -67,6 +78,7 @@ const LanguageHome = () => {
             </section>
 
             {language.stories && (
+
                 <section className="learning-stories-section">
 
                     <h2>Story time</h2>
@@ -77,6 +89,7 @@ const LanguageHome = () => {
                             backgroundColor: language.stories.color
                         }}
                     >
+
                         <div
                             className="learning-stories-icon"
                             aria-hidden="true"
@@ -91,16 +104,22 @@ const LanguageHome = () => {
                             <p>{language.stories.description}</p>
 
                             {language.stories.available ? (
+
                                 <Link
                                     to={`/${languageCode}/stories`}
                                     className="learning-category-button"
                                 >
                                     Explore stories
                                 </Link>
+
                             ) : (
-                                <span className="learning-stories-coming-soon">
+
+                                <span
+                                    className="learning-stories-coming-soon"
+                                >
                                     Coming soon
                                 </span>
+
                             )}
 
                         </div>
@@ -108,6 +127,7 @@ const LanguageHome = () => {
                     </article>
 
                 </section>
+
             )}
 
         </main>

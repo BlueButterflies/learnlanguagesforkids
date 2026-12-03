@@ -1,0 +1,21 @@
+
+{
+    "code": "bg",
+    "locale": "bg-BG",
+    "language": "Bulgarian",
+    "nativeName": "Български",
+    "title": "Learn Bulgarian",
+    "description": "Choose your next adventure.",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/500px-Flag_of_Bulgaria.svg.png",
+    "color": "#F2E0E5",
+    "direction": "ltr",
+    "enabled": false,
+    "order": 2,
+    "stories": {
+        "title": "Fairy Tales",
+        "description": "Listen, read and discover magical stories in Bulgarian.",
+        "icon": "📖",
+        "color": "#E7E8FA",
+        "available": false
+    }
+}

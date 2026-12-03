@@ -26,7 +26,7 @@
 .license {
     justify-content: center;
     text-align: center;
-    margin-bottom: 5%;
+    margin-block-end: 5%;
 }
 
 .contributing a,

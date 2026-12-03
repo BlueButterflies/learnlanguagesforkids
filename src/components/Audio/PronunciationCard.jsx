@@ -6,7 +6,9 @@ import AudioButton from './AudioButton';
 
 const PronunciationCard = ({
     text,
+    displayText = text,
     locale,
+    direction = 'ltr',
     color,
     className = '',
     hoverEnabled = true,
@@ -65,7 +67,9 @@ const PronunciationCard = ({
             {children}
 
             <AudioButton
-                text={text}
+                text={displayText}
+                locale={locale}
+                direction={direction}
                 onPlay={handlePlay}
                 isSpeaking={isSpeaking}
                 disabled={!isAvailable}

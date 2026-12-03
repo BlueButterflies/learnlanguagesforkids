@@ -1,0 +1,46 @@
+
+{
+    "files.encoding": "utf8",
+    "json.validate.enable": true,
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "/src/components/Data/languages/*/language.json",
+                "/templates/new-language/language.json"
+            ],
+            "url": "./src/components/Data/schemas/language.schema.json"
+        },
+        {
+            "fileMatch": [
+                "/src/components/Data/languages/*/alphabet.json",
+                "/templates/new-language/alphabet.json"
+            ],
+            "url": "./src/components/Data/schemas/alphabet.schema.json"
+        },
+        {
+            "fileMatch": [
+                "/src/components/Data/languages/*/greetings.json",
+                "/src/components/Data/languages/*/questions.json",
+                "/src/components/Data/languages/*/common-phrases.json",
+                "/src/components/Data/languages/*/good-manners.json",
+                "/src/components/Data/languages/*/sentences.json",
+                "/templates/new-language/greetings.json"
+            ],
+            "url": "./src/components/Data/schemas/phrase.schema.json"
+        },
+        {
+            "fileMatch": [
+                "/src/components/Data/languages/*/*.json",
+                "/templates/new-language/*.json",
+                "!**/language.json",
+                "!**/alphabet.json",
+                "!**/greetings.json",
+                "!**/questions.json",
+                "!**/common-phrases.json",
+                "!**/good-manners.json",
+                "!**/sentences.json"
+            ],
+            "url": "./src/components/Data/schemas/vocabulary.schema.json"
+        }
+    ]
+}

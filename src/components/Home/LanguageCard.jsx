@@ -1,5 +1,8 @@
 
 import { Link } from 'react-router-dom';
+import {
+    getLanguageAttributes
+} from '../../utils/languageAttributes';
 
 const LanguageCard = ({ language }) => {
 
@@ -16,9 +19,12 @@ const LanguageCard = ({ language }) => {
                 loading="lazy"
             />
 
-            <h3 className="language-name">
-                {language.nativeName}
-            </h3>
+            <h3
+    className="language-name"
+    {...getLanguageAttributes(language)}
+>
+    {language.nativeName}
+</h3>
 
             {language.nativeName !== language.language && (
                 <p className="language-translation">

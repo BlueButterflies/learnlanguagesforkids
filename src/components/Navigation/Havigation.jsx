@@ -3,7 +3,9 @@ import { Navbar, Container, Dropdown } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
 import { getLanguages } from '../Data/languages';
-
+import {
+    getLanguageAttributes
+} from '../../utils/languageAttributes';
 import './Navigation.css';
 
 const Havigation = () => {
@@ -73,9 +75,9 @@ const Havigation = () => {
 
                                     <div className="learning-dropdown-text">
 
-                                        <span>
-                                            {language.nativeName}
-                                        </span>
+                                        <span {...getLanguageAttributes(language)}>
+    {language.nativeName}
+</span>
 
                                         {!language.available && (
                                             <small>Coming soon</small>

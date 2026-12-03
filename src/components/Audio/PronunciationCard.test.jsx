@@ -228,4 +228,99 @@ describe('PronunciationCard', () => {
         ).toHaveClass('is-speaking');
     });
 
+
+test('uses display text instead of pronunciation text in the accessible name', () => {
+
+    renderCard({
+        text: 'باء',
+        displayText: 'ب',
+        locale: 'ar-SA',
+        direction: 'rtl'
+    });
+
+    expect(
+        screen.getByRole('button', {
+            name: 'Listen to ب'
+        })
+    ).toBeInTheDocument();
+
+    expect(
+        screen.queryByRole('button', {
+            name: 'Listen to باء'
+        })
+    ).not.toBeInTheDocument();
+
+    expect(usePronunciation).toHaveBeenCalledWith(
+        'باء',
+        'ar-SA'
+    );
+});
+
+test('propagates language and direction to the accessible label', () => {
+
+    renderCard({
+        text: 'كلب',
+        displayText: 'كلب',
+        locale: 'ar-SA',
+        direction: 'rtl'
+    });
+
+    const button = screen.getByRole('button', {
+        name: 'Listen to كلب'
+    });
+
+    const ids = button
+        .getAttribute('aria-labelledby')
+        .split(/\s+/);
+
+    const learningText = document.getElementById(ids[2]);
+
+    expect(learningText).toHaveTextContent('كلب');
+    expect(learningText).toHaveAttribute('lang', 'ar-SA');
+    expect(learningText).toHaveAttribute('dir', 'rtl');
+});
+
+test('preserves backward compatibility without displayText', () => {
+
+    renderCard({
+        text: 'Dog',
+        locale: 'en-GB'
+    });
+
+    expect(
+        screen.getByRole('button', {
+            name: 'Listen to Dog'
+        })
+    ).toBeInTheDocument();
+
+    expect(usePronunciation).toHaveBeenCalledWith(
+        'Dog',
+        'en-GB'
+    );
+});
+
+test('preserves pronunciation playback with a custom display text', () => {
+
+    renderCard({
+        text: 'باء',
+        displayText: 'ب',
+        locale: 'ar-SA',
+        direction: 'rtl'
+    });
+
+    fireEvent.click(
+        screen.getByRole('button', {
+            name: 'Listen to ب'
+        })
+    );
+
+    expect(speak).toHaveBeenCalledTimes(1);
+
+    expect(usePronunciation).toHaveBeenCalledWith(
+        'باء',
+        'ar-SA'
+    );
+});
+
+
 });

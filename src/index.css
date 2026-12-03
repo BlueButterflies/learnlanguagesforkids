@@ -1,11 +1,14 @@
+
 :root {
-    --bs-body-font-family: 'Nunito', system-ui, sans-serif;
+    --learning-font-family: 'Nunito', system-ui, sans-serif;
+
+    --bs-body-font-family: var(--learning-font-family);
 }
 
 body {
     margin: 0;
     padding: 0;
-    font-family: 'Nunito', system-ui, sans-serif;
+    font-family: var(--learning-font-family);
     background-color: #FAF9F6;
     color: #334155;
 }
@@ -15,4 +18,110 @@ input,
 select,
 textarea {
     font-family: inherit;
+}
+
+
+/* ========================================
+   Multilingual typography
+   ======================================== */
+
+/* Greek */
+
+:lang(el) {
+    font-family: 'Noto Sans', 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* Arabic script */
+
+:lang(ar),
+:lang(fa),
+:lang(ur),
+:lang(ps) {
+    font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+
+
+/* Hebrew */
+
+:lang(he),
+:lang(yi) {
+    font-family: 'Noto Sans Hebrew', 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* Devanagari */
+
+:lang(hi),
+:lang(mr),
+:lang(ne) {
+    font-family: 'Noto Sans Devanagari', 'Nirmala UI', Mangal, sans-serif;
+}
+
+
+/* Simplified Chinese */
+
+:lang(zh-Hans),
+:lang(zh-CN),
+:lang(zh-SG) {
+    font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+
+
+/* Traditional Chinese */
+
+:lang(zh-Hant),
+:lang(zh-TW),
+:lang(zh-HK),
+:lang(zh-MO) {
+    font-family: 'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+}
+
+
+/* Japanese */
+
+:lang(ja) {
+    font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, 'Hiragino Sans', sans-serif;
+}
+
+
+/* Korean */
+
+:lang(ko) {
+    font-family: 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+}
+
+
+/* Thai */
+
+:lang(th) {
+    font-family: 'Noto Sans Thai', 'Leelawadee UI', Tahoma, sans-serif;
+}
+
+
+/* Bengali */
+
+:lang(bn) {
+    font-family: 'Noto Sans Bengali', 'Nirmala UI', Vrinda, sans-serif;
+}
+
+
+/* Tamil */
+
+:lang(ta) {
+    font-family: 'Noto Sans Tamil', 'Nirmala UI', Latha, sans-serif;
+}
+
+
+/* Georgian */
+
+:lang(ka) {
+    font-family: 'Noto Sans Georgian', 'Segoe UI', sans-serif;
+}
+
+
+/* Armenian */
+
+:lang(hy) {
+    font-family: 'Noto Sans Armenian', 'Segoe UI', sans-serif;
 }

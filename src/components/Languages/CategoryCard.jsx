@@ -14,9 +14,9 @@ const CategoryCard = ({ category, languageCode }) => {
                 {category.icon}
             </div>
 
-            <h3 className="learning-category-title">
+            <h4 className="learning-category-title">
                 {category.title}
-            </h3>
+            </h4>
 
             <Link
                 to={`/${languageCode}/${category.id}`}
@@ -24,7 +24,9 @@ const CategoryCard = ({ category, languageCode }) => {
                 aria-label={`Start learning ${category.title}`}
             >
                 Start learning
-                <span aria-hidden="true"> →</span>
+                <span aria-hidden="true">
+                    {' \u2192'}
+                </span>
             </Link>
         </article>
     );

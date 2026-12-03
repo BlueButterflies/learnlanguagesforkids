@@ -1,0 +1,21 @@
+
+{
+    "code": "xx",
+    "locale": "xx",
+    "language": "Language name",
+    "nativeName": "Native language name",
+    "title": "Learn your new language",
+    "description": "Choose your next adventure.",
+    "flag": "/flags/xx.svg",
+    "color": "#DFEAF6",
+    "direction": "ltr",
+    "enabled": false,
+    "order": 999,
+    "stories": {
+        "title": "Fairy Tales",
+        "description": "Listen, read and discover magical stories.",
+        "icon": "📖",
+        "color": "#E7E8FA",
+        "available": false
+    }
+}

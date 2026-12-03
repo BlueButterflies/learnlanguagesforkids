@@ -1,0 +1,73 @@
+
+[
+    {
+        "id": "foundations",
+        "title": "Foundations",
+        "icon": "🔤",
+        "color": "#DFEAF6",
+        "order": 1
+    },
+    {
+        "id": "nature",
+        "title": "Nature and Environment",
+        "icon": "🌳",
+        "color": "#E3EDDF",
+        "order": 2
+    },
+    {
+        "id": "daily-life",
+        "title": "Daily Life",
+        "icon": "🏡",
+        "color": "#F5E9CE",
+        "order": 3
+    },
+    {
+        "id": "food-and-drinks",
+        "title": "Food and Drinks",
+        "icon": "🍎",
+        "color": "#F2E0E5",
+        "order": 4
+    },
+    {
+        "id": "society",
+        "title": "Society and City",
+        "icon": "🏙️",
+        "color": "#E7E8FA",
+        "order": 5
+    },
+    {
+        "id": "time",
+        "title": "Time and Calendar",
+        "icon": "🕒",
+        "color": "#DFEAF6",
+        "order": 6
+    },
+    {
+        "id": "science",
+        "title": "Geography and Science",
+        "icon": "🌍",
+        "color": "#E3EDDF",
+        "order": 7
+    },
+    {
+        "id": "creativity",
+        "title": "Creativity and Activities",
+        "icon": "🎨",
+        "color": "#F5E9CE",
+        "order": 8
+    },
+    {
+        "id": "communication",
+        "title": "Communication",
+        "icon": "💬",
+        "color": "#F2E0E5",
+        "order": 9
+    },
+    {
+        "id": "grammar",
+        "title": "Grammar",
+        "icon": "📝",
+        "color": "#E7E8FA",
+        "order": 10
+    }
+]
