@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mother",
+    "word": "Mother",
+    "icon": "👩",
+    "level": 1
+  },
+  {
+    "id": "father",
+    "word": "Father",
+    "icon": "👨",
+    "level": 1
+  },
+  {
+    "id": "sister",
+    "word": "Sister",
+    "icon": "👧",
+    "level": 1
+  },
+  {
+    "id": "brother",
+    "word": "Brother",
+    "icon": "👦",
+    "level": 1
+  },
+  {
+    "id": "grandmother",
+    "word": "Grandmother",
+    "icon": "👵",
+    "level": 1
+  },
+  {
+    "id": "grandfather",
+    "word": "Grandfather",
+    "icon": "👴",
+    "level": 1
+  },
+  {
+    "id": "family",
+    "word": "Family",
+    "icon": "🏡",
+    "level": 2
+  },
+  {
+    "id": "parents",
+    "word": "Parents",
+    "icon": "🧑‍🧑‍🧒",
+    "level": 2
+  },
+  {
+    "id": "child",
+    "word": "Child",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "baby",
+    "word": "Baby",
+    "icon": "👶",
+    "level": 2
+  },
+  {
+    "id": "aunt",
+    "word": "Aunt",
+    "icon": "👩",
+    "level": 2
+  },
+  {
+    "id": "uncle",
+    "word": "Uncle",
+    "icon": "👨",
+    "level": 2
+  },
+  {
+    "id": "cousin",
+    "word": "Cousin",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "grandparents",
+    "word": "Grandparents",
+    "icon": "👵👴",
+    "level": 2
+  },
+  {
+    "id": "son",
+    "word": "Son",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "daughter",
+    "word": "Daughter",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "siblings",
+    "word": "Siblings",
+    "icon": "👧👦",
+    "level": 3
+  },
+  {
+    "id": "twins",
+    "word": "Twins",
+    "icon": "🧒🧒",
+    "level": 3
+  },
+  {
+    "id": "relatives",
+    "word": "Relatives",
+    "icon": "👥",
+    "level": 3
+  },
+  {
+    "id": "older-sister",
+    "word": "Older sister",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "younger-brother",
+    "word": "Younger brother",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "stepfather",
+    "word": "Stepfather",
+    "icon": "👨",
+    "level": 3
+  },
+  {
+    "id": "stepmother",
+    "word": "Stepmother",
+    "icon": "👩",
+    "level": 3
+  },
+  {
+    "id": "only-child",
+    "word": "Only child",
+    "icon": "🧒",
+    "level": 3
+  },
+  {
+    "id": "family-photo",
+    "word": "Family photo",
+    "icon": "📷",
+    "level": 4
+  },
+  {
+    "id": "family-tree",
+    "word": "Family tree",
+    "icon": "🌳",
+    "level": 4
+  },
+  {
+    "id": "family-meal",
+    "word": "Family meal",
+    "icon": "🍽️",
+    "level": 4
+  },
+  {
+    "id": "family-visit",
+    "word": "Family visit",
+    "icon": "🏡",
+    "level": 4
+  },
+  {
+    "id": "family-party",
+    "word": "Family party",
+    "icon": "🎉",
+    "level": 4
+  },
+  {
+    "id": "hug",
+    "word": "Hug",
+    "icon": "🫂",
+    "level": 4
+  },
+  {
+    "id": "help-at-home",
+    "word": "Help at home",
+    "icon": "🤝",
+    "level": 4
+  },
+  {
+    "id": "play-together",
+    "word": "Play together",
+    "icon": "🧸",
+    "level": 4
+  },
+  {
+    "id": "read-together",
+    "word": "Read together",
+    "icon": "📚",
+    "level": 4
+  },
+  {
+    "id": "care-for",
+    "word": "Take care of someone",
+    "icon": "💗",
+    "level": 4
+  },
+  {
+    "id": "family-trip",
+    "word": "Family trip",
+    "icon": "🚗",
+    "level": 4
+  },
+  {
+    "id": "spend-time",
+    "word": "Spend time together",
+    "icon": "🕒",
+    "level": 4
+  },
+  {
+    "id": "my-family",
+    "word": "This is my family.",
+    "icon": "🏡",
+    "level": 5
+  },
+  {
+    "id": "have-sister",
+    "word": "I have a sister.",
+    "icon": "👧",
+    "level": 5
+  },
+  {
+    "id": "have-brother",
+    "word": "I have a brother.",
+    "icon": "👦",
+    "level": 5
+  },
+  {
+    "id": "no-siblings",
+    "word": "I have no siblings.",
+    "icon": "🧒",
+    "level": 5
+  },
+  {
+    "id": "how-many-siblings",
+    "word": "How many siblings do you have?",
+    "icon": "👧👦",
+    "level": 5
+  },
+  {
+    "id": "who-is-this",
+    "word": "Who is this?",
+    "icon": "❓",
+    "level": 5
+  },
+  {
+    "id": "visit-grandparents",
+    "word": "We visit our grandparents.",
+    "icon": "👵👴",
+    "level": 5
+  },
+  {
+    "id": "live-with",
+    "word": "I live with my family.",
+    "icon": "🏠",
+    "level": 5
+  },
+  {
+    "id": "love-family",
+    "word": "I love my family.",
+    "icon": "❤️",
+    "level": 5
+  },
+  {
+    "id": "help-each-other",
+    "word": "We help each other.",
+    "icon": "🤝",
+    "level": 5
+  },
+  {
+    "id": "family-dinner",
+    "word": "We eat dinner together.",
+    "icon": "🍽️",
+    "level": 5
+  },
+  {
+    "id": "miss-you",
+    "word": "I miss you.",
+    "icon": "💌",
+    "level": 5
+  },
+  {
+    "id": "call-grandma",
+    "word": "Can I call Grandma?",
+    "icon": "📞",
+    "level": 5
+  },
+  {
+    "id": "family-weekend",
+    "word": "What do you do with your family at weekends?",
+    "icon": "📅",
+    "level": 5
+  }
+]

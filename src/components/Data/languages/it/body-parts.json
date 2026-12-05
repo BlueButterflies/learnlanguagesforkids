@@ -1,0 +1,362 @@
+[
+    {
+        "id": "head",
+        "word": "Testa",
+        "level": 1,
+        "image": "/illustrations/body-parts/head.svg"
+    },
+    {
+        "id": "arm",
+        "word": "Braccio",
+        "level": 1,
+        "image": "/illustrations/body-parts/arm.svg"
+    },
+    {
+        "id": "hand",
+        "word": "Mano",
+        "level": 1,
+        "image": "/illustrations/body-parts/hand.svg"
+    },
+    {
+        "id": "leg",
+        "word": "Gamba",
+        "level": 1,
+        "image": "/illustrations/body-parts/leg.svg"
+    },
+    {
+        "id": "foot",
+        "word": "Piede",
+        "level": 1,
+        "image": "/illustrations/body-parts/foot.svg"
+    },
+    {
+        "id": "eye",
+        "word": "Occhio",
+        "level": 1,
+        "image": "/illustrations/body-parts/eye.svg"
+    },
+    {
+        "id": "ear",
+        "word": "Orecchio",
+        "level": 1,
+        "image": "/illustrations/body-parts/ear.svg"
+    },
+    {
+        "id": "nose",
+        "word": "Naso",
+        "level": 1,
+        "image": "/illustrations/body-parts/nose.svg"
+    },
+    {
+        "id": "mouth",
+        "word": "Bocca",
+        "level": 2,
+        "image": "/illustrations/body-parts/mouth.svg"
+    },
+    {
+        "id": "teeth",
+        "word": "Denti",
+        "level": 2,
+        "image": "/illustrations/body-parts/teeth.svg"
+    },
+    {
+        "id": "tongue",
+        "word": "Lingua",
+        "level": 2,
+        "image": "/illustrations/body-parts/tongue.svg"
+    },
+    {
+        "id": "hair",
+        "word": "Capelli",
+        "level": 2,
+        "image": "/illustrations/body-parts/hair.svg"
+    },
+    {
+        "id": "face",
+        "word": "Viso",
+        "level": 2,
+        "image": "/illustrations/body-parts/face.svg"
+    },
+    {
+        "id": "finger",
+        "word": "Dito della mano",
+        "level": 2,
+        "image": "/illustrations/body-parts/finger.svg"
+    },
+    {
+        "id": "thumb",
+        "word": "Pollice",
+        "level": 2,
+        "image": "/illustrations/body-parts/thumb.svg"
+    },
+    {
+        "id": "toe",
+        "word": "Dito del piede",
+        "level": 2,
+        "image": "/illustrations/body-parts/toe.svg"
+    },
+    {
+        "id": "lips",
+        "word": "Labbra",
+        "level": 2,
+        "image": "/illustrations/body-parts/lips.svg"
+    },
+    {
+        "id": "cheek",
+        "word": "Guancia",
+        "level": 2,
+        "image": "/illustrations/body-parts/cheek.svg"
+    },
+    {
+        "id": "neck",
+        "word": "Collo",
+        "level": 3,
+        "image": "/illustrations/body-parts/neck.svg"
+    },
+    {
+        "id": "shoulder",
+        "word": "Spalla",
+        "level": 3,
+        "image": "/illustrations/body-parts/shoulder.svg"
+    },
+    {
+        "id": "elbow",
+        "word": "Gomito",
+        "level": 3,
+        "image": "/illustrations/body-parts/elbow.svg"
+    },
+    {
+        "id": "wrist",
+        "word": "Polso",
+        "level": 3,
+        "image": "/illustrations/body-parts/wrist.svg"
+    },
+    {
+        "id": "knee",
+        "word": "Ginocchio",
+        "level": 3,
+        "image": "/illustrations/body-parts/knee.svg"
+    },
+    {
+        "id": "ankle",
+        "word": "Caviglia",
+        "level": 3,
+        "image": "/illustrations/body-parts/ankle.svg"
+    },
+    {
+        "id": "back",
+        "word": "Schiena",
+        "level": 3,
+        "image": "/illustrations/body-parts/back.svg"
+    },
+    {
+        "id": "chest",
+        "word": "Petto",
+        "level": 3,
+        "image": "/illustrations/body-parts/chest.svg"
+    },
+    {
+        "id": "belly",
+        "word": "Pancia",
+        "level": 3,
+        "image": "/illustrations/body-parts/belly.svg"
+    },
+    {
+        "id": "skin",
+        "word": "Pelle",
+        "level": 3,
+        "image": "/illustrations/body-parts/skin.svg"
+    },
+    {
+        "id": "bone",
+        "word": "Osso",
+        "level": 3,
+        "image": "/illustrations/body-parts/bone.svg"
+    },
+    {
+        "id": "heart",
+        "word": "Cuore",
+        "level": 3,
+        "image": "/illustrations/body-parts/heart.svg"
+    },
+    {
+        "id": "see",
+        "word": "Vedere",
+        "level": 4,
+        "image": "/illustrations/body-parts/see.svg"
+    },
+    {
+        "id": "hear",
+        "word": "Sentire",
+        "level": 4,
+        "image": "/illustrations/body-parts/hear.svg"
+    },
+    {
+        "id": "smell",
+        "word": "Annusare",
+        "level": 4,
+        "image": "/illustrations/body-parts/smell.svg"
+    },
+    {
+        "id": "taste",
+        "word": "Assaggiare",
+        "level": 4,
+        "image": "/illustrations/body-parts/taste.svg"
+    },
+    {
+        "id": "touch",
+        "word": "Toccare",
+        "level": 4,
+        "image": "/illustrations/body-parts/touch.svg"
+    },
+    {
+        "id": "walk",
+        "word": "Camminare",
+        "level": 4,
+        "image": "/illustrations/body-parts/walk.svg"
+    },
+    {
+        "id": "run",
+        "word": "Correre",
+        "level": 4,
+        "image": "/illustrations/body-parts/run.svg"
+    },
+    {
+        "id": "jump",
+        "word": "Saltare",
+        "level": 4,
+        "image": "/illustrations/body-parts/jump.svg"
+    },
+    {
+        "id": "bend",
+        "word": "Piegarsi",
+        "level": 4,
+        "image": "/illustrations/body-parts/bend.svg"
+    },
+    {
+        "id": "clap",
+        "word": "Battere le mani",
+        "level": 4,
+        "image": "/illustrations/body-parts/clap.svg"
+    },
+    {
+        "id": "blink",
+        "word": "Sbattere le palpebre",
+        "level": 4,
+        "image": "/illustrations/body-parts/blink.svg"
+    },
+    {
+        "id": "breathe",
+        "word": "Respirare",
+        "level": 4,
+        "image": "/illustrations/body-parts/breathe.svg"
+    },
+    {
+        "id": "smile",
+        "word": "Sorridere",
+        "level": 4,
+        "image": "/illustrations/body-parts/smile.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Stiracchiarsi",
+        "level": 4,
+        "image": "/illustrations/body-parts/stretch.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Lavati le mani.",
+        "level": 5,
+        "image": "/illustrations/body-parts/wash-hands.svg"
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Lavati i denti.",
+        "level": 5,
+        "image": "/illustrations/body-parts/brush-teeth.svg"
+    },
+    {
+        "id": "comb-hair",
+        "word": "Pettinati.",
+        "level": 5,
+        "image": "/illustrations/body-parts/comb-hair.svg"
+    },
+    {
+        "id": "shower",
+        "word": "Fai una doccia.",
+        "level": 5,
+        "image": "/illustrations/body-parts/shower.svg"
+    },
+    {
+        "id": "headache",
+        "word": "Ho mal di testa.",
+        "level": 5,
+        "image": "/illustrations/body-parts/headache.svg"
+    },
+    {
+        "id": "stomachache",
+        "word": "Mi fa male la pancia.",
+        "level": 5,
+        "image": "/illustrations/body-parts/stomachache.svg"
+    },
+    {
+        "id": "hurt-knee",
+        "word": "Mi fa male il ginocchio.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hurt-knee.svg"
+    },
+    {
+        "id": "tired",
+        "word": "Sono stanco. / Sono stanca.",
+        "level": 5,
+        "image": "/illustrations/body-parts/tired.svg"
+    },
+    {
+        "id": "thirsty",
+        "word": "Ho sete.",
+        "level": 5,
+        "image": "/illustrations/body-parts/thirsty.svg"
+    },
+    {
+        "id": "hungry",
+        "word": "Ho fame.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hungry.svg"
+    },
+    {
+        "id": "feel-well",
+        "word": "Mi sento bene.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-well.svg"
+    },
+    {
+        "id": "feel-unwell",
+        "word": "Non mi sento bene.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-unwell.svg"
+    },
+    {
+        "id": "need-rest",
+        "word": "Ho bisogno di riposare.",
+        "level": 5,
+        "image": "/illustrations/body-parts/need-rest.svg"
+    },
+    {
+        "id": "open-mouth",
+        "word": "Apri la bocca.",
+        "level": 5,
+        "image": "/illustrations/body-parts/open-mouth.svg"
+    },
+    {
+        "id": "close-eyes",
+        "word": "Chiudi gli occhi.",
+        "level": 5,
+        "image": "/illustrations/body-parts/close-eyes.svg"
+    },
+    {
+        "id": "raise-hand",
+        "word": "Alza la mano.",
+        "level": 5,
+        "image": "/illustrations/body-parts/raise-hand.svg"
+    }
+]

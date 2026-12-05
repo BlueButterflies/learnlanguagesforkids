@@ -1,0 +1,362 @@
+[
+    {
+        "id": "head",
+        "word": "Kopf",
+        "level": 1,
+        "image": "/illustrations/body-parts/head.svg"
+    },
+    {
+        "id": "arm",
+        "word": "Arm",
+        "level": 1,
+        "image": "/illustrations/body-parts/arm.svg"
+    },
+    {
+        "id": "hand",
+        "word": "Hand",
+        "level": 1,
+        "image": "/illustrations/body-parts/hand.svg"
+    },
+    {
+        "id": "leg",
+        "word": "Bein",
+        "level": 1,
+        "image": "/illustrations/body-parts/leg.svg"
+    },
+    {
+        "id": "foot",
+        "word": "Fuß",
+        "level": 1,
+        "image": "/illustrations/body-parts/foot.svg"
+    },
+    {
+        "id": "eye",
+        "word": "Auge",
+        "level": 1,
+        "image": "/illustrations/body-parts/eye.svg"
+    },
+    {
+        "id": "ear",
+        "word": "Ohr",
+        "level": 1,
+        "image": "/illustrations/body-parts/ear.svg"
+    },
+    {
+        "id": "nose",
+        "word": "Nase",
+        "level": 1,
+        "image": "/illustrations/body-parts/nose.svg"
+    },
+    {
+        "id": "mouth",
+        "word": "Mund",
+        "level": 2,
+        "image": "/illustrations/body-parts/mouth.svg"
+    },
+    {
+        "id": "teeth",
+        "word": "Zähne",
+        "level": 2,
+        "image": "/illustrations/body-parts/teeth.svg"
+    },
+    {
+        "id": "tongue",
+        "word": "Zunge",
+        "level": 2,
+        "image": "/illustrations/body-parts/tongue.svg"
+    },
+    {
+        "id": "hair",
+        "word": "Haare",
+        "level": 2,
+        "image": "/illustrations/body-parts/hair.svg"
+    },
+    {
+        "id": "face",
+        "word": "Gesicht",
+        "level": 2,
+        "image": "/illustrations/body-parts/face.svg"
+    },
+    {
+        "id": "finger",
+        "word": "Finger",
+        "level": 2,
+        "image": "/illustrations/body-parts/finger.svg"
+    },
+    {
+        "id": "thumb",
+        "word": "Daumen",
+        "level": 2,
+        "image": "/illustrations/body-parts/thumb.svg"
+    },
+    {
+        "id": "toe",
+        "word": "Zeh",
+        "level": 2,
+        "image": "/illustrations/body-parts/toe.svg"
+    },
+    {
+        "id": "lips",
+        "word": "Lippen",
+        "level": 2,
+        "image": "/illustrations/body-parts/lips.svg"
+    },
+    {
+        "id": "cheek",
+        "word": "Wange",
+        "level": 2,
+        "image": "/illustrations/body-parts/cheek.svg"
+    },
+    {
+        "id": "neck",
+        "word": "Hals",
+        "level": 3,
+        "image": "/illustrations/body-parts/neck.svg"
+    },
+    {
+        "id": "shoulder",
+        "word": "Schulter",
+        "level": 3,
+        "image": "/illustrations/body-parts/shoulder.svg"
+    },
+    {
+        "id": "elbow",
+        "word": "Ellbogen",
+        "level": 3,
+        "image": "/illustrations/body-parts/elbow.svg"
+    },
+    {
+        "id": "wrist",
+        "word": "Handgelenk",
+        "level": 3,
+        "image": "/illustrations/body-parts/wrist.svg"
+    },
+    {
+        "id": "knee",
+        "word": "Knie",
+        "level": 3,
+        "image": "/illustrations/body-parts/knee.svg"
+    },
+    {
+        "id": "ankle",
+        "word": "Knöchel",
+        "level": 3,
+        "image": "/illustrations/body-parts/ankle.svg"
+    },
+    {
+        "id": "back",
+        "word": "Rücken",
+        "level": 3,
+        "image": "/illustrations/body-parts/back.svg"
+    },
+    {
+        "id": "chest",
+        "word": "Brust",
+        "level": 3,
+        "image": "/illustrations/body-parts/chest.svg"
+    },
+    {
+        "id": "belly",
+        "word": "Bauch",
+        "level": 3,
+        "image": "/illustrations/body-parts/belly.svg"
+    },
+    {
+        "id": "skin",
+        "word": "Haut",
+        "level": 3,
+        "image": "/illustrations/body-parts/skin.svg"
+    },
+    {
+        "id": "bone",
+        "word": "Knochen",
+        "level": 3,
+        "image": "/illustrations/body-parts/bone.svg"
+    },
+    {
+        "id": "heart",
+        "word": "Herz",
+        "level": 3,
+        "image": "/illustrations/body-parts/heart.svg"
+    },
+    {
+        "id": "see",
+        "word": "Sehen",
+        "level": 4,
+        "image": "/illustrations/body-parts/see.svg"
+    },
+    {
+        "id": "hear",
+        "word": "Hören",
+        "level": 4,
+        "image": "/illustrations/body-parts/hear.svg"
+    },
+    {
+        "id": "smell",
+        "word": "Riechen",
+        "level": 4,
+        "image": "/illustrations/body-parts/smell.svg"
+    },
+    {
+        "id": "taste",
+        "word": "Schmecken",
+        "level": 4,
+        "image": "/illustrations/body-parts/taste.svg"
+    },
+    {
+        "id": "touch",
+        "word": "Berühren",
+        "level": 4,
+        "image": "/illustrations/body-parts/touch.svg"
+    },
+    {
+        "id": "walk",
+        "word": "Gehen",
+        "level": 4,
+        "image": "/illustrations/body-parts/walk.svg"
+    },
+    {
+        "id": "run",
+        "word": "Laufen",
+        "level": 4,
+        "image": "/illustrations/body-parts/run.svg"
+    },
+    {
+        "id": "jump",
+        "word": "Springen",
+        "level": 4,
+        "image": "/illustrations/body-parts/jump.svg"
+    },
+    {
+        "id": "bend",
+        "word": "Sich beugen",
+        "level": 4,
+        "image": "/illustrations/body-parts/bend.svg"
+    },
+    {
+        "id": "clap",
+        "word": "Klatschen",
+        "level": 4,
+        "image": "/illustrations/body-parts/clap.svg"
+    },
+    {
+        "id": "blink",
+        "word": "Blinzeln",
+        "level": 4,
+        "image": "/illustrations/body-parts/blink.svg"
+    },
+    {
+        "id": "breathe",
+        "word": "Atmen",
+        "level": 4,
+        "image": "/illustrations/body-parts/breathe.svg"
+    },
+    {
+        "id": "smile",
+        "word": "Lächeln",
+        "level": 4,
+        "image": "/illustrations/body-parts/smile.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Sich strecken",
+        "level": 4,
+        "image": "/illustrations/body-parts/stretch.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Wasch dir die Hände.",
+        "level": 5,
+        "image": "/illustrations/body-parts/wash-hands.svg"
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Putz dir die Zähne.",
+        "level": 5,
+        "image": "/illustrations/body-parts/brush-teeth.svg"
+    },
+    {
+        "id": "comb-hair",
+        "word": "Kämm dir die Haare.",
+        "level": 5,
+        "image": "/illustrations/body-parts/comb-hair.svg"
+    },
+    {
+        "id": "shower",
+        "word": "Geh duschen.",
+        "level": 5,
+        "image": "/illustrations/body-parts/shower.svg"
+    },
+    {
+        "id": "headache",
+        "word": "Ich habe Kopfschmerzen.",
+        "level": 5,
+        "image": "/illustrations/body-parts/headache.svg"
+    },
+    {
+        "id": "stomachache",
+        "word": "Mein Bauch tut weh.",
+        "level": 5,
+        "image": "/illustrations/body-parts/stomachache.svg"
+    },
+    {
+        "id": "hurt-knee",
+        "word": "Mein Knie tut weh.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hurt-knee.svg"
+    },
+    {
+        "id": "tired",
+        "word": "Ich bin müde.",
+        "level": 5,
+        "image": "/illustrations/body-parts/tired.svg"
+    },
+    {
+        "id": "thirsty",
+        "word": "Ich habe Durst.",
+        "level": 5,
+        "image": "/illustrations/body-parts/thirsty.svg"
+    },
+    {
+        "id": "hungry",
+        "word": "Ich habe Hunger.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hungry.svg"
+    },
+    {
+        "id": "feel-well",
+        "word": "Mir geht es gut.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-well.svg"
+    },
+    {
+        "id": "feel-unwell",
+        "word": "Mir geht es nicht gut.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-unwell.svg"
+    },
+    {
+        "id": "need-rest",
+        "word": "Ich muss mich ausruhen.",
+        "level": 5,
+        "image": "/illustrations/body-parts/need-rest.svg"
+    },
+    {
+        "id": "open-mouth",
+        "word": "Mach den Mund auf.",
+        "level": 5,
+        "image": "/illustrations/body-parts/open-mouth.svg"
+    },
+    {
+        "id": "close-eyes",
+        "word": "Mach die Augen zu.",
+        "level": 5,
+        "image": "/illustrations/body-parts/close-eyes.svg"
+    },
+    {
+        "id": "raise-hand",
+        "word": "Heb deine Hand.",
+        "level": 5,
+        "image": "/illustrations/body-parts/raise-hand.svg"
+    }
+]

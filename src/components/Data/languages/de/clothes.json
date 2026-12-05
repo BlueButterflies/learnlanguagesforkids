@@ -1,0 +1,362 @@
+[
+    {
+        "id": "t-shirt",
+        "word": "T-Shirt",
+        "level": 1,
+        "icon": "👕"
+    },
+    {
+        "id": "shirt",
+        "word": "Hemd",
+        "level": 1,
+        "icon": "👔"
+    },
+    {
+        "id": "trousers",
+        "word": "Hose",
+        "level": 1,
+        "icon": "👖"
+    },
+    {
+        "id": "dress",
+        "word": "Kleid",
+        "level": 1,
+        "icon": "👗"
+    },
+    {
+        "id": "skirt",
+        "word": "Rock",
+        "level": 1,
+        "image": "/illustrations/clothes/skirt.svg"
+    },
+    {
+        "id": "socks",
+        "word": "Socken",
+        "level": 1,
+        "icon": "🧦"
+    },
+    {
+        "id": "shoes",
+        "word": "Schuhe",
+        "level": 1,
+        "icon": "👞"
+    },
+    {
+        "id": "jacket",
+        "word": "Jacke",
+        "level": 1,
+        "icon": "🧥"
+    },
+    {
+        "id": "trainers",
+        "word": "Turnschuhe",
+        "level": 2,
+        "icon": "👟"
+    },
+    {
+        "id": "boots",
+        "word": "Stiefel",
+        "level": 2,
+        "icon": "👢"
+    },
+    {
+        "id": "sandals",
+        "word": "Sandalen",
+        "level": 2,
+        "icon": "👡"
+    },
+    {
+        "id": "slippers",
+        "word": "Hausschuhe",
+        "level": 2,
+        "image": "/illustrations/clothes/slippers.svg"
+    },
+    {
+        "id": "hat",
+        "word": "Hut",
+        "level": 2,
+        "icon": "👒"
+    },
+    {
+        "id": "cap",
+        "word": "Kappe",
+        "level": 2,
+        "icon": "🧢"
+    },
+    {
+        "id": "scarf",
+        "word": "Schal",
+        "level": 2,
+        "icon": "🧣"
+    },
+    {
+        "id": "gloves",
+        "word": "Handschuhe",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "belt",
+        "word": "Gürtel",
+        "level": 2,
+        "image": "/illustrations/clothes/belt.svg"
+    },
+    {
+        "id": "sunglasses",
+        "word": "Sonnenbrille",
+        "level": 2,
+        "icon": "🕶️"
+    },
+    {
+        "id": "shorts",
+        "word": "Kurze Hose",
+        "level": 3,
+        "icon": "🩳"
+    },
+    {
+        "id": "swimsuit",
+        "word": "Badeanzug",
+        "level": 3,
+        "icon": "🩱"
+    },
+    {
+        "id": "swimming-trunks",
+        "word": "Badehose",
+        "level": 3,
+        "image": "/illustrations/clothes/swimming-trunks.svg"
+    },
+    {
+        "id": "raincoat",
+        "word": "Regenmantel",
+        "level": 3,
+        "image": "/illustrations/clothes/raincoat.svg"
+    },
+    {
+        "id": "coat",
+        "word": "Mantel",
+        "level": 3,
+        "image": "/illustrations/clothes/coat.svg"
+    },
+    {
+        "id": "jumper",
+        "word": "Pullover",
+        "level": 3,
+        "image": "/illustrations/clothes/jumper.svg"
+    },
+    {
+        "id": "hoodie",
+        "word": "Kapuzenpullover",
+        "level": 3,
+        "image": "/illustrations/clothes/hoodie.svg"
+    },
+    {
+        "id": "pyjamas",
+        "word": "Schlafanzug",
+        "level": 3,
+        "image": "/illustrations/clothes/pyjamas.svg"
+    },
+    {
+        "id": "underwear",
+        "word": "Unterwäsche",
+        "level": 3,
+        "icon": "🩲"
+    },
+    {
+        "id": "vest",
+        "word": "Unterhemd",
+        "level": 3,
+        "image": "/illustrations/clothes/vest.svg"
+    },
+    {
+        "id": "woolly-hat",
+        "word": "Wollmütze",
+        "level": 3,
+        "image": "/illustrations/clothes/woolly-hat.svg"
+    },
+    {
+        "id": "wellies",
+        "word": "Gummistiefel",
+        "level": 3,
+        "image": "/illustrations/clothes/wellies.svg"
+    },
+    {
+        "id": "button",
+        "word": "Knopf",
+        "level": 4,
+        "image": "/illustrations/clothes/button.svg"
+    },
+    {
+        "id": "zip",
+        "word": "Reißverschluss",
+        "level": 4,
+        "image": "/illustrations/clothes/zip.svg"
+    },
+    {
+        "id": "pocket",
+        "word": "Tasche",
+        "level": 4,
+        "image": "/illustrations/clothes/pocket.svg"
+    },
+    {
+        "id": "sleeve",
+        "word": "Ärmel",
+        "level": 4,
+        "image": "/illustrations/clothes/sleeve.svg"
+    },
+    {
+        "id": "collar",
+        "word": "Kragen",
+        "level": 4,
+        "image": "/illustrations/clothes/collar.svg"
+    },
+    {
+        "id": "shoelaces",
+        "word": "Schnürsenkel",
+        "level": 4,
+        "image": "/illustrations/clothes/shoelaces.svg"
+    },
+    {
+        "id": "striped-shirt",
+        "word": "Gestreiftes Hemd",
+        "level": 4,
+        "image": "/illustrations/clothes/striped-shirt.svg"
+    },
+    {
+        "id": "checked-shirt",
+        "word": "Kariertes Hemd",
+        "level": 4,
+        "image": "/illustrations/clothes/checked-shirt.svg"
+    },
+    {
+        "id": "spotted-dress",
+        "word": "Kleid mit Punkten",
+        "level": 4,
+        "image": "/illustrations/clothes/spotted-dress.svg"
+    },
+    {
+        "id": "cotton",
+        "word": "Baumwolle",
+        "level": 4,
+        "image": "/illustrations/clothes/cotton.svg"
+    },
+    {
+        "id": "wool",
+        "word": "Wolle",
+        "level": 4,
+        "icon": "🧶"
+    },
+    {
+        "id": "denim",
+        "word": "Jeansstoff",
+        "level": 4,
+        "image": "/illustrations/clothes/denim.svg"
+    },
+    {
+        "id": "long-sleeves",
+        "word": "Lange Ärmel",
+        "level": 4,
+        "image": "/illustrations/clothes/long-sleeves.svg"
+    },
+    {
+        "id": "short-sleeves",
+        "word": "Kurze Ärmel",
+        "level": 4,
+        "image": "/illustrations/clothes/short-sleeves.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Zieh dich an.",
+        "level": 5,
+        "icon": "👕⬇️🧍"
+    },
+    {
+        "id": "get-undressed",
+        "word": "Zieh dich aus.",
+        "level": 5,
+        "icon": "👕⬆️🧍"
+    },
+    {
+        "id": "put-on-shoes",
+        "word": "Zieh deine Schuhe an.",
+        "level": 5,
+        "icon": "👟➡️🦶"
+    },
+    {
+        "id": "take-off-shoes",
+        "word": "Zieh deine Schuhe aus.",
+        "level": 5,
+        "icon": "🦶➡️👟"
+    },
+    {
+        "id": "button-shirt",
+        "word": "Knöpf dein Hemd zu.",
+        "level": 5,
+        "icon": "👔🔘"
+    },
+    {
+        "id": "zip-jacket",
+        "word": "Mach den Reißverschluss deiner Jacke zu.",
+        "level": 5,
+        "icon": "🧥⬆️"
+    },
+    {
+        "id": "tie-laces",
+        "word": "Binde deine Schnürsenkel.",
+        "level": 5,
+        "icon": "👟🎀"
+    },
+    {
+        "id": "try-on",
+        "word": "Kann ich das anprobieren?",
+        "level": 5,
+        "icon": "👗🪞"
+    },
+    {
+        "id": "too-big",
+        "word": "Es ist zu groß.",
+        "level": 5,
+        "icon": "🧍👕↔️"
+    },
+    {
+        "id": "too-small",
+        "word": "Es ist zu klein.",
+        "level": 5,
+        "icon": "🧍👕🤏"
+    },
+    {
+        "id": "fits",
+        "word": "Es passt mir.",
+        "level": 5,
+        "icon": "👕👍"
+    },
+    {
+        "id": "price",
+        "word": "Wie viel kostet es?",
+        "level": 5,
+        "icon": "🏷️❓"
+    },
+    {
+        "id": "wash-clothes",
+        "word": "Wasch die Kleidung.",
+        "level": 5,
+        "icon": "👕🫧"
+    },
+    {
+        "id": "dry-clothes",
+        "word": "Häng die Kleidung zum Trocknen auf.",
+        "level": 5,
+        "icon": "👕☀️"
+    },
+    {
+        "id": "fold-clothes",
+        "word": "Falte die Kleidung.",
+        "level": 5,
+        "icon": "👕📐"
+    },
+    {
+        "id": "choose-clothes",
+        "word": "Such deine Kleidung aus.",
+        "level": 5,
+        "icon": "👕👗🤔"
+    }
+]

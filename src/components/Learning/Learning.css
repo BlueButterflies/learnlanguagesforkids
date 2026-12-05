@@ -671,3 +671,17 @@
         margin-block-end: 12px;
     }
 }
+/* Body Parts illustration sizing */
+.learning-vocabulary-image[src*="/illustrations/body-parts/"] {
+    inline-size: 100px;
+    block-size: 100px;
+    max-inline-size: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-image[src*="/illustrations/body-parts/"] {
+        inline-size: 70px;
+        block-size: 70px;
+    }
+}

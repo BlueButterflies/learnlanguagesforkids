@@ -1,0 +1,302 @@
+[
+  {
+    "id": "teddy-bear",
+    "word": "Teddy bear",
+    "level": 1,
+    "icon": "🧸"
+  },
+  {
+    "id": "ball",
+    "word": "Ball",
+    "level": 1,
+    "icon": "⚽"
+  },
+  {
+    "id": "doll",
+    "word": "Doll",
+    "level": 1,
+    "image": "/illustrations/toys/doll.svg"
+  },
+  {
+    "id": "toy-car",
+    "word": "Toy car",
+    "level": 1,
+    "icon": "🚗"
+  },
+  {
+    "id": "kite",
+    "word": "Kite",
+    "level": 1,
+    "icon": "🪁"
+  },
+  {
+    "id": "yo-yo",
+    "word": "Yo-yo",
+    "level": 1,
+    "icon": "🪀"
+  },
+  {
+    "id": "puzzle",
+    "word": "Puzzle",
+    "level": 2,
+    "icon": "🧩"
+  },
+  {
+    "id": "building-blocks",
+    "word": "Building blocks",
+    "level": 2,
+    "icon": "🧱"
+  },
+  {
+    "id": "toy-train",
+    "word": "Toy train",
+    "level": 2,
+    "icon": "🚂"
+  },
+  {
+    "id": "toy-robot",
+    "word": "Toy robot",
+    "level": 2,
+    "icon": "🤖"
+  },
+  {
+    "id": "crayons",
+    "word": "Crayons",
+    "level": 2,
+    "icon": "🖍️"
+  },
+  {
+    "id": "paintbrush",
+    "word": "Paintbrush",
+    "level": 2,
+    "icon": "🖌️"
+  },
+  {
+    "id": "modeling-clay",
+    "word": "Modeling clay",
+    "level": 2,
+    "image": "/illustrations/toys/modeling-clay.svg"
+  },
+  {
+    "id": "sticker",
+    "word": "Sticker",
+    "level": 2,
+    "image": "/illustrations/toys/sticker.svg"
+  },
+  {
+    "id": "dice",
+    "word": "Dice",
+    "level": 3,
+    "icon": "🎲"
+  },
+  {
+    "id": "playing-cards",
+    "word": "Playing cards",
+    "level": 3,
+    "icon": "🃏"
+  },
+  {
+    "id": "chess",
+    "word": "Chess",
+    "level": 3,
+    "icon": "♟️"
+  },
+  {
+    "id": "board-game",
+    "word": "Board game",
+    "level": 3,
+    "image": "/illustrations/toys/board-game.svg"
+  },
+  {
+    "id": "skipping-rope",
+    "word": "Skipping rope",
+    "level": 3,
+    "image": "/illustrations/toys/skipping-rope.svg"
+  },
+  {
+    "id": "swing",
+    "word": "Swing",
+    "level": 3,
+    "image": "/illustrations/toys/swing.svg"
+  },
+  {
+    "id": "slide",
+    "word": "Slide",
+    "level": 3,
+    "icon": "🛝"
+  },
+  {
+    "id": "sandbox",
+    "word": "Sandbox",
+    "level": 3,
+    "image": "/illustrations/toys/sandbox.svg"
+  },
+  {
+    "id": "bucket-and-spade",
+    "word": "Bucket and spade",
+    "level": 3,
+    "image": "/illustrations/toys/bucket-and-spade.svg"
+  },
+  {
+    "id": "soap-bubbles",
+    "word": "Soap bubbles",
+    "level": 3,
+    "icon": "🫧"
+  },
+  {
+    "id": "roll-the-dice",
+    "word": "Roll the dice.",
+    "level": 4,
+    "image": "/illustrations/toys/roll-the-dice.svg"
+  },
+  {
+    "id": "throw-the-ball",
+    "word": "Throw the ball.",
+    "level": 4,
+    "image": "/illustrations/toys/throw-the-ball.svg"
+  },
+  {
+    "id": "catch-the-ball",
+    "word": "Catch the ball.",
+    "level": 4,
+    "image": "/illustrations/toys/catch-the-ball.svg"
+  },
+  {
+    "id": "build-a-tower",
+    "word": "Build a tower.",
+    "level": 4,
+    "image": "/illustrations/toys/build-a-tower.svg"
+  },
+  {
+    "id": "draw-a-picture",
+    "word": "Draw a picture.",
+    "level": 4,
+    "image": "/illustrations/toys/draw-a-picture.svg"
+  },
+  {
+    "id": "colour-the-picture",
+    "word": "Colour the picture.",
+    "level": 4,
+    "image": "/illustrations/toys/colour-the-picture.svg"
+  },
+  {
+    "id": "fly-a-kite",
+    "word": "Fly a kite.",
+    "level": 4,
+    "image": "/illustrations/toys/fly-a-kite.svg"
+  },
+  {
+    "id": "jump-rope",
+    "word": "Jump rope.",
+    "level": 4,
+    "image": "/illustrations/toys/jump-rope.svg"
+  },
+  {
+    "id": "hide-and-seek",
+    "word": "Hide and seek",
+    "level": 4,
+    "image": "/illustrations/toys/hide-and-seek.svg"
+  },
+  {
+    "id": "follow-the-rules",
+    "word": "Follow the rules.",
+    "level": 4,
+    "image": "/illustrations/toys/follow-the-rules.svg"
+  },
+  {
+    "id": "put-the-toys-away",
+    "word": "Put the toys away.",
+    "level": 4,
+    "image": "/illustrations/toys/put-the-toys-away.svg"
+  },
+  {
+    "id": "wait-your-turn",
+    "word": "Wait your turn.",
+    "level": 4,
+    "image": "/illustrations/toys/wait-your-turn.svg"
+  },
+  {
+    "id": "let-s-play-together",
+    "word": "Let's play together!",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-play-together.svg"
+  },
+  {
+    "id": "can-i-play-too",
+    "word": "Can I play too?",
+    "level": 5,
+    "image": "/illustrations/toys/can-i-play-too.svg"
+  },
+  {
+    "id": "can-i-borrow-your-toy",
+    "word": "Can I borrow your toy?",
+    "level": 5,
+    "image": "/illustrations/toys/can-i-borrow-your-toy.svg"
+  },
+  {
+    "id": "it-s-your-turn",
+    "word": "It's your turn.",
+    "level": 5,
+    "image": "/illustrations/toys/it-s-your-turn.svg"
+  },
+  {
+    "id": "it-s-my-turn",
+    "word": "It's my turn.",
+    "level": 5,
+    "image": "/illustrations/toys/it-s-my-turn.svg"
+  },
+  {
+    "id": "let-s-share",
+    "word": "Let's share.",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-share.svg"
+  },
+  {
+    "id": "which-game-shall-we-play",
+    "word": "Which game shall we play?",
+    "level": 5,
+    "image": "/illustrations/toys/which-game-shall-we-play.svg"
+  },
+  {
+    "id": "how-do-you-play-this-game",
+    "word": "How do you play this game?",
+    "level": 5,
+    "image": "/illustrations/toys/how-do-you-play-this-game.svg"
+  },
+  {
+    "id": "i-won",
+    "word": "I won!",
+    "level": 5,
+    "image": "/illustrations/toys/i-won.svg"
+  },
+  {
+    "id": "well-played",
+    "word": "Well played!",
+    "level": 5,
+    "image": "/illustrations/toys/well-played.svg"
+  },
+  {
+    "id": "let-s-try-again",
+    "word": "Let's try again.",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-try-again.svg"
+  },
+  {
+    "id": "i-need-help",
+    "word": "I need help.",
+    "level": 5,
+    "image": "/illustrations/toys/i-need-help.svg"
+  },
+  {
+    "id": "where-is-my-toy",
+    "word": "Where is my toy?",
+    "level": 5,
+    "image": "/illustrations/toys/where-is-my-toy.svg"
+  },
+  {
+    "id": "that-was-fun",
+    "word": "That was fun!",
+    "level": 5,
+    "image": "/illustrations/toys/that-was-fun.svg"
+  }
+]

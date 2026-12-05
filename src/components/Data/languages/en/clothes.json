@@ -1,0 +1,362 @@
+[
+    {
+        "id": "t-shirt",
+        "word": "T-shirt",
+        "level": 1,
+        "icon": "👕"
+    },
+    {
+        "id": "shirt",
+        "word": "Shirt",
+        "level": 1,
+        "icon": "👔"
+    },
+    {
+        "id": "trousers",
+        "word": "Trousers",
+        "level": 1,
+        "icon": "👖"
+    },
+    {
+        "id": "dress",
+        "word": "Dress",
+        "level": 1,
+        "icon": "👗"
+    },
+    {
+        "id": "skirt",
+        "word": "Skirt",
+        "level": 1,
+        "image": "/illustrations/clothes/skirt.svg"
+    },
+    {
+        "id": "socks",
+        "word": "Socks",
+        "level": 1,
+        "icon": "🧦"
+    },
+    {
+        "id": "shoes",
+        "word": "Shoes",
+        "level": 1,
+        "icon": "👞"
+    },
+    {
+        "id": "jacket",
+        "word": "Jacket",
+        "level": 1,
+        "icon": "🧥"
+    },
+    {
+        "id": "trainers",
+        "word": "Trainers",
+        "level": 2,
+        "icon": "👟"
+    },
+    {
+        "id": "boots",
+        "word": "Boots",
+        "level": 2,
+        "icon": "👢"
+    },
+    {
+        "id": "sandals",
+        "word": "Sandals",
+        "level": 2,
+        "icon": "👡"
+    },
+    {
+        "id": "slippers",
+        "word": "Slippers",
+        "level": 2,
+        "image": "/illustrations/clothes/slippers.svg"
+    },
+    {
+        "id": "hat",
+        "word": "Hat",
+        "level": 2,
+        "icon": "👒"
+    },
+    {
+        "id": "cap",
+        "word": "Cap",
+        "level": 2,
+        "icon": "🧢"
+    },
+    {
+        "id": "scarf",
+        "word": "Scarf",
+        "level": 2,
+        "icon": "🧣"
+    },
+    {
+        "id": "gloves",
+        "word": "Gloves",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "belt",
+        "word": "Belt",
+        "level": 2,
+        "image": "/illustrations/clothes/belt.svg"
+    },
+    {
+        "id": "sunglasses",
+        "word": "Sunglasses",
+        "level": 2,
+        "icon": "🕶️"
+    },
+    {
+        "id": "shorts",
+        "word": "Shorts",
+        "level": 3,
+        "icon": "🩳"
+    },
+    {
+        "id": "swimsuit",
+        "word": "Swimsuit",
+        "level": 3,
+        "icon": "🩱"
+    },
+    {
+        "id": "swimming-trunks",
+        "word": "Swimming trunks",
+        "level": 3,
+        "image": "/illustrations/clothes/swimming-trunks.svg"
+    },
+    {
+        "id": "raincoat",
+        "word": "Raincoat",
+        "level": 3,
+        "image": "/illustrations/clothes/raincoat.svg"
+    },
+    {
+        "id": "coat",
+        "word": "Coat",
+        "level": 3,
+        "image": "/illustrations/clothes/coat.svg"
+    },
+    {
+        "id": "jumper",
+        "word": "Jumper",
+        "level": 3,
+        "image": "/illustrations/clothes/jumper.svg"
+    },
+    {
+        "id": "hoodie",
+        "word": "Hoodie",
+        "level": 3,
+        "image": "/illustrations/clothes/hoodie.svg"
+    },
+    {
+        "id": "pyjamas",
+        "word": "Pyjamas",
+        "level": 3,
+        "image": "/illustrations/clothes/pyjamas.svg"
+    },
+    {
+        "id": "underwear",
+        "word": "Underwear",
+        "level": 3,
+        "icon": "🩲"
+    },
+    {
+        "id": "vest",
+        "word": "Vest",
+        "level": 3,
+        "image": "/illustrations/clothes/vest.svg"
+    },
+    {
+        "id": "woolly-hat",
+        "word": "Woolly hat",
+        "level": 3,
+        "image": "/illustrations/clothes/woolly-hat.svg"
+    },
+    {
+        "id": "wellies",
+        "word": "Wellies",
+        "level": 3,
+        "image": "/illustrations/clothes/wellies.svg"
+    },
+    {
+        "id": "button",
+        "word": "Button",
+        "level": 4,
+        "image": "/illustrations/clothes/button.svg"
+    },
+    {
+        "id": "zip",
+        "word": "Zip",
+        "level": 4,
+        "image": "/illustrations/clothes/zip.svg"
+    },
+    {
+        "id": "pocket",
+        "word": "Pocket",
+        "level": 4,
+        "image": "/illustrations/clothes/pocket.svg"
+    },
+    {
+        "id": "sleeve",
+        "word": "Sleeve",
+        "level": 4,
+        "image": "/illustrations/clothes/sleeve.svg"
+    },
+    {
+        "id": "collar",
+        "word": "Collar",
+        "level": 4,
+        "image": "/illustrations/clothes/collar.svg"
+    },
+    {
+        "id": "shoelaces",
+        "word": "Shoelaces",
+        "level": 4,
+        "image": "/illustrations/clothes/shoelaces.svg"
+    },
+    {
+        "id": "striped-shirt",
+        "word": "Striped shirt",
+        "level": 4,
+        "image": "/illustrations/clothes/striped-shirt.svg"
+    },
+    {
+        "id": "checked-shirt",
+        "word": "Checked shirt",
+        "level": 4,
+        "image": "/illustrations/clothes/checked-shirt.svg"
+    },
+    {
+        "id": "spotted-dress",
+        "word": "Spotted dress",
+        "level": 4,
+        "image": "/illustrations/clothes/spotted-dress.svg"
+    },
+    {
+        "id": "cotton",
+        "word": "Cotton",
+        "level": 4,
+        "image": "/illustrations/clothes/cotton.svg"
+    },
+    {
+        "id": "wool",
+        "word": "Wool",
+        "level": 4,
+        "icon": "🧶"
+    },
+    {
+        "id": "denim",
+        "word": "Denim",
+        "level": 4,
+        "image": "/illustrations/clothes/denim.svg"
+    },
+    {
+        "id": "long-sleeves",
+        "word": "Long sleeves",
+        "level": 4,
+        "image": "/illustrations/clothes/long-sleeves.svg"
+    },
+    {
+        "id": "short-sleeves",
+        "word": "Short sleeves",
+        "level": 4,
+        "image": "/illustrations/clothes/short-sleeves.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Get dressed.",
+        "level": 5,
+        "icon": "👕⬇️🧍"
+    },
+    {
+        "id": "get-undressed",
+        "word": "Get undressed.",
+        "level": 5,
+        "icon": "👕⬆️🧍"
+    },
+    {
+        "id": "put-on-shoes",
+        "word": "Put on your shoes.",
+        "level": 5,
+        "icon": "👟➡️🦶"
+    },
+    {
+        "id": "take-off-shoes",
+        "word": "Take off your shoes.",
+        "level": 5,
+        "icon": "🦶➡️👟"
+    },
+    {
+        "id": "button-shirt",
+        "word": "Button your shirt.",
+        "level": 5,
+        "icon": "👔🔘"
+    },
+    {
+        "id": "zip-jacket",
+        "word": "Zip up your jacket.",
+        "level": 5,
+        "icon": "🧥⬆️"
+    },
+    {
+        "id": "tie-laces",
+        "word": "Tie your shoelaces.",
+        "level": 5,
+        "icon": "👟🎀"
+    },
+    {
+        "id": "try-on",
+        "word": "Can I try it on?",
+        "level": 5,
+        "icon": "👗🪞"
+    },
+    {
+        "id": "too-big",
+        "word": "It's too big.",
+        "level": 5,
+        "icon": "🧍👕↔️"
+    },
+    {
+        "id": "too-small",
+        "word": "It's too small.",
+        "level": 5,
+        "icon": "🧍👕🤏"
+    },
+    {
+        "id": "fits",
+        "word": "It fits me.",
+        "level": 5,
+        "icon": "👕👍"
+    },
+    {
+        "id": "price",
+        "word": "How much is it?",
+        "level": 5,
+        "icon": "🏷️❓"
+    },
+    {
+        "id": "wash-clothes",
+        "word": "Wash the clothes.",
+        "level": 5,
+        "icon": "👕🫧"
+    },
+    {
+        "id": "dry-clothes",
+        "word": "Hang the clothes out to dry.",
+        "level": 5,
+        "icon": "👕☀️"
+    },
+    {
+        "id": "fold-clothes",
+        "word": "Fold the clothes.",
+        "level": 5,
+        "icon": "👕📐"
+    },
+    {
+        "id": "choose-clothes",
+        "word": "Choose your clothes.",
+        "level": 5,
+        "icon": "👕👗🤔"
+    }
+]

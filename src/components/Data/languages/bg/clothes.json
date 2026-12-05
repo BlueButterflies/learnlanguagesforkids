@@ -1,0 +1,362 @@
+[
+    {
+        "id": "t-shirt",
+        "word": "Тениска",
+        "level": 1,
+        "icon": "👕"
+    },
+    {
+        "id": "shirt",
+        "word": "Риза",
+        "level": 1,
+        "icon": "👔"
+    },
+    {
+        "id": "trousers",
+        "word": "Панталон",
+        "level": 1,
+        "icon": "👖"
+    },
+    {
+        "id": "dress",
+        "word": "Рокля",
+        "level": 1,
+        "icon": "👗"
+    },
+    {
+        "id": "skirt",
+        "word": "Пола",
+        "level": 1,
+        "image": "/illustrations/clothes/skirt.svg"
+    },
+    {
+        "id": "socks",
+        "word": "Чорапи",
+        "level": 1,
+        "icon": "🧦"
+    },
+    {
+        "id": "shoes",
+        "word": "Обувки",
+        "level": 1,
+        "icon": "👞"
+    },
+    {
+        "id": "jacket",
+        "word": "Яке",
+        "level": 1,
+        "icon": "🧥"
+    },
+    {
+        "id": "trainers",
+        "word": "Маратонки",
+        "level": 2,
+        "icon": "👟"
+    },
+    {
+        "id": "boots",
+        "word": "Ботуши",
+        "level": 2,
+        "icon": "👢"
+    },
+    {
+        "id": "sandals",
+        "word": "Сандали",
+        "level": 2,
+        "icon": "👡"
+    },
+    {
+        "id": "slippers",
+        "word": "Пантофи",
+        "level": 2,
+        "image": "/illustrations/clothes/slippers.svg"
+    },
+    {
+        "id": "hat",
+        "word": "Шапка с периферия",
+        "level": 2,
+        "icon": "👒"
+    },
+    {
+        "id": "cap",
+        "word": "Шапка с козирка",
+        "level": 2,
+        "icon": "🧢"
+    },
+    {
+        "id": "scarf",
+        "word": "Шал",
+        "level": 2,
+        "icon": "🧣"
+    },
+    {
+        "id": "gloves",
+        "word": "Ръкавици",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "belt",
+        "word": "Колан",
+        "level": 2,
+        "image": "/illustrations/clothes/belt.svg"
+    },
+    {
+        "id": "sunglasses",
+        "word": "Слънчеви очила",
+        "level": 2,
+        "icon": "🕶️"
+    },
+    {
+        "id": "shorts",
+        "word": "Къси панталони",
+        "level": 3,
+        "icon": "🩳"
+    },
+    {
+        "id": "swimsuit",
+        "word": "Бански костюм",
+        "level": 3,
+        "icon": "🩱"
+    },
+    {
+        "id": "swimming-trunks",
+        "word": "Бански шорти",
+        "level": 3,
+        "image": "/illustrations/clothes/swimming-trunks.svg"
+    },
+    {
+        "id": "raincoat",
+        "word": "Дъждобран",
+        "level": 3,
+        "image": "/illustrations/clothes/raincoat.svg"
+    },
+    {
+        "id": "coat",
+        "word": "Палто",
+        "level": 3,
+        "image": "/illustrations/clothes/coat.svg"
+    },
+    {
+        "id": "jumper",
+        "word": "Пуловер",
+        "level": 3,
+        "image": "/illustrations/clothes/jumper.svg"
+    },
+    {
+        "id": "hoodie",
+        "word": "Суитшърт с качулка",
+        "level": 3,
+        "image": "/illustrations/clothes/hoodie.svg"
+    },
+    {
+        "id": "pyjamas",
+        "word": "Пижама",
+        "level": 3,
+        "image": "/illustrations/clothes/pyjamas.svg"
+    },
+    {
+        "id": "underwear",
+        "word": "Бельо",
+        "level": 3,
+        "icon": "🩲"
+    },
+    {
+        "id": "vest",
+        "word": "Потник",
+        "level": 3,
+        "image": "/illustrations/clothes/vest.svg"
+    },
+    {
+        "id": "woolly-hat",
+        "word": "Плетена шапка",
+        "level": 3,
+        "image": "/illustrations/clothes/woolly-hat.svg"
+    },
+    {
+        "id": "wellies",
+        "word": "Гумени ботуши",
+        "level": 3,
+        "image": "/illustrations/clothes/wellies.svg"
+    },
+    {
+        "id": "button",
+        "word": "Копче",
+        "level": 4,
+        "image": "/illustrations/clothes/button.svg"
+    },
+    {
+        "id": "zip",
+        "word": "Цип",
+        "level": 4,
+        "image": "/illustrations/clothes/zip.svg"
+    },
+    {
+        "id": "pocket",
+        "word": "Джоб",
+        "level": 4,
+        "image": "/illustrations/clothes/pocket.svg"
+    },
+    {
+        "id": "sleeve",
+        "word": "Ръкав",
+        "level": 4,
+        "image": "/illustrations/clothes/sleeve.svg"
+    },
+    {
+        "id": "collar",
+        "word": "Яка",
+        "level": 4,
+        "image": "/illustrations/clothes/collar.svg"
+    },
+    {
+        "id": "shoelaces",
+        "word": "Връзки за обувки",
+        "level": 4,
+        "image": "/illustrations/clothes/shoelaces.svg"
+    },
+    {
+        "id": "striped-shirt",
+        "word": "Риза на райета",
+        "level": 4,
+        "image": "/illustrations/clothes/striped-shirt.svg"
+    },
+    {
+        "id": "checked-shirt",
+        "word": "Карирана риза",
+        "level": 4,
+        "image": "/illustrations/clothes/checked-shirt.svg"
+    },
+    {
+        "id": "spotted-dress",
+        "word": "Рокля на точки",
+        "level": 4,
+        "image": "/illustrations/clothes/spotted-dress.svg"
+    },
+    {
+        "id": "cotton",
+        "word": "Памук",
+        "level": 4,
+        "image": "/illustrations/clothes/cotton.svg"
+    },
+    {
+        "id": "wool",
+        "word": "Вълна",
+        "level": 4,
+        "icon": "🧶"
+    },
+    {
+        "id": "denim",
+        "word": "Деним",
+        "level": 4,
+        "image": "/illustrations/clothes/denim.svg"
+    },
+    {
+        "id": "long-sleeves",
+        "word": "Дълги ръкави",
+        "level": 4,
+        "image": "/illustrations/clothes/long-sleeves.svg"
+    },
+    {
+        "id": "short-sleeves",
+        "word": "Къси ръкави",
+        "level": 4,
+        "image": "/illustrations/clothes/short-sleeves.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Облечи се.",
+        "level": 5,
+        "icon": "👕⬇️🧍"
+    },
+    {
+        "id": "get-undressed",
+        "word": "Съблечи се.",
+        "level": 5,
+        "icon": "👕⬆️🧍"
+    },
+    {
+        "id": "put-on-shoes",
+        "word": "Обуй си обувките.",
+        "level": 5,
+        "icon": "👟➡️🦶"
+    },
+    {
+        "id": "take-off-shoes",
+        "word": "Събуй си обувките.",
+        "level": 5,
+        "icon": "🦶➡️👟"
+    },
+    {
+        "id": "button-shirt",
+        "word": "Закопчай си ризата.",
+        "level": 5,
+        "icon": "👔🔘"
+    },
+    {
+        "id": "zip-jacket",
+        "word": "Закопчай ципа на якето.",
+        "level": 5,
+        "icon": "🧥⬆️"
+    },
+    {
+        "id": "tie-laces",
+        "word": "Завържи си връзките.",
+        "level": 5,
+        "icon": "👟🎀"
+    },
+    {
+        "id": "try-on",
+        "word": "Може ли да го пробвам?",
+        "level": 5,
+        "icon": "👗🪞"
+    },
+    {
+        "id": "too-big",
+        "word": "Прекалено голямо е.",
+        "level": 5,
+        "icon": "🧍👕↔️"
+    },
+    {
+        "id": "too-small",
+        "word": "Прекалено малко е.",
+        "level": 5,
+        "icon": "🧍👕🤏"
+    },
+    {
+        "id": "fits",
+        "word": "Става ми.",
+        "level": 5,
+        "icon": "👕👍"
+    },
+    {
+        "id": "price",
+        "word": "Колко струва?",
+        "level": 5,
+        "icon": "🏷️❓"
+    },
+    {
+        "id": "wash-clothes",
+        "word": "Изпери дрехите.",
+        "level": 5,
+        "icon": "👕🫧"
+    },
+    {
+        "id": "dry-clothes",
+        "word": "Простри дрехите да изсъхнат.",
+        "level": 5,
+        "icon": "👕☀️"
+    },
+    {
+        "id": "fold-clothes",
+        "word": "Сгъни дрехите.",
+        "level": 5,
+        "icon": "👕📐"
+    },
+    {
+        "id": "choose-clothes",
+        "word": "Избери си дрехи.",
+        "level": 5,
+        "icon": "👕👗🤔"
+    }
+]

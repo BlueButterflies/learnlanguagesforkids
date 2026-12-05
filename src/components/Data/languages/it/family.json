@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mother",
+    "word": "Mamma",
+    "icon": "👩",
+    "level": 1
+  },
+  {
+    "id": "father",
+    "word": "Papà",
+    "icon": "👨",
+    "level": 1
+  },
+  {
+    "id": "sister",
+    "word": "Sorella",
+    "icon": "👧",
+    "level": 1
+  },
+  {
+    "id": "brother",
+    "word": "Fratello",
+    "icon": "👦",
+    "level": 1
+  },
+  {
+    "id": "grandmother",
+    "word": "Nonna",
+    "icon": "👵",
+    "level": 1
+  },
+  {
+    "id": "grandfather",
+    "word": "Nonno",
+    "icon": "👴",
+    "level": 1
+  },
+  {
+    "id": "family",
+    "word": "Famiglia",
+    "icon": "🏡",
+    "level": 2
+  },
+  {
+    "id": "parents",
+    "word": "Genitori",
+    "icon": "🧑‍🧑‍🧒",
+    "level": 2
+  },
+  {
+    "id": "child",
+    "word": "Bambino",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "baby",
+    "word": "Neonato",
+    "icon": "👶",
+    "level": 2
+  },
+  {
+    "id": "aunt",
+    "word": "Zia",
+    "icon": "👩",
+    "level": 2
+  },
+  {
+    "id": "uncle",
+    "word": "Zio",
+    "icon": "👨",
+    "level": 2
+  },
+  {
+    "id": "cousin",
+    "word": "Cugino",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "grandparents",
+    "word": "Nonni",
+    "icon": "👵👴",
+    "level": 2
+  },
+  {
+    "id": "son",
+    "word": "Figlio",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "daughter",
+    "word": "Figlia",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "siblings",
+    "word": "Fratelli e sorelle",
+    "icon": "👧👦",
+    "level": 3
+  },
+  {
+    "id": "twins",
+    "word": "Gemelli",
+    "icon": "🧒🧒",
+    "level": 3
+  },
+  {
+    "id": "relatives",
+    "word": "Parenti",
+    "icon": "👥",
+    "level": 3
+  },
+  {
+    "id": "older-sister",
+    "word": "Sorella maggiore",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "younger-brother",
+    "word": "Fratello minore",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "stepfather",
+    "word": "Patrigno",
+    "icon": "👨",
+    "level": 3
+  },
+  {
+    "id": "stepmother",
+    "word": "Matrigna",
+    "icon": "👩",
+    "level": 3
+  },
+  {
+    "id": "only-child",
+    "word": "Figlio unico",
+    "icon": "🧒",
+    "level": 3
+  },
+  {
+    "id": "family-photo",
+    "word": "Foto di famiglia",
+    "icon": "📷",
+    "level": 4
+  },
+  {
+    "id": "family-tree",
+    "word": "Albero genealogico",
+    "icon": "🌳",
+    "level": 4
+  },
+  {
+    "id": "family-meal",
+    "word": "Pasto in famiglia",
+    "icon": "🍽️",
+    "level": 4
+  },
+  {
+    "id": "family-visit",
+    "word": "Visita ai parenti",
+    "icon": "🏡",
+    "level": 4
+  },
+  {
+    "id": "family-party",
+    "word": "Festa di famiglia",
+    "icon": "🎉",
+    "level": 4
+  },
+  {
+    "id": "hug",
+    "word": "Abbraccio",
+    "icon": "🫂",
+    "level": 4
+  },
+  {
+    "id": "help-at-home",
+    "word": "Aiutare in casa",
+    "icon": "🤝",
+    "level": 4
+  },
+  {
+    "id": "play-together",
+    "word": "Giocare insieme",
+    "icon": "🧸",
+    "level": 4
+  },
+  {
+    "id": "read-together",
+    "word": "Leggere insieme",
+    "icon": "📚",
+    "level": 4
+  },
+  {
+    "id": "care-for",
+    "word": "Prendersi cura di qualcuno",
+    "icon": "💗",
+    "level": 4
+  },
+  {
+    "id": "family-trip",
+    "word": "Gita in famiglia",
+    "icon": "🚗",
+    "level": 4
+  },
+  {
+    "id": "spend-time",
+    "word": "Passare del tempo insieme",
+    "icon": "🕒",
+    "level": 4
+  },
+  {
+    "id": "my-family",
+    "word": "Questa è la mia famiglia.",
+    "icon": "🏡",
+    "level": 5
+  },
+  {
+    "id": "have-sister",
+    "word": "Ho una sorella.",
+    "icon": "👧",
+    "level": 5
+  },
+  {
+    "id": "have-brother",
+    "word": "Ho un fratello.",
+    "icon": "👦",
+    "level": 5
+  },
+  {
+    "id": "no-siblings",
+    "word": "Non ho fratelli né sorelle.",
+    "icon": "🧒",
+    "level": 5
+  },
+  {
+    "id": "how-many-siblings",
+    "word": "Quanti fratelli e sorelle hai?",
+    "icon": "👧👦",
+    "level": 5
+  },
+  {
+    "id": "who-is-this",
+    "word": "Chi è?",
+    "icon": "❓",
+    "level": 5
+  },
+  {
+    "id": "visit-grandparents",
+    "word": "Andiamo a trovare i nonni.",
+    "icon": "👵👴",
+    "level": 5
+  },
+  {
+    "id": "live-with",
+    "word": "Vivo con la mia famiglia.",
+    "icon": "🏠",
+    "level": 5
+  },
+  {
+    "id": "love-family",
+    "word": "Amo la mia famiglia.",
+    "icon": "❤️",
+    "level": 5
+  },
+  {
+    "id": "help-each-other",
+    "word": "Ci aiutiamo a vicenda.",
+    "icon": "🤝",
+    "level": 5
+  },
+  {
+    "id": "family-dinner",
+    "word": "Ceniamo insieme.",
+    "icon": "🍽️",
+    "level": 5
+  },
+  {
+    "id": "miss-you",
+    "word": "Mi manchi.",
+    "icon": "💌",
+    "level": 5
+  },
+  {
+    "id": "call-grandma",
+    "word": "Posso chiamare la nonna?",
+    "icon": "📞",
+    "level": 5
+  },
+  {
+    "id": "family-weekend",
+    "word": "Che cosa fai con la tua famiglia nel fine settimana?",
+    "icon": "📅",
+    "level": 5
+  }
+]

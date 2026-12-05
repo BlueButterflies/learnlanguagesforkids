@@ -1,0 +1,602 @@
+[
+    {
+        "id": "house",
+        "word": "Haus",
+        "level": 1,
+        "icon": "🏠"
+    },
+    {
+        "id": "flat",
+        "word": "Wohnung",
+        "level": 1,
+        "icon": "🏢"
+    },
+    {
+        "id": "kitchen",
+        "word": "Küche",
+        "level": 1,
+        "image": "/illustrations/house/kitchen.svg"
+    },
+    {
+        "id": "bathroom",
+        "word": "Badezimmer",
+        "level": 1,
+        "image": "/illustrations/house/bathroom.svg"
+    },
+    {
+        "id": "bedroom",
+        "word": "Schlafzimmer",
+        "level": 1,
+        "image": "/illustrations/house/bedroom.svg"
+    },
+    {
+        "id": "living-room",
+        "word": "Wohnzimmer",
+        "level": 1,
+        "image": "/illustrations/house/living-room.svg"
+    },
+    {
+        "id": "door",
+        "word": "Tür",
+        "level": 1,
+        "icon": "🚪"
+    },
+    {
+        "id": "window",
+        "word": "Fenster",
+        "level": 1,
+        "icon": "🪟"
+    },
+    {
+        "id": "garden",
+        "word": "Garten",
+        "level": 1,
+        "image": "/illustrations/house/garden.svg"
+    },
+    {
+        "id": "roof",
+        "word": "Dach",
+        "level": 1,
+        "image": "/illustrations/house/roof.svg"
+    },
+    {
+        "id": "bed",
+        "word": "Bett",
+        "level": 2,
+        "icon": "🛏️"
+    },
+    {
+        "id": "chair",
+        "word": "Stuhl",
+        "level": 2,
+        "icon": "🪑"
+    },
+    {
+        "id": "table",
+        "word": "Tisch",
+        "level": 2,
+        "image": "/illustrations/house/table.svg"
+    },
+    {
+        "id": "sofa",
+        "word": "Sofa",
+        "level": 2,
+        "icon": "🛋️"
+    },
+    {
+        "id": "wardrobe",
+        "word": "Kleiderschrank",
+        "level": 2,
+        "image": "/illustrations/house/wardrobe.svg"
+    },
+    {
+        "id": "shelf",
+        "word": "Regalbrett",
+        "level": 2,
+        "image": "/illustrations/house/shelf.svg"
+    },
+    {
+        "id": "desk",
+        "word": "Schreibtisch",
+        "level": 2,
+        "image": "/illustrations/house/desk.svg"
+    },
+    {
+        "id": "mirror",
+        "word": "Spiegel",
+        "level": 2,
+        "icon": "🪞"
+    },
+    {
+        "id": "lamp",
+        "word": "Lampe",
+        "level": 2,
+        "image": "/illustrations/house/lamp.svg"
+    },
+    {
+        "id": "carpet",
+        "word": "Teppich",
+        "level": 2,
+        "image": "/illustrations/house/carpet.svg"
+    },
+    {
+        "id": "curtain",
+        "word": "Vorhang",
+        "level": 2,
+        "image": "/illustrations/house/curtain.svg"
+    },
+    {
+        "id": "pillow",
+        "word": "Kissen",
+        "level": 2,
+        "image": "/illustrations/house/pillow.svg"
+    },
+    {
+        "id": "blanket",
+        "word": "Decke",
+        "level": 2,
+        "image": "/illustrations/house/blanket.svg"
+    },
+    {
+        "id": "drawer",
+        "word": "Schublade",
+        "level": 2,
+        "image": "/illustrations/house/drawer.svg"
+    },
+    {
+        "id": "cupboard",
+        "word": "Schrank",
+        "level": 2,
+        "image": "/illustrations/house/cupboard.svg"
+    },
+    {
+        "id": "plate",
+        "word": "Teller",
+        "level": 3,
+        "image": "/illustrations/house/plate.svg"
+    },
+    {
+        "id": "bowl",
+        "word": "Schüssel",
+        "level": 3,
+        "icon": "🥣"
+    },
+    {
+        "id": "cup",
+        "word": "Tasse",
+        "level": 3,
+        "icon": "☕"
+    },
+    {
+        "id": "glass",
+        "word": "Trinkglas",
+        "level": 3,
+        "image": "/illustrations/house/glass.svg"
+    },
+    {
+        "id": "fork",
+        "word": "Gabel",
+        "level": 3,
+        "image": "/illustrations/house/fork.svg"
+    },
+    {
+        "id": "spoon",
+        "word": "Löffel",
+        "level": 3,
+        "icon": "🥄"
+    },
+    {
+        "id": "knife",
+        "word": "Messer",
+        "level": 3,
+        "image": "/illustrations/house/knife.svg"
+    },
+    {
+        "id": "pot",
+        "word": "Kochtopf",
+        "level": 3,
+        "image": "/illustrations/house/pot.svg"
+    },
+    {
+        "id": "frying-pan",
+        "word": "Bratpfanne",
+        "level": 3,
+        "image": "/illustrations/house/frying-pan.svg"
+    },
+    {
+        "id": "towel",
+        "word": "Handtuch",
+        "level": 3,
+        "image": "/illustrations/house/towel.svg"
+    },
+    {
+        "id": "soap",
+        "word": "Seife",
+        "level": 3,
+        "icon": "🧼"
+    },
+    {
+        "id": "toothbrush",
+        "word": "Zahnbürste",
+        "level": 3,
+        "icon": "🪥"
+    },
+    {
+        "id": "key",
+        "word": "Schlüssel",
+        "level": 3,
+        "icon": "🔑"
+    },
+    {
+        "id": "clock",
+        "word": "Uhr",
+        "level": 3,
+        "icon": "🕰️"
+    },
+    {
+        "id": "basket",
+        "word": "Korb",
+        "level": 3,
+        "icon": "🧺"
+    },
+    {
+        "id": "bin",
+        "word": "Mülleimer",
+        "level": 3,
+        "image": "/illustrations/house/bin.svg"
+    },
+    {
+        "id": "broom",
+        "word": "Besen",
+        "level": 3,
+        "icon": "🧹"
+    },
+    {
+        "id": "bucket",
+        "word": "Eimer",
+        "level": 3,
+        "icon": "🪣"
+    },
+    {
+        "id": "sponge",
+        "word": "Schwamm",
+        "level": 3,
+        "icon": "🧽"
+    },
+    {
+        "id": "coat-hanger",
+        "word": "Kleiderbügel",
+        "level": 3,
+        "image": "/illustrations/house/coat-hanger.svg"
+    },
+    {
+        "id": "fridge",
+        "word": "Kühlschrank",
+        "level": 4,
+        "image": "/illustrations/house/fridge.svg"
+    },
+    {
+        "id": "freezer",
+        "word": "Gefrierschrank",
+        "level": 4,
+        "image": "/illustrations/house/freezer.svg"
+    },
+    {
+        "id": "oven",
+        "word": "Backofen",
+        "level": 4,
+        "image": "/illustrations/house/oven.svg"
+    },
+    {
+        "id": "hob",
+        "word": "Kochfeld",
+        "level": 4,
+        "image": "/illustrations/house/hob.svg"
+    },
+    {
+        "id": "microwave",
+        "word": "Mikrowelle",
+        "level": 4,
+        "image": "/illustrations/house/microwave.svg"
+    },
+    {
+        "id": "washing-machine",
+        "word": "Waschmaschine",
+        "level": 4,
+        "image": "/illustrations/house/washing-machine.svg"
+    },
+    {
+        "id": "dishwasher",
+        "word": "Geschirrspüler",
+        "level": 4,
+        "image": "/illustrations/house/dishwasher.svg"
+    },
+    {
+        "id": "vacuum-cleaner",
+        "word": "Staubsauger",
+        "level": 4,
+        "image": "/illustrations/house/vacuum-cleaner.svg"
+    },
+    {
+        "id": "iron",
+        "word": "Bügeleisen",
+        "level": 4,
+        "image": "/illustrations/house/iron.svg"
+    },
+    {
+        "id": "kettle",
+        "word": "Wasserkocher",
+        "level": 4,
+        "image": "/illustrations/house/kettle.svg"
+    },
+    {
+        "id": "toaster",
+        "word": "Toaster",
+        "level": 4,
+        "image": "/illustrations/house/toaster.svg"
+    },
+    {
+        "id": "television",
+        "word": "Fernseher",
+        "level": 4,
+        "icon": "📺"
+    },
+    {
+        "id": "fan",
+        "word": "Ventilator",
+        "level": 4,
+        "image": "/illustrations/house/fan.svg"
+    },
+    {
+        "id": "heater",
+        "word": "Heizgerät",
+        "level": 4,
+        "image": "/illustrations/house/heater.svg"
+    },
+    {
+        "id": "sink",
+        "word": "Spülbecken",
+        "level": 4,
+        "image": "/illustrations/house/sink.svg"
+    },
+    {
+        "id": "shower",
+        "word": "Dusche",
+        "level": 4,
+        "icon": "🚿"
+    },
+    {
+        "id": "bathtub",
+        "word": "Badewanne",
+        "level": 4,
+        "icon": "🛁"
+    },
+    {
+        "id": "toilet",
+        "word": "Toilette",
+        "level": 4,
+        "icon": "🚽"
+    },
+    {
+        "id": "stairs",
+        "word": "Treppe",
+        "level": 4,
+        "image": "/illustrations/house/stairs.svg"
+    },
+    {
+        "id": "balcony",
+        "word": "Balkon",
+        "level": 4,
+        "image": "/illustrations/house/balcony.svg"
+    },
+    {
+        "id": "floor",
+        "word": "Fußboden",
+        "level": 4,
+        "image": "/illustrations/house/floor.svg"
+    },
+    {
+        "id": "ceiling",
+        "word": "Zimmerdecke",
+        "level": 4,
+        "image": "/illustrations/house/ceiling.svg"
+    },
+    {
+        "id": "wall",
+        "word": "Wand",
+        "level": 4,
+        "image": "/illustrations/house/wall.svg"
+    },
+    {
+        "id": "doorbell",
+        "word": "Türklingel",
+        "level": 4,
+        "image": "/illustrations/house/doorbell.svg"
+    },
+    {
+        "id": "light-switch",
+        "word": "Lichtschalter",
+        "level": 4,
+        "image": "/illustrations/house/light-switch.svg"
+    },
+    {
+        "id": "open-door",
+        "word": "Öffne die Tür.",
+        "level": 5,
+        "image": "/illustrations/house/open-door.svg"
+    },
+    {
+        "id": "close-window",
+        "word": "Schließ das Fenster.",
+        "level": 5,
+        "image": "/illustrations/house/close-window.svg"
+    },
+    {
+        "id": "turn-on-light",
+        "word": "Mach das Licht an.",
+        "level": 5,
+        "image": "/illustrations/house/turn-on-light.svg"
+    },
+    {
+        "id": "turn-off-light",
+        "word": "Mach das Licht aus.",
+        "level": 5,
+        "image": "/illustrations/house/turn-off-light.svg"
+    },
+    {
+        "id": "make-bed",
+        "word": "Mach das Bett.",
+        "level": 5,
+        "image": "/illustrations/house/make-bed.svg"
+    },
+    {
+        "id": "tidy-room",
+        "word": "Räum dein Zimmer auf.",
+        "level": 5,
+        "image": "/illustrations/house/tidy-room.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Deck den Tisch.",
+        "level": 5,
+        "image": "/illustrations/house/set-table.svg"
+    },
+    {
+        "id": "clear-table",
+        "word": "Räum den Tisch ab.",
+        "level": 5,
+        "image": "/illustrations/house/clear-table.svg"
+    },
+    {
+        "id": "wash-dishes",
+        "word": "Spül das Geschirr.",
+        "level": 5,
+        "image": "/illustrations/house/wash-dishes.svg"
+    },
+    {
+        "id": "dry-dishes",
+        "word": "Trockne das Geschirr ab.",
+        "level": 5,
+        "image": "/illustrations/house/dry-dishes.svg"
+    },
+    {
+        "id": "sweep-floor",
+        "word": "Feg den Boden.",
+        "level": 5,
+        "image": "/illustrations/house/sweep-floor.svg"
+    },
+    {
+        "id": "vacuum-floor",
+        "word": "Saug den Boden.",
+        "level": 5,
+        "image": "/illustrations/house/vacuum-floor.svg"
+    },
+    {
+        "id": "mop-floor",
+        "word": "Wisch den Boden.",
+        "level": 5,
+        "image": "/illustrations/house/mop-floor.svg"
+    },
+    {
+        "id": "take-out-rubbish",
+        "word": "Bring den Müll raus.",
+        "level": 5,
+        "image": "/illustrations/house/take-out-rubbish.svg"
+    },
+    {
+        "id": "water-plants",
+        "word": "Gieß die Pflanzen.",
+        "level": 5,
+        "image": "/illustrations/house/water-plants.svg"
+    },
+    {
+        "id": "wash-clothes",
+        "word": "Wasch die Kleidung.",
+        "level": 5,
+        "image": "/illustrations/house/wash-clothes.svg"
+    },
+    {
+        "id": "hang-laundry",
+        "word": "Häng die Wäsche auf.",
+        "level": 5,
+        "image": "/illustrations/house/hang-laundry.svg"
+    },
+    {
+        "id": "fold-clothes",
+        "word": "Falte die Kleidung.",
+        "level": 5,
+        "image": "/illustrations/house/fold-clothes.svg"
+    },
+    {
+        "id": "put-away-toys",
+        "word": "Räum deine Spielsachen weg.",
+        "level": 5,
+        "image": "/illustrations/house/put-away-toys.svg"
+    },
+    {
+        "id": "where-bathroom",
+        "word": "Wo ist das Badezimmer?",
+        "level": 5,
+        "image": "/illustrations/house/where-bathroom.svg"
+    },
+    {
+        "id": "my-room",
+        "word": "Das ist mein Zimmer.",
+        "level": 5,
+        "image": "/illustrations/house/my-room.svg"
+    },
+    {
+        "id": "small-kitchen",
+        "word": "Die Küche ist klein.",
+        "level": 5,
+        "image": "/illustrations/house/small-kitchen.svg"
+    },
+    {
+        "id": "big-garden",
+        "word": "Wir haben einen großen Garten.",
+        "level": 5,
+        "image": "/illustrations/house/big-garden.svg"
+    },
+    {
+        "id": "on-table",
+        "word": "Es liegt auf dem Tisch.",
+        "level": 5,
+        "image": "/illustrations/house/on-table.svg"
+    },
+    {
+        "id": "under-bed",
+        "word": "Es liegt unter dem Bett.",
+        "level": 5,
+        "image": "/illustrations/house/under-bed.svg"
+    },
+    {
+        "id": "next-to-window",
+        "word": "Es steht neben dem Fenster.",
+        "level": 5,
+        "image": "/illustrations/house/next-to-window.svg"
+    },
+    {
+        "id": "upstairs",
+        "word": "Mein Zimmer ist oben.",
+        "level": 5,
+        "image": "/illustrations/house/upstairs.svg"
+    },
+    {
+        "id": "downstairs",
+        "word": "Die Küche ist unten.",
+        "level": 5,
+        "image": "/illustrations/house/downstairs.svg"
+    },
+    {
+        "id": "help-clean",
+        "word": "Kann ich dir beim Putzen helfen?",
+        "level": 5,
+        "image": "/illustrations/house/help-clean.svg"
+    },
+    {
+        "id": "at-home",
+        "word": "Ich bin zu Hause.",
+        "level": 5,
+        "image": "/illustrations/house/at-home.svg"
+    }
+]

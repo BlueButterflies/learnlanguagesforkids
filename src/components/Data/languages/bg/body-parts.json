@@ -1,0 +1,362 @@
+[
+    {
+        "id": "head",
+        "word": "Глава",
+        "level": 1,
+        "image": "/illustrations/body-parts/head.svg"
+    },
+    {
+        "id": "arm",
+        "word": "Ръка",
+        "level": 1,
+        "image": "/illustrations/body-parts/arm.svg"
+    },
+    {
+        "id": "hand",
+        "word": "Длан",
+        "level": 1,
+        "image": "/illustrations/body-parts/hand.svg"
+    },
+    {
+        "id": "leg",
+        "word": "Крак",
+        "level": 1,
+        "image": "/illustrations/body-parts/leg.svg"
+    },
+    {
+        "id": "foot",
+        "word": "Стъпало",
+        "level": 1,
+        "image": "/illustrations/body-parts/foot.svg"
+    },
+    {
+        "id": "eye",
+        "word": "Око",
+        "level": 1,
+        "image": "/illustrations/body-parts/eye.svg"
+    },
+    {
+        "id": "ear",
+        "word": "Ухо",
+        "level": 1,
+        "image": "/illustrations/body-parts/ear.svg"
+    },
+    {
+        "id": "nose",
+        "word": "Нос",
+        "level": 1,
+        "image": "/illustrations/body-parts/nose.svg"
+    },
+    {
+        "id": "mouth",
+        "word": "Уста",
+        "level": 2,
+        "image": "/illustrations/body-parts/mouth.svg"
+    },
+    {
+        "id": "teeth",
+        "word": "Зъби",
+        "level": 2,
+        "image": "/illustrations/body-parts/teeth.svg"
+    },
+    {
+        "id": "tongue",
+        "word": "Език",
+        "level": 2,
+        "image": "/illustrations/body-parts/tongue.svg"
+    },
+    {
+        "id": "hair",
+        "word": "Коса",
+        "level": 2,
+        "image": "/illustrations/body-parts/hair.svg"
+    },
+    {
+        "id": "face",
+        "word": "Лице",
+        "level": 2,
+        "image": "/illustrations/body-parts/face.svg"
+    },
+    {
+        "id": "finger",
+        "word": "Пръст на ръката",
+        "level": 2,
+        "image": "/illustrations/body-parts/finger.svg"
+    },
+    {
+        "id": "thumb",
+        "word": "Палец",
+        "level": 2,
+        "image": "/illustrations/body-parts/thumb.svg"
+    },
+    {
+        "id": "toe",
+        "word": "Пръст на крака",
+        "level": 2,
+        "image": "/illustrations/body-parts/toe.svg"
+    },
+    {
+        "id": "lips",
+        "word": "Устни",
+        "level": 2,
+        "image": "/illustrations/body-parts/lips.svg"
+    },
+    {
+        "id": "cheek",
+        "word": "Буза",
+        "level": 2,
+        "image": "/illustrations/body-parts/cheek.svg"
+    },
+    {
+        "id": "neck",
+        "word": "Врат",
+        "level": 3,
+        "image": "/illustrations/body-parts/neck.svg"
+    },
+    {
+        "id": "shoulder",
+        "word": "Рамо",
+        "level": 3,
+        "image": "/illustrations/body-parts/shoulder.svg"
+    },
+    {
+        "id": "elbow",
+        "word": "Лакът",
+        "level": 3,
+        "image": "/illustrations/body-parts/elbow.svg"
+    },
+    {
+        "id": "wrist",
+        "word": "Китка",
+        "level": 3,
+        "image": "/illustrations/body-parts/wrist.svg"
+    },
+    {
+        "id": "knee",
+        "word": "Коляно",
+        "level": 3,
+        "image": "/illustrations/body-parts/knee.svg"
+    },
+    {
+        "id": "ankle",
+        "word": "Глезен",
+        "level": 3,
+        "image": "/illustrations/body-parts/ankle.svg"
+    },
+    {
+        "id": "back",
+        "word": "Гръб",
+        "level": 3,
+        "image": "/illustrations/body-parts/back.svg"
+    },
+    {
+        "id": "chest",
+        "word": "Гърди",
+        "level": 3,
+        "image": "/illustrations/body-parts/chest.svg"
+    },
+    {
+        "id": "belly",
+        "word": "Корем",
+        "level": 3,
+        "image": "/illustrations/body-parts/belly.svg"
+    },
+    {
+        "id": "skin",
+        "word": "Кожа",
+        "level": 3,
+        "image": "/illustrations/body-parts/skin.svg"
+    },
+    {
+        "id": "bone",
+        "word": "Кост",
+        "level": 3,
+        "image": "/illustrations/body-parts/bone.svg"
+    },
+    {
+        "id": "heart",
+        "word": "Сърце",
+        "level": 3,
+        "image": "/illustrations/body-parts/heart.svg"
+    },
+    {
+        "id": "see",
+        "word": "Виждам",
+        "level": 4,
+        "image": "/illustrations/body-parts/see.svg"
+    },
+    {
+        "id": "hear",
+        "word": "Чувам",
+        "level": 4,
+        "image": "/illustrations/body-parts/hear.svg"
+    },
+    {
+        "id": "smell",
+        "word": "Усещам миризма",
+        "level": 4,
+        "image": "/illustrations/body-parts/smell.svg"
+    },
+    {
+        "id": "taste",
+        "word": "Усещам вкус",
+        "level": 4,
+        "image": "/illustrations/body-parts/taste.svg"
+    },
+    {
+        "id": "touch",
+        "word": "Докосвам",
+        "level": 4,
+        "image": "/illustrations/body-parts/touch.svg"
+    },
+    {
+        "id": "walk",
+        "word": "Ходя",
+        "level": 4,
+        "image": "/illustrations/body-parts/walk.svg"
+    },
+    {
+        "id": "run",
+        "word": "Тичам",
+        "level": 4,
+        "image": "/illustrations/body-parts/run.svg"
+    },
+    {
+        "id": "jump",
+        "word": "Скачам",
+        "level": 4,
+        "image": "/illustrations/body-parts/jump.svg"
+    },
+    {
+        "id": "bend",
+        "word": "Навеждам се",
+        "level": 4,
+        "image": "/illustrations/body-parts/bend.svg"
+    },
+    {
+        "id": "clap",
+        "word": "Пляскам с ръце",
+        "level": 4,
+        "image": "/illustrations/body-parts/clap.svg"
+    },
+    {
+        "id": "blink",
+        "word": "Мигам",
+        "level": 4,
+        "image": "/illustrations/body-parts/blink.svg"
+    },
+    {
+        "id": "breathe",
+        "word": "Дишам",
+        "level": 4,
+        "image": "/illustrations/body-parts/breathe.svg"
+    },
+    {
+        "id": "smile",
+        "word": "Усмихвам се",
+        "level": 4,
+        "image": "/illustrations/body-parts/smile.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Протягам се",
+        "level": 4,
+        "image": "/illustrations/body-parts/stretch.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Измий си ръцете.",
+        "level": 5,
+        "image": "/illustrations/body-parts/wash-hands.svg"
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Измий си зъбите.",
+        "level": 5,
+        "image": "/illustrations/body-parts/brush-teeth.svg"
+    },
+    {
+        "id": "comb-hair",
+        "word": "Среши си косата.",
+        "level": 5,
+        "image": "/illustrations/body-parts/comb-hair.svg"
+    },
+    {
+        "id": "shower",
+        "word": "Вземи си душ.",
+        "level": 5,
+        "image": "/illustrations/body-parts/shower.svg"
+    },
+    {
+        "id": "headache",
+        "word": "Боли ме главата.",
+        "level": 5,
+        "image": "/illustrations/body-parts/headache.svg"
+    },
+    {
+        "id": "stomachache",
+        "word": "Боли ме коремът.",
+        "level": 5,
+        "image": "/illustrations/body-parts/stomachache.svg"
+    },
+    {
+        "id": "hurt-knee",
+        "word": "Боли ме коляното.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hurt-knee.svg"
+    },
+    {
+        "id": "tired",
+        "word": "Уморен съм. / Уморена съм.",
+        "level": 5,
+        "image": "/illustrations/body-parts/tired.svg"
+    },
+    {
+        "id": "thirsty",
+        "word": "Жаден съм. / Жадна съм.",
+        "level": 5,
+        "image": "/illustrations/body-parts/thirsty.svg"
+    },
+    {
+        "id": "hungry",
+        "word": "Гладен съм. / Гладна съм.",
+        "level": 5,
+        "image": "/illustrations/body-parts/hungry.svg"
+    },
+    {
+        "id": "feel-well",
+        "word": "Чувствам се добре.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-well.svg"
+    },
+    {
+        "id": "feel-unwell",
+        "word": "Не се чувствам добре.",
+        "level": 5,
+        "image": "/illustrations/body-parts/feel-unwell.svg"
+    },
+    {
+        "id": "need-rest",
+        "word": "Имам нужда от почивка.",
+        "level": 5,
+        "image": "/illustrations/body-parts/need-rest.svg"
+    },
+    {
+        "id": "open-mouth",
+        "word": "Отвори си устата.",
+        "level": 5,
+        "image": "/illustrations/body-parts/open-mouth.svg"
+    },
+    {
+        "id": "close-eyes",
+        "word": "Затвори си очите.",
+        "level": 5,
+        "image": "/illustrations/body-parts/close-eyes.svg"
+    },
+    {
+        "id": "raise-hand",
+        "word": "Вдигни ръка.",
+        "level": 5,
+        "image": "/illustrations/body-parts/raise-hand.svg"
+    }
+]

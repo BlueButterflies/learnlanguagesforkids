@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mother",
+    "word": "Mutter",
+    "icon": "👩",
+    "level": 1
+  },
+  {
+    "id": "father",
+    "word": "Vater",
+    "icon": "👨",
+    "level": 1
+  },
+  {
+    "id": "sister",
+    "word": "Schwester",
+    "icon": "👧",
+    "level": 1
+  },
+  {
+    "id": "brother",
+    "word": "Bruder",
+    "icon": "👦",
+    "level": 1
+  },
+  {
+    "id": "grandmother",
+    "word": "Großmutter",
+    "icon": "👵",
+    "level": 1
+  },
+  {
+    "id": "grandfather",
+    "word": "Großvater",
+    "icon": "👴",
+    "level": 1
+  },
+  {
+    "id": "family",
+    "word": "Familie",
+    "icon": "🏡",
+    "level": 2
+  },
+  {
+    "id": "parents",
+    "word": "Eltern",
+    "icon": "🧑‍🧑‍🧒",
+    "level": 2
+  },
+  {
+    "id": "child",
+    "word": "Kind",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "baby",
+    "word": "Baby",
+    "icon": "👶",
+    "level": 2
+  },
+  {
+    "id": "aunt",
+    "word": "Tante",
+    "icon": "👩",
+    "level": 2
+  },
+  {
+    "id": "uncle",
+    "word": "Onkel",
+    "icon": "👨",
+    "level": 2
+  },
+  {
+    "id": "cousin",
+    "word": "Cousin",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "grandparents",
+    "word": "Großeltern",
+    "icon": "👵👴",
+    "level": 2
+  },
+  {
+    "id": "son",
+    "word": "Sohn",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "daughter",
+    "word": "Tochter",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "siblings",
+    "word": "Geschwister",
+    "icon": "👧👦",
+    "level": 3
+  },
+  {
+    "id": "twins",
+    "word": "Zwillinge",
+    "icon": "🧒🧒",
+    "level": 3
+  },
+  {
+    "id": "relatives",
+    "word": "Verwandte",
+    "icon": "👥",
+    "level": 3
+  },
+  {
+    "id": "older-sister",
+    "word": "Ältere Schwester",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "younger-brother",
+    "word": "Jüngerer Bruder",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "stepfather",
+    "word": "Stiefvater",
+    "icon": "👨",
+    "level": 3
+  },
+  {
+    "id": "stepmother",
+    "word": "Stiefmutter",
+    "icon": "👩",
+    "level": 3
+  },
+  {
+    "id": "only-child",
+    "word": "Einzelkind",
+    "icon": "🧒",
+    "level": 3
+  },
+  {
+    "id": "family-photo",
+    "word": "Familienfoto",
+    "icon": "📷",
+    "level": 4
+  },
+  {
+    "id": "family-tree",
+    "word": "Stammbaum",
+    "icon": "🌳",
+    "level": 4
+  },
+  {
+    "id": "family-meal",
+    "word": "Familienessen",
+    "icon": "🍽️",
+    "level": 4
+  },
+  {
+    "id": "family-visit",
+    "word": "Familienbesuch",
+    "icon": "🏡",
+    "level": 4
+  },
+  {
+    "id": "family-party",
+    "word": "Familienfeier",
+    "icon": "🎉",
+    "level": 4
+  },
+  {
+    "id": "hug",
+    "word": "Umarmung",
+    "icon": "🫂",
+    "level": 4
+  },
+  {
+    "id": "help-at-home",
+    "word": "Zu Hause helfen",
+    "icon": "🤝",
+    "level": 4
+  },
+  {
+    "id": "play-together",
+    "word": "Zusammen spielen",
+    "icon": "🧸",
+    "level": 4
+  },
+  {
+    "id": "read-together",
+    "word": "Zusammen lesen",
+    "icon": "📚",
+    "level": 4
+  },
+  {
+    "id": "care-for",
+    "word": "Sich um jemanden kümmern",
+    "icon": "💗",
+    "level": 4
+  },
+  {
+    "id": "family-trip",
+    "word": "Familienausflug",
+    "icon": "🚗",
+    "level": 4
+  },
+  {
+    "id": "spend-time",
+    "word": "Zeit miteinander verbringen",
+    "icon": "🕒",
+    "level": 4
+  },
+  {
+    "id": "my-family",
+    "word": "Das ist meine Familie.",
+    "icon": "🏡",
+    "level": 5
+  },
+  {
+    "id": "have-sister",
+    "word": "Ich habe eine Schwester.",
+    "icon": "👧",
+    "level": 5
+  },
+  {
+    "id": "have-brother",
+    "word": "Ich habe einen Bruder.",
+    "icon": "👦",
+    "level": 5
+  },
+  {
+    "id": "no-siblings",
+    "word": "Ich habe keine Geschwister.",
+    "icon": "🧒",
+    "level": 5
+  },
+  {
+    "id": "how-many-siblings",
+    "word": "Wie viele Geschwister hast du?",
+    "icon": "👧👦",
+    "level": 5
+  },
+  {
+    "id": "who-is-this",
+    "word": "Wer ist das?",
+    "icon": "❓",
+    "level": 5
+  },
+  {
+    "id": "visit-grandparents",
+    "word": "Wir besuchen unsere Großeltern.",
+    "icon": "👵👴",
+    "level": 5
+  },
+  {
+    "id": "live-with",
+    "word": "Ich wohne mit meiner Familie zusammen.",
+    "icon": "🏠",
+    "level": 5
+  },
+  {
+    "id": "love-family",
+    "word": "Ich liebe meine Familie.",
+    "icon": "❤️",
+    "level": 5
+  },
+  {
+    "id": "help-each-other",
+    "word": "Wir helfen einander.",
+    "icon": "🤝",
+    "level": 5
+  },
+  {
+    "id": "family-dinner",
+    "word": "Wir essen zusammen zu Abend.",
+    "icon": "🍽️",
+    "level": 5
+  },
+  {
+    "id": "miss-you",
+    "word": "Du fehlst mir.",
+    "icon": "💌",
+    "level": 5
+  },
+  {
+    "id": "call-grandma",
+    "word": "Kann ich Oma anrufen?",
+    "icon": "📞",
+    "level": 5
+  },
+  {
+    "id": "family-weekend",
+    "word": "Was machst du am Wochenende mit deiner Familie?",
+    "icon": "📅",
+    "level": 5
+  }
+]

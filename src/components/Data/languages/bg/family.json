@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mother",
+    "word": "Майка",
+    "icon": "👩",
+    "level": 1
+  },
+  {
+    "id": "father",
+    "word": "Баща",
+    "icon": "👨",
+    "level": 1
+  },
+  {
+    "id": "sister",
+    "word": "Сестра",
+    "icon": "👧",
+    "level": 1
+  },
+  {
+    "id": "brother",
+    "word": "Брат",
+    "icon": "👦",
+    "level": 1
+  },
+  {
+    "id": "grandmother",
+    "word": "Баба",
+    "icon": "👵",
+    "level": 1
+  },
+  {
+    "id": "grandfather",
+    "word": "Дядо",
+    "icon": "👴",
+    "level": 1
+  },
+  {
+    "id": "family",
+    "word": "Семейство",
+    "icon": "🏡",
+    "level": 2
+  },
+  {
+    "id": "parents",
+    "word": "Родители",
+    "icon": "🧑‍🧑‍🧒",
+    "level": 2
+  },
+  {
+    "id": "child",
+    "word": "Дете",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "baby",
+    "word": "Бебе",
+    "icon": "👶",
+    "level": 2
+  },
+  {
+    "id": "aunt",
+    "word": "Леля",
+    "icon": "👩",
+    "level": 2
+  },
+  {
+    "id": "uncle",
+    "word": "Чичо",
+    "icon": "👨",
+    "level": 2
+  },
+  {
+    "id": "cousin",
+    "word": "Братовчед",
+    "icon": "🧒",
+    "level": 2
+  },
+  {
+    "id": "grandparents",
+    "word": "Баба и дядо",
+    "icon": "👵👴",
+    "level": 2
+  },
+  {
+    "id": "son",
+    "word": "Син",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "daughter",
+    "word": "Дъщеря",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "siblings",
+    "word": "Братя и сестри",
+    "icon": "👧👦",
+    "level": 3
+  },
+  {
+    "id": "twins",
+    "word": "Близнаци",
+    "icon": "🧒🧒",
+    "level": 3
+  },
+  {
+    "id": "relatives",
+    "word": "Роднини",
+    "icon": "👥",
+    "level": 3
+  },
+  {
+    "id": "older-sister",
+    "word": "По-голяма сестра",
+    "icon": "👧",
+    "level": 3
+  },
+  {
+    "id": "younger-brother",
+    "word": "По-малък брат",
+    "icon": "👦",
+    "level": 3
+  },
+  {
+    "id": "stepfather",
+    "word": "Доведен баща",
+    "icon": "👨",
+    "level": 3
+  },
+  {
+    "id": "stepmother",
+    "word": "Мащеха",
+    "icon": "👩",
+    "level": 3
+  },
+  {
+    "id": "only-child",
+    "word": "Единствено дете",
+    "icon": "🧒",
+    "level": 3
+  },
+  {
+    "id": "family-photo",
+    "word": "Семейна снимка",
+    "icon": "📷",
+    "level": 4
+  },
+  {
+    "id": "family-tree",
+    "word": "Родословно дърво",
+    "icon": "🌳",
+    "level": 4
+  },
+  {
+    "id": "family-meal",
+    "word": "Семейно хранене",
+    "icon": "🍽️",
+    "level": 4
+  },
+  {
+    "id": "family-visit",
+    "word": "Посещение при роднини",
+    "icon": "🏡",
+    "level": 4
+  },
+  {
+    "id": "family-party",
+    "word": "Семейно тържество",
+    "icon": "🎉",
+    "level": 4
+  },
+  {
+    "id": "hug",
+    "word": "Прегръдка",
+    "icon": "🫂",
+    "level": 4
+  },
+  {
+    "id": "help-at-home",
+    "word": "Помагам вкъщи",
+    "icon": "🤝",
+    "level": 4
+  },
+  {
+    "id": "play-together",
+    "word": "Играем заедно",
+    "icon": "🧸",
+    "level": 4
+  },
+  {
+    "id": "read-together",
+    "word": "Четем заедно",
+    "icon": "📚",
+    "level": 4
+  },
+  {
+    "id": "care-for",
+    "word": "Грижа се за някого",
+    "icon": "💗",
+    "level": 4
+  },
+  {
+    "id": "family-trip",
+    "word": "Семейно пътуване",
+    "icon": "🚗",
+    "level": 4
+  },
+  {
+    "id": "spend-time",
+    "word": "Прекарваме време заедно",
+    "icon": "🕒",
+    "level": 4
+  },
+  {
+    "id": "my-family",
+    "word": "Това е моето семейство.",
+    "icon": "🏡",
+    "level": 5
+  },
+  {
+    "id": "have-sister",
+    "word": "Имам сестра.",
+    "icon": "👧",
+    "level": 5
+  },
+  {
+    "id": "have-brother",
+    "word": "Имам брат.",
+    "icon": "👦",
+    "level": 5
+  },
+  {
+    "id": "no-siblings",
+    "word": "Нямам братя и сестри.",
+    "icon": "🧒",
+    "level": 5
+  },
+  {
+    "id": "how-many-siblings",
+    "word": "Колко братя и сестри имаш?",
+    "icon": "👧👦",
+    "level": 5
+  },
+  {
+    "id": "who-is-this",
+    "word": "Кой е това?",
+    "icon": "❓",
+    "level": 5
+  },
+  {
+    "id": "visit-grandparents",
+    "word": "Посещаваме баба и дядо.",
+    "icon": "👵👴",
+    "level": 5
+  },
+  {
+    "id": "live-with",
+    "word": "Живея със семейството си.",
+    "icon": "🏠",
+    "level": 5
+  },
+  {
+    "id": "love-family",
+    "word": "Обичам семейството си.",
+    "icon": "❤️",
+    "level": 5
+  },
+  {
+    "id": "help-each-other",
+    "word": "Помагаме си.",
+    "icon": "🤝",
+    "level": 5
+  },
+  {
+    "id": "family-dinner",
+    "word": "Вечеряме заедно.",
+    "icon": "🍽️",
+    "level": 5
+  },
+  {
+    "id": "miss-you",
+    "word": "Липсваш ми.",
+    "icon": "💌",
+    "level": 5
+  },
+  {
+    "id": "call-grandma",
+    "word": "Мога ли да се обадя на баба?",
+    "icon": "📞",
+    "level": 5
+  },
+  {
+    "id": "family-weekend",
+    "word": "Какво правиш със семейството си през почивните дни?",
+    "icon": "📅",
+    "level": 5
+  }
+]

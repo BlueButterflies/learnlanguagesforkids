@@ -1,0 +1,302 @@
+[
+  {
+    "id": "teddy-bear",
+    "word": "Orsacchiotto",
+    "level": 1,
+    "icon": "🧸"
+  },
+  {
+    "id": "ball",
+    "word": "Palla",
+    "level": 1,
+    "icon": "⚽"
+  },
+  {
+    "id": "doll",
+    "word": "Bambola",
+    "level": 1,
+    "image": "/illustrations/toys/doll.svg"
+  },
+  {
+    "id": "toy-car",
+    "word": "Macchinina",
+    "level": 1,
+    "icon": "🚗"
+  },
+  {
+    "id": "kite",
+    "word": "Aquilone",
+    "level": 1,
+    "icon": "🪁"
+  },
+  {
+    "id": "yo-yo",
+    "word": "Yo-yo",
+    "level": 1,
+    "icon": "🪀"
+  },
+  {
+    "id": "puzzle",
+    "word": "Puzzle",
+    "level": 2,
+    "icon": "🧩"
+  },
+  {
+    "id": "building-blocks",
+    "word": "Costruzioni",
+    "level": 2,
+    "icon": "🧱"
+  },
+  {
+    "id": "toy-train",
+    "word": "Trenino",
+    "level": 2,
+    "icon": "🚂"
+  },
+  {
+    "id": "toy-robot",
+    "word": "Robot giocattolo",
+    "level": 2,
+    "icon": "🤖"
+  },
+  {
+    "id": "crayons",
+    "word": "Pastelli",
+    "level": 2,
+    "icon": "🖍️"
+  },
+  {
+    "id": "paintbrush",
+    "word": "Pennello",
+    "level": 2,
+    "icon": "🖌️"
+  },
+  {
+    "id": "modeling-clay",
+    "word": "Plastilina",
+    "level": 2,
+    "image": "/illustrations/toys/modeling-clay.svg"
+  },
+  {
+    "id": "sticker",
+    "word": "Adesivo",
+    "level": 2,
+    "image": "/illustrations/toys/sticker.svg"
+  },
+  {
+    "id": "dice",
+    "word": "Dado",
+    "level": 3,
+    "icon": "🎲"
+  },
+  {
+    "id": "playing-cards",
+    "word": "Carte da gioco",
+    "level": 3,
+    "icon": "🃏"
+  },
+  {
+    "id": "chess",
+    "word": "Scacchi",
+    "level": 3,
+    "icon": "♟️"
+  },
+  {
+    "id": "board-game",
+    "word": "Gioco da tavolo",
+    "level": 3,
+    "image": "/illustrations/toys/board-game.svg"
+  },
+  {
+    "id": "skipping-rope",
+    "word": "Corda per saltare",
+    "level": 3,
+    "image": "/illustrations/toys/skipping-rope.svg"
+  },
+  {
+    "id": "swing",
+    "word": "Altalena",
+    "level": 3,
+    "image": "/illustrations/toys/swing.svg"
+  },
+  {
+    "id": "slide",
+    "word": "Scivolo",
+    "level": 3,
+    "icon": "🛝"
+  },
+  {
+    "id": "sandbox",
+    "word": "Sabbiera",
+    "level": 3,
+    "image": "/illustrations/toys/sandbox.svg"
+  },
+  {
+    "id": "bucket-and-spade",
+    "word": "Secchiello e paletta",
+    "level": 3,
+    "image": "/illustrations/toys/bucket-and-spade.svg"
+  },
+  {
+    "id": "soap-bubbles",
+    "word": "Bolle di sapone",
+    "level": 3,
+    "icon": "🫧"
+  },
+  {
+    "id": "roll-the-dice",
+    "word": "Lancia il dado.",
+    "level": 4,
+    "image": "/illustrations/toys/roll-the-dice.svg"
+  },
+  {
+    "id": "throw-the-ball",
+    "word": "Lancia la palla.",
+    "level": 4,
+    "image": "/illustrations/toys/throw-the-ball.svg"
+  },
+  {
+    "id": "catch-the-ball",
+    "word": "Prendi la palla.",
+    "level": 4,
+    "image": "/illustrations/toys/catch-the-ball.svg"
+  },
+  {
+    "id": "build-a-tower",
+    "word": "Costruisci una torre.",
+    "level": 4,
+    "image": "/illustrations/toys/build-a-tower.svg"
+  },
+  {
+    "id": "draw-a-picture",
+    "word": "Fai un disegno.",
+    "level": 4,
+    "image": "/illustrations/toys/draw-a-picture.svg"
+  },
+  {
+    "id": "colour-the-picture",
+    "word": "Colora il disegno.",
+    "level": 4,
+    "image": "/illustrations/toys/colour-the-picture.svg"
+  },
+  {
+    "id": "fly-a-kite",
+    "word": "Fai volare un aquilone.",
+    "level": 4,
+    "image": "/illustrations/toys/fly-a-kite.svg"
+  },
+  {
+    "id": "jump-rope",
+    "word": "Salta la corda.",
+    "level": 4,
+    "image": "/illustrations/toys/jump-rope.svg"
+  },
+  {
+    "id": "hide-and-seek",
+    "word": "Nascondino",
+    "level": 4,
+    "image": "/illustrations/toys/hide-and-seek.svg"
+  },
+  {
+    "id": "follow-the-rules",
+    "word": "Rispetta le regole.",
+    "level": 4,
+    "image": "/illustrations/toys/follow-the-rules.svg"
+  },
+  {
+    "id": "put-the-toys-away",
+    "word": "Metti via i giocattoli.",
+    "level": 4,
+    "image": "/illustrations/toys/put-the-toys-away.svg"
+  },
+  {
+    "id": "wait-your-turn",
+    "word": "Aspetta il tuo turno.",
+    "level": 4,
+    "image": "/illustrations/toys/wait-your-turn.svg"
+  },
+  {
+    "id": "let-s-play-together",
+    "word": "Giochiamo insieme!",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-play-together.svg"
+  },
+  {
+    "id": "can-i-play-too",
+    "word": "Posso giocare anch'io?",
+    "level": 5,
+    "image": "/illustrations/toys/can-i-play-too.svg"
+  },
+  {
+    "id": "can-i-borrow-your-toy",
+    "word": "Posso prendere in prestito il tuo giocattolo?",
+    "level": 5,
+    "image": "/illustrations/toys/can-i-borrow-your-toy.svg"
+  },
+  {
+    "id": "it-s-your-turn",
+    "word": "Tocca a te.",
+    "level": 5,
+    "image": "/illustrations/toys/it-s-your-turn.svg"
+  },
+  {
+    "id": "it-s-my-turn",
+    "word": "Tocca a me.",
+    "level": 5,
+    "image": "/illustrations/toys/it-s-my-turn.svg"
+  },
+  {
+    "id": "let-s-share",
+    "word": "Condividiamo.",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-share.svg"
+  },
+  {
+    "id": "which-game-shall-we-play",
+    "word": "A che gioco giochiamo?",
+    "level": 5,
+    "image": "/illustrations/toys/which-game-shall-we-play.svg"
+  },
+  {
+    "id": "how-do-you-play-this-game",
+    "word": "Come si gioca a questo gioco?",
+    "level": 5,
+    "image": "/illustrations/toys/how-do-you-play-this-game.svg"
+  },
+  {
+    "id": "i-won",
+    "word": "Ho vinto!",
+    "level": 5,
+    "image": "/illustrations/toys/i-won.svg"
+  },
+  {
+    "id": "well-played",
+    "word": "Bella partita!",
+    "level": 5,
+    "image": "/illustrations/toys/well-played.svg"
+  },
+  {
+    "id": "let-s-try-again",
+    "word": "Proviamo ancora.",
+    "level": 5,
+    "image": "/illustrations/toys/let-s-try-again.svg"
+  },
+  {
+    "id": "i-need-help",
+    "word": "Ho bisogno di aiuto.",
+    "level": 5,
+    "image": "/illustrations/toys/i-need-help.svg"
+  },
+  {
+    "id": "where-is-my-toy",
+    "word": "Dov'è il mio giocattolo?",
+    "level": 5,
+    "image": "/illustrations/toys/where-is-my-toy.svg"
+  },
+  {
+    "id": "that-was-fun",
+    "word": "È stato divertente!",
+    "level": 5,
+    "image": "/illustrations/toys/that-was-fun.svg"
+  }
+]

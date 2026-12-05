@@ -1,0 +1,602 @@
+[
+    {
+        "id": "house",
+        "word": "Къща",
+        "level": 1,
+        "icon": "🏠"
+    },
+    {
+        "id": "flat",
+        "word": "Апартамент",
+        "level": 1,
+        "icon": "🏢"
+    },
+    {
+        "id": "kitchen",
+        "word": "Кухня",
+        "level": 1,
+        "image": "/illustrations/house/kitchen.svg"
+    },
+    {
+        "id": "bathroom",
+        "word": "Баня",
+        "level": 1,
+        "image": "/illustrations/house/bathroom.svg"
+    },
+    {
+        "id": "bedroom",
+        "word": "Спалня",
+        "level": 1,
+        "image": "/illustrations/house/bedroom.svg"
+    },
+    {
+        "id": "living-room",
+        "word": "Всекидневна",
+        "level": 1,
+        "image": "/illustrations/house/living-room.svg"
+    },
+    {
+        "id": "door",
+        "word": "Врата",
+        "level": 1,
+        "icon": "🚪"
+    },
+    {
+        "id": "window",
+        "word": "Прозорец",
+        "level": 1,
+        "icon": "🪟"
+    },
+    {
+        "id": "garden",
+        "word": "Градина",
+        "level": 1,
+        "image": "/illustrations/house/garden.svg"
+    },
+    {
+        "id": "roof",
+        "word": "Покрив",
+        "level": 1,
+        "image": "/illustrations/house/roof.svg"
+    },
+    {
+        "id": "bed",
+        "word": "Легло",
+        "level": 2,
+        "icon": "🛏️"
+    },
+    {
+        "id": "chair",
+        "word": "Стол",
+        "level": 2,
+        "icon": "🪑"
+    },
+    {
+        "id": "table",
+        "word": "Маса",
+        "level": 2,
+        "image": "/illustrations/house/table.svg"
+    },
+    {
+        "id": "sofa",
+        "word": "Диван",
+        "level": 2,
+        "icon": "🛋️"
+    },
+    {
+        "id": "wardrobe",
+        "word": "Гардероб",
+        "level": 2,
+        "image": "/illustrations/house/wardrobe.svg"
+    },
+    {
+        "id": "shelf",
+        "word": "Рафт",
+        "level": 2,
+        "image": "/illustrations/house/shelf.svg"
+    },
+    {
+        "id": "desk",
+        "word": "Бюро",
+        "level": 2,
+        "image": "/illustrations/house/desk.svg"
+    },
+    {
+        "id": "mirror",
+        "word": "Огледало",
+        "level": 2,
+        "icon": "🪞"
+    },
+    {
+        "id": "lamp",
+        "word": "Лампа",
+        "level": 2,
+        "image": "/illustrations/house/lamp.svg"
+    },
+    {
+        "id": "carpet",
+        "word": "Килим",
+        "level": 2,
+        "image": "/illustrations/house/carpet.svg"
+    },
+    {
+        "id": "curtain",
+        "word": "Перде",
+        "level": 2,
+        "image": "/illustrations/house/curtain.svg"
+    },
+    {
+        "id": "pillow",
+        "word": "Възглавница",
+        "level": 2,
+        "image": "/illustrations/house/pillow.svg"
+    },
+    {
+        "id": "blanket",
+        "word": "Одеяло",
+        "level": 2,
+        "image": "/illustrations/house/blanket.svg"
+    },
+    {
+        "id": "drawer",
+        "word": "Чекмедже",
+        "level": 2,
+        "image": "/illustrations/house/drawer.svg"
+    },
+    {
+        "id": "cupboard",
+        "word": "Шкаф",
+        "level": 2,
+        "image": "/illustrations/house/cupboard.svg"
+    },
+    {
+        "id": "plate",
+        "word": "Чиния",
+        "level": 3,
+        "image": "/illustrations/house/plate.svg"
+    },
+    {
+        "id": "bowl",
+        "word": "Купа",
+        "level": 3,
+        "icon": "🥣"
+    },
+    {
+        "id": "cup",
+        "word": "Чаша",
+        "level": 3,
+        "icon": "☕"
+    },
+    {
+        "id": "glass",
+        "word": "Стъклена чаша",
+        "level": 3,
+        "image": "/illustrations/house/glass.svg"
+    },
+    {
+        "id": "fork",
+        "word": "Вилица",
+        "level": 3,
+        "image": "/illustrations/house/fork.svg"
+    },
+    {
+        "id": "spoon",
+        "word": "Лъжица",
+        "level": 3,
+        "icon": "🥄"
+    },
+    {
+        "id": "knife",
+        "word": "Нож",
+        "level": 3,
+        "image": "/illustrations/house/knife.svg"
+    },
+    {
+        "id": "pot",
+        "word": "Тенджера",
+        "level": 3,
+        "image": "/illustrations/house/pot.svg"
+    },
+    {
+        "id": "frying-pan",
+        "word": "Тиган",
+        "level": 3,
+        "image": "/illustrations/house/frying-pan.svg"
+    },
+    {
+        "id": "towel",
+        "word": "Кърпа",
+        "level": 3,
+        "image": "/illustrations/house/towel.svg"
+    },
+    {
+        "id": "soap",
+        "word": "Сапун",
+        "level": 3,
+        "icon": "🧼"
+    },
+    {
+        "id": "toothbrush",
+        "word": "Четка за зъби",
+        "level": 3,
+        "icon": "🪥"
+    },
+    {
+        "id": "key",
+        "word": "Ключ",
+        "level": 3,
+        "icon": "🔑"
+    },
+    {
+        "id": "clock",
+        "word": "Часовник",
+        "level": 3,
+        "icon": "🕰️"
+    },
+    {
+        "id": "basket",
+        "word": "Кошница",
+        "level": 3,
+        "icon": "🧺"
+    },
+    {
+        "id": "bin",
+        "word": "Кошче за отпадъци",
+        "level": 3,
+        "image": "/illustrations/house/bin.svg"
+    },
+    {
+        "id": "broom",
+        "word": "Метла",
+        "level": 3,
+        "icon": "🧹"
+    },
+    {
+        "id": "bucket",
+        "word": "Кофа",
+        "level": 3,
+        "icon": "🪣"
+    },
+    {
+        "id": "sponge",
+        "word": "Гъба",
+        "level": 3,
+        "icon": "🧽"
+    },
+    {
+        "id": "coat-hanger",
+        "word": "Закачалка",
+        "level": 3,
+        "image": "/illustrations/house/coat-hanger.svg"
+    },
+    {
+        "id": "fridge",
+        "word": "Хладилник",
+        "level": 4,
+        "image": "/illustrations/house/fridge.svg"
+    },
+    {
+        "id": "freezer",
+        "word": "Фризер",
+        "level": 4,
+        "image": "/illustrations/house/freezer.svg"
+    },
+    {
+        "id": "oven",
+        "word": "Фурна",
+        "level": 4,
+        "image": "/illustrations/house/oven.svg"
+    },
+    {
+        "id": "hob",
+        "word": "Котлони",
+        "level": 4,
+        "image": "/illustrations/house/hob.svg"
+    },
+    {
+        "id": "microwave",
+        "word": "Микровълнова печка",
+        "level": 4,
+        "image": "/illustrations/house/microwave.svg"
+    },
+    {
+        "id": "washing-machine",
+        "word": "Пералня",
+        "level": 4,
+        "image": "/illustrations/house/washing-machine.svg"
+    },
+    {
+        "id": "dishwasher",
+        "word": "Съдомиялна",
+        "level": 4,
+        "image": "/illustrations/house/dishwasher.svg"
+    },
+    {
+        "id": "vacuum-cleaner",
+        "word": "Прахосмукачка",
+        "level": 4,
+        "image": "/illustrations/house/vacuum-cleaner.svg"
+    },
+    {
+        "id": "iron",
+        "word": "Ютия",
+        "level": 4,
+        "image": "/illustrations/house/iron.svg"
+    },
+    {
+        "id": "kettle",
+        "word": "Електрическа кана",
+        "level": 4,
+        "image": "/illustrations/house/kettle.svg"
+    },
+    {
+        "id": "toaster",
+        "word": "Тостер",
+        "level": 4,
+        "image": "/illustrations/house/toaster.svg"
+    },
+    {
+        "id": "television",
+        "word": "Телевизор",
+        "level": 4,
+        "icon": "📺"
+    },
+    {
+        "id": "fan",
+        "word": "Вентилатор",
+        "level": 4,
+        "image": "/illustrations/house/fan.svg"
+    },
+    {
+        "id": "heater",
+        "word": "Отоплителен уред",
+        "level": 4,
+        "image": "/illustrations/house/heater.svg"
+    },
+    {
+        "id": "sink",
+        "word": "Кухненска мивка",
+        "level": 4,
+        "image": "/illustrations/house/sink.svg"
+    },
+    {
+        "id": "shower",
+        "word": "Душ",
+        "level": 4,
+        "icon": "🚿"
+    },
+    {
+        "id": "bathtub",
+        "word": "Вана",
+        "level": 4,
+        "icon": "🛁"
+    },
+    {
+        "id": "toilet",
+        "word": "Тоалетна",
+        "level": 4,
+        "icon": "🚽"
+    },
+    {
+        "id": "stairs",
+        "word": "Стълби",
+        "level": 4,
+        "image": "/illustrations/house/stairs.svg"
+    },
+    {
+        "id": "balcony",
+        "word": "Балкон",
+        "level": 4,
+        "image": "/illustrations/house/balcony.svg"
+    },
+    {
+        "id": "floor",
+        "word": "Под",
+        "level": 4,
+        "image": "/illustrations/house/floor.svg"
+    },
+    {
+        "id": "ceiling",
+        "word": "Таван",
+        "level": 4,
+        "image": "/illustrations/house/ceiling.svg"
+    },
+    {
+        "id": "wall",
+        "word": "Стена",
+        "level": 4,
+        "image": "/illustrations/house/wall.svg"
+    },
+    {
+        "id": "doorbell",
+        "word": "Звънец",
+        "level": 4,
+        "image": "/illustrations/house/doorbell.svg"
+    },
+    {
+        "id": "light-switch",
+        "word": "Ключ за осветление",
+        "level": 4,
+        "image": "/illustrations/house/light-switch.svg"
+    },
+    {
+        "id": "open-door",
+        "word": "Отвори вратата.",
+        "level": 5,
+        "image": "/illustrations/house/open-door.svg"
+    },
+    {
+        "id": "close-window",
+        "word": "Затвори прозореца.",
+        "level": 5,
+        "image": "/illustrations/house/close-window.svg"
+    },
+    {
+        "id": "turn-on-light",
+        "word": "Включи лампата.",
+        "level": 5,
+        "image": "/illustrations/house/turn-on-light.svg"
+    },
+    {
+        "id": "turn-off-light",
+        "word": "Изключи лампата.",
+        "level": 5,
+        "image": "/illustrations/house/turn-off-light.svg"
+    },
+    {
+        "id": "make-bed",
+        "word": "Оправи леглото.",
+        "level": 5,
+        "image": "/illustrations/house/make-bed.svg"
+    },
+    {
+        "id": "tidy-room",
+        "word": "Подреди стаята си.",
+        "level": 5,
+        "image": "/illustrations/house/tidy-room.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Подреди масата.",
+        "level": 5,
+        "image": "/illustrations/house/set-table.svg"
+    },
+    {
+        "id": "clear-table",
+        "word": "Разтреби масата.",
+        "level": 5,
+        "image": "/illustrations/house/clear-table.svg"
+    },
+    {
+        "id": "wash-dishes",
+        "word": "Измий чиниите.",
+        "level": 5,
+        "image": "/illustrations/house/wash-dishes.svg"
+    },
+    {
+        "id": "dry-dishes",
+        "word": "Подсуши чиниите.",
+        "level": 5,
+        "image": "/illustrations/house/dry-dishes.svg"
+    },
+    {
+        "id": "sweep-floor",
+        "word": "Измети пода.",
+        "level": 5,
+        "image": "/illustrations/house/sweep-floor.svg"
+    },
+    {
+        "id": "vacuum-floor",
+        "word": "Почисти пода с прахосмукачката.",
+        "level": 5,
+        "image": "/illustrations/house/vacuum-floor.svg"
+    },
+    {
+        "id": "mop-floor",
+        "word": "Измий пода с моп.",
+        "level": 5,
+        "image": "/illustrations/house/mop-floor.svg"
+    },
+    {
+        "id": "take-out-rubbish",
+        "word": "Изхвърли боклука.",
+        "level": 5,
+        "image": "/illustrations/house/take-out-rubbish.svg"
+    },
+    {
+        "id": "water-plants",
+        "word": "Полей растенията.",
+        "level": 5,
+        "image": "/illustrations/house/water-plants.svg"
+    },
+    {
+        "id": "wash-clothes",
+        "word": "Изпери дрехите.",
+        "level": 5,
+        "image": "/illustrations/house/wash-clothes.svg"
+    },
+    {
+        "id": "hang-laundry",
+        "word": "Простри прането.",
+        "level": 5,
+        "image": "/illustrations/house/hang-laundry.svg"
+    },
+    {
+        "id": "fold-clothes",
+        "word": "Сгъни дрехите.",
+        "level": 5,
+        "image": "/illustrations/house/fold-clothes.svg"
+    },
+    {
+        "id": "put-away-toys",
+        "word": "Прибери играчките си.",
+        "level": 5,
+        "image": "/illustrations/house/put-away-toys.svg"
+    },
+    {
+        "id": "where-bathroom",
+        "word": "Къде е банята?",
+        "level": 5,
+        "image": "/illustrations/house/where-bathroom.svg"
+    },
+    {
+        "id": "my-room",
+        "word": "Това е моята стая.",
+        "level": 5,
+        "image": "/illustrations/house/my-room.svg"
+    },
+    {
+        "id": "small-kitchen",
+        "word": "Кухнята е малка.",
+        "level": 5,
+        "image": "/illustrations/house/small-kitchen.svg"
+    },
+    {
+        "id": "big-garden",
+        "word": "Имаме голяма градина.",
+        "level": 5,
+        "image": "/illustrations/house/big-garden.svg"
+    },
+    {
+        "id": "on-table",
+        "word": "На масата е.",
+        "level": 5,
+        "image": "/illustrations/house/on-table.svg"
+    },
+    {
+        "id": "under-bed",
+        "word": "Под леглото е.",
+        "level": 5,
+        "image": "/illustrations/house/under-bed.svg"
+    },
+    {
+        "id": "next-to-window",
+        "word": "До прозореца е.",
+        "level": 5,
+        "image": "/illustrations/house/next-to-window.svg"
+    },
+    {
+        "id": "upstairs",
+        "word": "Стаята ми е на горния етаж.",
+        "level": 5,
+        "image": "/illustrations/house/upstairs.svg"
+    },
+    {
+        "id": "downstairs",
+        "word": "Кухнята е на долния етаж.",
+        "level": 5,
+        "image": "/illustrations/house/downstairs.svg"
+    },
+    {
+        "id": "help-clean",
+        "word": "Мога ли да ти помогна с чистенето?",
+        "level": 5,
+        "image": "/illustrations/house/help-clean.svg"
+    },
+    {
+        "id": "at-home",
+        "word": "Вкъщи съм.",
+        "level": 5,
+        "image": "/illustrations/house/at-home.svg"
+    }
+]
