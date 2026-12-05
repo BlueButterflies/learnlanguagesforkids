@@ -1,0 +1,362 @@
+[
+    {
+        "id": "sunny",
+        "word": "Sonnig",
+        "level": 1,
+        "icon": "☀️"
+    },
+    {
+        "id": "cloudy",
+        "word": "Bewölkt",
+        "level": 1,
+        "icon": "☁️"
+    },
+    {
+        "id": "rain",
+        "word": "Regen",
+        "level": 1,
+        "icon": "🌧️"
+    },
+    {
+        "id": "snow",
+        "word": "Schnee",
+        "level": 1,
+        "icon": "❄️"
+    },
+    {
+        "id": "wind",
+        "word": "Wind",
+        "level": 1,
+        "icon": "💨"
+    },
+    {
+        "id": "fog",
+        "word": "Nebel",
+        "level": 1,
+        "icon": "🌫️"
+    },
+    {
+        "id": "hot",
+        "word": "Heiß",
+        "level": 2,
+        "icon": "🥵"
+    },
+    {
+        "id": "cold",
+        "word": "Kalt",
+        "level": 2,
+        "icon": "🥶"
+    },
+    {
+        "id": "warm",
+        "word": "Warm",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cool",
+        "word": "Kühl",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cloud",
+        "word": "Wolke",
+        "level": 2,
+        "icon": "☁️"
+    },
+    {
+        "id": "storm",
+        "word": "Sturm",
+        "level": 2,
+        "icon": "⛈️"
+    },
+    {
+        "id": "rainbow",
+        "word": "Regenbogen",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "ice",
+        "word": "Eis",
+        "level": 2,
+        "icon": "🧊"
+    },
+    {
+        "id": "umbrella",
+        "word": "Regenschirm",
+        "level": 2,
+        "icon": "☂️"
+    },
+    {
+        "id": "thunder",
+        "word": "Donner",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "lightning",
+        "word": "Blitz",
+        "level": 3,
+        "icon": "⚡"
+    },
+    {
+        "id": "hail",
+        "word": "Hagel",
+        "level": 3,
+        "image": "/illustrations/weather/hail.svg"
+    },
+    {
+        "id": "snowflake",
+        "word": "Schneeflocke",
+        "level": 3,
+        "icon": "❄️"
+    },
+    {
+        "id": "frost",
+        "word": "Reif",
+        "level": 3,
+        "image": "/illustrations/weather/frost.svg"
+    },
+    {
+        "id": "drizzle",
+        "word": "Nieselregen",
+        "level": 3,
+        "icon": "🌧️"
+    },
+    {
+        "id": "shower",
+        "word": "Regenschauer",
+        "level": 3,
+        "icon": "🌦️"
+    },
+    {
+        "id": "breeze",
+        "word": "Brise",
+        "level": 3,
+        "icon": "🍃"
+    },
+    {
+        "id": "heat",
+        "word": "Hitze",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "temperature",
+        "word": "Temperatur",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "sunshine",
+        "word": "Sonnenschein",
+        "level": 3,
+        "icon": "☀️"
+    },
+    {
+        "id": "thunderstorm",
+        "word": "Gewitter",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "weather-forecast",
+        "word": "Wettervorhersage",
+        "level": 4,
+        "image": "/illustrations/weather/weather-forecast.svg"
+    },
+    {
+        "id": "thermometer",
+        "word": "Thermometer",
+        "level": 4,
+        "icon": "🌡️"
+    },
+    {
+        "id": "clear-sky",
+        "word": "Klarer Himmel",
+        "level": 4,
+        "icon": "☀️"
+    },
+    {
+        "id": "partly-cloudy",
+        "word": "Teilweise bewölkt",
+        "level": 4,
+        "icon": "⛅"
+    },
+    {
+        "id": "heavy-rain",
+        "word": "Starker Regen",
+        "level": 4,
+        "icon": "🌧️"
+    },
+    {
+        "id": "strong-wind",
+        "word": "Starker Wind",
+        "level": 4,
+        "icon": "💨"
+    },
+    {
+        "id": "snowstorm",
+        "word": "Schneesturm",
+        "level": 4,
+        "image": "/illustrations/weather/snowstorm.svg"
+    },
+    {
+        "id": "heatwave",
+        "word": "Hitzewelle",
+        "level": 4,
+        "image": "/illustrations/weather/heatwave.svg"
+    },
+    {
+        "id": "freezing",
+        "word": "Frostig",
+        "level": 4,
+        "icon": "🥶"
+    },
+    {
+        "id": "humidity",
+        "word": "Luftfeuchtigkeit",
+        "level": 4,
+        "image": "/illustrations/weather/humidity.svg"
+    },
+    {
+        "id": "dew",
+        "word": "Tau",
+        "level": 4,
+        "image": "/illustrations/weather/dew.svg"
+    },
+    {
+        "id": "weather-warning",
+        "word": "Wetterwarnung",
+        "level": 4,
+        "icon": "⚠️"
+    },
+    {
+        "id": "wet-roads",
+        "word": "Nasse Straßen",
+        "level": 4,
+        "image": "/illustrations/weather/wet-roads.svg"
+    },
+    {
+        "id": "icy-roads",
+        "word": "Glatte Straßen",
+        "level": 4,
+        "image": "/illustrations/weather/icy-roads.svg"
+    },
+    {
+        "id": "shade",
+        "word": "Schatten",
+        "level": 4,
+        "image": "/illustrations/weather/shade.svg"
+    },
+    {
+        "id": "what-s-the-weather-like",
+        "word": "Wie ist das Wetter?",
+        "level": 5,
+        "image": "/illustrations/weather/what-s-the-weather-like.svg"
+    },
+    {
+        "id": "it-s-raining",
+        "word": "Es regnet.",
+        "level": 5,
+        "icon": "🌧️"
+    },
+    {
+        "id": "it-s-snowing",
+        "word": "Es schneit.",
+        "level": 5,
+        "icon": "❄️"
+    },
+    {
+        "id": "it-s-windy",
+        "word": "Es ist windig.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-sunny-today",
+        "word": "Heute ist es sonnig.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "it-s-getting-colder",
+        "word": "Es wird kälter.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-colder.svg"
+    },
+    {
+        "id": "it-s-getting-warmer",
+        "word": "Es wird wärmer.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-warmer.svg"
+    },
+    {
+        "id": "will-it-rain-tomorrow",
+        "word": "Wird es morgen regnen?",
+        "level": 5,
+        "image": "/illustrations/weather/will-it-rain-tomorrow.svg"
+    },
+    {
+        "id": "take-an-umbrella",
+        "word": "Nimm einen Regenschirm mit.",
+        "level": 5,
+        "icon": "☂️"
+    },
+    {
+        "id": "wear-a-warm-coat",
+        "word": "Zieh einen warmen Mantel an.",
+        "level": 5,
+        "icon": "🧥"
+    },
+    {
+        "id": "the-sky-is-clear",
+        "word": "Der Himmel ist klar.",
+        "level": 5,
+        "image": "/illustrations/weather/the-sky-is-clear.svg"
+    },
+    {
+        "id": "the-sun-is-shining",
+        "word": "Die Sonne scheint.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "the-wind-is-blowing",
+        "word": "Der Wind weht.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-ten-degrees",
+        "word": "Es sind zehn Grad.",
+        "level": 5,
+        "icon": "🌡️"
+    },
+    {
+        "id": "it-s-too-hot-outside",
+        "word": "Draußen ist es zu heiß.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-too-hot-outside.svg"
+    },
+    {
+        "id": "the-rain-has-stopped",
+        "word": "Der Regen hat aufgehört.",
+        "level": 5,
+        "image": "/illustrations/weather/the-rain-has-stopped.svg"
+    },
+    {
+        "id": "there-is-a-rainbow",
+        "word": "Es gibt einen Regenbogen.",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "let-s-check-the-forecast",
+        "word": "Schauen wir uns die Wettervorhersage an.",
+        "level": 5,
+        "image": "/illustrations/weather/let-s-check-the-forecast.svg"
+    }
+]

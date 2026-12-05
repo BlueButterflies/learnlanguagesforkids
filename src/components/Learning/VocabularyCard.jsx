@@ -36,6 +36,14 @@ const VocabularyCard = ({
                     style={{ backgroundColor: item.color }}
                     aria-hidden="true"
                 />
+            ) : item.image ? (
+                <img
+                    className="learning-vocabulary-image"
+                    src={item.image}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                />
             ) : item.icon ? (
                 <div
                     className="learning-vocabulary-icon"

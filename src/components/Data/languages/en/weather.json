@@ -1,0 +1,362 @@
+[
+    {
+        "id": "sunny",
+        "word": "Sunny",
+        "level": 1,
+        "icon": "☀️"
+    },
+    {
+        "id": "cloudy",
+        "word": "Cloudy",
+        "level": 1,
+        "icon": "☁️"
+    },
+    {
+        "id": "rain",
+        "word": "Rain",
+        "level": 1,
+        "icon": "🌧️"
+    },
+    {
+        "id": "snow",
+        "word": "Snow",
+        "level": 1,
+        "icon": "❄️"
+    },
+    {
+        "id": "wind",
+        "word": "Wind",
+        "level": 1,
+        "icon": "💨"
+    },
+    {
+        "id": "fog",
+        "word": "Fog",
+        "level": 1,
+        "icon": "🌫️"
+    },
+    {
+        "id": "hot",
+        "word": "Hot",
+        "level": 2,
+        "icon": "🥵"
+    },
+    {
+        "id": "cold",
+        "word": "Cold",
+        "level": 2,
+        "icon": "🥶"
+    },
+    {
+        "id": "warm",
+        "word": "Warm",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cool",
+        "word": "Cool",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cloud",
+        "word": "Cloud",
+        "level": 2,
+        "icon": "☁️"
+    },
+    {
+        "id": "storm",
+        "word": "Storm",
+        "level": 2,
+        "icon": "⛈️"
+    },
+    {
+        "id": "rainbow",
+        "word": "Rainbow",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "ice",
+        "word": "Ice",
+        "level": 2,
+        "icon": "🧊"
+    },
+    {
+        "id": "umbrella",
+        "word": "Umbrella",
+        "level": 2,
+        "icon": "☂️"
+    },
+    {
+        "id": "thunder",
+        "word": "Thunder",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "lightning",
+        "word": "Lightning",
+        "level": 3,
+        "icon": "⚡"
+    },
+    {
+        "id": "hail",
+        "word": "Hail",
+        "level": 3,
+        "image": "/illustrations/weather/hail.svg"
+    },
+    {
+        "id": "snowflake",
+        "word": "Snowflake",
+        "level": 3,
+        "icon": "❄️"
+    },
+    {
+        "id": "frost",
+        "word": "Frost",
+        "level": 3,
+        "image": "/illustrations/weather/frost.svg"
+    },
+    {
+        "id": "drizzle",
+        "word": "Drizzle",
+        "level": 3,
+        "icon": "🌧️"
+    },
+    {
+        "id": "shower",
+        "word": "Shower",
+        "level": 3,
+        "icon": "🌦️"
+    },
+    {
+        "id": "breeze",
+        "word": "Breeze",
+        "level": 3,
+        "icon": "🍃"
+    },
+    {
+        "id": "heat",
+        "word": "Heat",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "temperature",
+        "word": "Temperature",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "sunshine",
+        "word": "Sunshine",
+        "level": 3,
+        "icon": "☀️"
+    },
+    {
+        "id": "thunderstorm",
+        "word": "Thunderstorm",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "weather-forecast",
+        "word": "Weather forecast",
+        "level": 4,
+        "image": "/illustrations/weather/weather-forecast.svg"
+    },
+    {
+        "id": "thermometer",
+        "word": "Thermometer",
+        "level": 4,
+        "icon": "🌡️"
+    },
+    {
+        "id": "clear-sky",
+        "word": "Clear sky",
+        "level": 4,
+        "icon": "☀️"
+    },
+    {
+        "id": "partly-cloudy",
+        "word": "Partly cloudy",
+        "level": 4,
+        "icon": "⛅"
+    },
+    {
+        "id": "heavy-rain",
+        "word": "Heavy rain",
+        "level": 4,
+        "icon": "🌧️"
+    },
+    {
+        "id": "strong-wind",
+        "word": "Strong wind",
+        "level": 4,
+        "icon": "💨"
+    },
+    {
+        "id": "snowstorm",
+        "word": "Snowstorm",
+        "level": 4,
+        "image": "/illustrations/weather/snowstorm.svg"
+    },
+    {
+        "id": "heatwave",
+        "word": "Heatwave",
+        "level": 4,
+        "image": "/illustrations/weather/heatwave.svg"
+    },
+    {
+        "id": "freezing",
+        "word": "Freezing",
+        "level": 4,
+        "icon": "🥶"
+    },
+    {
+        "id": "humidity",
+        "word": "Humidity",
+        "level": 4,
+        "image": "/illustrations/weather/humidity.svg"
+    },
+    {
+        "id": "dew",
+        "word": "Dew",
+        "level": 4,
+        "image": "/illustrations/weather/dew.svg"
+    },
+    {
+        "id": "weather-warning",
+        "word": "Weather warning",
+        "level": 4,
+        "icon": "⚠️"
+    },
+    {
+        "id": "wet-roads",
+        "word": "Wet roads",
+        "level": 4,
+        "image": "/illustrations/weather/wet-roads.svg"
+    },
+    {
+        "id": "icy-roads",
+        "word": "Icy roads",
+        "level": 4,
+        "image": "/illustrations/weather/icy-roads.svg"
+    },
+    {
+        "id": "shade",
+        "word": "Shade",
+        "level": 4,
+        "image": "/illustrations/weather/shade.svg"
+    },
+    {
+        "id": "what-s-the-weather-like",
+        "word": "What's the weather like?",
+        "level": 5,
+        "image": "/illustrations/weather/what-s-the-weather-like.svg"
+    },
+    {
+        "id": "it-s-raining",
+        "word": "It's raining.",
+        "level": 5,
+        "icon": "🌧️"
+    },
+    {
+        "id": "it-s-snowing",
+        "word": "It's snowing.",
+        "level": 5,
+        "icon": "❄️"
+    },
+    {
+        "id": "it-s-windy",
+        "word": "It's windy.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-sunny-today",
+        "word": "It's sunny today.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "it-s-getting-colder",
+        "word": "It's getting colder.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-colder.svg"
+    },
+    {
+        "id": "it-s-getting-warmer",
+        "word": "It's getting warmer.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-warmer.svg"
+    },
+    {
+        "id": "will-it-rain-tomorrow",
+        "word": "Will it rain tomorrow?",
+        "level": 5,
+        "image": "/illustrations/weather/will-it-rain-tomorrow.svg"
+    },
+    {
+        "id": "take-an-umbrella",
+        "word": "Take an umbrella.",
+        "level": 5,
+        "icon": "☂️"
+    },
+    {
+        "id": "wear-a-warm-coat",
+        "word": "Wear a warm coat.",
+        "level": 5,
+        "icon": "🧥"
+    },
+    {
+        "id": "the-sky-is-clear",
+        "word": "The sky is clear.",
+        "level": 5,
+        "image": "/illustrations/weather/the-sky-is-clear.svg"
+    },
+    {
+        "id": "the-sun-is-shining",
+        "word": "The sun is shining.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "the-wind-is-blowing",
+        "word": "The wind is blowing.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-ten-degrees",
+        "word": "It's ten degrees.",
+        "level": 5,
+        "icon": "🌡️"
+    },
+    {
+        "id": "it-s-too-hot-outside",
+        "word": "It's too hot outside.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-too-hot-outside.svg"
+    },
+    {
+        "id": "the-rain-has-stopped",
+        "word": "The rain has stopped.",
+        "level": 5,
+        "image": "/illustrations/weather/the-rain-has-stopped.svg"
+    },
+    {
+        "id": "there-is-a-rainbow",
+        "word": "There is a rainbow.",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "let-s-check-the-forecast",
+        "word": "Let's check the forecast.",
+        "level": 5,
+        "image": "/illustrations/weather/let-s-check-the-forecast.svg"
+    }
+]

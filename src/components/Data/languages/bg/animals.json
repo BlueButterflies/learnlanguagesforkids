@@ -1,0 +1,602 @@
+[
+    {
+        "id": "dog",
+        "word": "Куче",
+        "icon": "🐶",
+        "level": 1
+    },
+    {
+        "id": "cat",
+        "word": "Котка",
+        "icon": "🐱",
+        "level": 1
+    },
+    {
+        "id": "rabbit",
+        "word": "Заек",
+        "icon": "🐰",
+        "level": 1
+    },
+    {
+        "id": "hamster",
+        "word": "Хамстер",
+        "icon": "🐹",
+        "level": 1
+    },
+    {
+        "id": "mouse",
+        "word": "Мишка",
+        "icon": "🐭",
+        "level": 1
+    },
+    {
+        "id": "guinea-pig",
+        "word": "Морско свинче",
+        "level": 1,
+        "image": "/illustrations/animals/guinea-pig.svg"
+    },
+    {
+        "id": "horse",
+        "word": "Кон",
+        "icon": "🐴",
+        "level": 1
+    },
+    {
+        "id": "cow",
+        "word": "Крава",
+        "icon": "🐄",
+        "level": 1
+    },
+    {
+        "id": "pig",
+        "word": "Прасе",
+        "icon": "🐷",
+        "level": 1
+    },
+    {
+        "id": "sheep",
+        "word": "Овца",
+        "icon": "🐑",
+        "level": 1
+    },
+    {
+        "id": "goat",
+        "word": "Коза",
+        "icon": "🐐",
+        "level": 1
+    },
+    {
+        "id": "chicken",
+        "word": "Кокошка",
+        "icon": "🐔",
+        "level": 1
+    },
+    {
+        "id": "duck",
+        "word": "Патица",
+        "icon": "🦆",
+        "level": 1
+    },
+    {
+        "id": "goose",
+        "word": "Гъска",
+        "icon": "🪿",
+        "level": 1
+    },
+    {
+        "id": "donkey",
+        "word": "Магаре",
+        "icon": "🫏",
+        "level": 1
+    },
+    {
+        "id": "rooster",
+        "word": "Петел",
+        "icon": "🐓",
+        "level": 1
+    },
+    {
+        "id": "chick",
+        "word": "Пиленце",
+        "icon": "🐤",
+        "level": 1
+    },
+    {
+        "id": "fish",
+        "word": "Риба",
+        "icon": "🐟",
+        "level": 1
+    },
+    {
+        "id": "turtle",
+        "word": "Костенурка",
+        "icon": "🐢",
+        "level": 1
+    },
+    {
+        "id": "parrot",
+        "word": "Папагал",
+        "icon": "🦜",
+        "level": 1
+    },
+    {
+        "id": "fox",
+        "word": "Лисица",
+        "icon": "🦊",
+        "level": 2
+    },
+    {
+        "id": "wolf",
+        "word": "Вълк",
+        "icon": "🐺",
+        "level": 2
+    },
+    {
+        "id": "bear",
+        "word": "Мечка",
+        "icon": "🐻",
+        "level": 2
+    },
+    {
+        "id": "deer",
+        "word": "Елен",
+        "icon": "🦌",
+        "level": 2
+    },
+    {
+        "id": "squirrel",
+        "word": "Катерица",
+        "icon": "🐿️",
+        "level": 2
+    },
+    {
+        "id": "hedgehog",
+        "word": "Таралеж",
+        "icon": "🦔",
+        "level": 2
+    },
+    {
+        "id": "bat",
+        "word": "Прилеп",
+        "icon": "🦇",
+        "level": 2
+    },
+    {
+        "id": "owl",
+        "word": "Бухал",
+        "icon": "🦉",
+        "level": 2
+    },
+    {
+        "id": "wild-boar",
+        "word": "Дива свиня",
+        "icon": "🐗",
+        "level": 2
+    },
+    {
+        "id": "badger",
+        "word": "Язовец",
+        "icon": "🦡",
+        "level": 2
+    },
+    {
+        "id": "beaver",
+        "word": "Бобър",
+        "icon": "🦫",
+        "level": 2
+    },
+    {
+        "id": "otter",
+        "word": "Видра",
+        "icon": "🦦",
+        "level": 2
+    },
+    {
+        "id": "raccoon",
+        "word": "Миеща мечка",
+        "icon": "🦝",
+        "level": 2
+    },
+    {
+        "id": "skunk",
+        "word": "Скункс",
+        "icon": "🦨",
+        "level": 2
+    },
+    {
+        "id": "mole",
+        "word": "Къртица",
+        "level": 2,
+        "image": "/illustrations/animals/mole.svg"
+    },
+    {
+        "id": "hare",
+        "word": "Див заек",
+        "level": 2,
+        "image": "/illustrations/animals/hare.svg"
+    },
+    {
+        "id": "moose",
+        "word": "Лос",
+        "icon": "🫎",
+        "level": 2
+    },
+    {
+        "id": "turkey",
+        "word": "Пуйка",
+        "icon": "🦃",
+        "level": 2
+    },
+    {
+        "id": "llama",
+        "word": "Лама",
+        "icon": "🦙",
+        "level": 2
+    },
+    {
+        "id": "bison",
+        "word": "Бизон",
+        "icon": "🦬",
+        "level": 2
+    },
+    {
+        "id": "lion",
+        "word": "Лъв",
+        "icon": "🦁",
+        "level": 3
+    },
+    {
+        "id": "tiger",
+        "word": "Тигър",
+        "icon": "🐯",
+        "level": 3
+    },
+    {
+        "id": "elephant",
+        "word": "Слон",
+        "icon": "🐘",
+        "level": 3
+    },
+    {
+        "id": "giraffe",
+        "word": "Жираф",
+        "icon": "🦒",
+        "level": 3
+    },
+    {
+        "id": "zebra",
+        "word": "Зебра",
+        "icon": "🦓",
+        "level": 3
+    },
+    {
+        "id": "monkey",
+        "word": "Маймуна",
+        "icon": "🐵",
+        "level": 3
+    },
+    {
+        "id": "kangaroo",
+        "word": "Кенгуру",
+        "icon": "🦘",
+        "level": 3
+    },
+    {
+        "id": "koala",
+        "word": "Коала",
+        "icon": "🐨",
+        "level": 3
+    },
+    {
+        "id": "panda",
+        "word": "Панда",
+        "icon": "🐼",
+        "level": 3
+    },
+    {
+        "id": "gorilla",
+        "word": "Горила",
+        "icon": "🦍",
+        "level": 3
+    },
+    {
+        "id": "orangutan",
+        "word": "Орангутан",
+        "icon": "🦧",
+        "level": 3
+    },
+    {
+        "id": "hippopotamus",
+        "word": "Хипопотам",
+        "icon": "🦛",
+        "level": 3
+    },
+    {
+        "id": "rhinoceros",
+        "word": "Носорог",
+        "icon": "🦏",
+        "level": 3
+    },
+    {
+        "id": "camel",
+        "word": "Камила",
+        "icon": "🐫",
+        "level": 3
+    },
+    {
+        "id": "leopard",
+        "word": "Леопард",
+        "icon": "🐆",
+        "level": 3
+    },
+    {
+        "id": "cheetah",
+        "word": "Гепард",
+        "level": 3,
+        "image": "/illustrations/animals/cheetah.svg"
+    },
+    {
+        "id": "sloth",
+        "word": "Ленивец",
+        "icon": "🦥",
+        "level": 3
+    },
+    {
+        "id": "polar-bear",
+        "word": "Полярна мечка",
+        "icon": "🐻‍❄️",
+        "level": 3
+    },
+    {
+        "id": "hyena",
+        "word": "Хиена",
+        "level": 3,
+        "image": "/illustrations/animals/hyena.svg"
+    },
+    {
+        "id": "meerkat",
+        "word": "Сурикат",
+        "level": 3,
+        "image": "/illustrations/animals/meerkat.svg"
+    },
+    {
+        "id": "dolphin",
+        "word": "Делфин",
+        "icon": "🐬",
+        "level": 4
+    },
+    {
+        "id": "whale",
+        "word": "Кит",
+        "icon": "🐋",
+        "level": 4
+    },
+    {
+        "id": "shark",
+        "word": "Акула",
+        "icon": "🦈",
+        "level": 4
+    },
+    {
+        "id": "octopus",
+        "word": "Октопод",
+        "icon": "🐙",
+        "level": 4
+    },
+    {
+        "id": "squid",
+        "word": "Калмар",
+        "icon": "🦑",
+        "level": 4
+    },
+    {
+        "id": "crab",
+        "word": "Рак",
+        "icon": "🦀",
+        "level": 4
+    },
+    {
+        "id": "lobster",
+        "word": "Омар",
+        "icon": "🦞",
+        "level": 4
+    },
+    {
+        "id": "seal",
+        "word": "Тюлен",
+        "icon": "🦭",
+        "level": 4
+    },
+    {
+        "id": "walrus",
+        "word": "Морж",
+        "level": 4,
+        "image": "/illustrations/animals/walrus.svg"
+    },
+    {
+        "id": "jellyfish",
+        "word": "Медуза",
+        "icon": "🪼",
+        "level": 4
+    },
+    {
+        "id": "starfish",
+        "word": "Морска звезда",
+        "level": 4,
+        "image": "/illustrations/animals/starfish.svg"
+    },
+    {
+        "id": "seahorse",
+        "word": "Морско конче",
+        "level": 4,
+        "image": "/illustrations/animals/seahorse.svg"
+    },
+    {
+        "id": "crocodile",
+        "word": "Крокодил",
+        "icon": "🐊",
+        "level": 4
+    },
+    {
+        "id": "snake",
+        "word": "Змия",
+        "icon": "🐍",
+        "level": 4
+    },
+    {
+        "id": "lizard",
+        "word": "Гущер",
+        "icon": "🦎",
+        "level": 4
+    },
+    {
+        "id": "frog",
+        "word": "Жаба",
+        "icon": "🐸",
+        "level": 4
+    },
+    {
+        "id": "penguin",
+        "word": "Пингвин",
+        "icon": "🐧",
+        "level": 4
+    },
+    {
+        "id": "flamingo",
+        "word": "Фламинго",
+        "icon": "🦩",
+        "level": 4
+    },
+    {
+        "id": "eagle",
+        "word": "Орел",
+        "icon": "🦅",
+        "level": 4
+    },
+    {
+        "id": "swan",
+        "word": "Лебед",
+        "icon": "🦢",
+        "level": 4
+    },
+    {
+        "id": "axolotl",
+        "word": "Аксолотъл",
+        "level": 5,
+        "image": "/illustrations/animals/axolotl.svg"
+    },
+    {
+        "id": "platypus",
+        "word": "Птицечовка",
+        "level": 5,
+        "image": "/illustrations/animals/platypus.svg"
+    },
+    {
+        "id": "echidna",
+        "word": "Ехидна",
+        "level": 5,
+        "image": "/illustrations/animals/echidna.svg"
+    },
+    {
+        "id": "armadillo",
+        "word": "Броненосец",
+        "level": 5,
+        "image": "/illustrations/animals/armadillo.svg"
+    },
+    {
+        "id": "pangolin",
+        "word": "Панголин",
+        "level": 5,
+        "image": "/illustrations/animals/pangolin.svg"
+    },
+    {
+        "id": "aardvark",
+        "word": "Тръбозъб",
+        "level": 5,
+        "image": "/illustrations/animals/aardvark.svg"
+    },
+    {
+        "id": "tapir",
+        "word": "Тапир",
+        "level": 5,
+        "image": "/illustrations/animals/tapir.svg"
+    },
+    {
+        "id": "okapi",
+        "word": "Окапи",
+        "level": 5,
+        "image": "/illustrations/animals/okapi.svg"
+    },
+    {
+        "id": "wombat",
+        "word": "Вомбат",
+        "level": 5,
+        "image": "/illustrations/animals/wombat.svg"
+    },
+    {
+        "id": "quokka",
+        "word": "Куока",
+        "level": 5,
+        "image": "/illustrations/animals/quokka.svg"
+    },
+    {
+        "id": "capybara",
+        "word": "Капибара",
+        "level": 5,
+        "image": "/illustrations/animals/capybara.svg"
+    },
+    {
+        "id": "chinchilla",
+        "word": "Чинчила",
+        "level": 5,
+        "image": "/illustrations/animals/chinchilla.svg"
+    },
+    {
+        "id": "lemur",
+        "word": "Лемур",
+        "level": 5,
+        "image": "/illustrations/animals/lemur.svg"
+    },
+    {
+        "id": "chameleon",
+        "word": "Хамелеон",
+        "level": 5,
+        "image": "/illustrations/animals/chameleon.svg"
+    },
+    {
+        "id": "iguana",
+        "word": "Игуана",
+        "level": 5,
+        "image": "/illustrations/animals/iguana.svg"
+    },
+    {
+        "id": "komodo-dragon",
+        "word": "Комодски варан",
+        "level": 5,
+        "image": "/illustrations/animals/komodo-dragon.svg"
+    },
+    {
+        "id": "narwhal",
+        "word": "Нарвал",
+        "level": 5,
+        "image": "/illustrations/animals/narwhal.svg"
+    },
+    {
+        "id": "manatee",
+        "word": "Ламантин",
+        "level": 5,
+        "image": "/illustrations/animals/manatee.svg"
+    },
+    {
+        "id": "manta-ray",
+        "word": "Манта",
+        "level": 5,
+        "image": "/illustrations/animals/manta-ray.svg"
+    },
+    {
+        "id": "nautilus",
+        "word": "Наутилус",
+        "level": 5,
+        "image": "/illustrations/animals/nautilus.svg"
+    }
+]

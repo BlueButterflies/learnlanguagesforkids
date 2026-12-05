@@ -1,0 +1,602 @@
+[
+    {
+        "id": "dog",
+        "word": "Hund",
+        "icon": "🐶",
+        "level": 1
+    },
+    {
+        "id": "cat",
+        "word": "Katze",
+        "icon": "🐱",
+        "level": 1
+    },
+    {
+        "id": "rabbit",
+        "word": "Kaninchen",
+        "icon": "🐰",
+        "level": 1
+    },
+    {
+        "id": "hamster",
+        "word": "Hamster",
+        "icon": "🐹",
+        "level": 1
+    },
+    {
+        "id": "mouse",
+        "word": "Maus",
+        "icon": "🐭",
+        "level": 1
+    },
+    {
+        "id": "guinea-pig",
+        "word": "Meerschweinchen",
+        "level": 1,
+        "image": "/illustrations/animals/guinea-pig.svg"
+    },
+    {
+        "id": "horse",
+        "word": "Pferd",
+        "icon": "🐴",
+        "level": 1
+    },
+    {
+        "id": "cow",
+        "word": "Kuh",
+        "icon": "🐄",
+        "level": 1
+    },
+    {
+        "id": "pig",
+        "word": "Schwein",
+        "icon": "🐷",
+        "level": 1
+    },
+    {
+        "id": "sheep",
+        "word": "Schaf",
+        "icon": "🐑",
+        "level": 1
+    },
+    {
+        "id": "goat",
+        "word": "Ziege",
+        "icon": "🐐",
+        "level": 1
+    },
+    {
+        "id": "chicken",
+        "word": "Henne",
+        "icon": "🐔",
+        "level": 1
+    },
+    {
+        "id": "duck",
+        "word": "Ente",
+        "icon": "🦆",
+        "level": 1
+    },
+    {
+        "id": "goose",
+        "word": "Gans",
+        "icon": "🪿",
+        "level": 1
+    },
+    {
+        "id": "donkey",
+        "word": "Esel",
+        "icon": "🫏",
+        "level": 1
+    },
+    {
+        "id": "rooster",
+        "word": "Hahn",
+        "icon": "🐓",
+        "level": 1
+    },
+    {
+        "id": "chick",
+        "word": "Küken",
+        "icon": "🐤",
+        "level": 1
+    },
+    {
+        "id": "fish",
+        "word": "Fisch",
+        "icon": "🐟",
+        "level": 1
+    },
+    {
+        "id": "turtle",
+        "word": "Schildkröte",
+        "icon": "🐢",
+        "level": 1
+    },
+    {
+        "id": "parrot",
+        "word": "Papagei",
+        "icon": "🦜",
+        "level": 1
+    },
+    {
+        "id": "fox",
+        "word": "Fuchs",
+        "icon": "🦊",
+        "level": 2
+    },
+    {
+        "id": "wolf",
+        "word": "Wolf",
+        "icon": "🐺",
+        "level": 2
+    },
+    {
+        "id": "bear",
+        "word": "Bär",
+        "icon": "🐻",
+        "level": 2
+    },
+    {
+        "id": "deer",
+        "word": "Hirsch",
+        "icon": "🦌",
+        "level": 2
+    },
+    {
+        "id": "squirrel",
+        "word": "Eichhörnchen",
+        "icon": "🐿️",
+        "level": 2
+    },
+    {
+        "id": "hedgehog",
+        "word": "Igel",
+        "icon": "🦔",
+        "level": 2
+    },
+    {
+        "id": "bat",
+        "word": "Fledermaus",
+        "icon": "🦇",
+        "level": 2
+    },
+    {
+        "id": "owl",
+        "word": "Eule",
+        "icon": "🦉",
+        "level": 2
+    },
+    {
+        "id": "wild-boar",
+        "word": "Wildschwein",
+        "icon": "🐗",
+        "level": 2
+    },
+    {
+        "id": "badger",
+        "word": "Dachs",
+        "icon": "🦡",
+        "level": 2
+    },
+    {
+        "id": "beaver",
+        "word": "Biber",
+        "icon": "🦫",
+        "level": 2
+    },
+    {
+        "id": "otter",
+        "word": "Otter",
+        "icon": "🦦",
+        "level": 2
+    },
+    {
+        "id": "raccoon",
+        "word": "Waschbär",
+        "icon": "🦝",
+        "level": 2
+    },
+    {
+        "id": "skunk",
+        "word": "Stinktier",
+        "icon": "🦨",
+        "level": 2
+    },
+    {
+        "id": "mole",
+        "word": "Maulwurf",
+        "level": 2,
+        "image": "/illustrations/animals/mole.svg"
+    },
+    {
+        "id": "hare",
+        "word": "Hase",
+        "level": 2,
+        "image": "/illustrations/animals/hare.svg"
+    },
+    {
+        "id": "moose",
+        "word": "Elch",
+        "icon": "🫎",
+        "level": 2
+    },
+    {
+        "id": "turkey",
+        "word": "Truthahn",
+        "icon": "🦃",
+        "level": 2
+    },
+    {
+        "id": "llama",
+        "word": "Lama",
+        "icon": "🦙",
+        "level": 2
+    },
+    {
+        "id": "bison",
+        "word": "Bison",
+        "icon": "🦬",
+        "level": 2
+    },
+    {
+        "id": "lion",
+        "word": "Löwe",
+        "icon": "🦁",
+        "level": 3
+    },
+    {
+        "id": "tiger",
+        "word": "Tiger",
+        "icon": "🐯",
+        "level": 3
+    },
+    {
+        "id": "elephant",
+        "word": "Elefant",
+        "icon": "🐘",
+        "level": 3
+    },
+    {
+        "id": "giraffe",
+        "word": "Giraffe",
+        "icon": "🦒",
+        "level": 3
+    },
+    {
+        "id": "zebra",
+        "word": "Zebra",
+        "icon": "🦓",
+        "level": 3
+    },
+    {
+        "id": "monkey",
+        "word": "Affe",
+        "icon": "🐵",
+        "level": 3
+    },
+    {
+        "id": "kangaroo",
+        "word": "Känguru",
+        "icon": "🦘",
+        "level": 3
+    },
+    {
+        "id": "koala",
+        "word": "Koala",
+        "icon": "🐨",
+        "level": 3
+    },
+    {
+        "id": "panda",
+        "word": "Panda",
+        "icon": "🐼",
+        "level": 3
+    },
+    {
+        "id": "gorilla",
+        "word": "Gorilla",
+        "icon": "🦍",
+        "level": 3
+    },
+    {
+        "id": "orangutan",
+        "word": "Orang-Utan",
+        "icon": "🦧",
+        "level": 3
+    },
+    {
+        "id": "hippopotamus",
+        "word": "Nilpferd",
+        "icon": "🦛",
+        "level": 3
+    },
+    {
+        "id": "rhinoceros",
+        "word": "Nashorn",
+        "icon": "🦏",
+        "level": 3
+    },
+    {
+        "id": "camel",
+        "word": "Kamel",
+        "icon": "🐫",
+        "level": 3
+    },
+    {
+        "id": "leopard",
+        "word": "Leopard",
+        "icon": "🐆",
+        "level": 3
+    },
+    {
+        "id": "cheetah",
+        "word": "Gepard",
+        "level": 3,
+        "image": "/illustrations/animals/cheetah.svg"
+    },
+    {
+        "id": "sloth",
+        "word": "Faultier",
+        "icon": "🦥",
+        "level": 3
+    },
+    {
+        "id": "polar-bear",
+        "word": "Eisbär",
+        "icon": "🐻‍❄️",
+        "level": 3
+    },
+    {
+        "id": "hyena",
+        "word": "Hyäne",
+        "level": 3,
+        "image": "/illustrations/animals/hyena.svg"
+    },
+    {
+        "id": "meerkat",
+        "word": "Erdmännchen",
+        "level": 3,
+        "image": "/illustrations/animals/meerkat.svg"
+    },
+    {
+        "id": "dolphin",
+        "word": "Delfin",
+        "icon": "🐬",
+        "level": 4
+    },
+    {
+        "id": "whale",
+        "word": "Wal",
+        "icon": "🐋",
+        "level": 4
+    },
+    {
+        "id": "shark",
+        "word": "Hai",
+        "icon": "🦈",
+        "level": 4
+    },
+    {
+        "id": "octopus",
+        "word": "Krake",
+        "icon": "🐙",
+        "level": 4
+    },
+    {
+        "id": "squid",
+        "word": "Kalmar",
+        "icon": "🦑",
+        "level": 4
+    },
+    {
+        "id": "crab",
+        "word": "Krabbe",
+        "icon": "🦀",
+        "level": 4
+    },
+    {
+        "id": "lobster",
+        "word": "Hummer",
+        "icon": "🦞",
+        "level": 4
+    },
+    {
+        "id": "seal",
+        "word": "Robbe",
+        "icon": "🦭",
+        "level": 4
+    },
+    {
+        "id": "walrus",
+        "word": "Walross",
+        "level": 4,
+        "image": "/illustrations/animals/walrus.svg"
+    },
+    {
+        "id": "jellyfish",
+        "word": "Qualle",
+        "icon": "🪼",
+        "level": 4
+    },
+    {
+        "id": "starfish",
+        "word": "Seestern",
+        "level": 4,
+        "image": "/illustrations/animals/starfish.svg"
+    },
+    {
+        "id": "seahorse",
+        "word": "Seepferdchen",
+        "level": 4,
+        "image": "/illustrations/animals/seahorse.svg"
+    },
+    {
+        "id": "crocodile",
+        "word": "Krokodil",
+        "icon": "🐊",
+        "level": 4
+    },
+    {
+        "id": "snake",
+        "word": "Schlange",
+        "icon": "🐍",
+        "level": 4
+    },
+    {
+        "id": "lizard",
+        "word": "Eidechse",
+        "icon": "🦎",
+        "level": 4
+    },
+    {
+        "id": "frog",
+        "word": "Frosch",
+        "icon": "🐸",
+        "level": 4
+    },
+    {
+        "id": "penguin",
+        "word": "Pinguin",
+        "icon": "🐧",
+        "level": 4
+    },
+    {
+        "id": "flamingo",
+        "word": "Flamingo",
+        "icon": "🦩",
+        "level": 4
+    },
+    {
+        "id": "eagle",
+        "word": "Adler",
+        "icon": "🦅",
+        "level": 4
+    },
+    {
+        "id": "swan",
+        "word": "Schwan",
+        "icon": "🦢",
+        "level": 4
+    },
+    {
+        "id": "axolotl",
+        "word": "Axolotl",
+        "level": 5,
+        "image": "/illustrations/animals/axolotl.svg"
+    },
+    {
+        "id": "platypus",
+        "word": "Schnabeltier",
+        "level": 5,
+        "image": "/illustrations/animals/platypus.svg"
+    },
+    {
+        "id": "echidna",
+        "word": "Ameisenigel",
+        "level": 5,
+        "image": "/illustrations/animals/echidna.svg"
+    },
+    {
+        "id": "armadillo",
+        "word": "Gürteltier",
+        "level": 5,
+        "image": "/illustrations/animals/armadillo.svg"
+    },
+    {
+        "id": "pangolin",
+        "word": "Schuppentier",
+        "level": 5,
+        "image": "/illustrations/animals/pangolin.svg"
+    },
+    {
+        "id": "aardvark",
+        "word": "Erdferkel",
+        "level": 5,
+        "image": "/illustrations/animals/aardvark.svg"
+    },
+    {
+        "id": "tapir",
+        "word": "Tapir",
+        "level": 5,
+        "image": "/illustrations/animals/tapir.svg"
+    },
+    {
+        "id": "okapi",
+        "word": "Okapi",
+        "level": 5,
+        "image": "/illustrations/animals/okapi.svg"
+    },
+    {
+        "id": "wombat",
+        "word": "Wombat",
+        "level": 5,
+        "image": "/illustrations/animals/wombat.svg"
+    },
+    {
+        "id": "quokka",
+        "word": "Quokka",
+        "level": 5,
+        "image": "/illustrations/animals/quokka.svg"
+    },
+    {
+        "id": "capybara",
+        "word": "Capybara",
+        "level": 5,
+        "image": "/illustrations/animals/capybara.svg"
+    },
+    {
+        "id": "chinchilla",
+        "word": "Chinchilla",
+        "level": 5,
+        "image": "/illustrations/animals/chinchilla.svg"
+    },
+    {
+        "id": "lemur",
+        "word": "Lemur",
+        "level": 5,
+        "image": "/illustrations/animals/lemur.svg"
+    },
+    {
+        "id": "chameleon",
+        "word": "Chamäleon",
+        "level": 5,
+        "image": "/illustrations/animals/chameleon.svg"
+    },
+    {
+        "id": "iguana",
+        "word": "Leguan",
+        "level": 5,
+        "image": "/illustrations/animals/iguana.svg"
+    },
+    {
+        "id": "komodo-dragon",
+        "word": "Komodowaran",
+        "level": 5,
+        "image": "/illustrations/animals/komodo-dragon.svg"
+    },
+    {
+        "id": "narwhal",
+        "word": "Narwal",
+        "level": 5,
+        "image": "/illustrations/animals/narwhal.svg"
+    },
+    {
+        "id": "manatee",
+        "word": "Seekuh",
+        "level": 5,
+        "image": "/illustrations/animals/manatee.svg"
+    },
+    {
+        "id": "manta-ray",
+        "word": "Mantarochen",
+        "level": 5,
+        "image": "/illustrations/animals/manta-ray.svg"
+    },
+    {
+        "id": "nautilus",
+        "word": "Nautilus",
+        "level": 5,
+        "image": "/illustrations/animals/nautilus.svg"
+    }
+]

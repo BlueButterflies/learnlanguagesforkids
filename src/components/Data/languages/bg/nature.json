@@ -1,0 +1,602 @@
+[
+    {
+        "id": "tree",
+        "word": "Дърво",
+        "level": 1,
+        "icon": "🌳"
+    },
+    {
+        "id": "flower",
+        "word": "Цвете",
+        "level": 1,
+        "icon": "🌷"
+    },
+    {
+        "id": "grass",
+        "word": "Трева",
+        "level": 1,
+        "icon": "🌱"
+    },
+    {
+        "id": "leaf",
+        "word": "Листо",
+        "level": 1,
+        "icon": "🍃"
+    },
+    {
+        "id": "water",
+        "word": "Вода",
+        "level": 1,
+        "icon": "💧"
+    },
+    {
+        "id": "stone",
+        "word": "Камък",
+        "level": 1,
+        "icon": "🪨"
+    },
+    {
+        "id": "sun",
+        "word": "Слънце",
+        "level": 1,
+        "icon": "☀️"
+    },
+    {
+        "id": "moon",
+        "word": "Луна",
+        "level": 1,
+        "icon": "🌙"
+    },
+    {
+        "id": "soil",
+        "word": "Почва",
+        "level": 1,
+        "image": "/illustrations/nature/soil.svg"
+    },
+    {
+        "id": "plant",
+        "word": "Растение",
+        "level": 1,
+        "icon": "🪴"
+    },
+    {
+        "id": "forest",
+        "word": "Гора",
+        "level": 2,
+        "icon": "🌲"
+    },
+    {
+        "id": "mountain",
+        "word": "Планина",
+        "level": 2,
+        "icon": "⛰️"
+    },
+    {
+        "id": "river",
+        "word": "Река",
+        "level": 2,
+        "image": "/illustrations/nature/river.svg"
+    },
+    {
+        "id": "lake",
+        "word": "Езеро",
+        "level": 2,
+        "image": "/illustrations/nature/lake.svg"
+    },
+    {
+        "id": "sea",
+        "word": "Море",
+        "level": 2,
+        "icon": "🌊"
+    },
+    {
+        "id": "beach",
+        "word": "Плаж",
+        "level": 2,
+        "icon": "🏖️"
+    },
+    {
+        "id": "sand",
+        "word": "Пясък",
+        "level": 2,
+        "image": "/illustrations/nature/sand.svg"
+    },
+    {
+        "id": "hill",
+        "word": "Хълм",
+        "level": 2,
+        "image": "/illustrations/nature/hill.svg"
+    },
+    {
+        "id": "seed",
+        "word": "Семе",
+        "level": 2,
+        "image": "/illustrations/nature/seed.svg"
+    },
+    {
+        "id": "root",
+        "word": "Корен",
+        "level": 2,
+        "image": "/illustrations/nature/root.svg"
+    },
+    {
+        "id": "branch",
+        "word": "Клон",
+        "level": 2,
+        "image": "/illustrations/nature/branch.svg"
+    },
+    {
+        "id": "trunk",
+        "word": "Ствол",
+        "level": 2,
+        "icon": "🪵"
+    },
+    {
+        "id": "bush",
+        "word": "Храст",
+        "level": 2,
+        "image": "/illustrations/nature/bush.svg"
+    },
+    {
+        "id": "mushroom",
+        "word": "Гъба",
+        "level": 2,
+        "icon": "🍄"
+    },
+    {
+        "id": "field",
+        "word": "Поле",
+        "level": 2,
+        "image": "/illustrations/nature/field.svg"
+    },
+    {
+        "id": "valley",
+        "word": "Долина",
+        "level": 3,
+        "image": "/illustrations/nature/valley.svg"
+    },
+    {
+        "id": "waterfall",
+        "word": "Водопад",
+        "level": 3,
+        "image": "/illustrations/nature/waterfall.svg"
+    },
+    {
+        "id": "stream",
+        "word": "Поток",
+        "level": 3,
+        "image": "/illustrations/nature/stream.svg"
+    },
+    {
+        "id": "pond",
+        "word": "Езерце",
+        "level": 3,
+        "image": "/illustrations/nature/pond.svg"
+    },
+    {
+        "id": "island",
+        "word": "Остров",
+        "level": 3,
+        "icon": "🏝️"
+    },
+    {
+        "id": "cave",
+        "word": "Пещера",
+        "level": 3,
+        "image": "/illustrations/nature/cave.svg"
+    },
+    {
+        "id": "desert",
+        "word": "Пустиня",
+        "level": 3,
+        "icon": "🏜️"
+    },
+    {
+        "id": "meadow",
+        "word": "Ливада",
+        "level": 3,
+        "image": "/illustrations/nature/meadow.svg"
+    },
+    {
+        "id": "rock",
+        "word": "Скала",
+        "level": 3,
+        "icon": "🪨"
+    },
+    {
+        "id": "cliff",
+        "word": "Скална стена",
+        "level": 3,
+        "image": "/illustrations/nature/cliff.svg"
+    },
+    {
+        "id": "coast",
+        "word": "Крайбрежие",
+        "level": 3,
+        "image": "/illustrations/nature/coast.svg"
+    },
+    {
+        "id": "path",
+        "word": "Пътека",
+        "level": 3,
+        "image": "/illustrations/nature/path.svg"
+    },
+    {
+        "id": "forest-floor",
+        "word": "Горска почва",
+        "level": 3,
+        "image": "/illustrations/nature/forest-floor.svg"
+    },
+    {
+        "id": "bark",
+        "word": "Кора",
+        "level": 3,
+        "image": "/illustrations/nature/bark.svg"
+    },
+    {
+        "id": "petal",
+        "word": "Венчелистче",
+        "level": 3,
+        "image": "/illustrations/nature/petal.svg"
+    },
+    {
+        "id": "stem",
+        "word": "Стъбло",
+        "level": 3,
+        "image": "/illustrations/nature/stem.svg"
+    },
+    {
+        "id": "bud",
+        "word": "Пъпка",
+        "level": 3,
+        "image": "/illustrations/nature/bud.svg"
+    },
+    {
+        "id": "thorn",
+        "word": "Бодил",
+        "level": 3,
+        "image": "/illustrations/nature/thorn.svg"
+    },
+    {
+        "id": "pine-cone",
+        "word": "Шишарка",
+        "level": 3,
+        "image": "/illustrations/nature/pine-cone.svg"
+    },
+    {
+        "id": "moss",
+        "word": "Мъх",
+        "level": 3,
+        "image": "/illustrations/nature/moss.svg"
+    },
+    {
+        "id": "oak",
+        "word": "Дъб",
+        "level": 4,
+        "image": "/illustrations/nature/oak.svg"
+    },
+    {
+        "id": "pine",
+        "word": "Бор",
+        "level": 4,
+        "icon": "🌲"
+    },
+    {
+        "id": "birch",
+        "word": "Бреза",
+        "level": 4,
+        "image": "/illustrations/nature/birch.svg"
+    },
+    {
+        "id": "willow",
+        "word": "Върба",
+        "level": 4,
+        "image": "/illustrations/nature/willow.svg"
+    },
+    {
+        "id": "palm-tree",
+        "word": "Палма",
+        "level": 4,
+        "icon": "🌴"
+    },
+    {
+        "id": "cactus",
+        "word": "Кактус",
+        "level": 4,
+        "icon": "🌵"
+    },
+    {
+        "id": "fern",
+        "word": "Папрат",
+        "level": 4,
+        "image": "/illustrations/nature/fern.svg"
+    },
+    {
+        "id": "ivy",
+        "word": "Бръшлян",
+        "level": 4,
+        "image": "/illustrations/nature/ivy.svg"
+    },
+    {
+        "id": "bamboo",
+        "word": "Бамбук",
+        "level": 4,
+        "icon": "🎋"
+    },
+    {
+        "id": "rose",
+        "word": "Роза",
+        "level": 4,
+        "icon": "🌹"
+    },
+    {
+        "id": "tulip",
+        "word": "Лале",
+        "level": 4,
+        "icon": "🌷"
+    },
+    {
+        "id": "sunflower",
+        "word": "Слънчоглед",
+        "level": 4,
+        "icon": "🌻"
+    },
+    {
+        "id": "daisy",
+        "word": "Маргаритка",
+        "level": 4,
+        "image": "/illustrations/nature/daisy.svg"
+    },
+    {
+        "id": "lavender",
+        "word": "Лавандула",
+        "level": 4,
+        "image": "/illustrations/nature/lavender.svg"
+    },
+    {
+        "id": "water-lily",
+        "word": "Водна лилия",
+        "level": 4,
+        "image": "/illustrations/nature/water-lily.svg"
+    },
+    {
+        "id": "orchid",
+        "word": "Орхидея",
+        "level": 4,
+        "image": "/illustrations/nature/orchid.svg"
+    },
+    {
+        "id": "clover",
+        "word": "Детелина",
+        "level": 4,
+        "icon": "☘️"
+    },
+    {
+        "id": "volcano",
+        "word": "Вулкан",
+        "level": 4,
+        "icon": "🌋"
+    },
+    {
+        "id": "glacier",
+        "word": "Ледник",
+        "level": 4,
+        "image": "/illustrations/nature/glacier.svg"
+    },
+    {
+        "id": "swamp",
+        "word": "Блато",
+        "level": 4,
+        "image": "/illustrations/nature/swamp.svg"
+    },
+    {
+        "id": "rainforest",
+        "word": "Дъждовна гора",
+        "level": 4,
+        "image": "/illustrations/nature/rainforest.svg"
+    },
+    {
+        "id": "savanna",
+        "word": "Савана",
+        "level": 4,
+        "image": "/illustrations/nature/savanna.svg"
+    },
+    {
+        "id": "dune",
+        "word": "Дюна",
+        "level": 4,
+        "image": "/illustrations/nature/dune.svg"
+    },
+    {
+        "id": "bay",
+        "word": "Залив",
+        "level": 4,
+        "image": "/illustrations/nature/bay.svg"
+    },
+    {
+        "id": "reef",
+        "word": "Коралов риф",
+        "level": 4,
+        "icon": "🪸"
+    },
+    {
+        "id": "nature",
+        "word": "Природа",
+        "level": 5,
+        "image": "/illustrations/nature/nature.svg"
+    },
+    {
+        "id": "environment",
+        "word": "Околна среда",
+        "level": 5,
+        "image": "/illustrations/nature/environment.svg"
+    },
+    {
+        "id": "landscape",
+        "word": "Пейзаж",
+        "level": 5,
+        "image": "/illustrations/nature/landscape.svg"
+    },
+    {
+        "id": "habitat",
+        "word": "Местообитание",
+        "level": 5,
+        "image": "/illustrations/nature/habitat.svg"
+    },
+    {
+        "id": "wildlife",
+        "word": "Диви животни",
+        "level": 5,
+        "image": "/illustrations/nature/wildlife.svg"
+    },
+    {
+        "id": "vegetation",
+        "word": "Растителност",
+        "level": 5,
+        "image": "/illustrations/nature/vegetation.svg"
+    },
+    {
+        "id": "fresh-water",
+        "word": "Прясна вода",
+        "level": 5,
+        "image": "/illustrations/nature/fresh-water.svg"
+    },
+    {
+        "id": "salt-water",
+        "word": "Солена вода",
+        "level": 5,
+        "image": "/illustrations/nature/salt-water.svg"
+    },
+    {
+        "id": "spring-water",
+        "word": "Изворна вода",
+        "level": 5,
+        "image": "/illustrations/nature/spring-water.svg"
+    },
+    {
+        "id": "mountain-peak",
+        "word": "Планински връх",
+        "level": 5,
+        "image": "/illustrations/nature/mountain-peak.svg"
+    },
+    {
+        "id": "river-bank",
+        "word": "Речен бряг",
+        "level": 5,
+        "image": "/illustrations/nature/river-bank.svg"
+    },
+    {
+        "id": "forest-edge",
+        "word": "Горски край",
+        "level": 5,
+        "image": "/illustrations/nature/forest-edge.svg"
+    },
+    {
+        "id": "shade",
+        "word": "Сянка",
+        "level": 5,
+        "image": "/illustrations/nature/shade.svg"
+    },
+    {
+        "id": "sunlight",
+        "word": "Слънчева светлина",
+        "level": 5,
+        "image": "/illustrations/nature/sunlight.svg"
+    },
+    {
+        "id": "plant-growth",
+        "word": "Растеж на растенията",
+        "level": 5,
+        "image": "/illustrations/nature/plant-growth.svg"
+    },
+    {
+        "id": "flowering",
+        "word": "Цъфтеж",
+        "level": 5,
+        "image": "/illustrations/nature/flowering.svg"
+    },
+    {
+        "id": "pollen",
+        "word": "Прашец",
+        "level": 5,
+        "image": "/illustrations/nature/pollen.svg"
+    },
+    {
+        "id": "nectar",
+        "word": "Нектар",
+        "level": 5,
+        "image": "/illustrations/nature/nectar.svg"
+    },
+    {
+        "id": "compost",
+        "word": "Компост",
+        "level": 5,
+        "image": "/illustrations/nature/compost.svg"
+    },
+    {
+        "id": "recycling",
+        "word": "Рециклиране",
+        "level": 5,
+        "icon": "♻️"
+    },
+    {
+        "id": "litter",
+        "word": "Изхвърлени отпадъци",
+        "level": 5,
+        "image": "/illustrations/nature/litter.svg"
+    },
+    {
+        "id": "pollution",
+        "word": "Замърсяване",
+        "level": 5,
+        "image": "/illustrations/nature/pollution.svg"
+    },
+    {
+        "id": "clean-air",
+        "word": "Чист въздух",
+        "level": 5,
+        "image": "/illustrations/nature/clean-air.svg"
+    },
+    {
+        "id": "clean-water",
+        "word": "Чиста вода",
+        "level": 5,
+        "image": "/illustrations/nature/clean-water.svg"
+    },
+    {
+        "id": "nature-reserve",
+        "word": "Природен резерват",
+        "level": 5,
+        "image": "/illustrations/nature/nature-reserve.svg"
+    },
+    {
+        "id": "national-park",
+        "word": "Национален парк",
+        "level": 5,
+        "icon": "🏞️"
+    },
+    {
+        "id": "forest-fire",
+        "word": "Горски пожар",
+        "level": 5,
+        "image": "/illustrations/nature/forest-fire.svg"
+    },
+    {
+        "id": "deforestation",
+        "word": "Обезлесяване",
+        "level": 5,
+        "image": "/illustrations/nature/deforestation.svg"
+    },
+    {
+        "id": "nature-protection",
+        "word": "Опазване на природата",
+        "level": 5,
+        "image": "/illustrations/nature/nature-protection.svg"
+    },
+    {
+        "id": "water-conservation",
+        "word": "Пестене на вода",
+        "level": 5,
+        "image": "/illustrations/nature/water-conservation.svg"
+    }
+]

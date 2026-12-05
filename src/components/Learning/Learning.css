@@ -648,3 +648,26 @@
 )):only-child .learning-counting-symbol {
     font-size: clamp(1.125rem, 18cqi, 2rem);
 }
+
+/* Universal vocabulary illustrations */
+
+.learning-vocabulary-image {
+    display: block;
+    inline-size: 80px;
+    block-size: 80px;
+    max-inline-size: 100%;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-block-end: 16px;
+    user-select: none;
+}
+
+/* Responsive illustrations */
+
+@media (max-width: 576px) {
+    .learning-vocabulary-image {
+        inline-size: 56px;
+        block-size: 56px;
+        margin-block-end: 12px;
+    }
+}

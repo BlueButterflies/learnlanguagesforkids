@@ -1,0 +1,602 @@
+[
+    {
+        "id": "butterfly",
+        "word": "Schmetterling",
+        "level": 1,
+        "icon": "🦋"
+    },
+    {
+        "id": "bee",
+        "word": "Biene",
+        "level": 1,
+        "icon": "🐝"
+    },
+    {
+        "id": "ant",
+        "word": "Ameise",
+        "level": 1,
+        "icon": "🐜"
+    },
+    {
+        "id": "ladybug",
+        "word": "Marienkäfer",
+        "level": 1,
+        "icon": "🐞"
+    },
+    {
+        "id": "fly",
+        "word": "Fliege",
+        "level": 1,
+        "icon": "🪰"
+    },
+    {
+        "id": "mosquito",
+        "word": "Mücke",
+        "level": 1,
+        "icon": "🦟"
+    },
+    {
+        "id": "cricket",
+        "word": "Grille",
+        "level": 1,
+        "icon": "🦗"
+    },
+    {
+        "id": "beetle",
+        "word": "Käfer",
+        "level": 1,
+        "icon": "🪲"
+    },
+    {
+        "id": "caterpillar",
+        "word": "Raupe",
+        "level": 1,
+        "image": "/illustrations/insects/caterpillar.svg"
+    },
+    {
+        "id": "fruit-fly",
+        "word": "Fruchtfliege",
+        "level": 1,
+        "image": "/illustrations/insects/fruit-fly.svg"
+    },
+    {
+        "id": "bumblebee",
+        "word": "Hummel",
+        "level": 2,
+        "image": "/illustrations/insects/bumblebee.svg"
+    },
+    {
+        "id": "wasp",
+        "word": "Wespe",
+        "level": 2,
+        "image": "/illustrations/insects/wasp.svg"
+    },
+    {
+        "id": "dragonfly",
+        "word": "Libelle",
+        "level": 2,
+        "image": "/illustrations/insects/dragonfly.svg"
+    },
+    {
+        "id": "moth",
+        "word": "Nachtfalter",
+        "level": 2,
+        "image": "/illustrations/insects/moth.svg"
+    },
+    {
+        "id": "grasshopper",
+        "word": "Heuschrecke",
+        "level": 2,
+        "image": "/illustrations/insects/grasshopper.svg"
+    },
+    {
+        "id": "aphid",
+        "word": "Blattlaus",
+        "level": 2,
+        "image": "/illustrations/insects/aphid.svg"
+    },
+    {
+        "id": "earwig",
+        "word": "Ohrwurm",
+        "level": 2,
+        "image": "/illustrations/insects/earwig.svg"
+    },
+    {
+        "id": "firefly",
+        "word": "Glühwürmchen",
+        "level": 2,
+        "image": "/illustrations/insects/firefly.svg"
+    },
+    {
+        "id": "honeybee",
+        "word": "Honigbiene",
+        "level": 2,
+        "image": "/illustrations/insects/honeybee.svg"
+    },
+    {
+        "id": "housefly",
+        "word": "Stubenfliege",
+        "level": 2,
+        "image": "/illustrations/insects/housefly.svg"
+    },
+    {
+        "id": "locust",
+        "word": "Wanderheuschrecke",
+        "level": 2,
+        "image": "/illustrations/insects/locust.svg"
+    },
+    {
+        "id": "silkworm",
+        "word": "Seidenraupe",
+        "level": 2,
+        "image": "/illustrations/insects/silkworm.svg"
+    },
+    {
+        "id": "damselfly",
+        "word": "Kleinlibelle",
+        "level": 2,
+        "image": "/illustrations/insects/damselfly.svg"
+    },
+    {
+        "id": "shield-bug",
+        "word": "Schildwanze",
+        "level": 2,
+        "image": "/illustrations/insects/shield-bug.svg"
+    },
+    {
+        "id": "head-louse",
+        "word": "Kopflaus",
+        "level": 2,
+        "image": "/illustrations/insects/head-louse.svg"
+    },
+    {
+        "id": "mantis",
+        "word": "Gottesanbeterin",
+        "level": 3,
+        "image": "/illustrations/insects/mantis.svg"
+    },
+    {
+        "id": "stick-insect",
+        "word": "Stabschrecke",
+        "level": 3,
+        "image": "/illustrations/insects/stick-insect.svg"
+    },
+    {
+        "id": "cockroach",
+        "word": "Kakerlake",
+        "level": 3,
+        "icon": "🪳"
+    },
+    {
+        "id": "termite",
+        "word": "Termite",
+        "level": 3,
+        "image": "/illustrations/insects/termite.svg"
+    },
+    {
+        "id": "flea",
+        "word": "Floh",
+        "level": 3,
+        "image": "/illustrations/insects/flea.svg"
+    },
+    {
+        "id": "cicada",
+        "word": "Zikade",
+        "level": 3,
+        "image": "/illustrations/insects/cicada.svg"
+    },
+    {
+        "id": "hornet",
+        "word": "Hornisse",
+        "level": 3,
+        "image": "/illustrations/insects/hornet.svg"
+    },
+    {
+        "id": "lacewing",
+        "word": "Florfliege",
+        "level": 3,
+        "image": "/illustrations/insects/lacewing.svg"
+    },
+    {
+        "id": "hoverfly",
+        "word": "Schwebfliege",
+        "level": 3,
+        "image": "/illustrations/insects/hoverfly.svg"
+    },
+    {
+        "id": "carpenter-bee",
+        "word": "Holzbiene",
+        "level": 3,
+        "image": "/illustrations/insects/carpenter-bee.svg"
+    },
+    {
+        "id": "leafcutter-bee",
+        "word": "Blattschneiderbiene",
+        "level": 3,
+        "image": "/illustrations/insects/leafcutter-bee.svg"
+    },
+    {
+        "id": "paper-wasp",
+        "word": "Feldwespe",
+        "level": 3,
+        "image": "/illustrations/insects/paper-wasp.svg"
+    },
+    {
+        "id": "wood-ant",
+        "word": "Waldameise",
+        "level": 3,
+        "image": "/illustrations/insects/wood-ant.svg"
+    },
+    {
+        "id": "leafhopper",
+        "word": "Blattzikade",
+        "level": 3,
+        "image": "/illustrations/insects/leafhopper.svg"
+    },
+    {
+        "id": "froghopper",
+        "word": "Schaumzikade",
+        "level": 3,
+        "image": "/illustrations/insects/froghopper.svg"
+    },
+    {
+        "id": "ground-beetle",
+        "word": "Laufkäfer",
+        "level": 3,
+        "image": "/illustrations/insects/ground-beetle.svg"
+    },
+    {
+        "id": "click-beetle",
+        "word": "Schnellkäfer",
+        "level": 3,
+        "image": "/illustrations/insects/click-beetle.svg"
+    },
+    {
+        "id": "diving-beetle",
+        "word": "Schwimmkäfer",
+        "level": 3,
+        "image": "/illustrations/insects/diving-beetle.svg"
+    },
+    {
+        "id": "caddisfly",
+        "word": "Köcherfliege",
+        "level": 3,
+        "image": "/illustrations/insects/caddisfly.svg"
+    },
+    {
+        "id": "stonefly",
+        "word": "Steinfliege",
+        "level": 3,
+        "image": "/illustrations/insects/stonefly.svg"
+    },
+    {
+        "id": "stag-beetle",
+        "word": "Hirschkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/stag-beetle.svg"
+    },
+    {
+        "id": "rhinoceros-beetle",
+        "word": "Nashornkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/rhinoceros-beetle.svg"
+    },
+    {
+        "id": "dung-beetle",
+        "word": "Mistkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/dung-beetle.svg"
+    },
+    {
+        "id": "weevil",
+        "word": "Rüsselkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/weevil.svg"
+    },
+    {
+        "id": "water-strider",
+        "word": "Wasserläufer",
+        "level": 4,
+        "image": "/illustrations/insects/water-strider.svg"
+    },
+    {
+        "id": "mayfly",
+        "word": "Eintagsfliege",
+        "level": 4,
+        "image": "/illustrations/insects/mayfly.svg"
+    },
+    {
+        "id": "silverfish",
+        "word": "Silberfischchen",
+        "level": 4,
+        "image": "/illustrations/insects/silverfish.svg"
+    },
+    {
+        "id": "bedbug",
+        "word": "Bettwanze",
+        "level": 4,
+        "image": "/illustrations/insects/bedbug.svg"
+    },
+    {
+        "id": "red-admiral",
+        "word": "Admiral",
+        "level": 4,
+        "image": "/illustrations/insects/red-admiral.svg"
+    },
+    {
+        "id": "peacock-butterfly",
+        "word": "Tagpfauenauge",
+        "level": 4,
+        "image": "/illustrations/insects/peacock-butterfly.svg"
+    },
+    {
+        "id": "painted-lady",
+        "word": "Distelfalter",
+        "level": 4,
+        "image": "/illustrations/insects/painted-lady.svg"
+    },
+    {
+        "id": "brimstone",
+        "word": "Zitronenfalter",
+        "level": 4,
+        "image": "/illustrations/insects/brimstone.svg"
+    },
+    {
+        "id": "large-white",
+        "word": "Großer Kohlweißling",
+        "level": 4,
+        "image": "/illustrations/insects/large-white.svg"
+    },
+    {
+        "id": "common-blue",
+        "word": "Hauhechel-Bläuling",
+        "level": 4,
+        "image": "/illustrations/insects/common-blue.svg"
+    },
+    {
+        "id": "luna-moth",
+        "word": "Lunamotte",
+        "level": 4,
+        "image": "/illustrations/insects/luna-moth.svg"
+    },
+    {
+        "id": "hawk-moth",
+        "word": "Schwärmer",
+        "level": 4,
+        "image": "/illustrations/insects/hawk-moth.svg"
+    },
+    {
+        "id": "clothes-moth",
+        "word": "Kleidermotte",
+        "level": 4,
+        "image": "/illustrations/insects/clothes-moth.svg"
+    },
+    {
+        "id": "mealworm",
+        "word": "Mehlwurm",
+        "level": 4,
+        "image": "/illustrations/insects/mealworm.svg"
+    },
+    {
+        "id": "rose-chafer",
+        "word": "Rosenkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/rose-chafer.svg"
+    },
+    {
+        "id": "longhorn-beetle",
+        "word": "Bockkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/longhorn-beetle.svg"
+    },
+    {
+        "id": "bark-beetle",
+        "word": "Borkenkäfer",
+        "level": 4,
+        "image": "/illustrations/insects/bark-beetle.svg"
+    },
+    {
+        "id": "water-boatman",
+        "word": "Ruderwanze",
+        "level": 4,
+        "image": "/illustrations/insects/water-boatman.svg"
+    },
+    {
+        "id": "backswimmer",
+        "word": "Rückenschwimmer",
+        "level": 4,
+        "image": "/illustrations/insects/backswimmer.svg"
+    },
+    {
+        "id": "mole-cricket",
+        "word": "Maulwurfsgrille",
+        "level": 4,
+        "image": "/illustrations/insects/mole-cricket.svg"
+    },
+    {
+        "id": "katydid",
+        "word": "Laubheuschrecke",
+        "level": 4,
+        "image": "/illustrations/insects/katydid.svg"
+    },
+    {
+        "id": "monarch-butterfly",
+        "word": "Monarchfalter",
+        "level": 5,
+        "image": "/illustrations/insects/monarch-butterfly.svg"
+    },
+    {
+        "id": "swallowtail",
+        "word": "Schwalbenschwanz",
+        "level": 5,
+        "image": "/illustrations/insects/swallowtail.svg"
+    },
+    {
+        "id": "atlas-moth",
+        "word": "Atlasfalter",
+        "level": 5,
+        "image": "/illustrations/insects/atlas-moth.svg"
+    },
+    {
+        "id": "leaf-insect",
+        "word": "Wandelndes Blatt",
+        "level": 5,
+        "image": "/illustrations/insects/leaf-insect.svg"
+    },
+    {
+        "id": "antlion",
+        "word": "Ameisenjungfer",
+        "level": 5,
+        "image": "/illustrations/insects/antlion.svg"
+    },
+    {
+        "id": "tiger-beetle",
+        "word": "Sandlaufkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/tiger-beetle.svg"
+    },
+    {
+        "id": "horsefly",
+        "word": "Bremse",
+        "level": 5,
+        "image": "/illustrations/insects/horsefly.svg"
+    },
+    {
+        "id": "water-scorpion",
+        "word": "Wasserskorpion",
+        "level": 5,
+        "image": "/illustrations/insects/water-scorpion.svg"
+    },
+    {
+        "id": "orchid-mantis",
+        "word": "Orchideenmantis",
+        "level": 5,
+        "image": "/illustrations/insects/orchid-mantis.svg"
+    },
+    {
+        "id": "ghost-mantis",
+        "word": "Geistermantis",
+        "level": 5,
+        "image": "/illustrations/insects/ghost-mantis.svg"
+    },
+    {
+        "id": "giant-leaf-insect",
+        "word": "Großes Wandelndes Blatt",
+        "level": 5,
+        "image": "/illustrations/insects/giant-leaf-insect.svg"
+    },
+    {
+        "id": "giant-stick-insect",
+        "word": "Riesen-Stabschrecke",
+        "level": 5,
+        "image": "/illustrations/insects/giant-stick-insect.svg"
+    },
+    {
+        "id": "hercules-beetle",
+        "word": "Herkuleskäfer",
+        "level": 5,
+        "image": "/illustrations/insects/hercules-beetle.svg"
+    },
+    {
+        "id": "goliath-beetle",
+        "word": "Goliathkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/goliath-beetle.svg"
+    },
+    {
+        "id": "jewel-beetle",
+        "word": "Prachtkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/jewel-beetle.svg"
+    },
+    {
+        "id": "bombardier-beetle",
+        "word": "Bombardierkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/bombardier-beetle.svg"
+    },
+    {
+        "id": "blister-beetle",
+        "word": "Ölkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/blister-beetle.svg"
+    },
+    {
+        "id": "colorado-potato-beetle",
+        "word": "Kartoffelkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/colorado-potato-beetle.svg"
+    },
+    {
+        "id": "seven-spot-ladybird",
+        "word": "Siebenpunkt-Marienkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/seven-spot-ladybird.svg"
+    },
+    {
+        "id": "two-spot-ladybird",
+        "word": "Zweipunkt-Marienkäfer",
+        "level": 5,
+        "image": "/illustrations/insects/two-spot-ladybird.svg"
+    },
+    {
+        "id": "blue-morpho",
+        "word": "Blauer Morphofalter",
+        "level": 5,
+        "image": "/illustrations/insects/blue-morpho.svg"
+    },
+    {
+        "id": "glasswing-butterfly",
+        "word": "Glasflügelfalter",
+        "level": 5,
+        "image": "/illustrations/insects/glasswing-butterfly.svg"
+    },
+    {
+        "id": "owl-butterfly",
+        "word": "Eulenfalter",
+        "level": 5,
+        "image": "/illustrations/insects/owl-butterfly.svg"
+    },
+    {
+        "id": "death-head-hawk-moth",
+        "word": "Totenkopfschwärmer",
+        "level": 5,
+        "image": "/illustrations/insects/death-head-hawk-moth.svg"
+    },
+    {
+        "id": "hummingbird-hawk-moth",
+        "word": "Taubenschwänzchen",
+        "level": 5,
+        "image": "/illustrations/insects/hummingbird-hawk-moth.svg"
+    },
+    {
+        "id": "emperor-moth",
+        "word": "Kleines Nachtpfauenauge",
+        "level": 5,
+        "image": "/illustrations/insects/emperor-moth.svg"
+    },
+    {
+        "id": "robber-fly",
+        "word": "Raubfliege",
+        "level": 5,
+        "image": "/illustrations/insects/robber-fly.svg"
+    },
+    {
+        "id": "crane-fly",
+        "word": "Schnake",
+        "level": 5,
+        "image": "/illustrations/insects/crane-fly.svg"
+    },
+    {
+        "id": "scorpionfly",
+        "word": "Skorpionsfliege",
+        "level": 5,
+        "image": "/illustrations/insects/scorpionfly.svg"
+    },
+    {
+        "id": "giant-water-bug",
+        "word": "Riesenwasserwanze",
+        "level": 5,
+        "image": "/illustrations/insects/giant-water-bug.svg"
+    }
+]

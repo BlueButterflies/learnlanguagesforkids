@@ -1,0 +1,362 @@
+[
+    {
+        "id": "sunny",
+        "word": "Слънчево",
+        "level": 1,
+        "icon": "☀️"
+    },
+    {
+        "id": "cloudy",
+        "word": "Облачно",
+        "level": 1,
+        "icon": "☁️"
+    },
+    {
+        "id": "rain",
+        "word": "Дъжд",
+        "level": 1,
+        "icon": "🌧️"
+    },
+    {
+        "id": "snow",
+        "word": "Сняг",
+        "level": 1,
+        "icon": "❄️"
+    },
+    {
+        "id": "wind",
+        "word": "Вятър",
+        "level": 1,
+        "icon": "💨"
+    },
+    {
+        "id": "fog",
+        "word": "Мъгла",
+        "level": 1,
+        "icon": "🌫️"
+    },
+    {
+        "id": "hot",
+        "word": "Горещо",
+        "level": 2,
+        "icon": "🥵"
+    },
+    {
+        "id": "cold",
+        "word": "Студено",
+        "level": 2,
+        "icon": "🥶"
+    },
+    {
+        "id": "warm",
+        "word": "Топло",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cool",
+        "word": "Хладно",
+        "level": 2,
+        "icon": "🌡️"
+    },
+    {
+        "id": "cloud",
+        "word": "Облак",
+        "level": 2,
+        "icon": "☁️"
+    },
+    {
+        "id": "storm",
+        "word": "Буря",
+        "level": 2,
+        "icon": "⛈️"
+    },
+    {
+        "id": "rainbow",
+        "word": "Дъга",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "ice",
+        "word": "Лед",
+        "level": 2,
+        "icon": "🧊"
+    },
+    {
+        "id": "umbrella",
+        "word": "Чадър",
+        "level": 2,
+        "icon": "☂️"
+    },
+    {
+        "id": "thunder",
+        "word": "Гръм",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "lightning",
+        "word": "Светкавица",
+        "level": 3,
+        "icon": "⚡"
+    },
+    {
+        "id": "hail",
+        "word": "Градушка",
+        "level": 3,
+        "image": "/illustrations/weather/hail.svg"
+    },
+    {
+        "id": "snowflake",
+        "word": "Снежинка",
+        "level": 3,
+        "icon": "❄️"
+    },
+    {
+        "id": "frost",
+        "word": "Слана",
+        "level": 3,
+        "image": "/illustrations/weather/frost.svg"
+    },
+    {
+        "id": "drizzle",
+        "word": "Ръмеж",
+        "level": 3,
+        "icon": "🌧️"
+    },
+    {
+        "id": "shower",
+        "word": "Краткотраен дъжд",
+        "level": 3,
+        "icon": "🌦️"
+    },
+    {
+        "id": "breeze",
+        "word": "Лек вятър",
+        "level": 3,
+        "icon": "🍃"
+    },
+    {
+        "id": "heat",
+        "word": "Горещина",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "temperature",
+        "word": "Температура",
+        "level": 3,
+        "icon": "🌡️"
+    },
+    {
+        "id": "sunshine",
+        "word": "Слънчева светлина",
+        "level": 3,
+        "icon": "☀️"
+    },
+    {
+        "id": "thunderstorm",
+        "word": "Гръмотевична буря",
+        "level": 3,
+        "icon": "⛈️"
+    },
+    {
+        "id": "weather-forecast",
+        "word": "Прогноза за времето",
+        "level": 4,
+        "image": "/illustrations/weather/weather-forecast.svg"
+    },
+    {
+        "id": "thermometer",
+        "word": "Термометър",
+        "level": 4,
+        "icon": "🌡️"
+    },
+    {
+        "id": "clear-sky",
+        "word": "Ясно небе",
+        "level": 4,
+        "icon": "☀️"
+    },
+    {
+        "id": "partly-cloudy",
+        "word": "Частично облачно",
+        "level": 4,
+        "icon": "⛅"
+    },
+    {
+        "id": "heavy-rain",
+        "word": "Силен дъжд",
+        "level": 4,
+        "icon": "🌧️"
+    },
+    {
+        "id": "strong-wind",
+        "word": "Силен вятър",
+        "level": 4,
+        "icon": "💨"
+    },
+    {
+        "id": "snowstorm",
+        "word": "Снежна буря",
+        "level": 4,
+        "image": "/illustrations/weather/snowstorm.svg"
+    },
+    {
+        "id": "heatwave",
+        "word": "Гореща вълна",
+        "level": 4,
+        "image": "/illustrations/weather/heatwave.svg"
+    },
+    {
+        "id": "freezing",
+        "word": "Мразовито",
+        "level": 4,
+        "icon": "🥶"
+    },
+    {
+        "id": "humidity",
+        "word": "Влажност",
+        "level": 4,
+        "image": "/illustrations/weather/humidity.svg"
+    },
+    {
+        "id": "dew",
+        "word": "Роса",
+        "level": 4,
+        "image": "/illustrations/weather/dew.svg"
+    },
+    {
+        "id": "weather-warning",
+        "word": "Предупреждение за опасно време",
+        "level": 4,
+        "icon": "⚠️"
+    },
+    {
+        "id": "wet-roads",
+        "word": "Мокри пътища",
+        "level": 4,
+        "image": "/illustrations/weather/wet-roads.svg"
+    },
+    {
+        "id": "icy-roads",
+        "word": "Заледени пътища",
+        "level": 4,
+        "image": "/illustrations/weather/icy-roads.svg"
+    },
+    {
+        "id": "shade",
+        "word": "Сянка",
+        "level": 4,
+        "image": "/illustrations/weather/shade.svg"
+    },
+    {
+        "id": "what-s-the-weather-like",
+        "word": "Какво е времето?",
+        "level": 5,
+        "image": "/illustrations/weather/what-s-the-weather-like.svg"
+    },
+    {
+        "id": "it-s-raining",
+        "word": "Вали дъжд.",
+        "level": 5,
+        "icon": "🌧️"
+    },
+    {
+        "id": "it-s-snowing",
+        "word": "Вали сняг.",
+        "level": 5,
+        "icon": "❄️"
+    },
+    {
+        "id": "it-s-windy",
+        "word": "Духа вятър.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-sunny-today",
+        "word": "Днес е слънчево.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "it-s-getting-colder",
+        "word": "Става по-студено.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-colder.svg"
+    },
+    {
+        "id": "it-s-getting-warmer",
+        "word": "Става по-топло.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-getting-warmer.svg"
+    },
+    {
+        "id": "will-it-rain-tomorrow",
+        "word": "Ще вали ли утре?",
+        "level": 5,
+        "image": "/illustrations/weather/will-it-rain-tomorrow.svg"
+    },
+    {
+        "id": "take-an-umbrella",
+        "word": "Вземи чадър.",
+        "level": 5,
+        "icon": "☂️"
+    },
+    {
+        "id": "wear-a-warm-coat",
+        "word": "Облечи топло палто.",
+        "level": 5,
+        "icon": "🧥"
+    },
+    {
+        "id": "the-sky-is-clear",
+        "word": "Небето е ясно.",
+        "level": 5,
+        "image": "/illustrations/weather/the-sky-is-clear.svg"
+    },
+    {
+        "id": "the-sun-is-shining",
+        "word": "Слънцето грее.",
+        "level": 5,
+        "icon": "☀️"
+    },
+    {
+        "id": "the-wind-is-blowing",
+        "word": "Вятърът духа.",
+        "level": 5,
+        "icon": "💨"
+    },
+    {
+        "id": "it-s-ten-degrees",
+        "word": "Температурата е десет градуса.",
+        "level": 5,
+        "icon": "🌡️"
+    },
+    {
+        "id": "it-s-too-hot-outside",
+        "word": "Навън е прекалено горещо.",
+        "level": 5,
+        "image": "/illustrations/weather/it-s-too-hot-outside.svg"
+    },
+    {
+        "id": "the-rain-has-stopped",
+        "word": "Дъждът спря.",
+        "level": 5,
+        "image": "/illustrations/weather/the-rain-has-stopped.svg"
+    },
+    {
+        "id": "there-is-a-rainbow",
+        "word": "Има дъга.",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "let-s-check-the-forecast",
+        "word": "Да проверим прогнозата.",
+        "level": 5,
+        "image": "/illustrations/weather/let-s-check-the-forecast.svg"
+    }
+]

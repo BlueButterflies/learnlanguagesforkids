@@ -1,0 +1,602 @@
+[
+    {
+        "id": "tree",
+        "word": "Tree",
+        "level": 1,
+        "icon": "🌳"
+    },
+    {
+        "id": "flower",
+        "word": "Flower",
+        "level": 1,
+        "icon": "🌷"
+    },
+    {
+        "id": "grass",
+        "word": "Grass",
+        "level": 1,
+        "icon": "🌱"
+    },
+    {
+        "id": "leaf",
+        "word": "Leaf",
+        "level": 1,
+        "icon": "🍃"
+    },
+    {
+        "id": "water",
+        "word": "Water",
+        "level": 1,
+        "icon": "💧"
+    },
+    {
+        "id": "stone",
+        "word": "Stone",
+        "level": 1,
+        "icon": "🪨"
+    },
+    {
+        "id": "sun",
+        "word": "Sun",
+        "level": 1,
+        "icon": "☀️"
+    },
+    {
+        "id": "moon",
+        "word": "Moon",
+        "level": 1,
+        "icon": "🌙"
+    },
+    {
+        "id": "soil",
+        "word": "Soil",
+        "level": 1,
+        "image": "/illustrations/nature/soil.svg"
+    },
+    {
+        "id": "plant",
+        "word": "Plant",
+        "level": 1,
+        "icon": "🪴"
+    },
+    {
+        "id": "forest",
+        "word": "Forest",
+        "level": 2,
+        "icon": "🌲"
+    },
+    {
+        "id": "mountain",
+        "word": "Mountain",
+        "level": 2,
+        "icon": "⛰️"
+    },
+    {
+        "id": "river",
+        "word": "River",
+        "level": 2,
+        "image": "/illustrations/nature/river.svg"
+    },
+    {
+        "id": "lake",
+        "word": "Lake",
+        "level": 2,
+        "image": "/illustrations/nature/lake.svg"
+    },
+    {
+        "id": "sea",
+        "word": "Sea",
+        "level": 2,
+        "icon": "🌊"
+    },
+    {
+        "id": "beach",
+        "word": "Beach",
+        "level": 2,
+        "icon": "🏖️"
+    },
+    {
+        "id": "sand",
+        "word": "Sand",
+        "level": 2,
+        "image": "/illustrations/nature/sand.svg"
+    },
+    {
+        "id": "hill",
+        "word": "Hill",
+        "level": 2,
+        "image": "/illustrations/nature/hill.svg"
+    },
+    {
+        "id": "seed",
+        "word": "Seed",
+        "level": 2,
+        "image": "/illustrations/nature/seed.svg"
+    },
+    {
+        "id": "root",
+        "word": "Root",
+        "level": 2,
+        "image": "/illustrations/nature/root.svg"
+    },
+    {
+        "id": "branch",
+        "word": "Branch",
+        "level": 2,
+        "image": "/illustrations/nature/branch.svg"
+    },
+    {
+        "id": "trunk",
+        "word": "Trunk",
+        "level": 2,
+        "icon": "🪵"
+    },
+    {
+        "id": "bush",
+        "word": "Bush",
+        "level": 2,
+        "image": "/illustrations/nature/bush.svg"
+    },
+    {
+        "id": "mushroom",
+        "word": "Mushroom",
+        "level": 2,
+        "icon": "🍄"
+    },
+    {
+        "id": "field",
+        "word": "Field",
+        "level": 2,
+        "image": "/illustrations/nature/field.svg"
+    },
+    {
+        "id": "valley",
+        "word": "Valley",
+        "level": 3,
+        "image": "/illustrations/nature/valley.svg"
+    },
+    {
+        "id": "waterfall",
+        "word": "Waterfall",
+        "level": 3,
+        "image": "/illustrations/nature/waterfall.svg"
+    },
+    {
+        "id": "stream",
+        "word": "Stream",
+        "level": 3,
+        "image": "/illustrations/nature/stream.svg"
+    },
+    {
+        "id": "pond",
+        "word": "Pond",
+        "level": 3,
+        "image": "/illustrations/nature/pond.svg"
+    },
+    {
+        "id": "island",
+        "word": "Island",
+        "level": 3,
+        "icon": "🏝️"
+    },
+    {
+        "id": "cave",
+        "word": "Cave",
+        "level": 3,
+        "image": "/illustrations/nature/cave.svg"
+    },
+    {
+        "id": "desert",
+        "word": "Desert",
+        "level": 3,
+        "icon": "🏜️"
+    },
+    {
+        "id": "meadow",
+        "word": "Meadow",
+        "level": 3,
+        "image": "/illustrations/nature/meadow.svg"
+    },
+    {
+        "id": "rock",
+        "word": "Rock",
+        "level": 3,
+        "icon": "🪨"
+    },
+    {
+        "id": "cliff",
+        "word": "Cliff",
+        "level": 3,
+        "image": "/illustrations/nature/cliff.svg"
+    },
+    {
+        "id": "coast",
+        "word": "Coast",
+        "level": 3,
+        "image": "/illustrations/nature/coast.svg"
+    },
+    {
+        "id": "path",
+        "word": "Path",
+        "level": 3,
+        "image": "/illustrations/nature/path.svg"
+    },
+    {
+        "id": "forest-floor",
+        "word": "Forest floor",
+        "level": 3,
+        "image": "/illustrations/nature/forest-floor.svg"
+    },
+    {
+        "id": "bark",
+        "word": "Bark",
+        "level": 3,
+        "image": "/illustrations/nature/bark.svg"
+    },
+    {
+        "id": "petal",
+        "word": "Petal",
+        "level": 3,
+        "image": "/illustrations/nature/petal.svg"
+    },
+    {
+        "id": "stem",
+        "word": "Stem",
+        "level": 3,
+        "image": "/illustrations/nature/stem.svg"
+    },
+    {
+        "id": "bud",
+        "word": "Bud",
+        "level": 3,
+        "image": "/illustrations/nature/bud.svg"
+    },
+    {
+        "id": "thorn",
+        "word": "Thorn",
+        "level": 3,
+        "image": "/illustrations/nature/thorn.svg"
+    },
+    {
+        "id": "pine-cone",
+        "word": "Pine cone",
+        "level": 3,
+        "image": "/illustrations/nature/pine-cone.svg"
+    },
+    {
+        "id": "moss",
+        "word": "Moss",
+        "level": 3,
+        "image": "/illustrations/nature/moss.svg"
+    },
+    {
+        "id": "oak",
+        "word": "Oak",
+        "level": 4,
+        "image": "/illustrations/nature/oak.svg"
+    },
+    {
+        "id": "pine",
+        "word": "Pine",
+        "level": 4,
+        "icon": "🌲"
+    },
+    {
+        "id": "birch",
+        "word": "Birch",
+        "level": 4,
+        "image": "/illustrations/nature/birch.svg"
+    },
+    {
+        "id": "willow",
+        "word": "Willow",
+        "level": 4,
+        "image": "/illustrations/nature/willow.svg"
+    },
+    {
+        "id": "palm-tree",
+        "word": "Palm tree",
+        "level": 4,
+        "icon": "🌴"
+    },
+    {
+        "id": "cactus",
+        "word": "Cactus",
+        "level": 4,
+        "icon": "🌵"
+    },
+    {
+        "id": "fern",
+        "word": "Fern",
+        "level": 4,
+        "image": "/illustrations/nature/fern.svg"
+    },
+    {
+        "id": "ivy",
+        "word": "Ivy",
+        "level": 4,
+        "image": "/illustrations/nature/ivy.svg"
+    },
+    {
+        "id": "bamboo",
+        "word": "Bamboo",
+        "level": 4,
+        "icon": "🎋"
+    },
+    {
+        "id": "rose",
+        "word": "Rose",
+        "level": 4,
+        "icon": "🌹"
+    },
+    {
+        "id": "tulip",
+        "word": "Tulip",
+        "level": 4,
+        "icon": "🌷"
+    },
+    {
+        "id": "sunflower",
+        "word": "Sunflower",
+        "level": 4,
+        "icon": "🌻"
+    },
+    {
+        "id": "daisy",
+        "word": "Daisy",
+        "level": 4,
+        "image": "/illustrations/nature/daisy.svg"
+    },
+    {
+        "id": "lavender",
+        "word": "Lavender",
+        "level": 4,
+        "image": "/illustrations/nature/lavender.svg"
+    },
+    {
+        "id": "water-lily",
+        "word": "Water lily",
+        "level": 4,
+        "image": "/illustrations/nature/water-lily.svg"
+    },
+    {
+        "id": "orchid",
+        "word": "Orchid",
+        "level": 4,
+        "image": "/illustrations/nature/orchid.svg"
+    },
+    {
+        "id": "clover",
+        "word": "Clover",
+        "level": 4,
+        "icon": "☘️"
+    },
+    {
+        "id": "volcano",
+        "word": "Volcano",
+        "level": 4,
+        "icon": "🌋"
+    },
+    {
+        "id": "glacier",
+        "word": "Glacier",
+        "level": 4,
+        "image": "/illustrations/nature/glacier.svg"
+    },
+    {
+        "id": "swamp",
+        "word": "Swamp",
+        "level": 4,
+        "image": "/illustrations/nature/swamp.svg"
+    },
+    {
+        "id": "rainforest",
+        "word": "Rainforest",
+        "level": 4,
+        "image": "/illustrations/nature/rainforest.svg"
+    },
+    {
+        "id": "savanna",
+        "word": "Savanna",
+        "level": 4,
+        "image": "/illustrations/nature/savanna.svg"
+    },
+    {
+        "id": "dune",
+        "word": "Dune",
+        "level": 4,
+        "image": "/illustrations/nature/dune.svg"
+    },
+    {
+        "id": "bay",
+        "word": "Bay",
+        "level": 4,
+        "image": "/illustrations/nature/bay.svg"
+    },
+    {
+        "id": "reef",
+        "word": "Reef",
+        "level": 4,
+        "icon": "🪸"
+    },
+    {
+        "id": "nature",
+        "word": "Nature",
+        "level": 5,
+        "image": "/illustrations/nature/nature.svg"
+    },
+    {
+        "id": "environment",
+        "word": "Environment",
+        "level": 5,
+        "image": "/illustrations/nature/environment.svg"
+    },
+    {
+        "id": "landscape",
+        "word": "Landscape",
+        "level": 5,
+        "image": "/illustrations/nature/landscape.svg"
+    },
+    {
+        "id": "habitat",
+        "word": "Habitat",
+        "level": 5,
+        "image": "/illustrations/nature/habitat.svg"
+    },
+    {
+        "id": "wildlife",
+        "word": "Wildlife",
+        "level": 5,
+        "image": "/illustrations/nature/wildlife.svg"
+    },
+    {
+        "id": "vegetation",
+        "word": "Vegetation",
+        "level": 5,
+        "image": "/illustrations/nature/vegetation.svg"
+    },
+    {
+        "id": "fresh-water",
+        "word": "Fresh water",
+        "level": 5,
+        "image": "/illustrations/nature/fresh-water.svg"
+    },
+    {
+        "id": "salt-water",
+        "word": "Salt water",
+        "level": 5,
+        "image": "/illustrations/nature/salt-water.svg"
+    },
+    {
+        "id": "spring-water",
+        "word": "Spring water",
+        "level": 5,
+        "image": "/illustrations/nature/spring-water.svg"
+    },
+    {
+        "id": "mountain-peak",
+        "word": "Mountain peak",
+        "level": 5,
+        "image": "/illustrations/nature/mountain-peak.svg"
+    },
+    {
+        "id": "river-bank",
+        "word": "River bank",
+        "level": 5,
+        "image": "/illustrations/nature/river-bank.svg"
+    },
+    {
+        "id": "forest-edge",
+        "word": "Forest edge",
+        "level": 5,
+        "image": "/illustrations/nature/forest-edge.svg"
+    },
+    {
+        "id": "shade",
+        "word": "Shade",
+        "level": 5,
+        "image": "/illustrations/nature/shade.svg"
+    },
+    {
+        "id": "sunlight",
+        "word": "Sunlight",
+        "level": 5,
+        "image": "/illustrations/nature/sunlight.svg"
+    },
+    {
+        "id": "plant-growth",
+        "word": "Plant growth",
+        "level": 5,
+        "image": "/illustrations/nature/plant-growth.svg"
+    },
+    {
+        "id": "flowering",
+        "word": "Flowering",
+        "level": 5,
+        "image": "/illustrations/nature/flowering.svg"
+    },
+    {
+        "id": "pollen",
+        "word": "Pollen",
+        "level": 5,
+        "image": "/illustrations/nature/pollen.svg"
+    },
+    {
+        "id": "nectar",
+        "word": "Nectar",
+        "level": 5,
+        "image": "/illustrations/nature/nectar.svg"
+    },
+    {
+        "id": "compost",
+        "word": "Compost",
+        "level": 5,
+        "image": "/illustrations/nature/compost.svg"
+    },
+    {
+        "id": "recycling",
+        "word": "Recycling",
+        "level": 5,
+        "icon": "♻️"
+    },
+    {
+        "id": "litter",
+        "word": "Litter",
+        "level": 5,
+        "image": "/illustrations/nature/litter.svg"
+    },
+    {
+        "id": "pollution",
+        "word": "Pollution",
+        "level": 5,
+        "image": "/illustrations/nature/pollution.svg"
+    },
+    {
+        "id": "clean-air",
+        "word": "Clean air",
+        "level": 5,
+        "image": "/illustrations/nature/clean-air.svg"
+    },
+    {
+        "id": "clean-water",
+        "word": "Clean water",
+        "level": 5,
+        "image": "/illustrations/nature/clean-water.svg"
+    },
+    {
+        "id": "nature-reserve",
+        "word": "Nature reserve",
+        "level": 5,
+        "image": "/illustrations/nature/nature-reserve.svg"
+    },
+    {
+        "id": "national-park",
+        "word": "National park",
+        "level": 5,
+        "icon": "🏞️"
+    },
+    {
+        "id": "forest-fire",
+        "word": "Forest fire",
+        "level": 5,
+        "image": "/illustrations/nature/forest-fire.svg"
+    },
+    {
+        "id": "deforestation",
+        "word": "Deforestation",
+        "level": 5,
+        "image": "/illustrations/nature/deforestation.svg"
+    },
+    {
+        "id": "nature-protection",
+        "word": "Nature protection",
+        "level": 5,
+        "image": "/illustrations/nature/nature-protection.svg"
+    },
+    {
+        "id": "water-conservation",
+        "word": "Water conservation",
+        "level": 5,
+        "image": "/illustrations/nature/water-conservation.svg"
+    }
+]

@@ -1,0 +1,242 @@
+[
+    {
+        "id": "spring",
+        "word": "Пролет",
+        "icon": "🌷",
+        "level": 1
+    },
+    {
+        "id": "summer",
+        "word": "Лято",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "autumn",
+        "word": "Есен",
+        "icon": "🍂",
+        "level": 1
+    },
+    {
+        "id": "winter",
+        "word": "Зима",
+        "icon": "❄️",
+        "level": 1
+    },
+    {
+        "id": "spring-flowers",
+        "word": "Пролетни цветя",
+        "icon": "🌷",
+        "level": 2
+    },
+    {
+        "id": "summer-heat",
+        "word": "Лятна жега",
+        "icon": "☀️",
+        "level": 2
+    },
+    {
+        "id": "autumn-leaves",
+        "word": "Есенни листа",
+        "icon": "🍂",
+        "level": 2
+    },
+    {
+        "id": "winter-snow",
+        "word": "Зимен сняг",
+        "icon": "❄️",
+        "level": 2
+    },
+    {
+        "id": "long-days",
+        "word": "Дълги дни",
+        "icon": "🌞",
+        "level": 2
+    },
+    {
+        "id": "short-days",
+        "word": "Къси дни",
+        "icon": "🌙",
+        "level": 2
+    },
+    {
+        "id": "plant-flowers",
+        "word": "Засаждам цветя",
+        "icon": "🌱",
+        "level": 3
+    },
+    {
+        "id": "fly-kite",
+        "word": "Пускам хвърчило",
+        "icon": "🪁",
+        "level": 3
+    },
+    {
+        "id": "go-swimming",
+        "word": "Отивам да плувам",
+        "icon": "🏊",
+        "level": 3
+    },
+    {
+        "id": "eat-ice-cream",
+        "word": "Ям сладолед",
+        "icon": "🍦",
+        "level": 3
+    },
+    {
+        "id": "collect-leaves",
+        "word": "Събирам листа",
+        "icon": "🍁",
+        "level": 3
+    },
+    {
+        "id": "pick-apples",
+        "word": "Бера ябълки",
+        "icon": "🍎",
+        "level": 3
+    },
+    {
+        "id": "build-snowman",
+        "word": "Правя снежен човек",
+        "icon": "⛄",
+        "level": 3
+    },
+    {
+        "id": "go-sledging",
+        "word": "Карам шейна",
+        "icon": "🛷",
+        "level": 3
+    },
+    {
+        "id": "flowers-bloom",
+        "word": "Цветята цъфтят",
+        "icon": "🌸",
+        "level": 4
+    },
+    {
+        "id": "birds-return",
+        "word": "Птиците се завръщат",
+        "icon": "🐦",
+        "level": 4
+    },
+    {
+        "id": "new-leaves",
+        "word": "Поникват нови листа",
+        "icon": "🌿",
+        "level": 4
+    },
+    {
+        "id": "fruit-ripens",
+        "word": "Плодовете узряват",
+        "icon": "🍑",
+        "level": 4
+    },
+    {
+        "id": "grass-dries",
+        "word": "Тревата изсъхва",
+        "icon": "🌾",
+        "level": 4
+    },
+    {
+        "id": "leaves-change",
+        "word": "Листата променят цвета си",
+        "icon": "🍁",
+        "level": 4
+    },
+    {
+        "id": "leaves-fall",
+        "word": "Листата падат",
+        "icon": "🍂",
+        "level": 4
+    },
+    {
+        "id": "birds-migrate",
+        "word": "Птиците отлитат",
+        "icon": "🦆",
+        "level": 4
+    },
+    {
+        "id": "water-freezes",
+        "word": "Водата замръзва",
+        "icon": "🧊",
+        "level": 4
+    },
+    {
+        "id": "snow-melts",
+        "word": "Снегът се топи",
+        "icon": "❄️",
+        "level": 4
+    },
+    {
+        "id": "favourite-season",
+        "word": "Кой е любимият ти сезон?",
+        "icon": "🌈",
+        "level": 5
+    },
+    {
+        "id": "love-spring",
+        "word": "Обичам пролетта.",
+        "icon": "🌷",
+        "level": 5
+    },
+    {
+        "id": "spring-warmer",
+        "word": "През пролетта става по-топло.",
+        "icon": "🌡️",
+        "level": 5
+    },
+    {
+        "id": "summer-holidays",
+        "word": "Лятната ваканция започна.",
+        "icon": "🏖️",
+        "level": 5
+    },
+    {
+        "id": "summer-outside",
+        "word": "През лятото играем навън.",
+        "icon": "⚽",
+        "level": 5
+    },
+    {
+        "id": "summer-hat",
+        "word": "През лятото нося шапка за слънце.",
+        "icon": "👒",
+        "level": 5
+    },
+    {
+        "id": "autumn-cooler",
+        "word": "През есента става по-хладно.",
+        "icon": "🍂",
+        "level": 5
+    },
+    {
+        "id": "autumn-walk",
+        "word": "През есента ходим на разходки.",
+        "icon": "🚶",
+        "level": 5
+    },
+    {
+        "id": "winter-coat",
+        "word": "През зимата нося топло палто.",
+        "icon": "🧥",
+        "level": 5
+    },
+    {
+        "id": "winter-dark",
+        "word": "През зимата се стъмва рано.",
+        "icon": "🌙",
+        "level": 5
+    },
+    {
+        "id": "next-season",
+        "word": "Кой сезон идва след това?",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "four-seasons",
+        "word": "В годината има четири сезона.",
+        "icon": "🗓️",
+        "level": 5
+    }
+]

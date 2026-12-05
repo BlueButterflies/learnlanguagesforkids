@@ -1,0 +1,242 @@
+[
+    {
+        "id": "spring",
+        "word": "Spring",
+        "icon": "🌷",
+        "level": 1
+    },
+    {
+        "id": "summer",
+        "word": "Summer",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "autumn",
+        "word": "Autumn",
+        "icon": "🍂",
+        "level": 1
+    },
+    {
+        "id": "winter",
+        "word": "Winter",
+        "icon": "❄️",
+        "level": 1
+    },
+    {
+        "id": "spring-flowers",
+        "word": "Spring flowers",
+        "icon": "🌷",
+        "level": 2
+    },
+    {
+        "id": "summer-heat",
+        "word": "Summer heat",
+        "icon": "☀️",
+        "level": 2
+    },
+    {
+        "id": "autumn-leaves",
+        "word": "Autumn leaves",
+        "icon": "🍂",
+        "level": 2
+    },
+    {
+        "id": "winter-snow",
+        "word": "Winter snow",
+        "icon": "❄️",
+        "level": 2
+    },
+    {
+        "id": "long-days",
+        "word": "Long days",
+        "icon": "🌞",
+        "level": 2
+    },
+    {
+        "id": "short-days",
+        "word": "Short days",
+        "icon": "🌙",
+        "level": 2
+    },
+    {
+        "id": "plant-flowers",
+        "word": "Plant flowers",
+        "icon": "🌱",
+        "level": 3
+    },
+    {
+        "id": "fly-kite",
+        "word": "Fly a kite",
+        "icon": "🪁",
+        "level": 3
+    },
+    {
+        "id": "go-swimming",
+        "word": "Go swimming",
+        "icon": "🏊",
+        "level": 3
+    },
+    {
+        "id": "eat-ice-cream",
+        "word": "Eat ice cream",
+        "icon": "🍦",
+        "level": 3
+    },
+    {
+        "id": "collect-leaves",
+        "word": "Collect leaves",
+        "icon": "🍁",
+        "level": 3
+    },
+    {
+        "id": "pick-apples",
+        "word": "Pick apples",
+        "icon": "🍎",
+        "level": 3
+    },
+    {
+        "id": "build-snowman",
+        "word": "Build a snowman",
+        "icon": "⛄",
+        "level": 3
+    },
+    {
+        "id": "go-sledging",
+        "word": "Go sledging",
+        "icon": "🛷",
+        "level": 3
+    },
+    {
+        "id": "flowers-bloom",
+        "word": "Flowers bloom",
+        "icon": "🌸",
+        "level": 4
+    },
+    {
+        "id": "birds-return",
+        "word": "Birds return",
+        "icon": "🐦",
+        "level": 4
+    },
+    {
+        "id": "new-leaves",
+        "word": "New leaves grow",
+        "icon": "🌿",
+        "level": 4
+    },
+    {
+        "id": "fruit-ripens",
+        "word": "Fruit ripens",
+        "icon": "🍑",
+        "level": 4
+    },
+    {
+        "id": "grass-dries",
+        "word": "Grass dries out",
+        "icon": "🌾",
+        "level": 4
+    },
+    {
+        "id": "leaves-change",
+        "word": "Leaves change colour",
+        "icon": "🍁",
+        "level": 4
+    },
+    {
+        "id": "leaves-fall",
+        "word": "Leaves fall",
+        "icon": "🍂",
+        "level": 4
+    },
+    {
+        "id": "birds-migrate",
+        "word": "Birds migrate",
+        "icon": "🦆",
+        "level": 4
+    },
+    {
+        "id": "water-freezes",
+        "word": "Water freezes",
+        "icon": "🧊",
+        "level": 4
+    },
+    {
+        "id": "snow-melts",
+        "word": "Snow melts",
+        "icon": "❄️",
+        "level": 4
+    },
+    {
+        "id": "favourite-season",
+        "word": "What is your favourite season?",
+        "icon": "🌈",
+        "level": 5
+    },
+    {
+        "id": "love-spring",
+        "word": "I love spring.",
+        "icon": "🌷",
+        "level": 5
+    },
+    {
+        "id": "spring-warmer",
+        "word": "It gets warmer in spring.",
+        "icon": "🌡️",
+        "level": 5
+    },
+    {
+        "id": "summer-holidays",
+        "word": "The summer holidays are here.",
+        "icon": "🏖️",
+        "level": 5
+    },
+    {
+        "id": "summer-outside",
+        "word": "We play outside in summer.",
+        "icon": "⚽",
+        "level": 5
+    },
+    {
+        "id": "summer-hat",
+        "word": "I wear a sun hat in summer.",
+        "icon": "👒",
+        "level": 5
+    },
+    {
+        "id": "autumn-cooler",
+        "word": "It gets cooler in autumn.",
+        "icon": "🍂",
+        "level": 5
+    },
+    {
+        "id": "autumn-walk",
+        "word": "We go for walks in autumn.",
+        "icon": "🚶",
+        "level": 5
+    },
+    {
+        "id": "winter-coat",
+        "word": "I wear a warm coat in winter.",
+        "icon": "🧥",
+        "level": 5
+    },
+    {
+        "id": "winter-dark",
+        "word": "It gets dark early in winter.",
+        "icon": "🌙",
+        "level": 5
+    },
+    {
+        "id": "next-season",
+        "word": "Which season comes next?",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "four-seasons",
+        "word": "There are four seasons in a year.",
+        "icon": "🗓️",
+        "level": 5
+    }
+]

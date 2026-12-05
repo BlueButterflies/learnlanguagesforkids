@@ -1,0 +1,242 @@
+[
+    {
+        "id": "spring",
+        "word": "Primavera",
+        "icon": "🌷",
+        "level": 1
+    },
+    {
+        "id": "summer",
+        "word": "Estate",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "autumn",
+        "word": "Autunno",
+        "icon": "🍂",
+        "level": 1
+    },
+    {
+        "id": "winter",
+        "word": "Inverno",
+        "icon": "❄️",
+        "level": 1
+    },
+    {
+        "id": "spring-flowers",
+        "word": "Fiori primaverili",
+        "icon": "🌷",
+        "level": 2
+    },
+    {
+        "id": "summer-heat",
+        "word": "Caldo estivo",
+        "icon": "☀️",
+        "level": 2
+    },
+    {
+        "id": "autumn-leaves",
+        "word": "Foglie autunnali",
+        "icon": "🍂",
+        "level": 2
+    },
+    {
+        "id": "winter-snow",
+        "word": "Neve invernale",
+        "icon": "❄️",
+        "level": 2
+    },
+    {
+        "id": "long-days",
+        "word": "Giornate lunghe",
+        "icon": "🌞",
+        "level": 2
+    },
+    {
+        "id": "short-days",
+        "word": "Giornate corte",
+        "icon": "🌙",
+        "level": 2
+    },
+    {
+        "id": "plant-flowers",
+        "word": "Piantare fiori",
+        "icon": "🌱",
+        "level": 3
+    },
+    {
+        "id": "fly-kite",
+        "word": "Far volare un aquilone",
+        "icon": "🪁",
+        "level": 3
+    },
+    {
+        "id": "go-swimming",
+        "word": "Andare a nuotare",
+        "icon": "🏊",
+        "level": 3
+    },
+    {
+        "id": "eat-ice-cream",
+        "word": "Mangiare il gelato",
+        "icon": "🍦",
+        "level": 3
+    },
+    {
+        "id": "collect-leaves",
+        "word": "Raccogliere foglie",
+        "icon": "🍁",
+        "level": 3
+    },
+    {
+        "id": "pick-apples",
+        "word": "Raccogliere mele",
+        "icon": "🍎",
+        "level": 3
+    },
+    {
+        "id": "build-snowman",
+        "word": "Fare un pupazzo di neve",
+        "icon": "⛄",
+        "level": 3
+    },
+    {
+        "id": "go-sledging",
+        "word": "Andare in slitta",
+        "icon": "🛷",
+        "level": 3
+    },
+    {
+        "id": "flowers-bloom",
+        "word": "I fiori sbocciano",
+        "icon": "🌸",
+        "level": 4
+    },
+    {
+        "id": "birds-return",
+        "word": "Gli uccelli ritornano",
+        "icon": "🐦",
+        "level": 4
+    },
+    {
+        "id": "new-leaves",
+        "word": "Spuntano nuove foglie",
+        "icon": "🌿",
+        "level": 4
+    },
+    {
+        "id": "fruit-ripens",
+        "word": "La frutta matura",
+        "icon": "🍑",
+        "level": 4
+    },
+    {
+        "id": "grass-dries",
+        "word": "L’erba si secca",
+        "icon": "🌾",
+        "level": 4
+    },
+    {
+        "id": "leaves-change",
+        "word": "Le foglie cambiano colore",
+        "icon": "🍁",
+        "level": 4
+    },
+    {
+        "id": "leaves-fall",
+        "word": "Le foglie cadono",
+        "icon": "🍂",
+        "level": 4
+    },
+    {
+        "id": "birds-migrate",
+        "word": "Gli uccelli migrano",
+        "icon": "🦆",
+        "level": 4
+    },
+    {
+        "id": "water-freezes",
+        "word": "L’acqua gela",
+        "icon": "🧊",
+        "level": 4
+    },
+    {
+        "id": "snow-melts",
+        "word": "La neve si scioglie",
+        "icon": "❄️",
+        "level": 4
+    },
+    {
+        "id": "favourite-season",
+        "word": "Qual è la tua stagione preferita?",
+        "icon": "🌈",
+        "level": 5
+    },
+    {
+        "id": "love-spring",
+        "word": "Adoro la primavera.",
+        "icon": "🌷",
+        "level": 5
+    },
+    {
+        "id": "spring-warmer",
+        "word": "In primavera fa più caldo.",
+        "icon": "🌡️",
+        "level": 5
+    },
+    {
+        "id": "summer-holidays",
+        "word": "Sono arrivate le vacanze estive.",
+        "icon": "🏖️",
+        "level": 5
+    },
+    {
+        "id": "summer-outside",
+        "word": "In estate giochiamo all’aperto.",
+        "icon": "⚽",
+        "level": 5
+    },
+    {
+        "id": "summer-hat",
+        "word": "In estate porto un cappello da sole.",
+        "icon": "👒",
+        "level": 5
+    },
+    {
+        "id": "autumn-cooler",
+        "word": "In autunno fa più fresco.",
+        "icon": "🍂",
+        "level": 5
+    },
+    {
+        "id": "autumn-walk",
+        "word": "In autunno facciamo passeggiate.",
+        "icon": "🚶",
+        "level": 5
+    },
+    {
+        "id": "winter-coat",
+        "word": "In inverno indosso un cappotto caldo.",
+        "icon": "🧥",
+        "level": 5
+    },
+    {
+        "id": "winter-dark",
+        "word": "In inverno fa buio presto.",
+        "icon": "🌙",
+        "level": 5
+    },
+    {
+        "id": "next-season",
+        "word": "Quale stagione viene dopo?",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "four-seasons",
+        "word": "Ci sono quattro stagioni in un anno.",
+        "icon": "🗓️",
+        "level": 5
+    }
+]
