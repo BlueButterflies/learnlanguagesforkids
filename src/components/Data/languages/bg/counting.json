@@ -1,0 +1,442 @@
+[
+    {
+        "id": "count-1",
+        "word": "Една ябълка",
+        "icon": "🍎",
+        "level": 1,
+        "counting": {
+            "quantity": 1,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-2",
+        "word": "Две котки",
+        "icon": "🐱🐱",
+        "level": 1,
+        "counting": {
+            "quantity": 2,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-3",
+        "word": "Три звезди",
+        "icon": "⭐⭐⭐",
+        "level": 1,
+        "counting": {
+            "quantity": 3,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-4",
+        "word": "Четири кучета",
+        "icon": "🐶🐶🐶🐶",
+        "level": 1,
+        "counting": {
+            "quantity": 4,
+            "symbol": "🐶",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-5",
+        "word": "Пет круши",
+        "icon": "🍐🍐🍐🍐🍐",
+        "level": 1,
+        "counting": {
+            "quantity": 5,
+            "symbol": "🍐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-6",
+        "word": "Шест цветя",
+        "icon": "6 🌸",
+        "level": 2,
+        "counting": {
+            "quantity": 6,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-7",
+        "word": "Седем ягоди",
+        "icon": "7 🍓",
+        "level": 2,
+        "counting": {
+            "quantity": 7,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-8",
+        "word": "Осем ябълки",
+        "icon": "8 🍎",
+        "level": 2,
+        "counting": {
+            "quantity": 8,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-9",
+        "word": "Девет звезди",
+        "icon": "9 ⭐",
+        "level": 2,
+        "counting": {
+            "quantity": 9,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-10",
+        "word": "Десет котки",
+        "icon": "10 🐱",
+        "level": 2,
+        "counting": {
+            "quantity": 10,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-11",
+        "word": "Единадесет цветя",
+        "icon": "11 🌸",
+        "level": 3,
+        "counting": {
+            "quantity": 11,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-12",
+        "word": "Дванадесет ягоди",
+        "icon": "12 🍓",
+        "level": 3,
+        "counting": {
+            "quantity": 12,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-13",
+        "word": "Тринадесет ябълки",
+        "icon": "13 🍎",
+        "level": 3,
+        "counting": {
+            "quantity": 13,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-14",
+        "word": "Четиринадесет звезди",
+        "icon": "14 ⭐",
+        "level": 3,
+        "counting": {
+            "quantity": 14,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-15",
+        "word": "Петнадесет котки",
+        "icon": "15 🐱",
+        "level": 3,
+        "counting": {
+            "quantity": 15,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-16",
+        "word": "Шестнадесет цветя",
+        "icon": "16 🌸",
+        "level": 3,
+        "counting": {
+            "quantity": 16,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-17",
+        "word": "Седемнадесет ягоди",
+        "icon": "17 🍓",
+        "level": 3,
+        "counting": {
+            "quantity": 17,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-18",
+        "word": "Осемнадесет ябълки",
+        "icon": "18 🍎",
+        "level": 3,
+        "counting": {
+            "quantity": 18,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-19",
+        "word": "Деветнадесет звезди",
+        "icon": "19 ⭐",
+        "level": 3,
+        "counting": {
+            "quantity": 19,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-20",
+        "word": "Двадесет котки",
+        "icon": "20 🐱",
+        "level": 3,
+        "counting": {
+            "quantity": 20,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-21",
+        "word": "Двадесет и една цветя",
+        "icon": "21 🌸",
+        "level": 4,
+        "counting": {
+            "quantity": 21,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-22",
+        "word": "Двадесет и две ягоди",
+        "icon": "22 🍓",
+        "level": 4,
+        "counting": {
+            "quantity": 22,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-23",
+        "word": "Двадесет и три ябълки",
+        "icon": "23 🍎",
+        "level": 4,
+        "counting": {
+            "quantity": 23,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-24",
+        "word": "Двадесет и четири звезди",
+        "icon": "24 ⭐",
+        "level": 4,
+        "counting": {
+            "quantity": 24,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-25",
+        "word": "Двадесет и пет котки",
+        "icon": "25 🐱",
+        "level": 4,
+        "counting": {
+            "quantity": 25,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-26",
+        "word": "Двадесет и шест цветя",
+        "icon": "26 🌸",
+        "level": 4,
+        "counting": {
+            "quantity": 26,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-27",
+        "word": "Двадесет и седем ягоди",
+        "icon": "27 🍓",
+        "level": 4,
+        "counting": {
+            "quantity": 27,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-28",
+        "word": "Двадесет и осем ябълки",
+        "icon": "28 🍎",
+        "level": 4,
+        "counting": {
+            "quantity": 28,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-29",
+        "word": "Двадесет и девет звезди",
+        "icon": "29 ⭐",
+        "level": 4,
+        "counting": {
+            "quantity": 29,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-30",
+        "word": "Тридесет котки",
+        "icon": "30 🐱",
+        "level": 4,
+        "counting": {
+            "quantity": 30,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "group-1",
+        "word": "Две групи по пет",
+        "icon": "●●●●● | ●●●●●",
+        "level": 5,
+        "counting": {
+            "quantity": 10,
+            "symbol": "●",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "group-2",
+        "word": "Три групи по две",
+        "icon": "●● | ●● | ●●",
+        "level": 5,
+        "counting": {
+            "quantity": 6,
+            "symbol": "●",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-3",
+        "word": "Четири групи по три",
+        "icon": "3 × 4 = 12",
+        "level": 5,
+        "counting": {
+            "quantity": 12,
+            "symbol": "●",
+            "groupSize": 3
+        }
+    },
+    {
+        "id": "group-4",
+        "word": "Пет групи по четири",
+        "icon": "4 × 5 = 20",
+        "level": 5,
+        "counting": {
+            "quantity": 20,
+            "symbol": "●",
+            "groupSize": 4
+        }
+    },
+    {
+        "id": "group-5",
+        "word": "Две дузини яйца",
+        "icon": "24 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 24,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-6",
+        "word": "Една дузина яйца",
+        "icon": "12 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 12,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-7",
+        "word": "Половин дузина яйца",
+        "icon": "6 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 6,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-8",
+        "word": "Чифт обувки",
+        "icon": "👟👟",
+        "level": 5,
+        "counting": {
+            "quantity": 2,
+            "symbol": "👟",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-9",
+        "word": "Десет чифта чорапи",
+        "icon": "10 × 2 = 20",
+        "level": 5,
+        "counting": {
+            "quantity": 20,
+            "symbol": "🧦",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-10",
+        "word": "Три групи по десет",
+        "icon": "3 × 10 = 30",
+        "level": 5,
+        "counting": {
+            "quantity": 30,
+            "symbol": "●",
+            "groupSize": 10
+        }
+    }
+]

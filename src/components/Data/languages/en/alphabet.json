@@ -1,29 +1,184 @@
-
 [
-    { "id": "a", "letter": "A", "lowercase": "a" },
-    { "id": "b", "letter": "B", "lowercase": "b" },
-    { "id": "c", "letter": "C", "lowercase": "c" },
-    { "id": "d", "letter": "D", "lowercase": "d" },
-    { "id": "e", "letter": "E", "lowercase": "e" },
-    { "id": "f", "letter": "F", "lowercase": "f" },
-    { "id": "g", "letter": "G", "lowercase": "g" },
-    { "id": "h", "letter": "H", "lowercase": "h" },
-    { "id": "i", "letter": "I", "lowercase": "i" },
-    { "id": "j", "letter": "J", "lowercase": "j" },
-    { "id": "k", "letter": "K", "lowercase": "k" },
-    { "id": "l", "letter": "L", "lowercase": "l" },
-    { "id": "m", "letter": "M", "lowercase": "m" },
-    { "id": "n", "letter": "N", "lowercase": "n" },
-    { "id": "o", "letter": "O", "lowercase": "o" },
-    { "id": "p", "letter": "P", "lowercase": "p" },
-    { "id": "q", "letter": "Q", "lowercase": "q" },
-    { "id": "r", "letter": "R", "lowercase": "r" },
-    { "id": "s", "letter": "S", "lowercase": "s" },
-    { "id": "t", "letter": "T", "lowercase": "t" },
-    { "id": "u", "letter": "U", "lowercase": "u" },
-    { "id": "v", "letter": "V", "lowercase": "v" },
-    { "id": "w", "letter": "W", "lowercase": "w" },
-    { "id": "x", "letter": "X", "lowercase": "x" },
-    { "id": "y", "letter": "Y", "lowercase": "y" },
-    { "id": "z", "letter": "Z", "lowercase": "z" }
+    {
+        "id": "a",
+        "letter": "A",
+        "lowercase": "a",
+        "level": 1,
+        "pronunciation": "ay"
+    },
+    {
+        "id": "b",
+        "letter": "B",
+        "lowercase": "b",
+        "level": 1,
+        "pronunciation": "bee"
+    },
+    {
+        "id": "c",
+        "letter": "C",
+        "lowercase": "c",
+        "level": 1,
+        "pronunciation": "see"
+    },
+    {
+        "id": "d",
+        "letter": "D",
+        "lowercase": "d",
+        "level": 1,
+        "pronunciation": "dee"
+    },
+    {
+        "id": "e",
+        "letter": "E",
+        "lowercase": "e",
+        "level": 1,
+        "pronunciation": "ee"
+    },
+    {
+        "id": "f",
+        "letter": "F",
+        "lowercase": "f",
+        "level": 1,
+        "pronunciation": "ef"
+    },
+    {
+        "id": "g",
+        "letter": "G",
+        "lowercase": "g",
+        "level": 1,
+        "pronunciation": "gee"
+    },
+    {
+        "id": "h",
+        "letter": "H",
+        "lowercase": "h",
+        "level": 1,
+        "pronunciation": "aitch"
+    },
+    {
+        "id": "i",
+        "letter": "I",
+        "lowercase": "i",
+        "level": 1,
+        "pronunciation": "eye"
+    },
+    {
+        "id": "j",
+        "letter": "J",
+        "lowercase": "j",
+        "level": 1,
+        "pronunciation": "jay"
+    },
+    {
+        "id": "k",
+        "letter": "K",
+        "lowercase": "k",
+        "level": 1,
+        "pronunciation": "kay"
+    },
+    {
+        "id": "l",
+        "letter": "L",
+        "lowercase": "l",
+        "level": 1,
+        "pronunciation": "el"
+    },
+    {
+        "id": "m",
+        "letter": "M",
+        "lowercase": "m",
+        "level": 1,
+        "pronunciation": "em"
+    },
+    {
+        "id": "n",
+        "letter": "N",
+        "lowercase": "n",
+        "level": 1,
+        "pronunciation": "en"
+    },
+    {
+        "id": "o",
+        "letter": "O",
+        "lowercase": "o",
+        "level": 1,
+        "pronunciation": "oh"
+    },
+    {
+        "id": "p",
+        "letter": "P",
+        "lowercase": "p",
+        "level": 1,
+        "pronunciation": "pee"
+    },
+    {
+        "id": "q",
+        "letter": "Q",
+        "lowercase": "q",
+        "level": 1,
+        "pronunciation": "cue"
+    },
+    {
+        "id": "r",
+        "letter": "R",
+        "lowercase": "r",
+        "level": 1,
+        "pronunciation": "ar"
+    },
+    {
+        "id": "s",
+        "letter": "S",
+        "lowercase": "s",
+        "level": 1,
+        "pronunciation": "ess"
+    },
+    {
+        "id": "t",
+        "letter": "T",
+        "lowercase": "t",
+        "level": 1,
+        "pronunciation": "tee"
+    },
+    {
+        "id": "u",
+        "letter": "U",
+        "lowercase": "u",
+        "level": 1,
+        "pronunciation": "you"
+    },
+    {
+        "id": "v",
+        "letter": "V",
+        "lowercase": "v",
+        "level": 1,
+        "pronunciation": "vee"
+    },
+    {
+        "id": "w",
+        "letter": "W",
+        "lowercase": "w",
+        "level": 1,
+        "pronunciation": "double you"
+    },
+    {
+        "id": "x",
+        "letter": "X",
+        "lowercase": "x",
+        "level": 1,
+        "pronunciation": "ex"
+    },
+    {
+        "id": "y",
+        "letter": "Y",
+        "lowercase": "y",
+        "level": 1,
+        "pronunciation": "why"
+    },
+    {
+        "id": "z",
+        "letter": "Z",
+        "lowercase": "z",
+        "level": 1,
+        "pronunciation": "zed"
+    }
 ]

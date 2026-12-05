@@ -1,0 +1,262 @@
+[
+    {
+        "id": "circle",
+        "word": "Кръг",
+        "level": 1,
+        "icon": "●",
+        "shape": "circle"
+    },
+    {
+        "id": "square",
+        "word": "Квадрат",
+        "level": 1,
+        "icon": "■",
+        "shape": "square"
+    },
+    {
+        "id": "triangle",
+        "word": "Триъгълник",
+        "level": 1,
+        "icon": "▲",
+        "shape": "triangle"
+    },
+    {
+        "id": "rectangle",
+        "word": "Правоъгълник",
+        "level": 1,
+        "icon": "▬",
+        "shape": "rectangle"
+    },
+    {
+        "id": "oval",
+        "word": "Овал",
+        "level": 1,
+        "icon": "⬭",
+        "shape": "oval"
+    },
+    {
+        "id": "star",
+        "word": "Звезда",
+        "level": 1,
+        "icon": "★",
+        "shape": "star"
+    },
+    {
+        "id": "heart",
+        "word": "Сърце",
+        "level": 1,
+        "icon": "♥",
+        "shape": "heart"
+    },
+    {
+        "id": "semicircle",
+        "word": "Полукръг",
+        "level": 1,
+        "icon": "◓",
+        "shape": "semicircle"
+    },
+    {
+        "id": "pentagon",
+        "word": "Петоъгълник",
+        "level": 2,
+        "icon": "⬟",
+        "shape": "pentagon"
+    },
+    {
+        "id": "hexagon",
+        "word": "Шестоъгълник",
+        "level": 2,
+        "icon": "⬢",
+        "shape": "hexagon"
+    },
+    {
+        "id": "heptagon",
+        "word": "Седмоъгълник",
+        "level": 2,
+        "shape": "heptagon"
+    },
+    {
+        "id": "octagon",
+        "word": "Осмоъгълник",
+        "level": 2,
+        "icon": "🛑",
+        "shape": "octagon"
+    },
+    {
+        "id": "nonagon",
+        "word": "Деветоъгълник",
+        "level": 2,
+        "shape": "nonagon"
+    },
+    {
+        "id": "decagon",
+        "word": "Десетоъгълник",
+        "level": 2,
+        "shape": "decagon"
+    },
+    {
+        "id": "crescent",
+        "word": "Полумесец",
+        "level": 2,
+        "icon": "☾",
+        "shape": "crescent"
+    },
+    {
+        "id": "arrow",
+        "word": "Стрелка",
+        "level": 2,
+        "icon": "➜",
+        "shape": "arrow"
+    },
+    {
+        "id": "rhombus",
+        "word": "Ромб",
+        "level": 3,
+        "icon": "◆",
+        "shape": "rhombus"
+    },
+    {
+        "id": "parallelogram",
+        "word": "Успоредник",
+        "level": 3,
+        "icon": "▱",
+        "shape": "parallelogram"
+    },
+    {
+        "id": "trapezoid",
+        "word": "Трапец",
+        "level": 3,
+        "shape": "trapezoid"
+    },
+    {
+        "id": "kite",
+        "word": "Делтоид",
+        "level": 3,
+        "shape": "kite"
+    },
+    {
+        "id": "equilateral-triangle",
+        "word": "Равностранен триъгълник",
+        "level": 3,
+        "icon": "△",
+        "shape": "equilateral-triangle"
+    },
+    {
+        "id": "isosceles-triangle",
+        "word": "Равнобедрен триъгълник",
+        "level": 3,
+        "shape": "isosceles-triangle"
+    },
+    {
+        "id": "scalene-triangle",
+        "word": "Разностранен триъгълник",
+        "level": 3,
+        "shape": "scalene-triangle"
+    },
+    {
+        "id": "right-triangle",
+        "word": "Правоъгълен триъгълник",
+        "level": 3,
+        "icon": "◢",
+        "shape": "right-triangle"
+    },
+    {
+        "id": "cube",
+        "word": "Куб",
+        "level": 4,
+        "shape": "cube"
+    },
+    {
+        "id": "sphere",
+        "word": "Сфера",
+        "level": 4,
+        "icon": "⚽",
+        "shape": "sphere"
+    },
+    {
+        "id": "cylinder",
+        "word": "Цилиндър",
+        "level": 4,
+        "shape": "cylinder"
+    },
+    {
+        "id": "cone",
+        "word": "Конус",
+        "level": 4,
+        "shape": "cone"
+    },
+    {
+        "id": "pyramid",
+        "word": "Пирамида",
+        "level": 4,
+        "shape": "pyramid"
+    },
+    {
+        "id": "cuboid",
+        "word": "Правоъгълен паралелепипед",
+        "level": 4,
+        "shape": "cuboid"
+    },
+    {
+        "id": "triangular-prism",
+        "word": "Триъгълна призма",
+        "level": 4,
+        "shape": "triangular-prism"
+    },
+    {
+        "id": "hemisphere",
+        "word": "Полусфера",
+        "level": 4,
+        "shape": "hemisphere"
+    },
+    {
+        "id": "ellipse",
+        "word": "Елипса",
+        "level": 5,
+        "icon": "⬭",
+        "shape": "ellipse"
+    },
+    {
+        "id": "annulus",
+        "word": "Кръгов пръстен",
+        "level": 5,
+        "icon": "◎",
+        "shape": "annulus"
+    },
+    {
+        "id": "sector",
+        "word": "Кръгов сектор",
+        "level": 5,
+        "shape": "sector"
+    },
+    {
+        "id": "segment",
+        "word": "Кръгов сегмент",
+        "level": 5,
+        "shape": "segment"
+    },
+    {
+        "id": "tetrahedron",
+        "word": "Тетраедър",
+        "level": 5,
+        "shape": "tetrahedron"
+    },
+    {
+        "id": "octahedron",
+        "word": "Октаедър",
+        "level": 5,
+        "shape": "octahedron"
+    },
+    {
+        "id": "dodecahedron",
+        "word": "Додекаедър",
+        "level": 5,
+        "shape": "dodecahedron"
+    },
+    {
+        "id": "icosahedron",
+        "word": "Икосаедър",
+        "level": 5,
+        "shape": "icosahedron"
+    }
+]

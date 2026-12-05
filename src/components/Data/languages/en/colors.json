@@ -1,0 +1,313 @@
+[
+    {
+        "id": "red",
+        "word": "Red",
+        "level": 1,
+        "icon": "🔴",
+        "color": "#FF0000"
+    },
+    {
+        "id": "blue",
+        "word": "Blue",
+        "level": 1,
+        "icon": "🔵",
+        "color": "#0000FF"
+    },
+    {
+        "id": "yellow",
+        "word": "Yellow",
+        "level": 1,
+        "icon": "🟡",
+        "color": "#FFFF00"
+    },
+    {
+        "id": "green",
+        "word": "Green",
+        "level": 1,
+        "icon": "🟢",
+        "color": "#008000"
+    },
+    {
+        "id": "orange",
+        "word": "Orange",
+        "level": 1,
+        "icon": "🟠",
+        "color": "#FFA500"
+    },
+    {
+        "id": "purple",
+        "word": "Purple",
+        "level": 1,
+        "icon": "🟣",
+        "color": "#800080"
+    },
+    {
+        "id": "pink",
+        "word": "Pink",
+        "level": 1,
+        "icon": "🩷",
+        "color": "#FFC0CB"
+    },
+    {
+        "id": "brown",
+        "word": "Brown",
+        "level": 1,
+        "icon": "🟤",
+        "color": "#795548"
+    },
+    {
+        "id": "black",
+        "word": "Black",
+        "level": 1,
+        "icon": "⚫",
+        "color": "#000000"
+    },
+    {
+        "id": "white",
+        "word": "White",
+        "level": 1,
+        "icon": "⚪",
+        "color": "#FFFFFF"
+    },
+    {
+        "id": "gray",
+        "word": "Grey",
+        "level": 1,
+        "icon": "🩶",
+        "color": "#808080"
+    },
+    {
+        "id": "light-blue",
+        "word": "Light blue",
+        "level": 2,
+        "color": "#ADD8E6"
+    },
+    {
+        "id": "dark-blue",
+        "word": "Dark blue",
+        "level": 2,
+        "color": "#00008B"
+    },
+    {
+        "id": "light-green",
+        "word": "Light green",
+        "level": 2,
+        "color": "#90EE90"
+    },
+    {
+        "id": "dark-green",
+        "word": "Dark green",
+        "level": 2,
+        "color": "#006400"
+    },
+    {
+        "id": "light-pink",
+        "word": "Light pink",
+        "level": 2,
+        "color": "#FFB6C1"
+    },
+    {
+        "id": "dark-pink",
+        "word": "Dark pink",
+        "level": 2,
+        "color": "#C71585"
+    },
+    {
+        "id": "light-gray",
+        "word": "Light grey",
+        "level": 2,
+        "color": "#D3D3D3"
+    },
+    {
+        "id": "dark-gray",
+        "word": "Dark grey",
+        "level": 2,
+        "color": "#555555"
+    },
+    {
+        "id": "light-brown",
+        "word": "Light brown",
+        "level": 2,
+        "color": "#B08968"
+    },
+    {
+        "id": "dark-brown",
+        "word": "Dark brown",
+        "level": 2,
+        "color": "#4E342E"
+    },
+    {
+        "id": "beige",
+        "word": "Beige",
+        "level": 3,
+        "color": "#F5F5DC"
+    },
+    {
+        "id": "cream",
+        "word": "Cream",
+        "level": 3,
+        "color": "#FFFDD0"
+    },
+    {
+        "id": "turquoise",
+        "word": "Turquoise",
+        "level": 3,
+        "color": "#40E0D0"
+    },
+    {
+        "id": "navy",
+        "word": "Navy blue",
+        "level": 3,
+        "color": "#000080"
+    },
+    {
+        "id": "lilac",
+        "word": "Lilac",
+        "level": 3,
+        "color": "#C8A2C8"
+    },
+    {
+        "id": "coral",
+        "word": "Coral",
+        "level": 3,
+        "color": "#FF7F50"
+    },
+    {
+        "id": "gold",
+        "word": "Gold",
+        "level": 3,
+        "color": "#FFD700"
+    },
+    {
+        "id": "silver",
+        "word": "Silver",
+        "level": 3,
+        "color": "#C0C0C0"
+    },
+    {
+        "id": "peach",
+        "word": "Peach",
+        "level": 3,
+        "color": "#FFDAB9"
+    },
+    {
+        "id": "maroon",
+        "word": "Maroon",
+        "level": 3,
+        "color": "#800000"
+    },
+    {
+        "id": "sky-blue",
+        "word": "Sky blue",
+        "level": 4,
+        "color": "#87CEEB"
+    },
+    {
+        "id": "olive",
+        "word": "Olive green",
+        "level": 4,
+        "color": "#808000"
+    },
+    {
+        "id": "mint",
+        "word": "Mint green",
+        "level": 4,
+        "color": "#98FF98"
+    },
+    {
+        "id": "forest-green",
+        "word": "Forest green",
+        "level": 4,
+        "color": "#228B22"
+    },
+    {
+        "id": "sand",
+        "word": "Sand",
+        "level": 4,
+        "color": "#C2B280"
+    },
+    {
+        "id": "chocolate",
+        "word": "Chocolate brown",
+        "level": 4,
+        "color": "#7B3F00"
+    },
+    {
+        "id": "lavender",
+        "word": "Lavender",
+        "level": 4,
+        "color": "#E6E6FA"
+    },
+    {
+        "id": "lemon",
+        "word": "Lemon yellow",
+        "level": 4,
+        "color": "#FFF44F"
+    },
+    {
+        "id": "cherry",
+        "word": "Cherry red",
+        "level": 4,
+        "color": "#990F26"
+    },
+    {
+        "id": "raspberry",
+        "word": "Raspberry red",
+        "level": 4,
+        "color": "#E30B5D"
+    },
+    {
+        "id": "indigo",
+        "word": "Indigo",
+        "level": 5,
+        "color": "#4B0082"
+    },
+    {
+        "id": "magenta",
+        "word": "Magenta",
+        "level": 5,
+        "color": "#FF00FF"
+    },
+    {
+        "id": "cyan",
+        "word": "Cyan",
+        "level": 5,
+        "color": "#00FFFF"
+    },
+    {
+        "id": "crimson",
+        "word": "Crimson",
+        "level": 5,
+        "color": "#DC143C"
+    },
+    {
+        "id": "ochre",
+        "word": "Ochre",
+        "level": 5,
+        "color": "#CC7722"
+    },
+    {
+        "id": "terracotta",
+        "word": "Terracotta",
+        "level": 5,
+        "color": "#E2725B"
+    },
+    {
+        "id": "ivory",
+        "word": "Ivory",
+        "level": 5,
+        "color": "#FFFFF0"
+    },
+    {
+        "id": "plum",
+        "word": "Plum",
+        "level": 5,
+        "color": "#8E4585"
+    },
+    {
+        "id": "petrol",
+        "word": "Petrol blue",
+        "level": 5,
+        "color": "#005F6A"
+    }
+]

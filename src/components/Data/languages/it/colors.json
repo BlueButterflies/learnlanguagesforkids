@@ -1,0 +1,313 @@
+[
+    {
+        "id": "red",
+        "word": "Rosso",
+        "level": 1,
+        "icon": "🔴",
+        "color": "#FF0000"
+    },
+    {
+        "id": "blue",
+        "word": "Blu",
+        "level": 1,
+        "icon": "🔵",
+        "color": "#0000FF"
+    },
+    {
+        "id": "yellow",
+        "word": "Giallo",
+        "level": 1,
+        "icon": "🟡",
+        "color": "#FFFF00"
+    },
+    {
+        "id": "green",
+        "word": "Verde",
+        "level": 1,
+        "icon": "🟢",
+        "color": "#008000"
+    },
+    {
+        "id": "orange",
+        "word": "Arancione",
+        "level": 1,
+        "icon": "🟠",
+        "color": "#FFA500"
+    },
+    {
+        "id": "purple",
+        "word": "Viola",
+        "level": 1,
+        "icon": "🟣",
+        "color": "#800080"
+    },
+    {
+        "id": "pink",
+        "word": "Rosa",
+        "level": 1,
+        "icon": "🩷",
+        "color": "#FFC0CB"
+    },
+    {
+        "id": "brown",
+        "word": "Marrone",
+        "level": 1,
+        "icon": "🟤",
+        "color": "#795548"
+    },
+    {
+        "id": "black",
+        "word": "Nero",
+        "level": 1,
+        "icon": "⚫",
+        "color": "#000000"
+    },
+    {
+        "id": "white",
+        "word": "Bianco",
+        "level": 1,
+        "icon": "⚪",
+        "color": "#FFFFFF"
+    },
+    {
+        "id": "gray",
+        "word": "Grigio",
+        "level": 1,
+        "icon": "🩶",
+        "color": "#808080"
+    },
+    {
+        "id": "light-blue",
+        "word": "Blu chiaro",
+        "level": 2,
+        "color": "#ADD8E6"
+    },
+    {
+        "id": "dark-blue",
+        "word": "Blu scuro",
+        "level": 2,
+        "color": "#00008B"
+    },
+    {
+        "id": "light-green",
+        "word": "Verde chiaro",
+        "level": 2,
+        "color": "#90EE90"
+    },
+    {
+        "id": "dark-green",
+        "word": "Verde scuro",
+        "level": 2,
+        "color": "#006400"
+    },
+    {
+        "id": "light-pink",
+        "word": "Rosa chiaro",
+        "level": 2,
+        "color": "#FFB6C1"
+    },
+    {
+        "id": "dark-pink",
+        "word": "Rosa scuro",
+        "level": 2,
+        "color": "#C71585"
+    },
+    {
+        "id": "light-gray",
+        "word": "Grigio chiaro",
+        "level": 2,
+        "color": "#D3D3D3"
+    },
+    {
+        "id": "dark-gray",
+        "word": "Grigio scuro",
+        "level": 2,
+        "color": "#555555"
+    },
+    {
+        "id": "light-brown",
+        "word": "Marrone chiaro",
+        "level": 2,
+        "color": "#B08968"
+    },
+    {
+        "id": "dark-brown",
+        "word": "Marrone scuro",
+        "level": 2,
+        "color": "#4E342E"
+    },
+    {
+        "id": "beige",
+        "word": "Beige",
+        "level": 3,
+        "color": "#F5F5DC"
+    },
+    {
+        "id": "cream",
+        "word": "Crema",
+        "level": 3,
+        "color": "#FFFDD0"
+    },
+    {
+        "id": "turquoise",
+        "word": "Turchese",
+        "level": 3,
+        "color": "#40E0D0"
+    },
+    {
+        "id": "navy",
+        "word": "Blu navy",
+        "level": 3,
+        "color": "#000080"
+    },
+    {
+        "id": "lilac",
+        "word": "Lilla",
+        "level": 3,
+        "color": "#C8A2C8"
+    },
+    {
+        "id": "coral",
+        "word": "Corallo",
+        "level": 3,
+        "color": "#FF7F50"
+    },
+    {
+        "id": "gold",
+        "word": "Oro",
+        "level": 3,
+        "color": "#FFD700"
+    },
+    {
+        "id": "silver",
+        "word": "Argento",
+        "level": 3,
+        "color": "#C0C0C0"
+    },
+    {
+        "id": "peach",
+        "word": "Pesca",
+        "level": 3,
+        "color": "#FFDAB9"
+    },
+    {
+        "id": "maroon",
+        "word": "Marrone rossiccio",
+        "level": 3,
+        "color": "#800000"
+    },
+    {
+        "id": "sky-blue",
+        "word": "Azzurro cielo",
+        "level": 4,
+        "color": "#87CEEB"
+    },
+    {
+        "id": "olive",
+        "word": "Verde oliva",
+        "level": 4,
+        "color": "#808000"
+    },
+    {
+        "id": "mint",
+        "word": "Verde menta",
+        "level": 4,
+        "color": "#98FF98"
+    },
+    {
+        "id": "forest-green",
+        "word": "Verde bosco",
+        "level": 4,
+        "color": "#228B22"
+    },
+    {
+        "id": "sand",
+        "word": "Sabbia",
+        "level": 4,
+        "color": "#C2B280"
+    },
+    {
+        "id": "chocolate",
+        "word": "Marrone cioccolato",
+        "level": 4,
+        "color": "#7B3F00"
+    },
+    {
+        "id": "lavender",
+        "word": "Lavanda",
+        "level": 4,
+        "color": "#E6E6FA"
+    },
+    {
+        "id": "lemon",
+        "word": "Giallo limone",
+        "level": 4,
+        "color": "#FFF44F"
+    },
+    {
+        "id": "cherry",
+        "word": "Rosso ciliegia",
+        "level": 4,
+        "color": "#990F26"
+    },
+    {
+        "id": "raspberry",
+        "word": "Rosso lampone",
+        "level": 4,
+        "color": "#E30B5D"
+    },
+    {
+        "id": "indigo",
+        "word": "Indaco",
+        "level": 5,
+        "color": "#4B0082"
+    },
+    {
+        "id": "magenta",
+        "word": "Magenta",
+        "level": 5,
+        "color": "#FF00FF"
+    },
+    {
+        "id": "cyan",
+        "word": "Ciano",
+        "level": 5,
+        "color": "#00FFFF"
+    },
+    {
+        "id": "crimson",
+        "word": "Cremisi",
+        "level": 5,
+        "color": "#DC143C"
+    },
+    {
+        "id": "ochre",
+        "word": "Ocra",
+        "level": 5,
+        "color": "#CC7722"
+    },
+    {
+        "id": "terracotta",
+        "word": "Terracotta",
+        "level": 5,
+        "color": "#E2725B"
+    },
+    {
+        "id": "ivory",
+        "word": "Avorio",
+        "level": 5,
+        "color": "#FFFFF0"
+    },
+    {
+        "id": "plum",
+        "word": "Prugna",
+        "level": 5,
+        "color": "#8E4585"
+    },
+    {
+        "id": "petrol",
+        "word": "Blu petrolio",
+        "level": 5,
+        "color": "#005F6A"
+    }
+]

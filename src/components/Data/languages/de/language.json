@@ -9,7 +9,7 @@
     "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/500px-Flag_of_Germany.svg.png",
     "color": "#F5E9CE",
     "direction": "ltr",
-    "enabled": false,
+    "enabled": true,
     "order": 4,
     "stories": {
         "title": "Fairy Tales",

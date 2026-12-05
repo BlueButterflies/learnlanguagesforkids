@@ -1,0 +1,313 @@
+[
+    {
+        "id": "red",
+        "word": "Червено",
+        "level": 1,
+        "icon": "🔴",
+        "color": "#FF0000"
+    },
+    {
+        "id": "blue",
+        "word": "Синьо",
+        "level": 1,
+        "icon": "🔵",
+        "color": "#0000FF"
+    },
+    {
+        "id": "yellow",
+        "word": "Жълто",
+        "level": 1,
+        "icon": "🟡",
+        "color": "#FFFF00"
+    },
+    {
+        "id": "green",
+        "word": "Зелено",
+        "level": 1,
+        "icon": "🟢",
+        "color": "#008000"
+    },
+    {
+        "id": "orange",
+        "word": "Оранжево",
+        "level": 1,
+        "icon": "🟠",
+        "color": "#FFA500"
+    },
+    {
+        "id": "purple",
+        "word": "Лилаво",
+        "level": 1,
+        "icon": "🟣",
+        "color": "#800080"
+    },
+    {
+        "id": "pink",
+        "word": "Розово",
+        "level": 1,
+        "icon": "🩷",
+        "color": "#FFC0CB"
+    },
+    {
+        "id": "brown",
+        "word": "Кафяво",
+        "level": 1,
+        "icon": "🟤",
+        "color": "#795548"
+    },
+    {
+        "id": "black",
+        "word": "Черно",
+        "level": 1,
+        "icon": "⚫",
+        "color": "#000000"
+    },
+    {
+        "id": "white",
+        "word": "Бяло",
+        "level": 1,
+        "icon": "⚪",
+        "color": "#FFFFFF"
+    },
+    {
+        "id": "gray",
+        "word": "Сиво",
+        "level": 1,
+        "icon": "🩶",
+        "color": "#808080"
+    },
+    {
+        "id": "light-blue",
+        "word": "Светлосиньо",
+        "level": 2,
+        "color": "#ADD8E6"
+    },
+    {
+        "id": "dark-blue",
+        "word": "Тъмносиньо",
+        "level": 2,
+        "color": "#00008B"
+    },
+    {
+        "id": "light-green",
+        "word": "Светлозелено",
+        "level": 2,
+        "color": "#90EE90"
+    },
+    {
+        "id": "dark-green",
+        "word": "Тъмнозелено",
+        "level": 2,
+        "color": "#006400"
+    },
+    {
+        "id": "light-pink",
+        "word": "Светлорозово",
+        "level": 2,
+        "color": "#FFB6C1"
+    },
+    {
+        "id": "dark-pink",
+        "word": "Тъмнорозово",
+        "level": 2,
+        "color": "#C71585"
+    },
+    {
+        "id": "light-gray",
+        "word": "Светлосиво",
+        "level": 2,
+        "color": "#D3D3D3"
+    },
+    {
+        "id": "dark-gray",
+        "word": "Тъмносиво",
+        "level": 2,
+        "color": "#555555"
+    },
+    {
+        "id": "light-brown",
+        "word": "Светлокафяво",
+        "level": 2,
+        "color": "#B08968"
+    },
+    {
+        "id": "dark-brown",
+        "word": "Тъмнокафяво",
+        "level": 2,
+        "color": "#4E342E"
+    },
+    {
+        "id": "beige",
+        "word": "Бежово",
+        "level": 3,
+        "color": "#F5F5DC"
+    },
+    {
+        "id": "cream",
+        "word": "Кремаво",
+        "level": 3,
+        "color": "#FFFDD0"
+    },
+    {
+        "id": "turquoise",
+        "word": "Тюркоазено",
+        "level": 3,
+        "color": "#40E0D0"
+    },
+    {
+        "id": "navy",
+        "word": "Морскосиньо",
+        "level": 3,
+        "color": "#000080"
+    },
+    {
+        "id": "lilac",
+        "word": "Люляково",
+        "level": 3,
+        "color": "#C8A2C8"
+    },
+    {
+        "id": "coral",
+        "word": "Коралово",
+        "level": 3,
+        "color": "#FF7F50"
+    },
+    {
+        "id": "gold",
+        "word": "Златисто",
+        "level": 3,
+        "color": "#FFD700"
+    },
+    {
+        "id": "silver",
+        "word": "Сребристо",
+        "level": 3,
+        "color": "#C0C0C0"
+    },
+    {
+        "id": "peach",
+        "word": "Прасковено",
+        "level": 3,
+        "color": "#FFDAB9"
+    },
+    {
+        "id": "maroon",
+        "word": "Кестенявочервено",
+        "level": 3,
+        "color": "#800000"
+    },
+    {
+        "id": "sky-blue",
+        "word": "Небесносиньо",
+        "level": 4,
+        "color": "#87CEEB"
+    },
+    {
+        "id": "olive",
+        "word": "Маслиненозелено",
+        "level": 4,
+        "color": "#808000"
+    },
+    {
+        "id": "mint",
+        "word": "Ментовозелено",
+        "level": 4,
+        "color": "#98FF98"
+    },
+    {
+        "id": "forest-green",
+        "word": "Горскозелено",
+        "level": 4,
+        "color": "#228B22"
+    },
+    {
+        "id": "sand",
+        "word": "Пясъчно",
+        "level": 4,
+        "color": "#C2B280"
+    },
+    {
+        "id": "chocolate",
+        "word": "Шоколадовокафяво",
+        "level": 4,
+        "color": "#7B3F00"
+    },
+    {
+        "id": "lavender",
+        "word": "Лавандулово",
+        "level": 4,
+        "color": "#E6E6FA"
+    },
+    {
+        "id": "lemon",
+        "word": "Лимоненожълто",
+        "level": 4,
+        "color": "#FFF44F"
+    },
+    {
+        "id": "cherry",
+        "word": "Черешовочервено",
+        "level": 4,
+        "color": "#990F26"
+    },
+    {
+        "id": "raspberry",
+        "word": "Малиновочервено",
+        "level": 4,
+        "color": "#E30B5D"
+    },
+    {
+        "id": "indigo",
+        "word": "Индиго",
+        "level": 5,
+        "color": "#4B0082"
+    },
+    {
+        "id": "magenta",
+        "word": "Магента",
+        "level": 5,
+        "color": "#FF00FF"
+    },
+    {
+        "id": "cyan",
+        "word": "Циан",
+        "level": 5,
+        "color": "#00FFFF"
+    },
+    {
+        "id": "crimson",
+        "word": "Пурпурночервено",
+        "level": 5,
+        "color": "#DC143C"
+    },
+    {
+        "id": "ochre",
+        "word": "Охра",
+        "level": 5,
+        "color": "#CC7722"
+    },
+    {
+        "id": "terracotta",
+        "word": "Теракота",
+        "level": 5,
+        "color": "#E2725B"
+    },
+    {
+        "id": "ivory",
+        "word": "Слонова кост",
+        "level": 5,
+        "color": "#FFFFF0"
+    },
+    {
+        "id": "plum",
+        "word": "Сливово",
+        "level": 5,
+        "color": "#8E4585"
+    },
+    {
+        "id": "petrol",
+        "word": "Петроленосиньо",
+        "level": 5,
+        "color": "#005F6A"
+    }
+]

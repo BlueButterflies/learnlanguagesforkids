@@ -1,0 +1,262 @@
+[
+    {
+        "id": "circle",
+        "word": "Kreis",
+        "level": 1,
+        "icon": "●",
+        "shape": "circle"
+    },
+    {
+        "id": "square",
+        "word": "Quadrat",
+        "level": 1,
+        "icon": "■",
+        "shape": "square"
+    },
+    {
+        "id": "triangle",
+        "word": "Dreieck",
+        "level": 1,
+        "icon": "▲",
+        "shape": "triangle"
+    },
+    {
+        "id": "rectangle",
+        "word": "Rechteck",
+        "level": 1,
+        "icon": "▬",
+        "shape": "rectangle"
+    },
+    {
+        "id": "oval",
+        "word": "Oval",
+        "level": 1,
+        "icon": "⬭",
+        "shape": "oval"
+    },
+    {
+        "id": "star",
+        "word": "Stern",
+        "level": 1,
+        "icon": "★",
+        "shape": "star"
+    },
+    {
+        "id": "heart",
+        "word": "Herz",
+        "level": 1,
+        "icon": "♥",
+        "shape": "heart"
+    },
+    {
+        "id": "semicircle",
+        "word": "Halbkreis",
+        "level": 1,
+        "icon": "◓",
+        "shape": "semicircle"
+    },
+    {
+        "id": "pentagon",
+        "word": "Fünfeck",
+        "level": 2,
+        "icon": "⬟",
+        "shape": "pentagon"
+    },
+    {
+        "id": "hexagon",
+        "word": "Sechseck",
+        "level": 2,
+        "icon": "⬢",
+        "shape": "hexagon"
+    },
+    {
+        "id": "heptagon",
+        "word": "Siebeneck",
+        "level": 2,
+        "shape": "heptagon"
+    },
+    {
+        "id": "octagon",
+        "word": "Achteck",
+        "level": 2,
+        "icon": "🛑",
+        "shape": "octagon"
+    },
+    {
+        "id": "nonagon",
+        "word": "Neuneck",
+        "level": 2,
+        "shape": "nonagon"
+    },
+    {
+        "id": "decagon",
+        "word": "Zehneck",
+        "level": 2,
+        "shape": "decagon"
+    },
+    {
+        "id": "crescent",
+        "word": "Mondsichel",
+        "level": 2,
+        "icon": "☾",
+        "shape": "crescent"
+    },
+    {
+        "id": "arrow",
+        "word": "Pfeil",
+        "level": 2,
+        "icon": "➜",
+        "shape": "arrow"
+    },
+    {
+        "id": "rhombus",
+        "word": "Raute",
+        "level": 3,
+        "icon": "◆",
+        "shape": "rhombus"
+    },
+    {
+        "id": "parallelogram",
+        "word": "Parallelogramm",
+        "level": 3,
+        "icon": "▱",
+        "shape": "parallelogram"
+    },
+    {
+        "id": "trapezoid",
+        "word": "Trapez",
+        "level": 3,
+        "shape": "trapezoid"
+    },
+    {
+        "id": "kite",
+        "word": "Drachenviereck",
+        "level": 3,
+        "shape": "kite"
+    },
+    {
+        "id": "equilateral-triangle",
+        "word": "Gleichseitiges Dreieck",
+        "level": 3,
+        "icon": "△",
+        "shape": "equilateral-triangle"
+    },
+    {
+        "id": "isosceles-triangle",
+        "word": "Gleichschenkliges Dreieck",
+        "level": 3,
+        "shape": "isosceles-triangle"
+    },
+    {
+        "id": "scalene-triangle",
+        "word": "Ungleichseitiges Dreieck",
+        "level": 3,
+        "shape": "scalene-triangle"
+    },
+    {
+        "id": "right-triangle",
+        "word": "Rechtwinkliges Dreieck",
+        "level": 3,
+        "icon": "◢",
+        "shape": "right-triangle"
+    },
+    {
+        "id": "cube",
+        "word": "Würfel",
+        "level": 4,
+        "shape": "cube"
+    },
+    {
+        "id": "sphere",
+        "word": "Kugel",
+        "level": 4,
+        "icon": "⚽",
+        "shape": "sphere"
+    },
+    {
+        "id": "cylinder",
+        "word": "Zylinder",
+        "level": 4,
+        "shape": "cylinder"
+    },
+    {
+        "id": "cone",
+        "word": "Kegel",
+        "level": 4,
+        "shape": "cone"
+    },
+    {
+        "id": "pyramid",
+        "word": "Pyramide",
+        "level": 4,
+        "shape": "pyramid"
+    },
+    {
+        "id": "cuboid",
+        "word": "Quader",
+        "level": 4,
+        "shape": "cuboid"
+    },
+    {
+        "id": "triangular-prism",
+        "word": "Dreiecksprisma",
+        "level": 4,
+        "shape": "triangular-prism"
+    },
+    {
+        "id": "hemisphere",
+        "word": "Halbkugel",
+        "level": 4,
+        "shape": "hemisphere"
+    },
+    {
+        "id": "ellipse",
+        "word": "Ellipse",
+        "level": 5,
+        "icon": "⬭",
+        "shape": "ellipse"
+    },
+    {
+        "id": "annulus",
+        "word": "Kreisring",
+        "level": 5,
+        "icon": "◎",
+        "shape": "annulus"
+    },
+    {
+        "id": "sector",
+        "word": "Kreissektor",
+        "level": 5,
+        "shape": "sector"
+    },
+    {
+        "id": "segment",
+        "word": "Kreissegment",
+        "level": 5,
+        "shape": "segment"
+    },
+    {
+        "id": "tetrahedron",
+        "word": "Tetraeder",
+        "level": 5,
+        "shape": "tetrahedron"
+    },
+    {
+        "id": "octahedron",
+        "word": "Oktaeder",
+        "level": 5,
+        "shape": "octahedron"
+    },
+    {
+        "id": "dodecahedron",
+        "word": "Dodekaeder",
+        "level": 5,
+        "shape": "dodecahedron"
+    },
+    {
+        "id": "icosahedron",
+        "word": "Ikosaeder",
+        "level": 5,
+        "shape": "icosahedron"
+    }
+]

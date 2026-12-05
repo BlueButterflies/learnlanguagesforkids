@@ -9,7 +9,7 @@
     "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/500px-Flag_of_Bulgaria.svg.png",
     "color": "#F2E0E5",
     "direction": "ltr",
-    "enabled": false,
+    "enabled": true,
     "order": 2,
     "stories": {
         "title": "Fairy Tales",

@@ -1,0 +1,1040 @@
+[
+    {
+        "id": "number-0",
+        "word": "zero",
+        "icon": "0",
+        "level": 1
+    },
+    {
+        "id": "number-1",
+        "word": "one",
+        "icon": "1",
+        "level": 1
+    },
+    {
+        "id": "number-2",
+        "word": "two",
+        "icon": "2",
+        "level": 1
+    },
+    {
+        "id": "number-3",
+        "word": "three",
+        "icon": "3",
+        "level": 1
+    },
+    {
+        "id": "number-4",
+        "word": "four",
+        "icon": "4",
+        "level": 1
+    },
+    {
+        "id": "number-5",
+        "word": "five",
+        "icon": "5",
+        "level": 1
+    },
+    {
+        "id": "number-6",
+        "word": "six",
+        "icon": "6",
+        "level": 1
+    },
+    {
+        "id": "number-7",
+        "word": "seven",
+        "icon": "7",
+        "level": 1
+    },
+    {
+        "id": "number-8",
+        "word": "eight",
+        "icon": "8",
+        "level": 1
+    },
+    {
+        "id": "number-9",
+        "word": "nine",
+        "icon": "9",
+        "level": 1
+    },
+    {
+        "id": "number-10",
+        "word": "ten",
+        "icon": "10",
+        "level": 1
+    },
+    {
+        "id": "number-11",
+        "word": "eleven",
+        "icon": "11",
+        "level": 2
+    },
+    {
+        "id": "number-12",
+        "word": "twelve",
+        "icon": "12",
+        "level": 2
+    },
+    {
+        "id": "number-13",
+        "word": "thirteen",
+        "icon": "13",
+        "level": 2
+    },
+    {
+        "id": "number-14",
+        "word": "fourteen",
+        "icon": "14",
+        "level": 2
+    },
+    {
+        "id": "number-15",
+        "word": "fifteen",
+        "icon": "15",
+        "level": 2
+    },
+    {
+        "id": "number-16",
+        "word": "sixteen",
+        "icon": "16",
+        "level": 2
+    },
+    {
+        "id": "number-17",
+        "word": "seventeen",
+        "icon": "17",
+        "level": 2
+    },
+    {
+        "id": "number-18",
+        "word": "eighteen",
+        "icon": "18",
+        "level": 2
+    },
+    {
+        "id": "number-19",
+        "word": "nineteen",
+        "icon": "19",
+        "level": 2
+    },
+    {
+        "id": "number-20",
+        "word": "twenty",
+        "icon": "20",
+        "level": 2
+    },
+    {
+        "id": "number-21",
+        "word": "twenty-one",
+        "icon": "21",
+        "level": 3
+    },
+    {
+        "id": "number-22",
+        "word": "twenty-two",
+        "icon": "22",
+        "level": 3
+    },
+    {
+        "id": "number-23",
+        "word": "twenty-three",
+        "icon": "23",
+        "level": 3
+    },
+    {
+        "id": "number-24",
+        "word": "twenty-four",
+        "icon": "24",
+        "level": 3
+    },
+    {
+        "id": "number-25",
+        "word": "twenty-five",
+        "icon": "25",
+        "level": 3
+    },
+    {
+        "id": "number-26",
+        "word": "twenty-six",
+        "icon": "26",
+        "level": 3
+    },
+    {
+        "id": "number-27",
+        "word": "twenty-seven",
+        "icon": "27",
+        "level": 3
+    },
+    {
+        "id": "number-28",
+        "word": "twenty-eight",
+        "icon": "28",
+        "level": 3
+    },
+    {
+        "id": "number-29",
+        "word": "twenty-nine",
+        "icon": "29",
+        "level": 3
+    },
+    {
+        "id": "number-30",
+        "word": "thirty",
+        "icon": "30",
+        "level": 3
+    },
+    {
+        "id": "number-31",
+        "word": "thirty-one",
+        "icon": "31",
+        "level": 4
+    },
+    {
+        "id": "number-32",
+        "word": "thirty-two",
+        "icon": "32",
+        "level": 4
+    },
+    {
+        "id": "number-33",
+        "word": "thirty-three",
+        "icon": "33",
+        "level": 4
+    },
+    {
+        "id": "number-34",
+        "word": "thirty-four",
+        "icon": "34",
+        "level": 4
+    },
+    {
+        "id": "number-35",
+        "word": "thirty-five",
+        "icon": "35",
+        "level": 4
+    },
+    {
+        "id": "number-36",
+        "word": "thirty-six",
+        "icon": "36",
+        "level": 4
+    },
+    {
+        "id": "number-37",
+        "word": "thirty-seven",
+        "icon": "37",
+        "level": 4
+    },
+    {
+        "id": "number-38",
+        "word": "thirty-eight",
+        "icon": "38",
+        "level": 4
+    },
+    {
+        "id": "number-39",
+        "word": "thirty-nine",
+        "icon": "39",
+        "level": 4
+    },
+    {
+        "id": "number-40",
+        "word": "forty",
+        "icon": "40",
+        "level": 4
+    },
+    {
+        "id": "number-41",
+        "word": "forty-one",
+        "icon": "41",
+        "level": 4
+    },
+    {
+        "id": "number-42",
+        "word": "forty-two",
+        "icon": "42",
+        "level": 4
+    },
+    {
+        "id": "number-43",
+        "word": "forty-three",
+        "icon": "43",
+        "level": 4
+    },
+    {
+        "id": "number-44",
+        "word": "forty-four",
+        "icon": "44",
+        "level": 4
+    },
+    {
+        "id": "number-45",
+        "word": "forty-five",
+        "icon": "45",
+        "level": 4
+    },
+    {
+        "id": "number-46",
+        "word": "forty-six",
+        "icon": "46",
+        "level": 4
+    },
+    {
+        "id": "number-47",
+        "word": "forty-seven",
+        "icon": "47",
+        "level": 4
+    },
+    {
+        "id": "number-48",
+        "word": "forty-eight",
+        "icon": "48",
+        "level": 4
+    },
+    {
+        "id": "number-49",
+        "word": "forty-nine",
+        "icon": "49",
+        "level": 4
+    },
+    {
+        "id": "number-50",
+        "word": "fifty",
+        "icon": "50",
+        "level": 4
+    },
+    {
+        "id": "number-51",
+        "word": "fifty-one",
+        "icon": "51",
+        "level": 4
+    },
+    {
+        "id": "number-52",
+        "word": "fifty-two",
+        "icon": "52",
+        "level": 4
+    },
+    {
+        "id": "number-53",
+        "word": "fifty-three",
+        "icon": "53",
+        "level": 4
+    },
+    {
+        "id": "number-54",
+        "word": "fifty-four",
+        "icon": "54",
+        "level": 4
+    },
+    {
+        "id": "number-55",
+        "word": "fifty-five",
+        "icon": "55",
+        "level": 4
+    },
+    {
+        "id": "number-56",
+        "word": "fifty-six",
+        "icon": "56",
+        "level": 4
+    },
+    {
+        "id": "number-57",
+        "word": "fifty-seven",
+        "icon": "57",
+        "level": 4
+    },
+    {
+        "id": "number-58",
+        "word": "fifty-eight",
+        "icon": "58",
+        "level": 4
+    },
+    {
+        "id": "number-59",
+        "word": "fifty-nine",
+        "icon": "59",
+        "level": 4
+    },
+    {
+        "id": "number-60",
+        "word": "sixty",
+        "icon": "60",
+        "level": 4
+    },
+    {
+        "id": "number-61",
+        "word": "sixty-one",
+        "icon": "61",
+        "level": 4
+    },
+    {
+        "id": "number-62",
+        "word": "sixty-two",
+        "icon": "62",
+        "level": 4
+    },
+    {
+        "id": "number-63",
+        "word": "sixty-three",
+        "icon": "63",
+        "level": 4
+    },
+    {
+        "id": "number-64",
+        "word": "sixty-four",
+        "icon": "64",
+        "level": 4
+    },
+    {
+        "id": "number-65",
+        "word": "sixty-five",
+        "icon": "65",
+        "level": 4
+    },
+    {
+        "id": "number-66",
+        "word": "sixty-six",
+        "icon": "66",
+        "level": 4
+    },
+    {
+        "id": "number-67",
+        "word": "sixty-seven",
+        "icon": "67",
+        "level": 4
+    },
+    {
+        "id": "number-68",
+        "word": "sixty-eight",
+        "icon": "68",
+        "level": 4
+    },
+    {
+        "id": "number-69",
+        "word": "sixty-nine",
+        "icon": "69",
+        "level": 4
+    },
+    {
+        "id": "number-70",
+        "word": "seventy",
+        "icon": "70",
+        "level": 4
+    },
+    {
+        "id": "number-71",
+        "word": "seventy-one",
+        "icon": "71",
+        "level": 4
+    },
+    {
+        "id": "number-72",
+        "word": "seventy-two",
+        "icon": "72",
+        "level": 4
+    },
+    {
+        "id": "number-73",
+        "word": "seventy-three",
+        "icon": "73",
+        "level": 4
+    },
+    {
+        "id": "number-74",
+        "word": "seventy-four",
+        "icon": "74",
+        "level": 4
+    },
+    {
+        "id": "number-75",
+        "word": "seventy-five",
+        "icon": "75",
+        "level": 4
+    },
+    {
+        "id": "number-76",
+        "word": "seventy-six",
+        "icon": "76",
+        "level": 4
+    },
+    {
+        "id": "number-77",
+        "word": "seventy-seven",
+        "icon": "77",
+        "level": 4
+    },
+    {
+        "id": "number-78",
+        "word": "seventy-eight",
+        "icon": "78",
+        "level": 4
+    },
+    {
+        "id": "number-79",
+        "word": "seventy-nine",
+        "icon": "79",
+        "level": 4
+    },
+    {
+        "id": "number-80",
+        "word": "eighty",
+        "icon": "80",
+        "level": 4
+    },
+    {
+        "id": "number-81",
+        "word": "eighty-one",
+        "icon": "81",
+        "level": 4
+    },
+    {
+        "id": "number-82",
+        "word": "eighty-two",
+        "icon": "82",
+        "level": 4
+    },
+    {
+        "id": "number-83",
+        "word": "eighty-three",
+        "icon": "83",
+        "level": 4
+    },
+    {
+        "id": "number-84",
+        "word": "eighty-four",
+        "icon": "84",
+        "level": 4
+    },
+    {
+        "id": "number-85",
+        "word": "eighty-five",
+        "icon": "85",
+        "level": 4
+    },
+    {
+        "id": "number-86",
+        "word": "eighty-six",
+        "icon": "86",
+        "level": 4
+    },
+    {
+        "id": "number-87",
+        "word": "eighty-seven",
+        "icon": "87",
+        "level": 4
+    },
+    {
+        "id": "number-88",
+        "word": "eighty-eight",
+        "icon": "88",
+        "level": 4
+    },
+    {
+        "id": "number-89",
+        "word": "eighty-nine",
+        "icon": "89",
+        "level": 4
+    },
+    {
+        "id": "number-90",
+        "word": "ninety",
+        "icon": "90",
+        "level": 4
+    },
+    {
+        "id": "number-91",
+        "word": "ninety-one",
+        "icon": "91",
+        "level": 4
+    },
+    {
+        "id": "number-92",
+        "word": "ninety-two",
+        "icon": "92",
+        "level": 4
+    },
+    {
+        "id": "number-93",
+        "word": "ninety-three",
+        "icon": "93",
+        "level": 4
+    },
+    {
+        "id": "number-94",
+        "word": "ninety-four",
+        "icon": "94",
+        "level": 4
+    },
+    {
+        "id": "number-95",
+        "word": "ninety-five",
+        "icon": "95",
+        "level": 4
+    },
+    {
+        "id": "number-96",
+        "word": "ninety-six",
+        "icon": "96",
+        "level": 4
+    },
+    {
+        "id": "number-97",
+        "word": "ninety-seven",
+        "icon": "97",
+        "level": 4
+    },
+    {
+        "id": "number-98",
+        "word": "ninety-eight",
+        "icon": "98",
+        "level": 4
+    },
+    {
+        "id": "number-99",
+        "word": "ninety-nine",
+        "icon": "99",
+        "level": 4
+    },
+    {
+        "id": "number-100",
+        "word": "one hundred",
+        "icon": "100",
+        "level": 4
+    },
+    {
+        "id": "number-101",
+        "word": "one hundred and one",
+        "icon": "101",
+        "level": 5
+    },
+    {
+        "id": "number-102",
+        "word": "one hundred and two",
+        "icon": "102",
+        "level": 5
+    },
+    {
+        "id": "number-103",
+        "word": "one hundred and three",
+        "icon": "103",
+        "level": 5
+    },
+    {
+        "id": "number-104",
+        "word": "one hundred and four",
+        "icon": "104",
+        "level": 5
+    },
+    {
+        "id": "number-105",
+        "word": "one hundred and five",
+        "icon": "105",
+        "level": 5
+    },
+    {
+        "id": "number-106",
+        "word": "one hundred and six",
+        "icon": "106",
+        "level": 5
+    },
+    {
+        "id": "number-107",
+        "word": "one hundred and seven",
+        "icon": "107",
+        "level": 5
+    },
+    {
+        "id": "number-108",
+        "word": "one hundred and eight",
+        "icon": "108",
+        "level": 5
+    },
+    {
+        "id": "number-109",
+        "word": "one hundred and nine",
+        "icon": "109",
+        "level": 5
+    },
+    {
+        "id": "number-110",
+        "word": "one hundred and ten",
+        "icon": "110",
+        "level": 5
+    },
+    {
+        "id": "number-111",
+        "word": "one hundred and eleven",
+        "icon": "111",
+        "level": 5
+    },
+    {
+        "id": "number-112",
+        "word": "one hundred and twelve",
+        "icon": "112",
+        "level": 5
+    },
+    {
+        "id": "number-113",
+        "word": "one hundred and thirteen",
+        "icon": "113",
+        "level": 5
+    },
+    {
+        "id": "number-114",
+        "word": "one hundred and fourteen",
+        "icon": "114",
+        "level": 5
+    },
+    {
+        "id": "number-115",
+        "word": "one hundred and fifteen",
+        "icon": "115",
+        "level": 5
+    },
+    {
+        "id": "number-116",
+        "word": "one hundred and sixteen",
+        "icon": "116",
+        "level": 5
+    },
+    {
+        "id": "number-117",
+        "word": "one hundred and seventeen",
+        "icon": "117",
+        "level": 5
+    },
+    {
+        "id": "number-118",
+        "word": "one hundred and eighteen",
+        "icon": "118",
+        "level": 5
+    },
+    {
+        "id": "number-119",
+        "word": "one hundred and nineteen",
+        "icon": "119",
+        "level": 5
+    },
+    {
+        "id": "number-120",
+        "word": "one hundred and twenty",
+        "icon": "120",
+        "level": 5
+    },
+    {
+        "id": "number-121",
+        "word": "one hundred and twenty-one",
+        "icon": "121",
+        "level": 5
+    },
+    {
+        "id": "number-122",
+        "word": "one hundred and twenty-two",
+        "icon": "122",
+        "level": 5
+    },
+    {
+        "id": "number-123",
+        "word": "one hundred and twenty-three",
+        "icon": "123",
+        "level": 5
+    },
+    {
+        "id": "number-124",
+        "word": "one hundred and twenty-four",
+        "icon": "124",
+        "level": 5
+    },
+    {
+        "id": "number-125",
+        "word": "one hundred and twenty-five",
+        "icon": "125",
+        "level": 5
+    },
+    {
+        "id": "number-126",
+        "word": "one hundred and twenty-six",
+        "icon": "126",
+        "level": 5
+    },
+    {
+        "id": "number-127",
+        "word": "one hundred and twenty-seven",
+        "icon": "127",
+        "level": 5
+    },
+    {
+        "id": "number-128",
+        "word": "one hundred and twenty-eight",
+        "icon": "128",
+        "level": 5
+    },
+    {
+        "id": "number-129",
+        "word": "one hundred and twenty-nine",
+        "icon": "129",
+        "level": 5
+    },
+    {
+        "id": "number-130",
+        "word": "one hundred and thirty",
+        "icon": "130",
+        "level": 5
+    },
+    {
+        "id": "number-150",
+        "word": "one hundred and fifty",
+        "icon": "150",
+        "level": 5
+    },
+    {
+        "id": "number-175",
+        "word": "one hundred and seventy-five",
+        "icon": "175",
+        "level": 5
+    },
+    {
+        "id": "number-200",
+        "word": "two hundred",
+        "icon": "200",
+        "level": 5
+    },
+    {
+        "id": "number-201",
+        "word": "two hundred and one",
+        "icon": "201",
+        "level": 5
+    },
+    {
+        "id": "number-210",
+        "word": "two hundred and ten",
+        "icon": "210",
+        "level": 5
+    },
+    {
+        "id": "number-250",
+        "word": "two hundred and fifty",
+        "icon": "250",
+        "level": 5
+    },
+    {
+        "id": "number-300",
+        "word": "three hundred",
+        "icon": "300",
+        "level": 5
+    },
+    {
+        "id": "number-400",
+        "word": "four hundred",
+        "icon": "400",
+        "level": 5
+    },
+    {
+        "id": "number-500",
+        "word": "five hundred",
+        "icon": "500",
+        "level": 5
+    },
+    {
+        "id": "number-600",
+        "word": "six hundred",
+        "icon": "600",
+        "level": 5
+    },
+    {
+        "id": "number-700",
+        "word": "seven hundred",
+        "icon": "700",
+        "level": 5
+    },
+    {
+        "id": "number-800",
+        "word": "eight hundred",
+        "icon": "800",
+        "level": 5
+    },
+    {
+        "id": "number-900",
+        "word": "nine hundred",
+        "icon": "900",
+        "level": 5
+    },
+    {
+        "id": "number-1000",
+        "word": "one thousand",
+        "icon": "1000",
+        "level": 5
+    },
+    {
+        "id": "number-1001",
+        "word": "one thousand and one",
+        "icon": "1001",
+        "level": 5
+    },
+    {
+        "id": "number-1002",
+        "word": "one thousand and two",
+        "icon": "1002",
+        "level": 5
+    },
+    {
+        "id": "number-1003",
+        "word": "one thousand and three",
+        "icon": "1003",
+        "level": 5
+    },
+    {
+        "id": "number-1004",
+        "word": "one thousand and four",
+        "icon": "1004",
+        "level": 5
+    },
+    {
+        "id": "number-1005",
+        "word": "one thousand and five",
+        "icon": "1005",
+        "level": 5
+    },
+    {
+        "id": "number-1006",
+        "word": "one thousand and six",
+        "icon": "1006",
+        "level": 5
+    },
+    {
+        "id": "number-1007",
+        "word": "one thousand and seven",
+        "icon": "1007",
+        "level": 5
+    },
+    {
+        "id": "number-1008",
+        "word": "one thousand and eight",
+        "icon": "1008",
+        "level": 5
+    },
+    {
+        "id": "number-1009",
+        "word": "one thousand and nine",
+        "icon": "1009",
+        "level": 5
+    },
+    {
+        "id": "number-1010",
+        "word": "one thousand and ten",
+        "icon": "1010",
+        "level": 5
+    },
+    {
+        "id": "number-1011",
+        "word": "one thousand and eleven",
+        "icon": "1011",
+        "level": 5
+    },
+    {
+        "id": "number-1012",
+        "word": "one thousand and twelve",
+        "icon": "1012",
+        "level": 5
+    },
+    {
+        "id": "number-1013",
+        "word": "one thousand and thirteen",
+        "icon": "1013",
+        "level": 5
+    },
+    {
+        "id": "number-1014",
+        "word": "one thousand and fourteen",
+        "icon": "1014",
+        "level": 5
+    },
+    {
+        "id": "number-1015",
+        "word": "one thousand and fifteen",
+        "icon": "1015",
+        "level": 5
+    },
+    {
+        "id": "number-1016",
+        "word": "one thousand and sixteen",
+        "icon": "1016",
+        "level": 5
+    },
+    {
+        "id": "number-1017",
+        "word": "one thousand and seventeen",
+        "icon": "1017",
+        "level": 5
+    },
+    {
+        "id": "number-1018",
+        "word": "one thousand and eighteen",
+        "icon": "1018",
+        "level": 5
+    },
+    {
+        "id": "number-1019",
+        "word": "one thousand and nineteen",
+        "icon": "1019",
+        "level": 5
+    },
+    {
+        "id": "number-1020",
+        "word": "one thousand and twenty",
+        "icon": "1020",
+        "level": 5
+    },
+    {
+        "id": "number-1100",
+        "word": "one thousand one hundred",
+        "icon": "1100",
+        "level": 5
+    },
+    {
+        "id": "number-1101",
+        "word": "one thousand one hundred and one",
+        "icon": "1101",
+        "level": 5
+    },
+    {
+        "id": "number-1234",
+        "word": "one thousand two hundred and thirty-four",
+        "icon": "1234",
+        "level": 5
+    },
+    {
+        "id": "number-1500",
+        "word": "one thousand five hundred",
+        "icon": "1500",
+        "level": 5
+    },
+    {
+        "id": "number-2000",
+        "word": "two thousand",
+        "icon": "2000",
+        "level": 5
+    },
+    {
+        "id": "number-2026",
+        "word": "two thousand and twenty-six",
+        "icon": "2026",
+        "level": 5
+    },
+    {
+        "id": "number-5000",
+        "word": "five thousand",
+        "icon": "5000",
+        "level": 5
+    },
+    {
+        "id": "number-10000",
+        "word": "ten thousand",
+        "icon": "10000",
+        "level": 5
+    }
+]

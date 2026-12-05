@@ -1,0 +1,442 @@
+[
+    {
+        "id": "count-1",
+        "word": "One apple",
+        "icon": "🍎",
+        "level": 1,
+        "counting": {
+            "quantity": 1,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-2",
+        "word": "Two cats",
+        "icon": "🐱🐱",
+        "level": 1,
+        "counting": {
+            "quantity": 2,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-3",
+        "word": "Three stars",
+        "icon": "⭐⭐⭐",
+        "level": 1,
+        "counting": {
+            "quantity": 3,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-4",
+        "word": "Four dogs",
+        "icon": "🐶🐶🐶🐶",
+        "level": 1,
+        "counting": {
+            "quantity": 4,
+            "symbol": "🐶",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-5",
+        "word": "Five pears",
+        "icon": "🍐🍐🍐🍐🍐",
+        "level": 1,
+        "counting": {
+            "quantity": 5,
+            "symbol": "🍐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-6",
+        "word": "Six flowers",
+        "icon": "6 🌸",
+        "level": 2,
+        "counting": {
+            "quantity": 6,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-7",
+        "word": "Seven strawberries",
+        "icon": "7 🍓",
+        "level": 2,
+        "counting": {
+            "quantity": 7,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-8",
+        "word": "Eight apples",
+        "icon": "8 🍎",
+        "level": 2,
+        "counting": {
+            "quantity": 8,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-9",
+        "word": "Nine stars",
+        "icon": "9 ⭐",
+        "level": 2,
+        "counting": {
+            "quantity": 9,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-10",
+        "word": "Ten cats",
+        "icon": "10 🐱",
+        "level": 2,
+        "counting": {
+            "quantity": 10,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-11",
+        "word": "Eleven flowers",
+        "icon": "11 🌸",
+        "level": 3,
+        "counting": {
+            "quantity": 11,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-12",
+        "word": "Twelve strawberries",
+        "icon": "12 🍓",
+        "level": 3,
+        "counting": {
+            "quantity": 12,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-13",
+        "word": "Thirteen apples",
+        "icon": "13 🍎",
+        "level": 3,
+        "counting": {
+            "quantity": 13,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-14",
+        "word": "Fourteen stars",
+        "icon": "14 ⭐",
+        "level": 3,
+        "counting": {
+            "quantity": 14,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-15",
+        "word": "Fifteen cats",
+        "icon": "15 🐱",
+        "level": 3,
+        "counting": {
+            "quantity": 15,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-16",
+        "word": "Sixteen flowers",
+        "icon": "16 🌸",
+        "level": 3,
+        "counting": {
+            "quantity": 16,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-17",
+        "word": "Seventeen strawberries",
+        "icon": "17 🍓",
+        "level": 3,
+        "counting": {
+            "quantity": 17,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-18",
+        "word": "Eighteen apples",
+        "icon": "18 🍎",
+        "level": 3,
+        "counting": {
+            "quantity": 18,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-19",
+        "word": "Nineteen stars",
+        "icon": "19 ⭐",
+        "level": 3,
+        "counting": {
+            "quantity": 19,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-20",
+        "word": "Twenty cats",
+        "icon": "20 🐱",
+        "level": 3,
+        "counting": {
+            "quantity": 20,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-21",
+        "word": "Twenty-one flowers",
+        "icon": "21 🌸",
+        "level": 4,
+        "counting": {
+            "quantity": 21,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-22",
+        "word": "Twenty-two strawberries",
+        "icon": "22 🍓",
+        "level": 4,
+        "counting": {
+            "quantity": 22,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-23",
+        "word": "Twenty-three apples",
+        "icon": "23 🍎",
+        "level": 4,
+        "counting": {
+            "quantity": 23,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-24",
+        "word": "Twenty-four stars",
+        "icon": "24 ⭐",
+        "level": 4,
+        "counting": {
+            "quantity": 24,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-25",
+        "word": "Twenty-five cats",
+        "icon": "25 🐱",
+        "level": 4,
+        "counting": {
+            "quantity": 25,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-26",
+        "word": "Twenty-six flowers",
+        "icon": "26 🌸",
+        "level": 4,
+        "counting": {
+            "quantity": 26,
+            "symbol": "🌸",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-27",
+        "word": "Twenty-seven strawberries",
+        "icon": "27 🍓",
+        "level": 4,
+        "counting": {
+            "quantity": 27,
+            "symbol": "🍓",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-28",
+        "word": "Twenty-eight apples",
+        "icon": "28 🍎",
+        "level": 4,
+        "counting": {
+            "quantity": 28,
+            "symbol": "🍎",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-29",
+        "word": "Twenty-nine stars",
+        "icon": "29 ⭐",
+        "level": 4,
+        "counting": {
+            "quantity": 29,
+            "symbol": "⭐",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "count-30",
+        "word": "Thirty cats",
+        "icon": "30 🐱",
+        "level": 4,
+        "counting": {
+            "quantity": 30,
+            "symbol": "🐱",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "group-1",
+        "word": "Two groups of five",
+        "icon": "●●●●● | ●●●●●",
+        "level": 5,
+        "counting": {
+            "quantity": 10,
+            "symbol": "●",
+            "groupSize": 5
+        }
+    },
+    {
+        "id": "group-2",
+        "word": "Three groups of two",
+        "icon": "●● | ●● | ●●",
+        "level": 5,
+        "counting": {
+            "quantity": 6,
+            "symbol": "●",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-3",
+        "word": "Four groups of three",
+        "icon": "3 × 4 = 12",
+        "level": 5,
+        "counting": {
+            "quantity": 12,
+            "symbol": "●",
+            "groupSize": 3
+        }
+    },
+    {
+        "id": "group-4",
+        "word": "Five groups of four",
+        "icon": "4 × 5 = 20",
+        "level": 5,
+        "counting": {
+            "quantity": 20,
+            "symbol": "●",
+            "groupSize": 4
+        }
+    },
+    {
+        "id": "group-5",
+        "word": "Two dozen eggs",
+        "icon": "24 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 24,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-6",
+        "word": "One dozen eggs",
+        "icon": "12 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 12,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-7",
+        "word": "Half a dozen eggs",
+        "icon": "6 🥚",
+        "level": 5,
+        "counting": {
+            "quantity": 6,
+            "symbol": "🥚",
+            "groupSize": 6
+        }
+    },
+    {
+        "id": "group-8",
+        "word": "A pair of shoes",
+        "icon": "👟👟",
+        "level": 5,
+        "counting": {
+            "quantity": 2,
+            "symbol": "👟",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-9",
+        "word": "Ten pairs of socks",
+        "icon": "10 × 2 = 20",
+        "level": 5,
+        "counting": {
+            "quantity": 20,
+            "symbol": "🧦",
+            "groupSize": 2
+        }
+    },
+    {
+        "id": "group-10",
+        "word": "Three groups of ten",
+        "icon": "3 × 10 = 30",
+        "level": 5,
+        "counting": {
+            "quantity": 30,
+            "symbol": "●",
+            "groupSize": 10
+        }
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "a",
+        "letter": "A",
+        "lowercase": "a",
+        "level": 1,
+        "pronunciation": "a"
+    },
+    {
+        "id": "b",
+        "letter": "B",
+        "lowercase": "b",
+        "level": 1,
+        "pronunciation": "be"
+    },
+    {
+        "id": "c",
+        "letter": "C",
+        "lowercase": "c",
+        "level": 1,
+        "pronunciation": "ce"
+    },
+    {
+        "id": "d",
+        "letter": "D",
+        "lowercase": "d",
+        "level": 1,
+        "pronunciation": "de"
+    },
+    {
+        "id": "e",
+        "letter": "E",
+        "lowercase": "e",
+        "level": 1,
+        "pronunciation": "e"
+    },
+    {
+        "id": "f",
+        "letter": "F",
+        "lowercase": "f",
+        "level": 1,
+        "pronunciation": "ef"
+    },
+    {
+        "id": "g",
+        "letter": "G",
+        "lowercase": "g",
+        "level": 1,
+        "pronunciation": "ge"
+    },
+    {
+        "id": "h",
+        "letter": "H",
+        "lowercase": "h",
+        "level": 1,
+        "pronunciation": "ha"
+    },
+    {
+        "id": "i",
+        "letter": "I",
+        "lowercase": "i",
+        "level": 1,
+        "pronunciation": "i"
+    },
+    {
+        "id": "j",
+        "letter": "J",
+        "lowercase": "j",
+        "level": 1,
+        "pronunciation": "jot"
+    },
+    {
+        "id": "k",
+        "letter": "K",
+        "lowercase": "k",
+        "level": 1,
+        "pronunciation": "ka"
+    },
+    {
+        "id": "l",
+        "letter": "L",
+        "lowercase": "l",
+        "level": 1,
+        "pronunciation": "el"
+    },
+    {
+        "id": "m",
+        "letter": "M",
+        "lowercase": "m",
+        "level": 1,
+        "pronunciation": "em"
+    },
+    {
+        "id": "n",
+        "letter": "N",
+        "lowercase": "n",
+        "level": 1,
+        "pronunciation": "en"
+    },
+    {
+        "id": "o",
+        "letter": "O",
+        "lowercase": "o",
+        "level": 1,
+        "pronunciation": "o"
+    },
+    {
+        "id": "p",
+        "letter": "P",
+        "lowercase": "p",
+        "level": 1,
+        "pronunciation": "pe"
+    },
+    {
+        "id": "q",
+        "letter": "Q",
+        "lowercase": "q",
+        "level": 1,
+        "pronunciation": "ku"
+    },
+    {
+        "id": "r",
+        "letter": "R",
+        "lowercase": "r",
+        "level": 1,
+        "pronunciation": "er"
+    },
+    {
+        "id": "s",
+        "letter": "S",
+        "lowercase": "s",
+        "level": 1,
+        "pronunciation": "es"
+    },
+    {
+        "id": "t",
+        "letter": "T",
+        "lowercase": "t",
+        "level": 1,
+        "pronunciation": "te"
+    },
+    {
+        "id": "u",
+        "letter": "U",
+        "lowercase": "u",
+        "level": 1,
+        "pronunciation": "u"
+    },
+    {
+        "id": "v",
+        "letter": "V",
+        "lowercase": "v",
+        "level": 1,
+        "pronunciation": "vau"
+    },
+    {
+        "id": "w",
+        "letter": "W",
+        "lowercase": "w",
+        "level": 1,
+        "pronunciation": "we"
+    },
+    {
+        "id": "x",
+        "letter": "X",
+        "lowercase": "x",
+        "level": 1,
+        "pronunciation": "ix"
+    },
+    {
+        "id": "y",
+        "letter": "Y",
+        "lowercase": "y",
+        "level": 1,
+        "pronunciation": "ypsilon"
+    },
+    {
+        "id": "z",
+        "letter": "Z",
+        "lowercase": "z",
+        "level": 1,
+        "pronunciation": "zett"
+    },
+    {
+        "id": "ae",
+        "letter": "Ä",
+        "lowercase": "ä",
+        "level": 2,
+        "pronunciation": "ä"
+    },
+    {
+        "id": "oe",
+        "letter": "Ö",
+        "lowercase": "ö",
+        "level": 2,
+        "pronunciation": "ö"
+    },
+    {
+        "id": "ue",
+        "letter": "Ü",
+        "lowercase": "ü",
+        "level": 2,
+        "pronunciation": "ü"
+    },
+    {
+        "id": "eszett",
+        "letter": "ẞ",
+        "lowercase": "ß",
+        "level": 2,
+        "pronunciation": "Eszett"
+    }
+]

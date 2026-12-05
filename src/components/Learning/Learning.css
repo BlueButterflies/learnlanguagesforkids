@@ -440,3 +440,211 @@
     }
 
 }
+/* Adaptive Bulgarian vocabulary typography */
+
+.learning-vocabulary-card {
+    container-type: inline-size;
+}
+
+.learning-vocabulary-word:lang(bg) {
+    font-size: clamp(0.875rem, 8cqi, 1.3125rem);
+    line-height: 1.4;
+    max-inline-size: 100%;
+    text-align: center;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    hyphens: auto;
+}
+/* Visual color swatches */
+
+.learning-color-swatch {
+    inline-size: 80px;
+    block-size: 80px;
+    max-inline-size: 100%;
+    flex-shrink: 0;
+    border-radius: 20px;
+    border: 2px solid rgba(51, 65, 85, 0.18);
+    margin-block-end: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 576px) {
+    .learning-color-swatch {
+        inline-size: 56px;
+        block-size: 56px;
+        border-radius: 14px;
+    }
+}
+/* Visual geometric shapes */
+
+.learning-shape-icon {
+    display: block;
+    inline-size: 80px;
+    block-size: 80px;
+    max-inline-size: 100%;
+    flex-shrink: 0;
+    margin-block-end: 16px;
+    color: #6264A5;
+}
+
+@media (max-width: 576px) {
+    .learning-shape-icon {
+        inline-size: 56px;
+        block-size: 56px;
+    }
+}
+
+
+/* Visual counting */
+
+.learning-counting-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    inline-size: 100%;
+    margin-block-end: 16px;
+}
+
+.learning-counting-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #454780;
+}
+
+.learning-counting-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 100%;
+    min-block-size: 140px;
+}
+
+.learning-counting-groups {
+    display: grid;
+    justify-content: center;
+    gap: 6px;
+    inline-size: 100%;
+}
+
+.learning-counting-groups.is-small-group {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.learning-counting-groups.is-medium-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.learning-counting-groups.is-large-group {
+    grid-template-columns: minmax(0, 1fr);
+    max-inline-size: 150px;
+}
+
+.learning-counting-group {
+    display: grid;
+    grid-template-columns:
+        repeat(var(--counting-columns), minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+    gap: 2px;
+    padding: 5px;
+    min-inline-size: 0;
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(51, 65, 85, 0.08);
+    border-radius: 10px;
+}
+
+.learning-counting-symbol {
+    font-size: clamp(0.625rem, 7cqi, 1.125rem);
+    line-height: 1.4;
+}
+
+.learning-counting-summary {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #454780;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 576px) {
+    .learning-counting-icon {
+        gap: 8px;
+    }
+
+    .learning-counting-number {
+        font-size: 2rem;
+    }
+
+    .learning-counting-visual {
+        min-block-size: 120px;
+    }
+
+    .learning-counting-groups {
+        gap: 4px;
+    }
+
+    .learning-counting-group {
+        padding: 3px;
+        gap: 1px;
+        border-radius: 6px;
+    }
+
+    .learning-counting-summary {
+        font-size: 1.25rem;
+    }
+}
+
+/* Adaptive counting icon sizes */
+
+/* One object */
+.learning-counting-groups:has(
+    > .learning-counting-group:only-child
+    > .learning-counting-symbol:only-child
+) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.learning-counting-group:has(
+    > .learning-counting-symbol:only-child
+):only-child {
+    grid-template-columns: 1fr;
+    background: transparent;
+    border: none;
+}
+
+.learning-counting-group:has(
+    > .learning-counting-symbol:only-child
+):only-child .learning-counting-symbol {
+    font-size: clamp(2.5rem, 40cqi, 4.5rem);
+}
+
+/* Two objects */
+.learning-counting-groups:has(
+    > .learning-counting-group:only-child
+    > .learning-counting-symbol:nth-child(2):last-child
+) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.learning-counting-group:has(
+    > .learning-counting-symbol:nth-child(2):last-child
+):only-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.learning-counting-group:has(
+    > .learning-counting-symbol:nth-child(2):last-child
+):only-child .learning-counting-symbol {
+    font-size: clamp(1.5rem, 22cqi, 3rem);
+}
+
+/* Three to five objects */
+.learning-counting-group:has(
+    > .learning-counting-symbol:nth-child(3)
+):not(:has(
+    > .learning-counting-symbol:nth-child(6)
+)):only-child .learning-counting-symbol {
+    font-size: clamp(1.125rem, 18cqi, 2rem);
+}

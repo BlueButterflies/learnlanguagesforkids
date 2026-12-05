@@ -9,7 +9,7 @@
     "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/500px-Flag_of_Italy.svg.png",
     "color": "#E3EDDF",
     "direction": "ltr",
-    "enabled": false,
+    "enabled": true,
     "order": 3,
     "stories": {
         "title": "Fairy Tales",

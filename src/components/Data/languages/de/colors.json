@@ -1,0 +1,313 @@
+[
+    {
+        "id": "red",
+        "word": "Rot",
+        "level": 1,
+        "icon": "🔴",
+        "color": "#FF0000"
+    },
+    {
+        "id": "blue",
+        "word": "Blau",
+        "level": 1,
+        "icon": "🔵",
+        "color": "#0000FF"
+    },
+    {
+        "id": "yellow",
+        "word": "Gelb",
+        "level": 1,
+        "icon": "🟡",
+        "color": "#FFFF00"
+    },
+    {
+        "id": "green",
+        "word": "Grün",
+        "level": 1,
+        "icon": "🟢",
+        "color": "#008000"
+    },
+    {
+        "id": "orange",
+        "word": "Orange",
+        "level": 1,
+        "icon": "🟠",
+        "color": "#FFA500"
+    },
+    {
+        "id": "purple",
+        "word": "Lila",
+        "level": 1,
+        "icon": "🟣",
+        "color": "#800080"
+    },
+    {
+        "id": "pink",
+        "word": "Rosa",
+        "level": 1,
+        "icon": "🩷",
+        "color": "#FFC0CB"
+    },
+    {
+        "id": "brown",
+        "word": "Braun",
+        "level": 1,
+        "icon": "🟤",
+        "color": "#795548"
+    },
+    {
+        "id": "black",
+        "word": "Schwarz",
+        "level": 1,
+        "icon": "⚫",
+        "color": "#000000"
+    },
+    {
+        "id": "white",
+        "word": "Weiß",
+        "level": 1,
+        "icon": "⚪",
+        "color": "#FFFFFF"
+    },
+    {
+        "id": "gray",
+        "word": "Grau",
+        "level": 1,
+        "icon": "🩶",
+        "color": "#808080"
+    },
+    {
+        "id": "light-blue",
+        "word": "Hellblau",
+        "level": 2,
+        "color": "#ADD8E6"
+    },
+    {
+        "id": "dark-blue",
+        "word": "Dunkelblau",
+        "level": 2,
+        "color": "#00008B"
+    },
+    {
+        "id": "light-green",
+        "word": "Hellgrün",
+        "level": 2,
+        "color": "#90EE90"
+    },
+    {
+        "id": "dark-green",
+        "word": "Dunkelgrün",
+        "level": 2,
+        "color": "#006400"
+    },
+    {
+        "id": "light-pink",
+        "word": "Hellrosa",
+        "level": 2,
+        "color": "#FFB6C1"
+    },
+    {
+        "id": "dark-pink",
+        "word": "Dunkelrosa",
+        "level": 2,
+        "color": "#C71585"
+    },
+    {
+        "id": "light-gray",
+        "word": "Hellgrau",
+        "level": 2,
+        "color": "#D3D3D3"
+    },
+    {
+        "id": "dark-gray",
+        "word": "Dunkelgrau",
+        "level": 2,
+        "color": "#555555"
+    },
+    {
+        "id": "light-brown",
+        "word": "Hellbraun",
+        "level": 2,
+        "color": "#B08968"
+    },
+    {
+        "id": "dark-brown",
+        "word": "Dunkelbraun",
+        "level": 2,
+        "color": "#4E342E"
+    },
+    {
+        "id": "beige",
+        "word": "Beige",
+        "level": 3,
+        "color": "#F5F5DC"
+    },
+    {
+        "id": "cream",
+        "word": "Cremefarben",
+        "level": 3,
+        "color": "#FFFDD0"
+    },
+    {
+        "id": "turquoise",
+        "word": "Türkis",
+        "level": 3,
+        "color": "#40E0D0"
+    },
+    {
+        "id": "navy",
+        "word": "Marineblau",
+        "level": 3,
+        "color": "#000080"
+    },
+    {
+        "id": "lilac",
+        "word": "Fliederfarben",
+        "level": 3,
+        "color": "#C8A2C8"
+    },
+    {
+        "id": "coral",
+        "word": "Korallenrot",
+        "level": 3,
+        "color": "#FF7F50"
+    },
+    {
+        "id": "gold",
+        "word": "Goldfarben",
+        "level": 3,
+        "color": "#FFD700"
+    },
+    {
+        "id": "silver",
+        "word": "Silberfarben",
+        "level": 3,
+        "color": "#C0C0C0"
+    },
+    {
+        "id": "peach",
+        "word": "Pfirsichfarben",
+        "level": 3,
+        "color": "#FFDAB9"
+    },
+    {
+        "id": "maroon",
+        "word": "Kastanienrot",
+        "level": 3,
+        "color": "#800000"
+    },
+    {
+        "id": "sky-blue",
+        "word": "Himmelblau",
+        "level": 4,
+        "color": "#87CEEB"
+    },
+    {
+        "id": "olive",
+        "word": "Olivgrün",
+        "level": 4,
+        "color": "#808000"
+    },
+    {
+        "id": "mint",
+        "word": "Mintgrün",
+        "level": 4,
+        "color": "#98FF98"
+    },
+    {
+        "id": "forest-green",
+        "word": "Waldgrün",
+        "level": 4,
+        "color": "#228B22"
+    },
+    {
+        "id": "sand",
+        "word": "Sandfarben",
+        "level": 4,
+        "color": "#C2B280"
+    },
+    {
+        "id": "chocolate",
+        "word": "Schokoladenbraun",
+        "level": 4,
+        "color": "#7B3F00"
+    },
+    {
+        "id": "lavender",
+        "word": "Lavendelfarben",
+        "level": 4,
+        "color": "#E6E6FA"
+    },
+    {
+        "id": "lemon",
+        "word": "Zitronengelb",
+        "level": 4,
+        "color": "#FFF44F"
+    },
+    {
+        "id": "cherry",
+        "word": "Kirschrot",
+        "level": 4,
+        "color": "#990F26"
+    },
+    {
+        "id": "raspberry",
+        "word": "Himbeerrot",
+        "level": 4,
+        "color": "#E30B5D"
+    },
+    {
+        "id": "indigo",
+        "word": "Indigo",
+        "level": 5,
+        "color": "#4B0082"
+    },
+    {
+        "id": "magenta",
+        "word": "Magenta",
+        "level": 5,
+        "color": "#FF00FF"
+    },
+    {
+        "id": "cyan",
+        "word": "Cyan",
+        "level": 5,
+        "color": "#00FFFF"
+    },
+    {
+        "id": "crimson",
+        "word": "Karmesinrot",
+        "level": 5,
+        "color": "#DC143C"
+    },
+    {
+        "id": "ochre",
+        "word": "Ocker",
+        "level": 5,
+        "color": "#CC7722"
+    },
+    {
+        "id": "terracotta",
+        "word": "Terrakotta",
+        "level": 5,
+        "color": "#E2725B"
+    },
+    {
+        "id": "ivory",
+        "word": "Elfenbeinfarben",
+        "level": 5,
+        "color": "#FFFFF0"
+    },
+    {
+        "id": "plum",
+        "word": "Pflaumenfarben",
+        "level": 5,
+        "color": "#8E4585"
+    },
+    {
+        "id": "petrol",
+        "word": "Petrolblau",
+        "level": 5,
+        "color": "#005F6A"
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "a",
+        "letter": "А",
+        "lowercase": "а",
+        "level": 1,
+        "pronunciation": "а"
+    },
+    {
+        "id": "b",
+        "letter": "Б",
+        "lowercase": "б",
+        "level": 1,
+        "pronunciation": "бъ"
+    },
+    {
+        "id": "v",
+        "letter": "В",
+        "lowercase": "в",
+        "level": 1,
+        "pronunciation": "въ"
+    },
+    {
+        "id": "g",
+        "letter": "Г",
+        "lowercase": "г",
+        "level": 1,
+        "pronunciation": "гъ"
+    },
+    {
+        "id": "d",
+        "letter": "Д",
+        "lowercase": "д",
+        "level": 1,
+        "pronunciation": "дъ"
+    },
+    {
+        "id": "e",
+        "letter": "Е",
+        "lowercase": "е",
+        "level": 1,
+        "pronunciation": "е"
+    },
+    {
+        "id": "zh",
+        "letter": "Ж",
+        "lowercase": "ж",
+        "level": 1,
+        "pronunciation": "жъ"
+    },
+    {
+        "id": "z",
+        "letter": "З",
+        "lowercase": "з",
+        "level": 1,
+        "pronunciation": "зъ"
+    },
+    {
+        "id": "i",
+        "letter": "И",
+        "lowercase": "и",
+        "level": 1,
+        "pronunciation": "и"
+    },
+    {
+        "id": "short-i",
+        "letter": "Й",
+        "lowercase": "й",
+        "level": 1,
+        "pronunciation": "и кратко"
+    },
+    {
+        "id": "k",
+        "letter": "К",
+        "lowercase": "к",
+        "level": 1,
+        "pronunciation": "къ"
+    },
+    {
+        "id": "l",
+        "letter": "Л",
+        "lowercase": "л",
+        "level": 1,
+        "pronunciation": "лъ"
+    },
+    {
+        "id": "m",
+        "letter": "М",
+        "lowercase": "м",
+        "level": 1,
+        "pronunciation": "мъ"
+    },
+    {
+        "id": "n",
+        "letter": "Н",
+        "lowercase": "н",
+        "level": 1,
+        "pronunciation": "нъ"
+    },
+    {
+        "id": "o",
+        "letter": "О",
+        "lowercase": "о",
+        "level": 1,
+        "pronunciation": "о"
+    },
+    {
+        "id": "p",
+        "letter": "П",
+        "lowercase": "п",
+        "level": 1,
+        "pronunciation": "пъ"
+    },
+    {
+        "id": "r",
+        "letter": "Р",
+        "lowercase": "р",
+        "level": 1,
+        "pronunciation": "ръ"
+    },
+    {
+        "id": "s",
+        "letter": "С",
+        "lowercase": "с",
+        "level": 1,
+        "pronunciation": "съ"
+    },
+    {
+        "id": "t",
+        "letter": "Т",
+        "lowercase": "т",
+        "level": 1,
+        "pronunciation": "тъ"
+    },
+    {
+        "id": "u",
+        "letter": "У",
+        "lowercase": "у",
+        "level": 1,
+        "pronunciation": "у"
+    },
+    {
+        "id": "f",
+        "letter": "Ф",
+        "lowercase": "ф",
+        "level": 1,
+        "pronunciation": "фъ"
+    },
+    {
+        "id": "h",
+        "letter": "Х",
+        "lowercase": "х",
+        "level": 1,
+        "pronunciation": "хъ"
+    },
+    {
+        "id": "ts",
+        "letter": "Ц",
+        "lowercase": "ц",
+        "level": 1,
+        "pronunciation": "цъ"
+    },
+    {
+        "id": "ch",
+        "letter": "Ч",
+        "lowercase": "ч",
+        "level": 1,
+        "pronunciation": "чъ"
+    },
+    {
+        "id": "sh",
+        "letter": "Ш",
+        "lowercase": "ш",
+        "level": 1,
+        "pronunciation": "шъ"
+    },
+    {
+        "id": "sht",
+        "letter": "Щ",
+        "lowercase": "щ",
+        "level": 1,
+        "pronunciation": "щъ"
+    },
+    {
+        "id": "hard-sign",
+        "letter": "Ъ",
+        "lowercase": "ъ",
+        "level": 1,
+        "pronunciation": "ер голям"
+    },
+    {
+        "id": "soft-sign",
+        "letter": "Ь",
+        "lowercase": "ь",
+        "level": 1,
+        "pronunciation": "ер малък"
+    },
+    {
+        "id": "yu",
+        "letter": "Ю",
+        "lowercase": "ю",
+        "level": 1,
+        "pronunciation": "ю"
+    },
+    {
+        "id": "ya",
+        "letter": "Я",
+        "lowercase": "я",
+        "level": 1,
+        "pronunciation": "я"
+    }
+]

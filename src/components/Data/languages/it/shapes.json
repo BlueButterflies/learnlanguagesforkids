@@ -1,0 +1,262 @@
+[
+    {
+        "id": "circle",
+        "word": "Cerchio",
+        "level": 1,
+        "icon": "●",
+        "shape": "circle"
+    },
+    {
+        "id": "square",
+        "word": "Quadrato",
+        "level": 1,
+        "icon": "■",
+        "shape": "square"
+    },
+    {
+        "id": "triangle",
+        "word": "Triangolo",
+        "level": 1,
+        "icon": "▲",
+        "shape": "triangle"
+    },
+    {
+        "id": "rectangle",
+        "word": "Rettangolo",
+        "level": 1,
+        "icon": "▬",
+        "shape": "rectangle"
+    },
+    {
+        "id": "oval",
+        "word": "Ovale",
+        "level": 1,
+        "icon": "⬭",
+        "shape": "oval"
+    },
+    {
+        "id": "star",
+        "word": "Stella",
+        "level": 1,
+        "icon": "★",
+        "shape": "star"
+    },
+    {
+        "id": "heart",
+        "word": "Cuore",
+        "level": 1,
+        "icon": "♥",
+        "shape": "heart"
+    },
+    {
+        "id": "semicircle",
+        "word": "Semicerchio",
+        "level": 1,
+        "icon": "◓",
+        "shape": "semicircle"
+    },
+    {
+        "id": "pentagon",
+        "word": "Pentagono",
+        "level": 2,
+        "icon": "⬟",
+        "shape": "pentagon"
+    },
+    {
+        "id": "hexagon",
+        "word": "Esagono",
+        "level": 2,
+        "icon": "⬢",
+        "shape": "hexagon"
+    },
+    {
+        "id": "heptagon",
+        "word": "Ettagono",
+        "level": 2,
+        "shape": "heptagon"
+    },
+    {
+        "id": "octagon",
+        "word": "Ottagono",
+        "level": 2,
+        "icon": "🛑",
+        "shape": "octagon"
+    },
+    {
+        "id": "nonagon",
+        "word": "Ennagono",
+        "level": 2,
+        "shape": "nonagon"
+    },
+    {
+        "id": "decagon",
+        "word": "Decagono",
+        "level": 2,
+        "shape": "decagon"
+    },
+    {
+        "id": "crescent",
+        "word": "Mezzaluna",
+        "level": 2,
+        "icon": "☾",
+        "shape": "crescent"
+    },
+    {
+        "id": "arrow",
+        "word": "Freccia",
+        "level": 2,
+        "icon": "➜",
+        "shape": "arrow"
+    },
+    {
+        "id": "rhombus",
+        "word": "Rombo",
+        "level": 3,
+        "icon": "◆",
+        "shape": "rhombus"
+    },
+    {
+        "id": "parallelogram",
+        "word": "Parallelogramma",
+        "level": 3,
+        "icon": "▱",
+        "shape": "parallelogram"
+    },
+    {
+        "id": "trapezoid",
+        "word": "Trapezio",
+        "level": 3,
+        "shape": "trapezoid"
+    },
+    {
+        "id": "kite",
+        "word": "Deltoide",
+        "level": 3,
+        "shape": "kite"
+    },
+    {
+        "id": "equilateral-triangle",
+        "word": "Triangolo equilatero",
+        "level": 3,
+        "icon": "△",
+        "shape": "equilateral-triangle"
+    },
+    {
+        "id": "isosceles-triangle",
+        "word": "Triangolo isoscele",
+        "level": 3,
+        "shape": "isosceles-triangle"
+    },
+    {
+        "id": "scalene-triangle",
+        "word": "Triangolo scaleno",
+        "level": 3,
+        "shape": "scalene-triangle"
+    },
+    {
+        "id": "right-triangle",
+        "word": "Triangolo rettangolo",
+        "level": 3,
+        "icon": "◢",
+        "shape": "right-triangle"
+    },
+    {
+        "id": "cube",
+        "word": "Cubo",
+        "level": 4,
+        "shape": "cube"
+    },
+    {
+        "id": "sphere",
+        "word": "Sfera",
+        "level": 4,
+        "icon": "⚽",
+        "shape": "sphere"
+    },
+    {
+        "id": "cylinder",
+        "word": "Cilindro",
+        "level": 4,
+        "shape": "cylinder"
+    },
+    {
+        "id": "cone",
+        "word": "Cono",
+        "level": 4,
+        "shape": "cone"
+    },
+    {
+        "id": "pyramid",
+        "word": "Piramide",
+        "level": 4,
+        "shape": "pyramid"
+    },
+    {
+        "id": "cuboid",
+        "word": "Parallelepipedo rettangolo",
+        "level": 4,
+        "shape": "cuboid"
+    },
+    {
+        "id": "triangular-prism",
+        "word": "Prisma triangolare",
+        "level": 4,
+        "shape": "triangular-prism"
+    },
+    {
+        "id": "hemisphere",
+        "word": "Semisfera",
+        "level": 4,
+        "shape": "hemisphere"
+    },
+    {
+        "id": "ellipse",
+        "word": "Ellisse",
+        "level": 5,
+        "icon": "⬭",
+        "shape": "ellipse"
+    },
+    {
+        "id": "annulus",
+        "word": "Corona circolare",
+        "level": 5,
+        "icon": "◎",
+        "shape": "annulus"
+    },
+    {
+        "id": "sector",
+        "word": "Settore circolare",
+        "level": 5,
+        "shape": "sector"
+    },
+    {
+        "id": "segment",
+        "word": "Segmento circolare",
+        "level": 5,
+        "shape": "segment"
+    },
+    {
+        "id": "tetrahedron",
+        "word": "Tetraedro",
+        "level": 5,
+        "shape": "tetrahedron"
+    },
+    {
+        "id": "octahedron",
+        "word": "Ottaedro",
+        "level": 5,
+        "shape": "octahedron"
+    },
+    {
+        "id": "dodecahedron",
+        "word": "Dodecaedro",
+        "level": 5,
+        "shape": "dodecahedron"
+    },
+    {
+        "id": "icosahedron",
+        "word": "Icosaedro",
+        "level": 5,
+        "shape": "icosahedron"
+    }
+]

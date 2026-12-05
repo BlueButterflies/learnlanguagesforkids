@@ -1,0 +1,184 @@
+[
+    {
+        "id": "a",
+        "letter": "A",
+        "lowercase": "a",
+        "level": 1,
+        "pronunciation": "a"
+    },
+    {
+        "id": "b",
+        "letter": "B",
+        "lowercase": "b",
+        "level": 1,
+        "pronunciation": "bi"
+    },
+    {
+        "id": "c",
+        "letter": "C",
+        "lowercase": "c",
+        "level": 1,
+        "pronunciation": "ci"
+    },
+    {
+        "id": "d",
+        "letter": "D",
+        "lowercase": "d",
+        "level": 1,
+        "pronunciation": "di"
+    },
+    {
+        "id": "e",
+        "letter": "E",
+        "lowercase": "e",
+        "level": 1,
+        "pronunciation": "e"
+    },
+    {
+        "id": "f",
+        "letter": "F",
+        "lowercase": "f",
+        "level": 1,
+        "pronunciation": "effe"
+    },
+    {
+        "id": "g",
+        "letter": "G",
+        "lowercase": "g",
+        "level": 1,
+        "pronunciation": "gi"
+    },
+    {
+        "id": "h",
+        "letter": "H",
+        "lowercase": "h",
+        "level": 1,
+        "pronunciation": "acca"
+    },
+    {
+        "id": "i",
+        "letter": "I",
+        "lowercase": "i",
+        "level": 1,
+        "pronunciation": "i"
+    },
+    {
+        "id": "l",
+        "letter": "L",
+        "lowercase": "l",
+        "level": 1,
+        "pronunciation": "elle"
+    },
+    {
+        "id": "m",
+        "letter": "M",
+        "lowercase": "m",
+        "level": 1,
+        "pronunciation": "emme"
+    },
+    {
+        "id": "n",
+        "letter": "N",
+        "lowercase": "n",
+        "level": 1,
+        "pronunciation": "enne"
+    },
+    {
+        "id": "o",
+        "letter": "O",
+        "lowercase": "o",
+        "level": 1,
+        "pronunciation": "o"
+    },
+    {
+        "id": "p",
+        "letter": "P",
+        "lowercase": "p",
+        "level": 1,
+        "pronunciation": "pi"
+    },
+    {
+        "id": "q",
+        "letter": "Q",
+        "lowercase": "q",
+        "level": 1,
+        "pronunciation": "cu"
+    },
+    {
+        "id": "r",
+        "letter": "R",
+        "lowercase": "r",
+        "level": 1,
+        "pronunciation": "erre"
+    },
+    {
+        "id": "s",
+        "letter": "S",
+        "lowercase": "s",
+        "level": 1,
+        "pronunciation": "esse"
+    },
+    {
+        "id": "t",
+        "letter": "T",
+        "lowercase": "t",
+        "level": 1,
+        "pronunciation": "ti"
+    },
+    {
+        "id": "u",
+        "letter": "U",
+        "lowercase": "u",
+        "level": 1,
+        "pronunciation": "u"
+    },
+    {
+        "id": "v",
+        "letter": "V",
+        "lowercase": "v",
+        "level": 1,
+        "pronunciation": "vi"
+    },
+    {
+        "id": "z",
+        "letter": "Z",
+        "lowercase": "z",
+        "level": 1,
+        "pronunciation": "zeta"
+    },
+    {
+        "id": "j",
+        "letter": "J",
+        "lowercase": "j",
+        "level": 2,
+        "pronunciation": "i lunga"
+    },
+    {
+        "id": "k",
+        "letter": "K",
+        "lowercase": "k",
+        "level": 2,
+        "pronunciation": "cappa"
+    },
+    {
+        "id": "w",
+        "letter": "W",
+        "lowercase": "w",
+        "level": 2,
+        "pronunciation": "doppia vu"
+    },
+    {
+        "id": "x",
+        "letter": "X",
+        "lowercase": "x",
+        "level": 2,
+        "pronunciation": "ics"
+    },
+    {
+        "id": "y",
+        "letter": "Y",
+        "lowercase": "y",
+        "level": 2,
+        "pronunciation": "ipsilon"
+    }
+]
