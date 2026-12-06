@@ -1,0 +1,302 @@
+[
+    {
+        "id": "wake-up",
+        "word": "Svegliarsi",
+        "level": 1,
+        "image": "/illustrations/daily-routine/wake-up.svg"
+    },
+    {
+        "id": "get-up",
+        "word": "Alzarsi",
+        "icon": "🛏️🧍",
+        "level": 1
+    },
+    {
+        "id": "make-bed",
+        "word": "Rifare il letto",
+        "level": 1,
+        "image": "/illustrations/daily-routine/make-bed.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Vestirsi",
+        "icon": "👕👖",
+        "level": 1
+    },
+    {
+        "id": "have-breakfast",
+        "word": "Fare colazione",
+        "icon": "🥣🥛",
+        "level": 1
+    },
+    {
+        "id": "leave-home",
+        "word": "Uscire di casa",
+        "icon": "🏠🚶",
+        "level": 1
+    },
+    {
+        "id": "wash-face",
+        "word": "Lavarsi il viso",
+        "icon": "💦🙂",
+        "level": 2
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Lavarsi i denti",
+        "level": 2,
+        "image": "/illustrations/daily-routine/brush-teeth.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Lavarsi le mani",
+        "icon": "🧼👐",
+        "level": 2
+    },
+    {
+        "id": "comb-hair",
+        "word": "Pettinarsi",
+        "icon": "🪮",
+        "level": 2
+    },
+    {
+        "id": "take-shower",
+        "word": "Fare la doccia",
+        "icon": "🚿",
+        "level": 2
+    },
+    {
+        "id": "take-bath",
+        "word": "Fare il bagno",
+        "icon": "🛁",
+        "level": 2
+    },
+    {
+        "id": "dry-hands",
+        "word": "Asciugarsi le mani",
+        "icon": "👐🧻",
+        "level": 2
+    },
+    {
+        "id": "use-toilet",
+        "word": "Andare in bagno",
+        "icon": "🚽",
+        "level": 2
+    },
+    {
+        "id": "go-school",
+        "word": "Andare a scuola",
+        "icon": "🚶🏫",
+        "level": 3
+    },
+    {
+        "id": "pack-bag",
+        "word": "Preparare lo zaino",
+        "level": 3,
+        "image": "/illustrations/daily-routine/pack-bag.svg"
+    },
+    {
+        "id": "read-book",
+        "word": "Leggere un libro",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "write",
+        "word": "Scrivere",
+        "icon": "✍️",
+        "level": 3
+    },
+    {
+        "id": "have-lunch",
+        "word": "Pranzare",
+        "icon": "🍽️☀️",
+        "level": 3
+    },
+    {
+        "id": "play-outside",
+        "word": "Giocare all'aperto",
+        "icon": "⚽🌳",
+        "level": 3
+    },
+    {
+        "id": "drink-water",
+        "word": "Bere acqua",
+        "icon": "🥤💧",
+        "level": 3
+    },
+    {
+        "id": "rest",
+        "word": "Riposarsi",
+        "icon": "🛋️",
+        "level": 3
+    },
+    {
+        "id": "return-home",
+        "word": "Tornare a casa",
+        "icon": "🚶🏠",
+        "level": 3
+    },
+    {
+        "id": "have-snack",
+        "word": "Fare merenda",
+        "icon": "🍎🥪",
+        "level": 3
+    },
+    {
+        "id": "do-homework",
+        "word": "Fare i compiti",
+        "icon": "📚✏️",
+        "level": 4
+    },
+    {
+        "id": "walk-dog",
+        "word": "Portare a spasso il cane",
+        "icon": "🚶🐕",
+        "level": 4
+    },
+    {
+        "id": "feed-pet",
+        "word": "Dare da mangiare all'animale",
+        "level": 4,
+        "image": "/illustrations/daily-routine/feed-pet.svg"
+    },
+    {
+        "id": "help-at-home",
+        "word": "Aiutare in casa",
+        "icon": "🏠🤝",
+        "level": 4
+    },
+    {
+        "id": "tidy-room",
+        "word": "Riordinare la stanza",
+        "level": 4,
+        "image": "/illustrations/daily-routine/tidy-room.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Apparecchiare la tavola",
+        "level": 4,
+        "image": "/illustrations/daily-routine/set-table.svg"
+    },
+    {
+        "id": "have-dinner",
+        "word": "Cenare",
+        "icon": "🍽️🌙",
+        "level": 4
+    },
+    {
+        "id": "clear-table",
+        "word": "Sparecchiare",
+        "level": 4,
+        "image": "/illustrations/daily-routine/clear-table.svg"
+    },
+    {
+        "id": "put-on-pyjamas",
+        "word": "Mettersi il pigiama",
+        "icon": "👕🌙",
+        "level": 4
+    },
+    {
+        "id": "read-bedtime-story",
+        "word": "Leggere una fiaba prima di dormire",
+        "icon": "📖🌙",
+        "level": 4
+    },
+    {
+        "id": "turn-off-light",
+        "word": "Spegnere la luce",
+        "icon": "💡🌑",
+        "level": 4
+    },
+    {
+        "id": "go-bed",
+        "word": "Andare a letto",
+        "icon": "🛏️🌙",
+        "level": 4
+    },
+    {
+        "id": "wake-early",
+        "word": "Mi sveglio presto.",
+        "icon": "⏰🌅",
+        "level": 5
+    },
+    {
+        "id": "brush-every-day",
+        "word": "Mi lavo i denti ogni giorno.",
+        "icon": "🪥📅",
+        "level": 5
+    },
+    {
+        "id": "get-ready",
+        "word": "Mi sto preparando.",
+        "icon": "👕🎒",
+        "level": 5
+    },
+    {
+        "id": "ready-school",
+        "word": "Sono pronto per la scuola.",
+        "icon": "🎒🏫",
+        "level": 5
+    },
+    {
+        "id": "walk-school",
+        "word": "Vado a scuola a piedi.",
+        "icon": "🚶🏫",
+        "level": 5
+    },
+    {
+        "id": "wash-before-eating",
+        "word": "Mi lavo le mani prima di mangiare.",
+        "icon": "🧼➡️🍽️",
+        "level": 5
+    },
+    {
+        "id": "play-after-school",
+        "word": "Gioco dopo la scuola.",
+        "icon": "🏫➡️⚽",
+        "level": 5
+    },
+    {
+        "id": "help-parents",
+        "word": "Aiuto i miei genitori.",
+        "icon": "🤝👨‍👩‍👧",
+        "level": 5
+    },
+    {
+        "id": "finish-homework",
+        "word": "Ho finito i compiti.",
+        "icon": "📚✅",
+        "level": 5
+    },
+    {
+        "id": "what-time-get-up",
+        "word": "A che ora ti alzi?",
+        "icon": "⏰❓",
+        "level": 5
+    },
+    {
+        "id": "what-after-school",
+        "word": "Cosa fai dopo la scuola?",
+        "icon": "🏫❓",
+        "level": 5
+    },
+    {
+        "id": "usually-read",
+        "word": "Di solito leggo la sera.",
+        "icon": "📖🌙",
+        "level": 5
+    },
+    {
+        "id": "time-bed",
+        "word": "È ora di andare a letto.",
+        "icon": "⏰🛏️",
+        "level": 5
+    },
+    {
+        "id": "good-night",
+        "word": "Buonanotte!",
+        "icon": "🌙😴",
+        "level": 5
+    }
+]

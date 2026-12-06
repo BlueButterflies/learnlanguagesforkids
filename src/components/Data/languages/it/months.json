@@ -1,0 +1,182 @@
+[
+    {
+        "id": "january",
+        "word": "Gennaio",
+        "level": 1,
+        "image": "/illustrations/months/january.svg"
+    },
+    {
+        "id": "february",
+        "word": "Febbraio",
+        "level": 1,
+        "image": "/illustrations/months/february.svg"
+    },
+    {
+        "id": "march",
+        "word": "Marzo",
+        "level": 1,
+        "image": "/illustrations/months/march.svg"
+    },
+    {
+        "id": "april",
+        "word": "Aprile",
+        "level": 1,
+        "image": "/illustrations/months/april.svg"
+    },
+    {
+        "id": "may",
+        "word": "Maggio",
+        "level": 1,
+        "image": "/illustrations/months/may.svg"
+    },
+    {
+        "id": "june",
+        "word": "Giugno",
+        "level": 1,
+        "image": "/illustrations/months/june.svg"
+    },
+    {
+        "id": "july",
+        "word": "Luglio",
+        "level": 2,
+        "image": "/illustrations/months/july.svg"
+    },
+    {
+        "id": "august",
+        "word": "Agosto",
+        "level": 2,
+        "image": "/illustrations/months/august.svg"
+    },
+    {
+        "id": "september",
+        "word": "Settembre",
+        "level": 2,
+        "image": "/illustrations/months/september.svg"
+    },
+    {
+        "id": "october",
+        "word": "Ottobre",
+        "level": 2,
+        "image": "/illustrations/months/october.svg"
+    },
+    {
+        "id": "november",
+        "word": "Novembre",
+        "level": 2,
+        "image": "/illustrations/months/november.svg"
+    },
+    {
+        "id": "december",
+        "word": "Dicembre",
+        "level": 2,
+        "image": "/illustrations/months/december.svg"
+    },
+    {
+        "id": "month",
+        "word": "Mese",
+        "level": 3,
+        "image": "/illustrations/months/month.svg"
+    },
+    {
+        "id": "year",
+        "word": "Anno",
+        "level": 3,
+        "image": "/illustrations/months/year.svg"
+    },
+    {
+        "id": "this-month",
+        "word": "Questo mese",
+        "level": 3,
+        "image": "/illustrations/months/this-month.svg"
+    },
+    {
+        "id": "last-month",
+        "word": "Il mese scorso",
+        "level": 3,
+        "image": "/illustrations/months/last-month.svg"
+    },
+    {
+        "id": "next-month",
+        "word": "Il prossimo mese",
+        "level": 3,
+        "image": "/illustrations/months/next-month.svg"
+    },
+    {
+        "id": "three-months",
+        "word": "Tre mesi",
+        "level": 3,
+        "image": "/illustrations/months/three-months.svg"
+    },
+    {
+        "id": "first-day",
+        "word": "Primo giorno del mese",
+        "level": 4,
+        "image": "/illustrations/months/first-day.svg"
+    },
+    {
+        "id": "last-day",
+        "word": "Ultimo giorno del mese",
+        "level": 4,
+        "image": "/illustrations/months/last-day.svg"
+    },
+    {
+        "id": "birthday",
+        "word": "Compleanno",
+        "level": 4,
+        "image": "/illustrations/months/birthday.svg"
+    },
+    {
+        "id": "new-year",
+        "word": "Capodanno",
+        "level": 4,
+        "image": "/illustrations/months/new-year.svg"
+    },
+    {
+        "id": "half-year",
+        "word": "Mezzo anno",
+        "level": 4,
+        "image": "/illustrations/months/half-year.svg"
+    },
+    {
+        "id": "every-month",
+        "word": "Ogni mese",
+        "level": 4,
+        "image": "/illustrations/months/every-month.svg"
+    },
+    {
+        "id": "which-month",
+        "word": "In che mese siamo?",
+        "level": 5,
+        "image": "/illustrations/months/which-month.svg"
+    },
+    {
+        "id": "birthday-when",
+        "word": "Quando è il tuo compleanno?",
+        "level": 5,
+        "image": "/illustrations/months/birthday-when.svg"
+    },
+    {
+        "id": "in-january",
+        "word": "A gennaio",
+        "level": 5,
+        "image": "/illustrations/months/in-january.svg"
+    },
+    {
+        "id": "in-two-months",
+        "word": "Tra due mesi",
+        "level": 5,
+        "image": "/illustrations/months/in-two-months.svg"
+    },
+    {
+        "id": "twelve-months",
+        "word": "Un anno ha dodici mesi.",
+        "level": 5,
+        "image": "/illustrations/months/twelve-months.svg"
+    },
+    {
+        "id": "next-year",
+        "word": "Ci vediamo l’anno prossimo!",
+        "level": 5,
+        "image": "/illustrations/months/next-year.svg"
+    }
+]

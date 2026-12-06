@@ -1,0 +1,182 @@
+[
+    {
+        "id": "january",
+        "word": "January",
+        "level": 1,
+        "image": "/illustrations/months/january.svg"
+    },
+    {
+        "id": "february",
+        "word": "February",
+        "level": 1,
+        "image": "/illustrations/months/february.svg"
+    },
+    {
+        "id": "march",
+        "word": "March",
+        "level": 1,
+        "image": "/illustrations/months/march.svg"
+    },
+    {
+        "id": "april",
+        "word": "April",
+        "level": 1,
+        "image": "/illustrations/months/april.svg"
+    },
+    {
+        "id": "may",
+        "word": "May",
+        "level": 1,
+        "image": "/illustrations/months/may.svg"
+    },
+    {
+        "id": "june",
+        "word": "June",
+        "level": 1,
+        "image": "/illustrations/months/june.svg"
+    },
+    {
+        "id": "july",
+        "word": "July",
+        "level": 2,
+        "image": "/illustrations/months/july.svg"
+    },
+    {
+        "id": "august",
+        "word": "August",
+        "level": 2,
+        "image": "/illustrations/months/august.svg"
+    },
+    {
+        "id": "september",
+        "word": "September",
+        "level": 2,
+        "image": "/illustrations/months/september.svg"
+    },
+    {
+        "id": "october",
+        "word": "October",
+        "level": 2,
+        "image": "/illustrations/months/october.svg"
+    },
+    {
+        "id": "november",
+        "word": "November",
+        "level": 2,
+        "image": "/illustrations/months/november.svg"
+    },
+    {
+        "id": "december",
+        "word": "December",
+        "level": 2,
+        "image": "/illustrations/months/december.svg"
+    },
+    {
+        "id": "month",
+        "word": "Month",
+        "level": 3,
+        "image": "/illustrations/months/month.svg"
+    },
+    {
+        "id": "year",
+        "word": "Year",
+        "level": 3,
+        "image": "/illustrations/months/year.svg"
+    },
+    {
+        "id": "this-month",
+        "word": "This month",
+        "level": 3,
+        "image": "/illustrations/months/this-month.svg"
+    },
+    {
+        "id": "last-month",
+        "word": "Last month",
+        "level": 3,
+        "image": "/illustrations/months/last-month.svg"
+    },
+    {
+        "id": "next-month",
+        "word": "Next month",
+        "level": 3,
+        "image": "/illustrations/months/next-month.svg"
+    },
+    {
+        "id": "three-months",
+        "word": "Three months",
+        "level": 3,
+        "image": "/illustrations/months/three-months.svg"
+    },
+    {
+        "id": "first-day",
+        "word": "First day of the month",
+        "level": 4,
+        "image": "/illustrations/months/first-day.svg"
+    },
+    {
+        "id": "last-day",
+        "word": "Last day of the month",
+        "level": 4,
+        "image": "/illustrations/months/last-day.svg"
+    },
+    {
+        "id": "birthday",
+        "word": "Birthday",
+        "level": 4,
+        "image": "/illustrations/months/birthday.svg"
+    },
+    {
+        "id": "new-year",
+        "word": "New Year",
+        "level": 4,
+        "image": "/illustrations/months/new-year.svg"
+    },
+    {
+        "id": "half-year",
+        "word": "Half a year",
+        "level": 4,
+        "image": "/illustrations/months/half-year.svg"
+    },
+    {
+        "id": "every-month",
+        "word": "Every month",
+        "level": 4,
+        "image": "/illustrations/months/every-month.svg"
+    },
+    {
+        "id": "which-month",
+        "word": "Which month is it?",
+        "level": 5,
+        "image": "/illustrations/months/which-month.svg"
+    },
+    {
+        "id": "birthday-when",
+        "word": "When is your birthday?",
+        "level": 5,
+        "image": "/illustrations/months/birthday-when.svg"
+    },
+    {
+        "id": "in-january",
+        "word": "In January",
+        "level": 5,
+        "image": "/illustrations/months/in-january.svg"
+    },
+    {
+        "id": "in-two-months",
+        "word": "In two months",
+        "level": 5,
+        "image": "/illustrations/months/in-two-months.svg"
+    },
+    {
+        "id": "twelve-months",
+        "word": "A year has twelve months.",
+        "level": 5,
+        "image": "/illustrations/months/twelve-months.svg"
+    },
+    {
+        "id": "next-year",
+        "word": "See you next year!",
+        "level": 5,
+        "image": "/illustrations/months/next-year.svg"
+    }
+]

@@ -1,0 +1,302 @@
+[
+    {
+        "id": "wake-up",
+        "word": "Събуждам се",
+        "level": 1,
+        "image": "/illustrations/daily-routine/wake-up.svg"
+    },
+    {
+        "id": "get-up",
+        "word": "Ставам от леглото",
+        "icon": "🛏️🧍",
+        "level": 1
+    },
+    {
+        "id": "make-bed",
+        "word": "Оправям леглото",
+        "level": 1,
+        "image": "/illustrations/daily-routine/make-bed.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Обличам се",
+        "icon": "👕👖",
+        "level": 1
+    },
+    {
+        "id": "have-breakfast",
+        "word": "Закусвам",
+        "icon": "🥣🥛",
+        "level": 1
+    },
+    {
+        "id": "leave-home",
+        "word": "Излизам от вкъщи",
+        "icon": "🏠🚶",
+        "level": 1
+    },
+    {
+        "id": "wash-face",
+        "word": "Мия си лицето",
+        "icon": "💦🙂",
+        "level": 2
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Мия си зъбите",
+        "level": 2,
+        "image": "/illustrations/daily-routine/brush-teeth.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Мия си ръцете",
+        "icon": "🧼👐",
+        "level": 2
+    },
+    {
+        "id": "comb-hair",
+        "word": "Сресвам се",
+        "icon": "🪮",
+        "level": 2
+    },
+    {
+        "id": "take-shower",
+        "word": "Вземам душ",
+        "icon": "🚿",
+        "level": 2
+    },
+    {
+        "id": "take-bath",
+        "word": "Къпя се във ваната",
+        "icon": "🛁",
+        "level": 2
+    },
+    {
+        "id": "dry-hands",
+        "word": "Подсушавам си ръцете",
+        "icon": "👐🧻",
+        "level": 2
+    },
+    {
+        "id": "use-toilet",
+        "word": "Ходя до тоалетната",
+        "icon": "🚽",
+        "level": 2
+    },
+    {
+        "id": "go-school",
+        "word": "Отивам на училище",
+        "icon": "🚶🏫",
+        "level": 3
+    },
+    {
+        "id": "pack-bag",
+        "word": "Приготвям си раницата",
+        "level": 3,
+        "image": "/illustrations/daily-routine/pack-bag.svg"
+    },
+    {
+        "id": "read-book",
+        "word": "Чета книга",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "write",
+        "word": "Пиша",
+        "icon": "✍️",
+        "level": 3
+    },
+    {
+        "id": "have-lunch",
+        "word": "Обядвам",
+        "icon": "🍽️☀️",
+        "level": 3
+    },
+    {
+        "id": "play-outside",
+        "word": "Играя навън",
+        "icon": "⚽🌳",
+        "level": 3
+    },
+    {
+        "id": "drink-water",
+        "word": "Пия вода",
+        "icon": "🥤💧",
+        "level": 3
+    },
+    {
+        "id": "rest",
+        "word": "Почивам си",
+        "icon": "🛋️",
+        "level": 3
+    },
+    {
+        "id": "return-home",
+        "word": "Прибирам се вкъщи",
+        "icon": "🚶🏠",
+        "level": 3
+    },
+    {
+        "id": "have-snack",
+        "word": "Хапвам следобедна закуска",
+        "icon": "🍎🥪",
+        "level": 3
+    },
+    {
+        "id": "do-homework",
+        "word": "Пиша домашните си",
+        "icon": "📚✏️",
+        "level": 4
+    },
+    {
+        "id": "walk-dog",
+        "word": "Разхождам кучето",
+        "icon": "🚶🐕",
+        "level": 4
+    },
+    {
+        "id": "feed-pet",
+        "word": "Храня домашния любимец",
+        "level": 4,
+        "image": "/illustrations/daily-routine/feed-pet.svg"
+    },
+    {
+        "id": "help-at-home",
+        "word": "Помагам вкъщи",
+        "icon": "🏠🤝",
+        "level": 4
+    },
+    {
+        "id": "tidy-room",
+        "word": "Подреждам си стаята",
+        "level": 4,
+        "image": "/illustrations/daily-routine/tidy-room.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Подреждам масата",
+        "level": 4,
+        "image": "/illustrations/daily-routine/set-table.svg"
+    },
+    {
+        "id": "have-dinner",
+        "word": "Вечерям",
+        "icon": "🍽️🌙",
+        "level": 4
+    },
+    {
+        "id": "clear-table",
+        "word": "Разчиствам масата",
+        "level": 4,
+        "image": "/illustrations/daily-routine/clear-table.svg"
+    },
+    {
+        "id": "put-on-pyjamas",
+        "word": "Обличам си пижамата",
+        "icon": "👕🌙",
+        "level": 4
+    },
+    {
+        "id": "read-bedtime-story",
+        "word": "Чета приказка преди сън",
+        "icon": "📖🌙",
+        "level": 4
+    },
+    {
+        "id": "turn-off-light",
+        "word": "Гася лампата",
+        "icon": "💡🌑",
+        "level": 4
+    },
+    {
+        "id": "go-bed",
+        "word": "Лягам си",
+        "icon": "🛏️🌙",
+        "level": 4
+    },
+    {
+        "id": "wake-early",
+        "word": "Събуждам се рано.",
+        "icon": "⏰🌅",
+        "level": 5
+    },
+    {
+        "id": "brush-every-day",
+        "word": "Мия си зъбите всеки ден.",
+        "icon": "🪥📅",
+        "level": 5
+    },
+    {
+        "id": "get-ready",
+        "word": "Приготвям се.",
+        "icon": "👕🎒",
+        "level": 5
+    },
+    {
+        "id": "ready-school",
+        "word": "Готов съм за училище.",
+        "icon": "🎒🏫",
+        "level": 5
+    },
+    {
+        "id": "walk-school",
+        "word": "Ходя пеша на училище.",
+        "icon": "🚶🏫",
+        "level": 5
+    },
+    {
+        "id": "wash-before-eating",
+        "word": "Мия си ръцете преди хранене.",
+        "icon": "🧼➡️🍽️",
+        "level": 5
+    },
+    {
+        "id": "play-after-school",
+        "word": "Играя след училище.",
+        "icon": "🏫➡️⚽",
+        "level": 5
+    },
+    {
+        "id": "help-parents",
+        "word": "Помагам на родителите си.",
+        "icon": "🤝👨‍👩‍👧",
+        "level": 5
+    },
+    {
+        "id": "finish-homework",
+        "word": "Приключих с домашните си.",
+        "icon": "📚✅",
+        "level": 5
+    },
+    {
+        "id": "what-time-get-up",
+        "word": "В колко часа ставаш?",
+        "icon": "⏰❓",
+        "level": 5
+    },
+    {
+        "id": "what-after-school",
+        "word": "Какво правиш след училище?",
+        "icon": "🏫❓",
+        "level": 5
+    },
+    {
+        "id": "usually-read",
+        "word": "Обикновено чета вечер.",
+        "icon": "📖🌙",
+        "level": 5
+    },
+    {
+        "id": "time-bed",
+        "word": "Време е за лягане.",
+        "icon": "⏰🛏️",
+        "level": 5
+    },
+    {
+        "id": "good-night",
+        "word": "Лека нощ!",
+        "icon": "🌙😴",
+        "level": 5
+    }
+]

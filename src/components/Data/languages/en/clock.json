@@ -1,0 +1,422 @@
+[
+    {
+        "id": "time-01-00",
+        "word": "one o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-01-00.svg"
+    },
+    {
+        "id": "time-02-00",
+        "word": "two o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-02-00.svg"
+    },
+    {
+        "id": "time-03-00",
+        "word": "three o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-03-00.svg"
+    },
+    {
+        "id": "time-04-00",
+        "word": "four o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-04-00.svg"
+    },
+    {
+        "id": "time-05-00",
+        "word": "five o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-05-00.svg"
+    },
+    {
+        "id": "time-06-00",
+        "word": "six o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-06-00.svg"
+    },
+    {
+        "id": "time-07-00",
+        "word": "seven o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-07-00.svg"
+    },
+    {
+        "id": "time-08-00",
+        "word": "eight o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-08-00.svg"
+    },
+    {
+        "id": "time-09-00",
+        "word": "nine o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-09-00.svg"
+    },
+    {
+        "id": "time-10-00",
+        "word": "ten o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-10-00.svg"
+    },
+    {
+        "id": "time-11-00",
+        "word": "eleven o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-11-00.svg"
+    },
+    {
+        "id": "time-12-00",
+        "word": "twelve o’clock",
+        "level": 1,
+        "image": "/illustrations/clock/time-12-00.svg"
+    },
+    {
+        "id": "time-01-30",
+        "word": "Half past one",
+        "level": 2,
+        "image": "/illustrations/clock/time-01-30.svg"
+    },
+    {
+        "id": "time-02-30",
+        "word": "Half past two",
+        "level": 2,
+        "image": "/illustrations/clock/time-02-30.svg"
+    },
+    {
+        "id": "time-03-30",
+        "word": "Half past three",
+        "level": 2,
+        "image": "/illustrations/clock/time-03-30.svg"
+    },
+    {
+        "id": "time-04-30",
+        "word": "Half past four",
+        "level": 2,
+        "image": "/illustrations/clock/time-04-30.svg"
+    },
+    {
+        "id": "time-05-30",
+        "word": "Half past five",
+        "level": 2,
+        "image": "/illustrations/clock/time-05-30.svg"
+    },
+    {
+        "id": "time-06-30",
+        "word": "Half past six",
+        "level": 2,
+        "image": "/illustrations/clock/time-06-30.svg"
+    },
+    {
+        "id": "time-07-30",
+        "word": "Half past seven",
+        "level": 2,
+        "image": "/illustrations/clock/time-07-30.svg"
+    },
+    {
+        "id": "time-08-30",
+        "word": "Half past eight",
+        "level": 2,
+        "image": "/illustrations/clock/time-08-30.svg"
+    },
+    {
+        "id": "time-09-30",
+        "word": "Half past nine",
+        "level": 2,
+        "image": "/illustrations/clock/time-09-30.svg"
+    },
+    {
+        "id": "time-10-30",
+        "word": "Half past ten",
+        "level": 2,
+        "image": "/illustrations/clock/time-10-30.svg"
+    },
+    {
+        "id": "time-11-30",
+        "word": "Half past eleven",
+        "level": 2,
+        "image": "/illustrations/clock/time-11-30.svg"
+    },
+    {
+        "id": "time-12-30",
+        "word": "Half past twelve",
+        "level": 2,
+        "image": "/illustrations/clock/time-12-30.svg"
+    },
+    {
+        "id": "time-01-15",
+        "word": "Quarter past one",
+        "level": 3,
+        "image": "/illustrations/clock/time-01-15.svg"
+    },
+    {
+        "id": "time-02-15",
+        "word": "Quarter past two",
+        "level": 3,
+        "image": "/illustrations/clock/time-02-15.svg"
+    },
+    {
+        "id": "time-03-15",
+        "word": "Quarter past three",
+        "level": 3,
+        "image": "/illustrations/clock/time-03-15.svg"
+    },
+    {
+        "id": "time-04-15",
+        "word": "Quarter past four",
+        "level": 3,
+        "image": "/illustrations/clock/time-04-15.svg"
+    },
+    {
+        "id": "time-05-15",
+        "word": "Quarter past five",
+        "level": 3,
+        "image": "/illustrations/clock/time-05-15.svg"
+    },
+    {
+        "id": "time-06-15",
+        "word": "Quarter past six",
+        "level": 3,
+        "image": "/illustrations/clock/time-06-15.svg"
+    },
+    {
+        "id": "time-07-15",
+        "word": "Quarter past seven",
+        "level": 3,
+        "image": "/illustrations/clock/time-07-15.svg"
+    },
+    {
+        "id": "time-08-15",
+        "word": "Quarter past eight",
+        "level": 3,
+        "image": "/illustrations/clock/time-08-15.svg"
+    },
+    {
+        "id": "time-09-15",
+        "word": "Quarter past nine",
+        "level": 3,
+        "image": "/illustrations/clock/time-09-15.svg"
+    },
+    {
+        "id": "time-10-15",
+        "word": "Quarter past ten",
+        "level": 3,
+        "image": "/illustrations/clock/time-10-15.svg"
+    },
+    {
+        "id": "time-11-15",
+        "word": "Quarter past eleven",
+        "level": 3,
+        "image": "/illustrations/clock/time-11-15.svg"
+    },
+    {
+        "id": "time-12-15",
+        "word": "Quarter past twelve",
+        "level": 3,
+        "image": "/illustrations/clock/time-12-15.svg"
+    },
+    {
+        "id": "time-01-45",
+        "word": "Quarter to two",
+        "level": 3,
+        "image": "/illustrations/clock/time-01-45.svg"
+    },
+    {
+        "id": "time-02-45",
+        "word": "Quarter to three",
+        "level": 3,
+        "image": "/illustrations/clock/time-02-45.svg"
+    },
+    {
+        "id": "time-03-45",
+        "word": "Quarter to four",
+        "level": 3,
+        "image": "/illustrations/clock/time-03-45.svg"
+    },
+    {
+        "id": "time-04-45",
+        "word": "Quarter to five",
+        "level": 3,
+        "image": "/illustrations/clock/time-04-45.svg"
+    },
+    {
+        "id": "time-05-45",
+        "word": "Quarter to six",
+        "level": 3,
+        "image": "/illustrations/clock/time-05-45.svg"
+    },
+    {
+        "id": "time-06-45",
+        "word": "Quarter to seven",
+        "level": 3,
+        "image": "/illustrations/clock/time-06-45.svg"
+    },
+    {
+        "id": "time-07-45",
+        "word": "Quarter to eight",
+        "level": 3,
+        "image": "/illustrations/clock/time-07-45.svg"
+    },
+    {
+        "id": "time-08-45",
+        "word": "Quarter to nine",
+        "level": 3,
+        "image": "/illustrations/clock/time-08-45.svg"
+    },
+    {
+        "id": "time-09-45",
+        "word": "Quarter to ten",
+        "level": 3,
+        "image": "/illustrations/clock/time-09-45.svg"
+    },
+    {
+        "id": "time-10-45",
+        "word": "Quarter to eleven",
+        "level": 3,
+        "image": "/illustrations/clock/time-10-45.svg"
+    },
+    {
+        "id": "time-11-45",
+        "word": "Quarter to twelve",
+        "level": 3,
+        "image": "/illustrations/clock/time-11-45.svg"
+    },
+    {
+        "id": "time-12-45",
+        "word": "Quarter to one",
+        "level": 3,
+        "image": "/illustrations/clock/time-12-45.svg"
+    },
+    {
+        "id": "time-01-05",
+        "word": "1:05 — one oh five",
+        "level": 4,
+        "image": "/illustrations/clock/time-01-05.svg"
+    },
+    {
+        "id": "time-02-10",
+        "word": "2:10 — two ten",
+        "level": 4,
+        "image": "/illustrations/clock/time-02-10.svg"
+    },
+    {
+        "id": "time-03-20",
+        "word": "3:20 — three twenty",
+        "level": 4,
+        "image": "/illustrations/clock/time-03-20.svg"
+    },
+    {
+        "id": "time-04-25",
+        "word": "4:25 — four twenty-five",
+        "level": 4,
+        "image": "/illustrations/clock/time-04-25.svg"
+    },
+    {
+        "id": "time-05-35",
+        "word": "5:35 — five thirty-five",
+        "level": 4,
+        "image": "/illustrations/clock/time-05-35.svg"
+    },
+    {
+        "id": "time-06-40",
+        "word": "6:40 — six forty",
+        "level": 4,
+        "image": "/illustrations/clock/time-06-40.svg"
+    },
+    {
+        "id": "time-07-50",
+        "word": "7:50 — seven fifty",
+        "level": 4,
+        "image": "/illustrations/clock/time-07-50.svg"
+    },
+    {
+        "id": "time-08-55",
+        "word": "8:55 — eight fifty-five",
+        "level": 4,
+        "image": "/illustrations/clock/time-08-55.svg"
+    },
+    {
+        "id": "time-09-05",
+        "word": "9:05 — nine oh five",
+        "level": 4,
+        "image": "/illustrations/clock/time-09-05.svg"
+    },
+    {
+        "id": "time-10-20",
+        "word": "10:20 — ten twenty",
+        "level": 4,
+        "image": "/illustrations/clock/time-10-20.svg"
+    },
+    {
+        "id": "time-11-35",
+        "word": "11:35 — eleven thirty-five",
+        "level": 4,
+        "image": "/illustrations/clock/time-11-35.svg"
+    },
+    {
+        "id": "time-12-50",
+        "word": "12:50 — twelve fifty",
+        "level": 4,
+        "image": "/illustrations/clock/time-12-50.svg"
+    },
+    {
+        "id": "noon",
+        "word": "Noon",
+        "level": 5,
+        "image": "/illustrations/clock/noon.svg"
+    },
+    {
+        "id": "midnight",
+        "word": "Midnight",
+        "level": 5,
+        "image": "/illustrations/clock/midnight.svg"
+    },
+    {
+        "id": "morning",
+        "word": "In the morning",
+        "level": 5,
+        "image": "/illustrations/clock/morning.svg"
+    },
+    {
+        "id": "afternoon",
+        "word": "In the afternoon",
+        "level": 5,
+        "image": "/illustrations/clock/afternoon.svg"
+    },
+    {
+        "id": "evening",
+        "word": "In the evening",
+        "level": 5,
+        "image": "/illustrations/clock/evening.svg"
+    },
+    {
+        "id": "what-time",
+        "word": "What time is it?",
+        "level": 5,
+        "image": "/illustrations/clock/what-time.svg"
+    },
+    {
+        "id": "early",
+        "word": "Early",
+        "level": 5,
+        "image": "/illustrations/clock/early.svg"
+    },
+    {
+        "id": "late",
+        "word": "Late",
+        "level": 5,
+        "image": "/illustrations/clock/late.svg"
+    },
+    {
+        "id": "one-hour",
+        "word": "One hour",
+        "level": 5,
+        "image": "/illustrations/clock/one-hour.svg"
+    },
+    {
+        "id": "five-minutes",
+        "word": "Five minutes",
+        "level": 5,
+        "image": "/illustrations/clock/five-minutes.svg"
+    }
+]

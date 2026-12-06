@@ -1,0 +1,182 @@
+[
+    {
+        "id": "january",
+        "word": "Януари",
+        "level": 1,
+        "image": "/illustrations/months/january.svg"
+    },
+    {
+        "id": "february",
+        "word": "Февруари",
+        "level": 1,
+        "image": "/illustrations/months/february.svg"
+    },
+    {
+        "id": "march",
+        "word": "Март",
+        "level": 1,
+        "image": "/illustrations/months/march.svg"
+    },
+    {
+        "id": "april",
+        "word": "Април",
+        "level": 1,
+        "image": "/illustrations/months/april.svg"
+    },
+    {
+        "id": "may",
+        "word": "Май",
+        "level": 1,
+        "image": "/illustrations/months/may.svg"
+    },
+    {
+        "id": "june",
+        "word": "Юни",
+        "level": 1,
+        "image": "/illustrations/months/june.svg"
+    },
+    {
+        "id": "july",
+        "word": "Юли",
+        "level": 2,
+        "image": "/illustrations/months/july.svg"
+    },
+    {
+        "id": "august",
+        "word": "Август",
+        "level": 2,
+        "image": "/illustrations/months/august.svg"
+    },
+    {
+        "id": "september",
+        "word": "Септември",
+        "level": 2,
+        "image": "/illustrations/months/september.svg"
+    },
+    {
+        "id": "october",
+        "word": "Октомври",
+        "level": 2,
+        "image": "/illustrations/months/october.svg"
+    },
+    {
+        "id": "november",
+        "word": "Ноември",
+        "level": 2,
+        "image": "/illustrations/months/november.svg"
+    },
+    {
+        "id": "december",
+        "word": "Декември",
+        "level": 2,
+        "image": "/illustrations/months/december.svg"
+    },
+    {
+        "id": "month",
+        "word": "Месец",
+        "level": 3,
+        "image": "/illustrations/months/month.svg"
+    },
+    {
+        "id": "year",
+        "word": "Година",
+        "level": 3,
+        "image": "/illustrations/months/year.svg"
+    },
+    {
+        "id": "this-month",
+        "word": "Този месец",
+        "level": 3,
+        "image": "/illustrations/months/this-month.svg"
+    },
+    {
+        "id": "last-month",
+        "word": "Миналия месец",
+        "level": 3,
+        "image": "/illustrations/months/last-month.svg"
+    },
+    {
+        "id": "next-month",
+        "word": "Следващия месец",
+        "level": 3,
+        "image": "/illustrations/months/next-month.svg"
+    },
+    {
+        "id": "three-months",
+        "word": "Три месеца",
+        "level": 3,
+        "image": "/illustrations/months/three-months.svg"
+    },
+    {
+        "id": "first-day",
+        "word": "Първи ден от месеца",
+        "level": 4,
+        "image": "/illustrations/months/first-day.svg"
+    },
+    {
+        "id": "last-day",
+        "word": "Последен ден от месеца",
+        "level": 4,
+        "image": "/illustrations/months/last-day.svg"
+    },
+    {
+        "id": "birthday",
+        "word": "Рожден ден",
+        "level": 4,
+        "image": "/illustrations/months/birthday.svg"
+    },
+    {
+        "id": "new-year",
+        "word": "Нова година",
+        "level": 4,
+        "image": "/illustrations/months/new-year.svg"
+    },
+    {
+        "id": "half-year",
+        "word": "Половин година",
+        "level": 4,
+        "image": "/illustrations/months/half-year.svg"
+    },
+    {
+        "id": "every-month",
+        "word": "Всеки месец",
+        "level": 4,
+        "image": "/illustrations/months/every-month.svg"
+    },
+    {
+        "id": "which-month",
+        "word": "Кой месец е сега?",
+        "level": 5,
+        "image": "/illustrations/months/which-month.svg"
+    },
+    {
+        "id": "birthday-when",
+        "word": "Кога е рожденият ти ден?",
+        "level": 5,
+        "image": "/illustrations/months/birthday-when.svg"
+    },
+    {
+        "id": "in-january",
+        "word": "През януари",
+        "level": 5,
+        "image": "/illustrations/months/in-january.svg"
+    },
+    {
+        "id": "in-two-months",
+        "word": "След два месеца",
+        "level": 5,
+        "image": "/illustrations/months/in-two-months.svg"
+    },
+    {
+        "id": "twelve-months",
+        "word": "Годината има дванадесет месеца.",
+        "level": 5,
+        "image": "/illustrations/months/twelve-months.svg"
+    },
+    {
+        "id": "next-year",
+        "word": "До догодина!",
+        "level": 5,
+        "image": "/illustrations/months/next-year.svg"
+    }
+]

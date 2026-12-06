@@ -1,0 +1,302 @@
+[
+    {
+        "id": "wake-up",
+        "word": "Wake up",
+        "level": 1,
+        "image": "/illustrations/daily-routine/wake-up.svg"
+    },
+    {
+        "id": "get-up",
+        "word": "Get up",
+        "icon": "🛏️🧍",
+        "level": 1
+    },
+    {
+        "id": "make-bed",
+        "word": "Make the bed",
+        "level": 1,
+        "image": "/illustrations/daily-routine/make-bed.svg"
+    },
+    {
+        "id": "get-dressed",
+        "word": "Get dressed",
+        "icon": "👕👖",
+        "level": 1
+    },
+    {
+        "id": "have-breakfast",
+        "word": "Have breakfast",
+        "icon": "🥣🥛",
+        "level": 1
+    },
+    {
+        "id": "leave-home",
+        "word": "Leave home",
+        "icon": "🏠🚶",
+        "level": 1
+    },
+    {
+        "id": "wash-face",
+        "word": "Wash your face",
+        "icon": "💦🙂",
+        "level": 2
+    },
+    {
+        "id": "brush-teeth",
+        "word": "Brush your teeth",
+        "level": 2,
+        "image": "/illustrations/daily-routine/brush-teeth.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Wash your hands",
+        "icon": "🧼👐",
+        "level": 2
+    },
+    {
+        "id": "comb-hair",
+        "word": "Comb your hair",
+        "icon": "🪮",
+        "level": 2
+    },
+    {
+        "id": "take-shower",
+        "word": "Take a shower",
+        "icon": "🚿",
+        "level": 2
+    },
+    {
+        "id": "take-bath",
+        "word": "Take a bath",
+        "icon": "🛁",
+        "level": 2
+    },
+    {
+        "id": "dry-hands",
+        "word": "Dry your hands",
+        "icon": "👐🧻",
+        "level": 2
+    },
+    {
+        "id": "use-toilet",
+        "word": "Use the toilet",
+        "icon": "🚽",
+        "level": 2
+    },
+    {
+        "id": "go-school",
+        "word": "Go to school",
+        "icon": "🚶🏫",
+        "level": 3
+    },
+    {
+        "id": "pack-bag",
+        "word": "Pack your bag",
+        "level": 3,
+        "image": "/illustrations/daily-routine/pack-bag.svg"
+    },
+    {
+        "id": "read-book",
+        "word": "Read a book",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "write",
+        "word": "Write",
+        "icon": "✍️",
+        "level": 3
+    },
+    {
+        "id": "have-lunch",
+        "word": "Have lunch",
+        "icon": "🍽️☀️",
+        "level": 3
+    },
+    {
+        "id": "play-outside",
+        "word": "Play outside",
+        "icon": "⚽🌳",
+        "level": 3
+    },
+    {
+        "id": "drink-water",
+        "word": "Drink water",
+        "icon": "🥤💧",
+        "level": 3
+    },
+    {
+        "id": "rest",
+        "word": "Rest",
+        "icon": "🛋️",
+        "level": 3
+    },
+    {
+        "id": "return-home",
+        "word": "Return home",
+        "icon": "🚶🏠",
+        "level": 3
+    },
+    {
+        "id": "have-snack",
+        "word": "Have a snack",
+        "icon": "🍎🥪",
+        "level": 3
+    },
+    {
+        "id": "do-homework",
+        "word": "Do homework",
+        "icon": "📚✏️",
+        "level": 4
+    },
+    {
+        "id": "walk-dog",
+        "word": "Walk the dog",
+        "icon": "🚶🐕",
+        "level": 4
+    },
+    {
+        "id": "feed-pet",
+        "word": "Feed the pet",
+        "level": 4,
+        "image": "/illustrations/daily-routine/feed-pet.svg"
+    },
+    {
+        "id": "help-at-home",
+        "word": "Help at home",
+        "icon": "🏠🤝",
+        "level": 4
+    },
+    {
+        "id": "tidy-room",
+        "word": "Tidy your room",
+        "level": 4,
+        "image": "/illustrations/daily-routine/tidy-room.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Set the table",
+        "level": 4,
+        "image": "/illustrations/daily-routine/set-table.svg"
+    },
+    {
+        "id": "have-dinner",
+        "word": "Have dinner",
+        "icon": "🍽️🌙",
+        "level": 4
+    },
+    {
+        "id": "clear-table",
+        "word": "Clear the table",
+        "level": 4,
+        "image": "/illustrations/daily-routine/clear-table.svg"
+    },
+    {
+        "id": "put-on-pyjamas",
+        "word": "Put on pyjamas",
+        "icon": "👕🌙",
+        "level": 4
+    },
+    {
+        "id": "read-bedtime-story",
+        "word": "Read a bedtime story",
+        "icon": "📖🌙",
+        "level": 4
+    },
+    {
+        "id": "turn-off-light",
+        "word": "Turn off the light",
+        "icon": "💡🌑",
+        "level": 4
+    },
+    {
+        "id": "go-bed",
+        "word": "Go to bed",
+        "icon": "🛏️🌙",
+        "level": 4
+    },
+    {
+        "id": "wake-early",
+        "word": "I wake up early.",
+        "icon": "⏰🌅",
+        "level": 5
+    },
+    {
+        "id": "brush-every-day",
+        "word": "I brush my teeth every day.",
+        "icon": "🪥📅",
+        "level": 5
+    },
+    {
+        "id": "get-ready",
+        "word": "I'm getting ready.",
+        "icon": "👕🎒",
+        "level": 5
+    },
+    {
+        "id": "ready-school",
+        "word": "I'm ready for school.",
+        "icon": "🎒🏫",
+        "level": 5
+    },
+    {
+        "id": "walk-school",
+        "word": "I walk to school.",
+        "icon": "🚶🏫",
+        "level": 5
+    },
+    {
+        "id": "wash-before-eating",
+        "word": "I wash my hands before eating.",
+        "icon": "🧼➡️🍽️",
+        "level": 5
+    },
+    {
+        "id": "play-after-school",
+        "word": "I play after school.",
+        "icon": "🏫➡️⚽",
+        "level": 5
+    },
+    {
+        "id": "help-parents",
+        "word": "I help my parents.",
+        "icon": "🤝👨‍👩‍👧",
+        "level": 5
+    },
+    {
+        "id": "finish-homework",
+        "word": "I've finished my homework.",
+        "icon": "📚✅",
+        "level": 5
+    },
+    {
+        "id": "what-time-get-up",
+        "word": "What time do you get up?",
+        "icon": "⏰❓",
+        "level": 5
+    },
+    {
+        "id": "what-after-school",
+        "word": "What do you do after school?",
+        "icon": "🏫❓",
+        "level": 5
+    },
+    {
+        "id": "usually-read",
+        "word": "I usually read in the evening.",
+        "icon": "📖🌙",
+        "level": 5
+    },
+    {
+        "id": "time-bed",
+        "word": "It's time for bed.",
+        "icon": "⏰🛏️",
+        "level": 5
+    },
+    {
+        "id": "good-night",
+        "word": "Good night!",
+        "icon": "🌙😴",
+        "level": 5
+    }
+]

@@ -1,0 +1,422 @@
+[
+    {
+        "id": "time-01-00",
+        "word": "един часът",
+        "level": 1,
+        "image": "/illustrations/clock/time-01-00.svg"
+    },
+    {
+        "id": "time-02-00",
+        "word": "два часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-02-00.svg"
+    },
+    {
+        "id": "time-03-00",
+        "word": "три часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-03-00.svg"
+    },
+    {
+        "id": "time-04-00",
+        "word": "четири часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-04-00.svg"
+    },
+    {
+        "id": "time-05-00",
+        "word": "пет часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-05-00.svg"
+    },
+    {
+        "id": "time-06-00",
+        "word": "шест часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-06-00.svg"
+    },
+    {
+        "id": "time-07-00",
+        "word": "седем часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-07-00.svg"
+    },
+    {
+        "id": "time-08-00",
+        "word": "осем часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-08-00.svg"
+    },
+    {
+        "id": "time-09-00",
+        "word": "девет часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-09-00.svg"
+    },
+    {
+        "id": "time-10-00",
+        "word": "десет часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-10-00.svg"
+    },
+    {
+        "id": "time-11-00",
+        "word": "единадесет часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-11-00.svg"
+    },
+    {
+        "id": "time-12-00",
+        "word": "дванадесет часа",
+        "level": 1,
+        "image": "/illustrations/clock/time-12-00.svg"
+    },
+    {
+        "id": "time-01-30",
+        "word": "един и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-01-30.svg"
+    },
+    {
+        "id": "time-02-30",
+        "word": "два и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-02-30.svg"
+    },
+    {
+        "id": "time-03-30",
+        "word": "три и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-03-30.svg"
+    },
+    {
+        "id": "time-04-30",
+        "word": "четири и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-04-30.svg"
+    },
+    {
+        "id": "time-05-30",
+        "word": "пет и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-05-30.svg"
+    },
+    {
+        "id": "time-06-30",
+        "word": "шест и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-06-30.svg"
+    },
+    {
+        "id": "time-07-30",
+        "word": "седем и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-07-30.svg"
+    },
+    {
+        "id": "time-08-30",
+        "word": "осем и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-08-30.svg"
+    },
+    {
+        "id": "time-09-30",
+        "word": "девет и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-09-30.svg"
+    },
+    {
+        "id": "time-10-30",
+        "word": "десет и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-10-30.svg"
+    },
+    {
+        "id": "time-11-30",
+        "word": "единадесет и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-11-30.svg"
+    },
+    {
+        "id": "time-12-30",
+        "word": "дванадесет и половина",
+        "level": 2,
+        "image": "/illustrations/clock/time-12-30.svg"
+    },
+    {
+        "id": "time-01-15",
+        "word": "един и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-01-15.svg"
+    },
+    {
+        "id": "time-02-15",
+        "word": "два и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-02-15.svg"
+    },
+    {
+        "id": "time-03-15",
+        "word": "три и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-03-15.svg"
+    },
+    {
+        "id": "time-04-15",
+        "word": "четири и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-04-15.svg"
+    },
+    {
+        "id": "time-05-15",
+        "word": "пет и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-05-15.svg"
+    },
+    {
+        "id": "time-06-15",
+        "word": "шест и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-06-15.svg"
+    },
+    {
+        "id": "time-07-15",
+        "word": "седем и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-07-15.svg"
+    },
+    {
+        "id": "time-08-15",
+        "word": "осем и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-08-15.svg"
+    },
+    {
+        "id": "time-09-15",
+        "word": "девет и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-09-15.svg"
+    },
+    {
+        "id": "time-10-15",
+        "word": "десет и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-10-15.svg"
+    },
+    {
+        "id": "time-11-15",
+        "word": "единадесет и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-11-15.svg"
+    },
+    {
+        "id": "time-12-15",
+        "word": "дванадесет и четвърт",
+        "level": 3,
+        "image": "/illustrations/clock/time-12-15.svg"
+    },
+    {
+        "id": "time-01-45",
+        "word": "Без четвърт два",
+        "level": 3,
+        "image": "/illustrations/clock/time-01-45.svg"
+    },
+    {
+        "id": "time-02-45",
+        "word": "Без четвърт три",
+        "level": 3,
+        "image": "/illustrations/clock/time-02-45.svg"
+    },
+    {
+        "id": "time-03-45",
+        "word": "Без четвърт четири",
+        "level": 3,
+        "image": "/illustrations/clock/time-03-45.svg"
+    },
+    {
+        "id": "time-04-45",
+        "word": "Без четвърт пет",
+        "level": 3,
+        "image": "/illustrations/clock/time-04-45.svg"
+    },
+    {
+        "id": "time-05-45",
+        "word": "Без четвърт шест",
+        "level": 3,
+        "image": "/illustrations/clock/time-05-45.svg"
+    },
+    {
+        "id": "time-06-45",
+        "word": "Без четвърт седем",
+        "level": 3,
+        "image": "/illustrations/clock/time-06-45.svg"
+    },
+    {
+        "id": "time-07-45",
+        "word": "Без четвърт осем",
+        "level": 3,
+        "image": "/illustrations/clock/time-07-45.svg"
+    },
+    {
+        "id": "time-08-45",
+        "word": "Без четвърт девет",
+        "level": 3,
+        "image": "/illustrations/clock/time-08-45.svg"
+    },
+    {
+        "id": "time-09-45",
+        "word": "Без четвърт десет",
+        "level": 3,
+        "image": "/illustrations/clock/time-09-45.svg"
+    },
+    {
+        "id": "time-10-45",
+        "word": "Без четвърт единадесет",
+        "level": 3,
+        "image": "/illustrations/clock/time-10-45.svg"
+    },
+    {
+        "id": "time-11-45",
+        "word": "Без четвърт дванадесет",
+        "level": 3,
+        "image": "/illustrations/clock/time-11-45.svg"
+    },
+    {
+        "id": "time-12-45",
+        "word": "Без четвърт един",
+        "level": 3,
+        "image": "/illustrations/clock/time-12-45.svg"
+    },
+    {
+        "id": "time-01-05",
+        "word": "1 часа и 5 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-01-05.svg"
+    },
+    {
+        "id": "time-02-10",
+        "word": "2 часа и 10 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-02-10.svg"
+    },
+    {
+        "id": "time-03-20",
+        "word": "3 часа и 20 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-03-20.svg"
+    },
+    {
+        "id": "time-04-25",
+        "word": "4 часа и 25 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-04-25.svg"
+    },
+    {
+        "id": "time-05-35",
+        "word": "5 часа и 35 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-05-35.svg"
+    },
+    {
+        "id": "time-06-40",
+        "word": "6 часа и 40 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-06-40.svg"
+    },
+    {
+        "id": "time-07-50",
+        "word": "7 часа и 50 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-07-50.svg"
+    },
+    {
+        "id": "time-08-55",
+        "word": "8 часа и 55 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-08-55.svg"
+    },
+    {
+        "id": "time-09-05",
+        "word": "9 часа и 5 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-09-05.svg"
+    },
+    {
+        "id": "time-10-20",
+        "word": "10 часа и 20 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-10-20.svg"
+    },
+    {
+        "id": "time-11-35",
+        "word": "11 часа и 35 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-11-35.svg"
+    },
+    {
+        "id": "time-12-50",
+        "word": "12 часа и 50 минути",
+        "level": 4,
+        "image": "/illustrations/clock/time-12-50.svg"
+    },
+    {
+        "id": "noon",
+        "word": "Пладне",
+        "level": 5,
+        "image": "/illustrations/clock/noon.svg"
+    },
+    {
+        "id": "midnight",
+        "word": "Полунощ",
+        "level": 5,
+        "image": "/illustrations/clock/midnight.svg"
+    },
+    {
+        "id": "morning",
+        "word": "Сутринта",
+        "level": 5,
+        "image": "/illustrations/clock/morning.svg"
+    },
+    {
+        "id": "afternoon",
+        "word": "Следобед",
+        "level": 5,
+        "image": "/illustrations/clock/afternoon.svg"
+    },
+    {
+        "id": "evening",
+        "word": "Вечерта",
+        "level": 5,
+        "image": "/illustrations/clock/evening.svg"
+    },
+    {
+        "id": "what-time",
+        "word": "Колко е часът?",
+        "level": 5,
+        "image": "/illustrations/clock/what-time.svg"
+    },
+    {
+        "id": "early",
+        "word": "Рано",
+        "level": 5,
+        "image": "/illustrations/clock/early.svg"
+    },
+    {
+        "id": "late",
+        "word": "Късно",
+        "level": 5,
+        "image": "/illustrations/clock/late.svg"
+    },
+    {
+        "id": "one-hour",
+        "word": "Един час",
+        "level": 5,
+        "image": "/illustrations/clock/one-hour.svg"
+    },
+    {
+        "id": "five-minutes",
+        "word": "Пет минути",
+        "level": 5,
+        "image": "/illustrations/clock/five-minutes.svg"
+    }
+]

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "monday",
+        "word": "Montag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/monday.svg"
+    },
+    {
+        "id": "tuesday",
+        "word": "Dienstag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/tuesday.svg"
+    },
+    {
+        "id": "wednesday",
+        "word": "Mittwoch",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/wednesday.svg"
+    },
+    {
+        "id": "thursday",
+        "word": "Donnerstag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/thursday.svg"
+    },
+    {
+        "id": "friday",
+        "word": "Freitag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/friday.svg"
+    },
+    {
+        "id": "saturday",
+        "word": "Samstag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/saturday.svg"
+    },
+    {
+        "id": "sunday",
+        "word": "Sonntag",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/sunday.svg"
+    },
+    {
+        "id": "today",
+        "word": "Heute",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/today.svg"
+    },
+    {
+        "id": "yesterday",
+        "word": "Gestern",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/yesterday.svg"
+    },
+    {
+        "id": "tomorrow",
+        "word": "Morgen",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/tomorrow.svg"
+    },
+    {
+        "id": "weekend",
+        "word": "Wochenende",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/weekend.svg"
+    },
+    {
+        "id": "week",
+        "word": "Woche",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/week.svg"
+    },
+    {
+        "id": "day-before-yesterday",
+        "word": "Vorgestern",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/day-before-yesterday.svg"
+    },
+    {
+        "id": "day-after-tomorrow",
+        "word": "Übermorgen",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/day-after-tomorrow.svg"
+    },
+    {
+        "id": "last-week",
+        "word": "Letzte Woche",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/last-week.svg"
+    },
+    {
+        "id": "next-week",
+        "word": "Nächste Woche",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/next-week.svg"
+    },
+    {
+        "id": "this-week",
+        "word": "Diese Woche",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/this-week.svg"
+    },
+    {
+        "id": "weekday",
+        "word": "Werktag",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/weekday.svg"
+    },
+    {
+        "id": "every-day",
+        "word": "Jeden Tag",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/every-day.svg"
+    },
+    {
+        "id": "every-week",
+        "word": "Jede Woche",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/every-week.svg"
+    },
+    {
+        "id": "once-a-week",
+        "word": "Einmal pro Woche",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/once-a-week.svg"
+    },
+    {
+        "id": "twice-a-week",
+        "word": "Zweimal pro Woche",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/twice-a-week.svg"
+    },
+    {
+        "id": "on-mondays",
+        "word": "Montags",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/on-mondays.svg"
+    },
+    {
+        "id": "on-weekends",
+        "word": "An Wochenenden",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/on-weekends.svg"
+    },
+    {
+        "id": "what-day",
+        "word": "Welcher Tag ist heute?",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/what-day.svg"
+    },
+    {
+        "id": "today-monday",
+        "word": "Heute ist Montag.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/today-monday.svg"
+    },
+    {
+        "id": "tomorrow-friday",
+        "word": "Morgen ist Freitag.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/tomorrow-friday.svg"
+    },
+    {
+        "id": "yesterday-sunday",
+        "word": "Gestern war Sonntag.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/yesterday-sunday.svg"
+    },
+    {
+        "id": "see-you-tuesday",
+        "word": "Bis Dienstag!",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/see-you-tuesday.svg"
+    },
+    {
+        "id": "see-you-next-week",
+        "word": "Bis nächste Woche!",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/see-you-next-week.svg"
+    }
+]

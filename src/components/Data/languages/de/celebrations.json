@@ -1,0 +1,242 @@
+[
+    {
+        "id": "birthday",
+        "word": "Geburtstag",
+        "level": 1,
+        "image": "/illustrations/celebrations/birthday.svg"
+    },
+    {
+        "id": "party",
+        "word": "Party",
+        "level": 1,
+        "icon": "🎉"
+    },
+    {
+        "id": "cake",
+        "word": "Geburtstagstorte",
+        "level": 1,
+        "icon": "🎂"
+    },
+    {
+        "id": "present",
+        "word": "Geschenk",
+        "level": 1,
+        "icon": "🎁"
+    },
+    {
+        "id": "balloon",
+        "word": "Luftballon",
+        "level": 2,
+        "icon": "🎈"
+    },
+    {
+        "id": "candle",
+        "word": "Kerze",
+        "level": 2,
+        "icon": "🕯️"
+    },
+    {
+        "id": "party-hat",
+        "word": "Partyhut",
+        "level": 2,
+        "image": "/illustrations/celebrations/party-hat.svg"
+    },
+    {
+        "id": "confetti",
+        "word": "Konfetti",
+        "level": 2,
+        "icon": "🎊"
+    },
+    {
+        "id": "invitation",
+        "word": "Einladung",
+        "level": 2,
+        "icon": "💌"
+    },
+    {
+        "id": "decoration",
+        "word": "Dekoration",
+        "level": 2,
+        "icon": "🎀"
+    },
+    {
+        "id": "new-year",
+        "word": "Neujahr",
+        "level": 3,
+        "icon": "🎆"
+    },
+    {
+        "id": "christmas",
+        "word": "Weihnachten",
+        "level": 3,
+        "icon": "🎄"
+    },
+    {
+        "id": "easter",
+        "word": "Ostern",
+        "level": 3,
+        "icon": "🐣"
+    },
+    {
+        "id": "halloween",
+        "word": "Halloween",
+        "level": 3,
+        "icon": "🎃"
+    },
+    {
+        "id": "ramadan",
+        "word": "Ramadan",
+        "level": 3,
+        "icon": "🌙"
+    },
+    {
+        "id": "hanukkah",
+        "word": "Chanukka",
+        "level": 3,
+        "icon": "🕎"
+    },
+    {
+        "id": "diwali",
+        "word": "Diwali",
+        "level": 3,
+        "icon": "🪔"
+    },
+    {
+        "id": "carnival",
+        "word": "Karneval",
+        "level": 3,
+        "icon": "🎭"
+    },
+    {
+        "id": "wrap-present",
+        "word": "Ein Geschenk einpacken",
+        "level": 4,
+        "icon": "🎁🎀"
+    },
+    {
+        "id": "open-present",
+        "word": "Ein Geschenk auspacken",
+        "level": 4,
+        "image": "/illustrations/celebrations/open-present.svg"
+    },
+    {
+        "id": "blow-candles",
+        "word": "Die Kerzen auspusten",
+        "level": 4,
+        "icon": "🎂💨"
+    },
+    {
+        "id": "make-cake",
+        "word": "Einen Kuchen backen",
+        "level": 4,
+        "icon": "🥣🎂"
+    },
+    {
+        "id": "decorate-room",
+        "word": "Das Zimmer schmücken",
+        "level": 4,
+        "icon": "🏠🎈"
+    },
+    {
+        "id": "send-invitation",
+        "word": "Eine Einladung verschicken",
+        "level": 4,
+        "icon": "💌📮"
+    },
+    {
+        "id": "sing",
+        "word": "Ein Lied singen",
+        "level": 4,
+        "icon": "🎤🎵"
+    },
+    {
+        "id": "dance",
+        "word": "Tanzen",
+        "level": 4,
+        "icon": "💃"
+    },
+    {
+        "id": "fireworks",
+        "word": "Feuerwerk anschauen",
+        "level": 4,
+        "icon": "👀🎆"
+    },
+    {
+        "id": "party-games",
+        "word": "Partyspiele spielen",
+        "level": 4,
+        "icon": "🎉🎲"
+    },
+    {
+        "id": "happy-birthday",
+        "word": "Alles Gute zum Geburtstag!",
+        "level": 5,
+        "icon": "🎂🎉"
+    },
+    {
+        "id": "happy-new-year",
+        "word": "Frohes neues Jahr!",
+        "level": 5,
+        "icon": "🎆🎉"
+    },
+    {
+        "id": "merry-christmas",
+        "word": "Frohe Weihnachten!",
+        "level": 5,
+        "icon": "🎄⭐"
+    },
+    {
+        "id": "happy-easter",
+        "word": "Frohe Ostern!",
+        "level": 5,
+        "icon": "🐣🌷"
+    },
+    {
+        "id": "congratulations",
+        "word": "Herzlichen Glückwunsch!",
+        "level": 5,
+        "icon": "👏🎉"
+    },
+    {
+        "id": "thank-present",
+        "word": "Danke für das Geschenk!",
+        "level": 5,
+        "icon": "🙏🎁"
+    },
+    {
+        "id": "come-party",
+        "word": "Kannst du zu meiner Party kommen?",
+        "level": 5,
+        "icon": "💌🎉"
+    },
+    {
+        "id": "when-party",
+        "word": "Wann ist die Party?",
+        "level": 5,
+        "icon": "📅🎉"
+    },
+    {
+        "id": "make-wish",
+        "word": "Wünsch dir etwas!",
+        "level": 5,
+        "icon": "🎂⭐"
+    },
+    {
+        "id": "have-fun",
+        "word": "Viel Spaß!",
+        "level": 5,
+        "icon": "😄🎉"
+    },
+    {
+        "id": "welcome-party",
+        "word": "Willkommen auf der Party!",
+        "level": 5,
+        "icon": "👋🎉"
+    },
+    {
+        "id": "celebrate-together",
+        "word": "Lasst uns zusammen feiern!",
+        "level": 5,
+        "icon": "🤝🎉"
+    }
+]

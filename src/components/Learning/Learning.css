@@ -766,3 +766,27 @@
         font-size: clamp(1.5rem, 28cqi, 2.75rem);
     }
 }
+/* Prevent multiple emoji from overflowing */
+
+.learning-vocabulary-card .learning-vocabulary-icon {
+    inline-size: 100%;
+    block-size: 100px;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    white-space: nowrap;
+    font-size: clamp(1.25rem, 19cqi, 4rem);
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card .learning-vocabulary-icon {
+        block-size: 70px;
+        font-size: clamp(1rem, 19cqi, 2.75rem);
+    }
+}

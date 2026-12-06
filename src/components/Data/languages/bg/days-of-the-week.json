@@ -1,0 +1,182 @@
+[
+    {
+        "id": "monday",
+        "word": "Понеделник",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/monday.svg"
+    },
+    {
+        "id": "tuesday",
+        "word": "Вторник",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/tuesday.svg"
+    },
+    {
+        "id": "wednesday",
+        "word": "Сряда",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/wednesday.svg"
+    },
+    {
+        "id": "thursday",
+        "word": "Четвъртък",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/thursday.svg"
+    },
+    {
+        "id": "friday",
+        "word": "Петък",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/friday.svg"
+    },
+    {
+        "id": "saturday",
+        "word": "Събота",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/saturday.svg"
+    },
+    {
+        "id": "sunday",
+        "word": "Неделя",
+        "level": 1,
+        "image": "/illustrations/days-of-the-week/sunday.svg"
+    },
+    {
+        "id": "today",
+        "word": "Днес",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/today.svg"
+    },
+    {
+        "id": "yesterday",
+        "word": "Вчера",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/yesterday.svg"
+    },
+    {
+        "id": "tomorrow",
+        "word": "Утре",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/tomorrow.svg"
+    },
+    {
+        "id": "weekend",
+        "word": "Уикенд",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/weekend.svg"
+    },
+    {
+        "id": "week",
+        "word": "Седмица",
+        "level": 2,
+        "image": "/illustrations/days-of-the-week/week.svg"
+    },
+    {
+        "id": "day-before-yesterday",
+        "word": "Онзи ден",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/day-before-yesterday.svg"
+    },
+    {
+        "id": "day-after-tomorrow",
+        "word": "Вдругиден",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/day-after-tomorrow.svg"
+    },
+    {
+        "id": "last-week",
+        "word": "Миналата седмица",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/last-week.svg"
+    },
+    {
+        "id": "next-week",
+        "word": "Следващата седмица",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/next-week.svg"
+    },
+    {
+        "id": "this-week",
+        "word": "Тази седмица",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/this-week.svg"
+    },
+    {
+        "id": "weekday",
+        "word": "Делничен ден",
+        "level": 3,
+        "image": "/illustrations/days-of-the-week/weekday.svg"
+    },
+    {
+        "id": "every-day",
+        "word": "Всеки ден",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/every-day.svg"
+    },
+    {
+        "id": "every-week",
+        "word": "Всяка седмица",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/every-week.svg"
+    },
+    {
+        "id": "once-a-week",
+        "word": "Веднъж седмично",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/once-a-week.svg"
+    },
+    {
+        "id": "twice-a-week",
+        "word": "Два пъти седмично",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/twice-a-week.svg"
+    },
+    {
+        "id": "on-mondays",
+        "word": "В понеделник",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/on-mondays.svg"
+    },
+    {
+        "id": "on-weekends",
+        "word": "През уикендите",
+        "level": 4,
+        "image": "/illustrations/days-of-the-week/on-weekends.svg"
+    },
+    {
+        "id": "what-day",
+        "word": "Кой ден е днес?",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/what-day.svg"
+    },
+    {
+        "id": "today-monday",
+        "word": "Днес е понеделник.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/today-monday.svg"
+    },
+    {
+        "id": "tomorrow-friday",
+        "word": "Утре е петък.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/tomorrow-friday.svg"
+    },
+    {
+        "id": "yesterday-sunday",
+        "word": "Вчера беше неделя.",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/yesterday-sunday.svg"
+    },
+    {
+        "id": "see-you-tuesday",
+        "word": "До вторник!",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/see-you-tuesday.svg"
+    },
+    {
+        "id": "see-you-next-week",
+        "word": "До следващата седмица!",
+        "level": 5,
+        "image": "/illustrations/days-of-the-week/see-you-next-week.svg"
+    }
+]
