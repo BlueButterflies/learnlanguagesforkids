@@ -1,0 +1,242 @@
+[
+    {
+        "id": "water",
+        "word": "Water",
+        "level": 1,
+        "icon": "💧"
+    },
+    {
+        "id": "milk",
+        "word": "Milk",
+        "level": 1,
+        "icon": "🥛"
+    },
+    {
+        "id": "juice",
+        "word": "Juice",
+        "level": 1,
+        "icon": "🧃"
+    },
+    {
+        "id": "tea",
+        "word": "Tea",
+        "level": 1,
+        "icon": "🍵"
+    },
+    {
+        "id": "orange-juice",
+        "word": "Orange juice",
+        "level": 2,
+        "image": "/illustrations/drinks/orange-juice.svg"
+    },
+    {
+        "id": "apple-juice",
+        "word": "Apple juice",
+        "level": 2,
+        "image": "/illustrations/drinks/apple-juice.svg"
+    },
+    {
+        "id": "lemonade",
+        "word": "Lemonade",
+        "level": 2,
+        "image": "/illustrations/drinks/lemonade.svg"
+    },
+    {
+        "id": "hot-chocolate",
+        "word": "Hot chocolate",
+        "level": 2,
+        "image": "/illustrations/drinks/hot-chocolate.svg"
+    },
+    {
+        "id": "herbal-tea",
+        "word": "Herbal tea",
+        "level": 2,
+        "image": "/illustrations/drinks/herbal-tea.svg"
+    },
+    {
+        "id": "smoothie",
+        "word": "Smoothie",
+        "level": 2,
+        "image": "/illustrations/drinks/smoothie.svg"
+    },
+    {
+        "id": "sparkling-water",
+        "word": "Sparkling water",
+        "level": 3,
+        "image": "/illustrations/drinks/sparkling-water.svg"
+    },
+    {
+        "id": "still-water",
+        "word": "Still water",
+        "level": 3,
+        "image": "/illustrations/drinks/still-water.svg"
+    },
+    {
+        "id": "strawberry-milk",
+        "word": "Strawberry milk",
+        "level": 3,
+        "image": "/illustrations/drinks/strawberry-milk.svg"
+    },
+    {
+        "id": "chocolate-milk",
+        "word": "Chocolate milk",
+        "level": 3,
+        "image": "/illustrations/drinks/chocolate-milk.svg"
+    },
+    {
+        "id": "carrot-juice",
+        "word": "Carrot juice",
+        "level": 3,
+        "image": "/illustrations/drinks/carrot-juice.svg"
+    },
+    {
+        "id": "grape-juice",
+        "word": "Grape juice",
+        "level": 3,
+        "image": "/illustrations/drinks/grape-juice.svg"
+    },
+    {
+        "id": "iced-tea",
+        "word": "Iced tea",
+        "level": 3,
+        "image": "/illustrations/drinks/iced-tea.svg"
+    },
+    {
+        "id": "milkshake",
+        "word": "Milkshake",
+        "level": 3,
+        "image": "/illustrations/drinks/milkshake.svg"
+    },
+    {
+        "id": "glass",
+        "word": "Glass",
+        "level": 4,
+        "icon": "🥛"
+    },
+    {
+        "id": "cup",
+        "word": "Cup",
+        "level": 4,
+        "icon": "☕"
+    },
+    {
+        "id": "bottle",
+        "word": "Bottle",
+        "level": 4,
+        "image": "/illustrations/drinks/bottle.svg"
+    },
+    {
+        "id": "jug",
+        "word": "Jug",
+        "level": 4,
+        "image": "/illustrations/drinks/jug.svg"
+    },
+    {
+        "id": "straw",
+        "word": "Straw",
+        "level": 4,
+        "image": "/illustrations/drinks/straw.svg"
+    },
+    {
+        "id": "ice-cube",
+        "word": "Ice cube",
+        "level": 4,
+        "icon": "🧊"
+    },
+    {
+        "id": "full-glass",
+        "word": "Full glass",
+        "level": 4,
+        "image": "/illustrations/drinks/full-glass.svg"
+    },
+    {
+        "id": "empty-glass",
+        "word": "Empty glass",
+        "level": 4,
+        "image": "/illustrations/drinks/empty-glass.svg"
+    },
+    {
+        "id": "cold-drink",
+        "word": "Cold drink",
+        "level": 4,
+        "image": "/illustrations/drinks/cold-drink.svg"
+    },
+    {
+        "id": "hot-drink",
+        "word": "Hot drink",
+        "level": 4,
+        "image": "/illustrations/drinks/hot-drink.svg"
+    },
+    {
+        "id": "pour-water",
+        "word": "Pour water",
+        "level": 5,
+        "image": "/illustrations/drinks/pour-water.svg"
+    },
+    {
+        "id": "fill-glass",
+        "word": "Fill a glass",
+        "level": 5,
+        "image": "/illustrations/drinks/fill-glass.svg"
+    },
+    {
+        "id": "add-ice",
+        "word": "Add ice",
+        "level": 5,
+        "image": "/illustrations/drinks/add-ice.svg"
+    },
+    {
+        "id": "squeeze-lemon",
+        "word": "Squeeze a lemon",
+        "level": 5,
+        "image": "/illustrations/drinks/squeeze-lemon.svg"
+    },
+    {
+        "id": "stir-drink",
+        "word": "Stir a drink",
+        "level": 5,
+        "image": "/illustrations/drinks/stir-drink.svg"
+    },
+    {
+        "id": "make-tea",
+        "word": "Make tea",
+        "level": 5,
+        "image": "/illustrations/drinks/make-tea.svg"
+    },
+    {
+        "id": "open-bottle",
+        "word": "Open a bottle",
+        "level": 5,
+        "image": "/illustrations/drinks/open-bottle.svg"
+    },
+    {
+        "id": "close-bottle",
+        "word": "Close a bottle",
+        "level": 5,
+        "image": "/illustrations/drinks/close-bottle.svg"
+    },
+    {
+        "id": "drink-water",
+        "word": "Drink water",
+        "level": 5,
+        "image": "/illustrations/drinks/drink-water.svg"
+    },
+    {
+        "id": "serve-juice",
+        "word": "Serve juice",
+        "level": 5,
+        "image": "/illustrations/drinks/serve-juice.svg"
+    },
+    {
+        "id": "order-water",
+        "word": "Order water",
+        "level": 5,
+        "image": "/illustrations/drinks/order-water.svg"
+    },
+    {
+        "id": "share-drink",
+        "word": "Share a drink",
+        "level": 5,
+        "image": "/illustrations/drinks/share-drink.svg"
+    }
+]

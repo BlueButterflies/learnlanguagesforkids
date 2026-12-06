@@ -1,0 +1,602 @@
+[
+    {
+        "id": "bread",
+        "word": "Brot",
+        "level": 1,
+        "icon": "🍞"
+    },
+    {
+        "id": "cheese",
+        "word": "Käse",
+        "level": 1,
+        "icon": "🧀"
+    },
+    {
+        "id": "egg",
+        "word": "Ei",
+        "level": 1,
+        "icon": "🥚"
+    },
+    {
+        "id": "rice",
+        "word": "Reis",
+        "level": 1,
+        "icon": "🍚"
+    },
+    {
+        "id": "pasta",
+        "word": "Nudeln",
+        "level": 1,
+        "icon": "🍝"
+    },
+    {
+        "id": "fish",
+        "word": "Fisch",
+        "level": 1,
+        "icon": "🐟"
+    },
+    {
+        "id": "chicken",
+        "word": "Hähnchenfleisch",
+        "level": 1,
+        "icon": "🍗"
+    },
+    {
+        "id": "pizza",
+        "word": "Pizza",
+        "level": 1,
+        "icon": "🍕"
+    },
+    {
+        "id": "soup",
+        "word": "Suppe",
+        "level": 1,
+        "icon": "🍲"
+    },
+    {
+        "id": "sandwich",
+        "word": "Sandwich",
+        "level": 1,
+        "icon": "🥪"
+    },
+    {
+        "id": "butter",
+        "word": "Butter",
+        "level": 2,
+        "icon": "🧈"
+    },
+    {
+        "id": "yogurt",
+        "word": "Joghurt",
+        "level": 2,
+        "image": "/illustrations/food/yogurt.svg"
+    },
+    {
+        "id": "cream",
+        "word": "Sahne",
+        "level": 2,
+        "image": "/illustrations/food/cream.svg"
+    },
+    {
+        "id": "mozzarella",
+        "word": "Mozzarella",
+        "level": 2,
+        "image": "/illustrations/food/mozzarella.svg"
+    },
+    {
+        "id": "ham",
+        "word": "Schinken",
+        "level": 2,
+        "image": "/illustrations/food/ham.svg"
+    },
+    {
+        "id": "beef",
+        "word": "Rindfleisch",
+        "level": 2,
+        "image": "/illustrations/food/beef.svg"
+    },
+    {
+        "id": "pork",
+        "word": "Schweinefleisch",
+        "level": 2,
+        "image": "/illustrations/food/pork.svg"
+    },
+    {
+        "id": "sausage",
+        "word": "Wurst",
+        "level": 2,
+        "image": "/illustrations/food/sausage.svg"
+    },
+    {
+        "id": "bacon",
+        "word": "Speck",
+        "level": 2,
+        "icon": "🥓"
+    },
+    {
+        "id": "roll",
+        "word": "Brötchen",
+        "level": 2,
+        "image": "/illustrations/food/roll.svg"
+    },
+    {
+        "id": "baguette",
+        "word": "Baguette",
+        "level": 2,
+        "icon": "🥖"
+    },
+    {
+        "id": "croissant",
+        "word": "Croissant",
+        "level": 2,
+        "icon": "🥐"
+    },
+    {
+        "id": "pretzel",
+        "word": "Brezel",
+        "level": 2,
+        "icon": "🥨"
+    },
+    {
+        "id": "cracker",
+        "word": "Cracker",
+        "level": 2,
+        "image": "/illustrations/food/cracker.svg"
+    },
+    {
+        "id": "oatmeal",
+        "word": "Haferbrei",
+        "level": 2,
+        "image": "/illustrations/food/oatmeal.svg"
+    },
+    {
+        "id": "lasagna",
+        "word": "Lasagne",
+        "level": 3,
+        "image": "/illustrations/food/lasagna.svg"
+    },
+    {
+        "id": "risotto",
+        "word": "Risotto",
+        "level": 3,
+        "image": "/illustrations/food/risotto.svg"
+    },
+    {
+        "id": "omelette",
+        "word": "Omelett",
+        "level": 3,
+        "image": "/illustrations/food/omelette.svg"
+    },
+    {
+        "id": "fried-egg",
+        "word": "Spiegelei",
+        "level": 3,
+        "icon": "🍳"
+    },
+    {
+        "id": "boiled-egg",
+        "word": "Gekochtes Ei",
+        "level": 3,
+        "image": "/illustrations/food/boiled-egg.svg"
+    },
+    {
+        "id": "meatballs",
+        "word": "Fleischbällchen",
+        "level": 3,
+        "image": "/illustrations/food/meatballs.svg"
+    },
+    {
+        "id": "steak",
+        "word": "Steak",
+        "level": 3,
+        "icon": "🥩"
+    },
+    {
+        "id": "burger",
+        "word": "Burger",
+        "level": 3,
+        "icon": "🍔"
+    },
+    {
+        "id": "hot-dog",
+        "word": "Hotdog",
+        "level": 3,
+        "icon": "🌭"
+    },
+    {
+        "id": "fries",
+        "word": "Pommes frites",
+        "level": 3,
+        "icon": "🍟"
+    },
+    {
+        "id": "salad",
+        "word": "Salat",
+        "level": 3,
+        "icon": "🥗"
+    },
+    {
+        "id": "sushi",
+        "word": "Sushi",
+        "level": 3,
+        "icon": "🍣"
+    },
+    {
+        "id": "taco",
+        "word": "Taco",
+        "level": 3,
+        "icon": "🌮"
+    },
+    {
+        "id": "dumpling",
+        "word": "Teigtasche",
+        "level": 3,
+        "icon": "🥟"
+    },
+    {
+        "id": "pancake",
+        "word": "Pfannkuchen",
+        "level": 3,
+        "icon": "🥞"
+    },
+    {
+        "id": "waffle",
+        "word": "Waffel",
+        "level": 3,
+        "icon": "🧇"
+    },
+    {
+        "id": "cake",
+        "word": "Kuchen",
+        "level": 3,
+        "icon": "🍰"
+    },
+    {
+        "id": "cookie",
+        "word": "Keks",
+        "level": 3,
+        "icon": "🍪"
+    },
+    {
+        "id": "ice-cream",
+        "word": "Eis",
+        "level": 3,
+        "icon": "🍨"
+    },
+    {
+        "id": "chocolate",
+        "word": "Schokolade",
+        "level": 3,
+        "icon": "🍫"
+    },
+    {
+        "id": "flour",
+        "word": "Mehl",
+        "level": 4,
+        "image": "/illustrations/food/flour.svg"
+    },
+    {
+        "id": "sugar",
+        "word": "Zucker",
+        "level": 4,
+        "image": "/illustrations/food/sugar.svg"
+    },
+    {
+        "id": "salt",
+        "word": "Salz",
+        "level": 4,
+        "icon": "🧂"
+    },
+    {
+        "id": "pepper",
+        "word": "Schwarzer Pfeffer",
+        "level": 4,
+        "image": "/illustrations/food/pepper.svg"
+    },
+    {
+        "id": "oil",
+        "word": "Speiseöl",
+        "level": 4,
+        "image": "/illustrations/food/oil.svg"
+    },
+    {
+        "id": "vinegar",
+        "word": "Essig",
+        "level": 4,
+        "image": "/illustrations/food/vinegar.svg"
+    },
+    {
+        "id": "honey",
+        "word": "Honig",
+        "level": 4,
+        "icon": "🍯"
+    },
+    {
+        "id": "jam",
+        "word": "Marmelade",
+        "level": 4,
+        "image": "/illustrations/food/jam.svg"
+    },
+    {
+        "id": "sauce",
+        "word": "Soße",
+        "level": 4,
+        "image": "/illustrations/food/sauce.svg"
+    },
+    {
+        "id": "ketchup",
+        "word": "Ketchup",
+        "level": 4,
+        "image": "/illustrations/food/ketchup.svg"
+    },
+    {
+        "id": "mustard",
+        "word": "Senf",
+        "level": 4,
+        "image": "/illustrations/food/mustard.svg"
+    },
+    {
+        "id": "mayonnaise",
+        "word": "Mayonnaise",
+        "level": 4,
+        "image": "/illustrations/food/mayonnaise.svg"
+    },
+    {
+        "id": "yeast",
+        "word": "Hefe",
+        "level": 4,
+        "image": "/illustrations/food/yeast.svg"
+    },
+    {
+        "id": "dough",
+        "word": "Teig",
+        "level": 4,
+        "image": "/illustrations/food/dough.svg"
+    },
+    {
+        "id": "breadcrumbs",
+        "word": "Paniermehl",
+        "level": 4,
+        "image": "/illustrations/food/breadcrumbs.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "Süß",
+        "level": 4,
+        "image": "/illustrations/food/sweet.svg"
+    },
+    {
+        "id": "salty",
+        "word": "Salzig",
+        "level": 4,
+        "image": "/illustrations/food/salty.svg"
+    },
+    {
+        "id": "sour",
+        "word": "Sauer",
+        "level": 4,
+        "image": "/illustrations/food/sour.svg"
+    },
+    {
+        "id": "bitter",
+        "word": "Bitter",
+        "level": 4,
+        "image": "/illustrations/food/bitter.svg"
+    },
+    {
+        "id": "spicy",
+        "word": "Scharf",
+        "level": 4,
+        "image": "/illustrations/food/spicy.svg"
+    },
+    {
+        "id": "crispy",
+        "word": "Knusprig",
+        "level": 4,
+        "image": "/illustrations/food/crispy.svg"
+    },
+    {
+        "id": "soft",
+        "word": "Weich",
+        "level": 4,
+        "image": "/illustrations/food/soft.svg"
+    },
+    {
+        "id": "creamy",
+        "word": "Cremig",
+        "level": 4,
+        "image": "/illustrations/food/creamy.svg"
+    },
+    {
+        "id": "fresh",
+        "word": "Frisch",
+        "level": 4,
+        "image": "/illustrations/food/fresh.svg"
+    },
+    {
+        "id": "frozen",
+        "word": "Tiefgekühlt",
+        "level": 4,
+        "image": "/illustrations/food/frozen.svg"
+    },
+    {
+        "id": "cook",
+        "word": "Kochen",
+        "level": 5,
+        "image": "/illustrations/food/cook.svg"
+    },
+    {
+        "id": "bake",
+        "word": "Backen",
+        "level": 5,
+        "image": "/illustrations/food/bake.svg"
+    },
+    {
+        "id": "fry",
+        "word": "Braten",
+        "level": 5,
+        "image": "/illustrations/food/fry.svg"
+    },
+    {
+        "id": "grill",
+        "word": "Grillen",
+        "level": 5,
+        "image": "/illustrations/food/grill.svg"
+    },
+    {
+        "id": "boil",
+        "word": "Kochen lassen",
+        "level": 5,
+        "image": "/illustrations/food/boil.svg"
+    },
+    {
+        "id": "steam",
+        "word": "Dampfgaren",
+        "level": 5,
+        "image": "/illustrations/food/steam.svg"
+    },
+    {
+        "id": "mix",
+        "word": "Mischen",
+        "level": 5,
+        "image": "/illustrations/food/mix.svg"
+    },
+    {
+        "id": "stir",
+        "word": "Umrühren",
+        "level": 5,
+        "image": "/illustrations/food/stir.svg"
+    },
+    {
+        "id": "whisk",
+        "word": "Mit dem Schneebesen schlagen",
+        "level": 5,
+        "image": "/illustrations/food/whisk.svg"
+    },
+    {
+        "id": "knead",
+        "word": "Kneten",
+        "level": 5,
+        "image": "/illustrations/food/knead.svg"
+    },
+    {
+        "id": "spread",
+        "word": "Bestreichen",
+        "level": 5,
+        "image": "/illustrations/food/spread.svg"
+    },
+    {
+        "id": "slice",
+        "word": "In Scheiben schneiden",
+        "level": 5,
+        "image": "/illustrations/food/slice.svg"
+    },
+    {
+        "id": "chop",
+        "word": "Hacken",
+        "level": 5,
+        "image": "/illustrations/food/chop.svg"
+    },
+    {
+        "id": "grate",
+        "word": "Reiben",
+        "level": 5,
+        "image": "/illustrations/food/grate.svg"
+    },
+    {
+        "id": "weigh",
+        "word": "Wiegen",
+        "level": 5,
+        "image": "/illustrations/food/weigh.svg"
+    },
+    {
+        "id": "measure",
+        "word": "Abmessen",
+        "level": 5,
+        "image": "/illustrations/food/measure.svg"
+    },
+    {
+        "id": "add",
+        "word": "Eine Zutat hinzufügen",
+        "level": 5,
+        "image": "/illustrations/food/add.svg"
+    },
+    {
+        "id": "season",
+        "word": "Würzen",
+        "level": 5,
+        "image": "/illustrations/food/season.svg"
+    },
+    {
+        "id": "taste",
+        "word": "Probieren",
+        "level": 5,
+        "image": "/illustrations/food/taste.svg"
+    },
+    {
+        "id": "serve",
+        "word": "Essen servieren",
+        "level": 5,
+        "image": "/illustrations/food/serve.svg"
+    },
+    {
+        "id": "heat",
+        "word": "Aufwärmen",
+        "level": 5,
+        "image": "/illustrations/food/heat.svg"
+    },
+    {
+        "id": "cool",
+        "word": "Abkühlen lassen",
+        "level": 5,
+        "image": "/illustrations/food/cool.svg"
+    },
+    {
+        "id": "freeze",
+        "word": "Essen einfrieren",
+        "level": 5,
+        "image": "/illustrations/food/freeze.svg"
+    },
+    {
+        "id": "defrost",
+        "word": "Auftauen",
+        "level": 5,
+        "image": "/illustrations/food/defrost.svg"
+    },
+    {
+        "id": "store",
+        "word": "Lebensmittel aufbewahren",
+        "level": 5,
+        "image": "/illustrations/food/store.svg"
+    },
+    {
+        "id": "recipe",
+        "word": "Rezept",
+        "level": 5,
+        "image": "/illustrations/food/recipe.svg"
+    },
+    {
+        "id": "ingredient",
+        "word": "Zutat",
+        "level": 5,
+        "image": "/illustrations/food/ingredient.svg"
+    },
+    {
+        "id": "portion",
+        "word": "Portion",
+        "level": 5,
+        "image": "/illustrations/food/portion.svg"
+    },
+    {
+        "id": "leftovers",
+        "word": "Essensreste",
+        "level": 5,
+        "image": "/illustrations/food/leftovers.svg"
+    },
+    {
+        "id": "expiry-date",
+        "word": "Verfallsdatum",
+        "level": 5,
+        "image": "/illustrations/food/expiry-date.svg"
+    }
+]

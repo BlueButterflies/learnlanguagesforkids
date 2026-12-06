@@ -1,0 +1,302 @@
+[
+  {
+    "id": "carrot",
+    "word": "Carrot",
+    "level": 1,
+    "icon": "🥕"
+  },
+  {
+    "id": "potato",
+    "word": "Potato",
+    "level": 1,
+    "icon": "🥔"
+  },
+  {
+    "id": "tomato",
+    "word": "Tomato",
+    "level": 1,
+    "icon": "🍅"
+  },
+  {
+    "id": "cucumber",
+    "word": "Cucumber",
+    "level": 1,
+    "icon": "🥒"
+  },
+  {
+    "id": "onion",
+    "word": "Onion",
+    "level": 1,
+    "icon": "🧅"
+  },
+  {
+    "id": "broccoli",
+    "word": "Broccoli",
+    "level": 1,
+    "icon": "🥦"
+  },
+  {
+    "id": "pepper",
+    "word": "Bell pepper",
+    "level": 2,
+    "icon": "🫑"
+  },
+  {
+    "id": "aubergine",
+    "word": "Aubergine",
+    "level": 2,
+    "icon": "🍆"
+  },
+  {
+    "id": "corn",
+    "word": "Sweetcorn",
+    "level": 2,
+    "icon": "🌽"
+  },
+  {
+    "id": "garlic",
+    "word": "Garlic",
+    "level": 2,
+    "icon": "🧄"
+  },
+  {
+    "id": "peas",
+    "word": "Peas",
+    "level": 2,
+    "icon": "🫛"
+  },
+  {
+    "id": "beans",
+    "word": "Beans",
+    "level": 2,
+    "icon": "🫘"
+  },
+  {
+    "id": "lettuce",
+    "word": "Lettuce",
+    "level": 2,
+    "image": "/illustrations/vegetables/lettuce.svg"
+  },
+  {
+    "id": "pumpkin",
+    "word": "Pumpkin",
+    "level": 2,
+    "icon": "🎃"
+  },
+  {
+    "id": "cauliflower",
+    "word": "Cauliflower",
+    "level": 3,
+    "image": "/illustrations/vegetables/cauliflower.svg"
+  },
+  {
+    "id": "cabbage",
+    "word": "Cabbage",
+    "level": 3,
+    "image": "/illustrations/vegetables/cabbage.svg"
+  },
+  {
+    "id": "spinach",
+    "word": "Spinach",
+    "level": 3,
+    "image": "/illustrations/vegetables/spinach.svg"
+  },
+  {
+    "id": "courgette",
+    "word": "Courgette",
+    "level": 3,
+    "image": "/illustrations/vegetables/courgette.svg"
+  },
+  {
+    "id": "radish",
+    "word": "Radish",
+    "level": 3,
+    "image": "/illustrations/vegetables/radish.svg"
+  },
+  {
+    "id": "beetroot",
+    "word": "Beetroot",
+    "level": 3,
+    "image": "/illustrations/vegetables/beetroot.svg"
+  },
+  {
+    "id": "leek",
+    "word": "Leek",
+    "level": 3,
+    "image": "/illustrations/vegetables/leek.svg"
+  },
+  {
+    "id": "celery",
+    "word": "Celery",
+    "level": 3,
+    "image": "/illustrations/vegetables/celery.svg"
+  },
+  {
+    "id": "asparagus",
+    "word": "Asparagus",
+    "level": 3,
+    "image": "/illustrations/vegetables/asparagus.svg"
+  },
+  {
+    "id": "sweet-potato",
+    "word": "Sweet potato",
+    "level": 3,
+    "icon": "🍠"
+  },
+  {
+    "id": "fresh",
+    "word": "Fresh vegetables",
+    "level": 4,
+    "image": "/illustrations/vegetables/fresh.svg"
+  },
+  {
+    "id": "frozen",
+    "word": "Frozen vegetables",
+    "level": 4,
+    "image": "/illustrations/vegetables/frozen.svg"
+  },
+  {
+    "id": "raw",
+    "word": "Raw vegetables",
+    "level": 4,
+    "image": "/illustrations/vegetables/raw.svg"
+  },
+  {
+    "id": "cooked",
+    "word": "Cooked vegetables",
+    "level": 4,
+    "image": "/illustrations/vegetables/cooked.svg"
+  },
+  {
+    "id": "crunchy",
+    "word": "Crunchy carrot",
+    "level": 4,
+    "image": "/illustrations/vegetables/crunchy.svg"
+  },
+  {
+    "id": "soft",
+    "word": "Soft potato",
+    "level": 4,
+    "image": "/illustrations/vegetables/soft.svg"
+  },
+  {
+    "id": "spicy",
+    "word": "Hot pepper",
+    "level": 4,
+    "icon": "🌶️"
+  },
+  {
+    "id": "sweet",
+    "word": "Sweet pepper",
+    "level": 4,
+    "icon": "🫑"
+  },
+  {
+    "id": "wash",
+    "word": "Wash the vegetables.",
+    "level": 4,
+    "image": "/illustrations/vegetables/wash.svg"
+  },
+  {
+    "id": "peel",
+    "word": "Peel the potato.",
+    "level": 4,
+    "image": "/illustrations/vegetables/peel.svg"
+  },
+  {
+    "id": "slice",
+    "word": "Slice the cucumber.",
+    "level": 4,
+    "image": "/illustrations/vegetables/slice.svg"
+  },
+  {
+    "id": "grate",
+    "word": "Grate the carrot.",
+    "level": 4,
+    "image": "/illustrations/vegetables/grate.svg"
+  },
+  {
+    "id": "like",
+    "word": "I like vegetables.",
+    "level": 5,
+    "image": "/illustrations/vegetables/like.svg"
+  },
+  {
+    "id": "prefer",
+    "word": "I prefer carrots.",
+    "level": 5,
+    "image": "/illustrations/vegetables/prefer.svg"
+  },
+  {
+    "id": "try",
+    "word": "Would you like to try some peas?",
+    "level": 5,
+    "image": "/illustrations/vegetables/try.svg"
+  },
+  {
+    "id": "buy",
+    "word": "Let's buy some tomatoes.",
+    "level": 5,
+    "image": "/illustrations/vegetables/buy.svg"
+  },
+  {
+    "id": "price",
+    "word": "How much are the potatoes?",
+    "level": 5,
+    "image": "/illustrations/vegetables/price.svg"
+  },
+  {
+    "id": "kilo",
+    "word": "A kilo of onions, please.",
+    "level": 5,
+    "image": "/illustrations/vegetables/kilo.svg"
+  },
+  {
+    "id": "grow",
+    "word": "We grow vegetables in the garden.",
+    "level": 5,
+    "image": "/illustrations/vegetables/grow.svg"
+  },
+  {
+    "id": "pick",
+    "word": "Pick the ripe tomatoes.",
+    "level": 5,
+    "image": "/illustrations/vegetables/pick.svg"
+  },
+  {
+    "id": "boil",
+    "word": "Boil the potatoes.",
+    "level": 5,
+    "image": "/illustrations/vegetables/boil.svg"
+  },
+  {
+    "id": "steam",
+    "word": "Steam the broccoli.",
+    "level": 5,
+    "image": "/illustrations/vegetables/steam.svg"
+  },
+  {
+    "id": "roast",
+    "word": "Roast the vegetables in the oven.",
+    "level": 5,
+    "image": "/illustrations/vegetables/roast.svg"
+  },
+  {
+    "id": "salad",
+    "word": "Let's make a salad.",
+    "level": 5,
+    "image": "/illustrations/vegetables/salad.svg"
+  },
+  {
+    "id": "soup",
+    "word": "There are carrots in the soup.",
+    "level": 5,
+    "image": "/illustrations/vegetables/soup.svg"
+  },
+  {
+    "id": "more",
+    "word": "Can I have some more vegetables?",
+    "level": 5,
+    "image": "/illustrations/vegetables/more.svg"
+  }
+]

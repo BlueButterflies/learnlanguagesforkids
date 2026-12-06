@@ -1,0 +1,302 @@
+[
+  {
+    "id": "carrot",
+    "word": "Karotte",
+    "level": 1,
+    "icon": "🥕"
+  },
+  {
+    "id": "potato",
+    "word": "Kartoffel",
+    "level": 1,
+    "icon": "🥔"
+  },
+  {
+    "id": "tomato",
+    "word": "Tomate",
+    "level": 1,
+    "icon": "🍅"
+  },
+  {
+    "id": "cucumber",
+    "word": "Gurke",
+    "level": 1,
+    "icon": "🥒"
+  },
+  {
+    "id": "onion",
+    "word": "Zwiebel",
+    "level": 1,
+    "icon": "🧅"
+  },
+  {
+    "id": "broccoli",
+    "word": "Brokkoli",
+    "level": 1,
+    "icon": "🥦"
+  },
+  {
+    "id": "pepper",
+    "word": "Paprika",
+    "level": 2,
+    "icon": "🫑"
+  },
+  {
+    "id": "aubergine",
+    "word": "Aubergine",
+    "level": 2,
+    "icon": "🍆"
+  },
+  {
+    "id": "corn",
+    "word": "Mais",
+    "level": 2,
+    "icon": "🌽"
+  },
+  {
+    "id": "garlic",
+    "word": "Knoblauch",
+    "level": 2,
+    "icon": "🧄"
+  },
+  {
+    "id": "peas",
+    "word": "Erbsen",
+    "level": 2,
+    "icon": "🫛"
+  },
+  {
+    "id": "beans",
+    "word": "Bohnen",
+    "level": 2,
+    "icon": "🫘"
+  },
+  {
+    "id": "lettuce",
+    "word": "Kopfsalat",
+    "level": 2,
+    "image": "/illustrations/vegetables/lettuce.svg"
+  },
+  {
+    "id": "pumpkin",
+    "word": "Kürbis",
+    "level": 2,
+    "icon": "🎃"
+  },
+  {
+    "id": "cauliflower",
+    "word": "Blumenkohl",
+    "level": 3,
+    "image": "/illustrations/vegetables/cauliflower.svg"
+  },
+  {
+    "id": "cabbage",
+    "word": "Kohl",
+    "level": 3,
+    "image": "/illustrations/vegetables/cabbage.svg"
+  },
+  {
+    "id": "spinach",
+    "word": "Spinat",
+    "level": 3,
+    "image": "/illustrations/vegetables/spinach.svg"
+  },
+  {
+    "id": "courgette",
+    "word": "Zucchini",
+    "level": 3,
+    "image": "/illustrations/vegetables/courgette.svg"
+  },
+  {
+    "id": "radish",
+    "word": "Radieschen",
+    "level": 3,
+    "image": "/illustrations/vegetables/radish.svg"
+  },
+  {
+    "id": "beetroot",
+    "word": "Rote Bete",
+    "level": 3,
+    "image": "/illustrations/vegetables/beetroot.svg"
+  },
+  {
+    "id": "leek",
+    "word": "Lauch",
+    "level": 3,
+    "image": "/illustrations/vegetables/leek.svg"
+  },
+  {
+    "id": "celery",
+    "word": "Sellerie",
+    "level": 3,
+    "image": "/illustrations/vegetables/celery.svg"
+  },
+  {
+    "id": "asparagus",
+    "word": "Spargel",
+    "level": 3,
+    "image": "/illustrations/vegetables/asparagus.svg"
+  },
+  {
+    "id": "sweet-potato",
+    "word": "Süßkartoffel",
+    "level": 3,
+    "icon": "🍠"
+  },
+  {
+    "id": "fresh",
+    "word": "Frisches Gemüse",
+    "level": 4,
+    "image": "/illustrations/vegetables/fresh.svg"
+  },
+  {
+    "id": "frozen",
+    "word": "Tiefkühlgemüse",
+    "level": 4,
+    "image": "/illustrations/vegetables/frozen.svg"
+  },
+  {
+    "id": "raw",
+    "word": "Rohes Gemüse",
+    "level": 4,
+    "image": "/illustrations/vegetables/raw.svg"
+  },
+  {
+    "id": "cooked",
+    "word": "Gegartes Gemüse",
+    "level": 4,
+    "image": "/illustrations/vegetables/cooked.svg"
+  },
+  {
+    "id": "crunchy",
+    "word": "Knackige Karotte",
+    "level": 4,
+    "image": "/illustrations/vegetables/crunchy.svg"
+  },
+  {
+    "id": "soft",
+    "word": "Weiche Kartoffel",
+    "level": 4,
+    "image": "/illustrations/vegetables/soft.svg"
+  },
+  {
+    "id": "spicy",
+    "word": "Scharfe Chili",
+    "level": 4,
+    "icon": "🌶️"
+  },
+  {
+    "id": "sweet",
+    "word": "Milde Paprika",
+    "level": 4,
+    "icon": "🫑"
+  },
+  {
+    "id": "wash",
+    "word": "Wasch das Gemüse.",
+    "level": 4,
+    "image": "/illustrations/vegetables/wash.svg"
+  },
+  {
+    "id": "peel",
+    "word": "Schäl die Kartoffel.",
+    "level": 4,
+    "image": "/illustrations/vegetables/peel.svg"
+  },
+  {
+    "id": "slice",
+    "word": "Schneide die Gurke in Scheiben.",
+    "level": 4,
+    "image": "/illustrations/vegetables/slice.svg"
+  },
+  {
+    "id": "grate",
+    "word": "Reib die Karotte.",
+    "level": 4,
+    "image": "/illustrations/vegetables/grate.svg"
+  },
+  {
+    "id": "like",
+    "word": "Ich mag Gemüse.",
+    "level": 5,
+    "image": "/illustrations/vegetables/like.svg"
+  },
+  {
+    "id": "prefer",
+    "word": "Ich mag Karotten lieber.",
+    "level": 5,
+    "image": "/illustrations/vegetables/prefer.svg"
+  },
+  {
+    "id": "try",
+    "word": "Möchtest du ein paar Erbsen probieren?",
+    "level": 5,
+    "image": "/illustrations/vegetables/try.svg"
+  },
+  {
+    "id": "buy",
+    "word": "Lass uns Tomaten kaufen.",
+    "level": 5,
+    "image": "/illustrations/vegetables/buy.svg"
+  },
+  {
+    "id": "price",
+    "word": "Wie viel kosten die Kartoffeln?",
+    "level": 5,
+    "image": "/illustrations/vegetables/price.svg"
+  },
+  {
+    "id": "kilo",
+    "word": "Ein Kilo Zwiebeln, bitte.",
+    "level": 5,
+    "image": "/illustrations/vegetables/kilo.svg"
+  },
+  {
+    "id": "grow",
+    "word": "Wir bauen Gemüse im Garten an.",
+    "level": 5,
+    "image": "/illustrations/vegetables/grow.svg"
+  },
+  {
+    "id": "pick",
+    "word": "Pflück die reifen Tomaten.",
+    "level": 5,
+    "image": "/illustrations/vegetables/pick.svg"
+  },
+  {
+    "id": "boil",
+    "word": "Koch die Kartoffeln.",
+    "level": 5,
+    "image": "/illustrations/vegetables/boil.svg"
+  },
+  {
+    "id": "steam",
+    "word": "Dämpf den Brokkoli.",
+    "level": 5,
+    "image": "/illustrations/vegetables/steam.svg"
+  },
+  {
+    "id": "roast",
+    "word": "Röste das Gemüse im Ofen.",
+    "level": 5,
+    "image": "/illustrations/vegetables/roast.svg"
+  },
+  {
+    "id": "salad",
+    "word": "Lass uns einen Salat machen.",
+    "level": 5,
+    "image": "/illustrations/vegetables/salad.svg"
+  },
+  {
+    "id": "soup",
+    "word": "In der Suppe sind Karotten.",
+    "level": 5,
+    "image": "/illustrations/vegetables/soup.svg"
+  },
+  {
+    "id": "more",
+    "word": "Kann ich noch etwas Gemüse haben?",
+    "level": 5,
+    "image": "/illustrations/vegetables/more.svg"
+  }
+]

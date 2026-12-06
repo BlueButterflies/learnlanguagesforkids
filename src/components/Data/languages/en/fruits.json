@@ -1,0 +1,302 @@
+[
+    {
+        "id": "apple",
+        "word": "Apple",
+        "level": 1,
+        "icon": "🍎"
+    },
+    {
+        "id": "pear",
+        "word": "Pear",
+        "level": 1,
+        "icon": "🍐"
+    },
+    {
+        "id": "banana",
+        "word": "Banana",
+        "level": 1,
+        "icon": "🍌"
+    },
+    {
+        "id": "orange",
+        "word": "Orange",
+        "level": 1,
+        "icon": "🍊"
+    },
+    {
+        "id": "strawberry",
+        "word": "Strawberry",
+        "level": 1,
+        "icon": "🍓"
+    },
+    {
+        "id": "grapes",
+        "word": "Grapes",
+        "level": 1,
+        "icon": "🍇"
+    },
+    {
+        "id": "cherry",
+        "word": "Cherry",
+        "level": 2,
+        "icon": "🍒"
+    },
+    {
+        "id": "peach",
+        "word": "Peach",
+        "level": 2,
+        "icon": "🍑"
+    },
+    {
+        "id": "watermelon",
+        "word": "Watermelon",
+        "level": 2,
+        "icon": "🍉"
+    },
+    {
+        "id": "melon",
+        "word": "Melon",
+        "level": 2,
+        "icon": "🍈"
+    },
+    {
+        "id": "lemon",
+        "word": "Lemon",
+        "level": 2,
+        "icon": "🍋"
+    },
+    {
+        "id": "blueberry",
+        "word": "Blueberry",
+        "level": 2,
+        "icon": "🫐"
+    },
+    {
+        "id": "plum",
+        "word": "Plum",
+        "level": 2,
+        "image": "/illustrations/fruits/plum.svg"
+    },
+    {
+        "id": "apricot",
+        "word": "Apricot",
+        "level": 2,
+        "image": "/illustrations/fruits/apricot.svg"
+    },
+    {
+        "id": "pineapple",
+        "word": "Pineapple",
+        "level": 3,
+        "icon": "🍍"
+    },
+    {
+        "id": "mango",
+        "word": "Mango",
+        "level": 3,
+        "icon": "🥭"
+    },
+    {
+        "id": "kiwi",
+        "word": "Kiwi",
+        "level": 3,
+        "icon": "🥝"
+    },
+    {
+        "id": "coconut",
+        "word": "Coconut",
+        "level": 3,
+        "icon": "🥥"
+    },
+    {
+        "id": "lime",
+        "word": "Lime",
+        "level": 3,
+        "icon": "🍋‍🟩"
+    },
+    {
+        "id": "raspberry",
+        "word": "Raspberry",
+        "level": 3,
+        "image": "/illustrations/fruits/raspberry.svg"
+    },
+    {
+        "id": "blackberry",
+        "word": "Blackberry",
+        "level": 3,
+        "image": "/illustrations/fruits/blackberry.svg"
+    },
+    {
+        "id": "fig",
+        "word": "Fig",
+        "level": 3,
+        "image": "/illustrations/fruits/fig.svg"
+    },
+    {
+        "id": "pomegranate",
+        "word": "Pomegranate",
+        "level": 3,
+        "image": "/illustrations/fruits/pomegranate.svg"
+    },
+    {
+        "id": "grapefruit",
+        "word": "Grapefruit",
+        "level": 3,
+        "image": "/illustrations/fruits/grapefruit.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "Sweet",
+        "level": 4,
+        "image": "/illustrations/fruits/sweet.svg"
+    },
+    {
+        "id": "sour",
+        "word": "Sour",
+        "level": 4,
+        "image": "/illustrations/fruits/sour.svg"
+    },
+    {
+        "id": "juicy",
+        "word": "Juicy",
+        "level": 4,
+        "image": "/illustrations/fruits/juicy.svg"
+    },
+    {
+        "id": "ripe",
+        "word": "Ripe",
+        "level": 4,
+        "image": "/illustrations/fruits/ripe.svg"
+    },
+    {
+        "id": "unripe",
+        "word": "Unripe",
+        "level": 4,
+        "image": "/illustrations/fruits/unripe.svg"
+    },
+    {
+        "id": "fresh-fruit",
+        "word": "Fresh fruit",
+        "level": 4,
+        "image": "/illustrations/fruits/fresh-fruit.svg"
+    },
+    {
+        "id": "dried-fruit",
+        "word": "Dried fruit",
+        "level": 4,
+        "image": "/illustrations/fruits/dried-fruit.svg"
+    },
+    {
+        "id": "fruit-skin",
+        "word": "Fruit skin",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-skin.svg"
+    },
+    {
+        "id": "fruit-seed",
+        "word": "Fruit seed",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-seed.svg"
+    },
+    {
+        "id": "fruit-stone",
+        "word": "Fruit stone",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-stone.svg"
+    },
+    {
+        "id": "fruit-slice",
+        "word": "Slice of fruit",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-slice.svg"
+    },
+    {
+        "id": "fruit-salad",
+        "word": "Fruit salad",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-salad.svg"
+    },
+    {
+        "id": "wash-fruit",
+        "word": "Wash the fruit.",
+        "level": 5,
+        "image": "/illustrations/fruits/wash-fruit.svg"
+    },
+    {
+        "id": "peel-banana",
+        "word": "Peel the banana.",
+        "level": 5,
+        "image": "/illustrations/fruits/peel-banana.svg"
+    },
+    {
+        "id": "cut-apple",
+        "word": "Cut the apple.",
+        "level": 5,
+        "image": "/illustrations/fruits/cut-apple.svg"
+    },
+    {
+        "id": "eat-pear",
+        "word": "Eat a pear.",
+        "level": 5,
+        "image": "/illustrations/fruits/eat-pear.svg"
+    },
+    {
+        "id": "squeeze-orange",
+        "word": "Squeeze an orange.",
+        "level": 5,
+        "image": "/illustrations/fruits/squeeze-orange.svg"
+    },
+    {
+        "id": "pick-strawberries",
+        "word": "Pick strawberries.",
+        "level": 5,
+        "image": "/illustrations/fruits/pick-strawberries.svg"
+    },
+    {
+        "id": "buy-fruit",
+        "word": "Buy some fruit.",
+        "level": 5,
+        "image": "/illustrations/fruits/buy-fruit.svg"
+    },
+    {
+        "id": "like-apples",
+        "word": "I like apples.",
+        "level": 5,
+        "image": "/illustrations/fruits/like-apples.svg"
+    },
+    {
+        "id": "favourite-fruit",
+        "word": "What is your favourite fruit?",
+        "level": 5,
+        "image": "/illustrations/fruits/favourite-fruit.svg"
+    },
+    {
+        "id": "want-banana",
+        "word": "I would like a banana.",
+        "level": 5,
+        "image": "/illustrations/fruits/want-banana.svg"
+    },
+    {
+        "id": "ripe-mango",
+        "word": "Is the mango ripe?",
+        "level": 5,
+        "image": "/illustrations/fruits/ripe-mango.svg"
+    },
+    {
+        "id": "price-apples",
+        "word": "How much are the apples?",
+        "level": 5,
+        "image": "/illustrations/fruits/price-apples.svg"
+    },
+    {
+        "id": "share-fruit",
+        "word": "Let's share the fruit.",
+        "level": 5,
+        "image": "/illustrations/fruits/share-fruit.svg"
+    },
+    {
+        "id": "make-fruit-salad",
+        "word": "Let's make a fruit salad.",
+        "level": 5,
+        "image": "/illustrations/fruits/make-fruit-salad.svg"
+    }
+]

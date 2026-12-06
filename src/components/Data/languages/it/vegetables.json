@@ -1,0 +1,302 @@
+[
+  {
+    "id": "carrot",
+    "word": "Carota",
+    "level": 1,
+    "icon": "🥕"
+  },
+  {
+    "id": "potato",
+    "word": "Patata",
+    "level": 1,
+    "icon": "🥔"
+  },
+  {
+    "id": "tomato",
+    "word": "Pomodoro",
+    "level": 1,
+    "icon": "🍅"
+  },
+  {
+    "id": "cucumber",
+    "word": "Cetriolo",
+    "level": 1,
+    "icon": "🥒"
+  },
+  {
+    "id": "onion",
+    "word": "Cipolla",
+    "level": 1,
+    "icon": "🧅"
+  },
+  {
+    "id": "broccoli",
+    "word": "Broccoli",
+    "level": 1,
+    "icon": "🥦"
+  },
+  {
+    "id": "pepper",
+    "word": "Peperone",
+    "level": 2,
+    "icon": "🫑"
+  },
+  {
+    "id": "aubergine",
+    "word": "Melanzana",
+    "level": 2,
+    "icon": "🍆"
+  },
+  {
+    "id": "corn",
+    "word": "Mais",
+    "level": 2,
+    "icon": "🌽"
+  },
+  {
+    "id": "garlic",
+    "word": "Aglio",
+    "level": 2,
+    "icon": "🧄"
+  },
+  {
+    "id": "peas",
+    "word": "Piselli",
+    "level": 2,
+    "icon": "🫛"
+  },
+  {
+    "id": "beans",
+    "word": "Fagioli",
+    "level": 2,
+    "icon": "🫘"
+  },
+  {
+    "id": "lettuce",
+    "word": "Lattuga",
+    "level": 2,
+    "image": "/illustrations/vegetables/lettuce.svg"
+  },
+  {
+    "id": "pumpkin",
+    "word": "Zucca",
+    "level": 2,
+    "icon": "🎃"
+  },
+  {
+    "id": "cauliflower",
+    "word": "Cavolfiore",
+    "level": 3,
+    "image": "/illustrations/vegetables/cauliflower.svg"
+  },
+  {
+    "id": "cabbage",
+    "word": "Cavolo",
+    "level": 3,
+    "image": "/illustrations/vegetables/cabbage.svg"
+  },
+  {
+    "id": "spinach",
+    "word": "Spinaci",
+    "level": 3,
+    "image": "/illustrations/vegetables/spinach.svg"
+  },
+  {
+    "id": "courgette",
+    "word": "Zucchina",
+    "level": 3,
+    "image": "/illustrations/vegetables/courgette.svg"
+  },
+  {
+    "id": "radish",
+    "word": "Ravanello",
+    "level": 3,
+    "image": "/illustrations/vegetables/radish.svg"
+  },
+  {
+    "id": "beetroot",
+    "word": "Barbabietola",
+    "level": 3,
+    "image": "/illustrations/vegetables/beetroot.svg"
+  },
+  {
+    "id": "leek",
+    "word": "Porro",
+    "level": 3,
+    "image": "/illustrations/vegetables/leek.svg"
+  },
+  {
+    "id": "celery",
+    "word": "Sedano",
+    "level": 3,
+    "image": "/illustrations/vegetables/celery.svg"
+  },
+  {
+    "id": "asparagus",
+    "word": "Asparagi",
+    "level": 3,
+    "image": "/illustrations/vegetables/asparagus.svg"
+  },
+  {
+    "id": "sweet-potato",
+    "word": "Patata dolce",
+    "level": 3,
+    "icon": "🍠"
+  },
+  {
+    "id": "fresh",
+    "word": "Verdure fresche",
+    "level": 4,
+    "image": "/illustrations/vegetables/fresh.svg"
+  },
+  {
+    "id": "frozen",
+    "word": "Verdure surgelate",
+    "level": 4,
+    "image": "/illustrations/vegetables/frozen.svg"
+  },
+  {
+    "id": "raw",
+    "word": "Verdure crude",
+    "level": 4,
+    "image": "/illustrations/vegetables/raw.svg"
+  },
+  {
+    "id": "cooked",
+    "word": "Verdure cotte",
+    "level": 4,
+    "image": "/illustrations/vegetables/cooked.svg"
+  },
+  {
+    "id": "crunchy",
+    "word": "Carota croccante",
+    "level": 4,
+    "image": "/illustrations/vegetables/crunchy.svg"
+  },
+  {
+    "id": "soft",
+    "word": "Patata morbida",
+    "level": 4,
+    "image": "/illustrations/vegetables/soft.svg"
+  },
+  {
+    "id": "spicy",
+    "word": "Peperoncino piccante",
+    "level": 4,
+    "icon": "🌶️"
+  },
+  {
+    "id": "sweet",
+    "word": "Peperone dolce",
+    "level": 4,
+    "icon": "🫑"
+  },
+  {
+    "id": "wash",
+    "word": "Lava le verdure.",
+    "level": 4,
+    "image": "/illustrations/vegetables/wash.svg"
+  },
+  {
+    "id": "peel",
+    "word": "Sbuccia la patata.",
+    "level": 4,
+    "image": "/illustrations/vegetables/peel.svg"
+  },
+  {
+    "id": "slice",
+    "word": "Taglia il cetriolo a rondelle.",
+    "level": 4,
+    "image": "/illustrations/vegetables/slice.svg"
+  },
+  {
+    "id": "grate",
+    "word": "Grattugia la carota.",
+    "level": 4,
+    "image": "/illustrations/vegetables/grate.svg"
+  },
+  {
+    "id": "like",
+    "word": "Mi piacciono le verdure.",
+    "level": 5,
+    "image": "/illustrations/vegetables/like.svg"
+  },
+  {
+    "id": "prefer",
+    "word": "Preferisco le carote.",
+    "level": 5,
+    "image": "/illustrations/vegetables/prefer.svg"
+  },
+  {
+    "id": "try",
+    "word": "Vuoi assaggiare dei piselli?",
+    "level": 5,
+    "image": "/illustrations/vegetables/try.svg"
+  },
+  {
+    "id": "buy",
+    "word": "Compriamo dei pomodori.",
+    "level": 5,
+    "image": "/illustrations/vegetables/buy.svg"
+  },
+  {
+    "id": "price",
+    "word": "Quanto costano le patate?",
+    "level": 5,
+    "image": "/illustrations/vegetables/price.svg"
+  },
+  {
+    "id": "kilo",
+    "word": "Un chilo di cipolle, per favore.",
+    "level": 5,
+    "image": "/illustrations/vegetables/kilo.svg"
+  },
+  {
+    "id": "grow",
+    "word": "Coltiviamo verdure nell'orto.",
+    "level": 5,
+    "image": "/illustrations/vegetables/grow.svg"
+  },
+  {
+    "id": "pick",
+    "word": "Raccogli i pomodori maturi.",
+    "level": 5,
+    "image": "/illustrations/vegetables/pick.svg"
+  },
+  {
+    "id": "boil",
+    "word": "Lessa le patate.",
+    "level": 5,
+    "image": "/illustrations/vegetables/boil.svg"
+  },
+  {
+    "id": "steam",
+    "word": "Cuoci i broccoli al vapore.",
+    "level": 5,
+    "image": "/illustrations/vegetables/steam.svg"
+  },
+  {
+    "id": "roast",
+    "word": "Cuoci le verdure al forno.",
+    "level": 5,
+    "image": "/illustrations/vegetables/roast.svg"
+  },
+  {
+    "id": "salad",
+    "word": "Prepariamo un'insalata.",
+    "level": 5,
+    "image": "/illustrations/vegetables/salad.svg"
+  },
+  {
+    "id": "soup",
+    "word": "Nella zuppa ci sono carote.",
+    "level": 5,
+    "image": "/illustrations/vegetables/soup.svg"
+  },
+  {
+    "id": "more",
+    "word": "Posso avere ancora un po' di verdure?",
+    "level": 5,
+    "image": "/illustrations/vegetables/more.svg"
+  }
+]

@@ -1,0 +1,602 @@
+[
+    {
+        "id": "bread",
+        "word": "Хляб",
+        "level": 1,
+        "icon": "🍞"
+    },
+    {
+        "id": "cheese",
+        "word": "Сирене",
+        "level": 1,
+        "icon": "🧀"
+    },
+    {
+        "id": "egg",
+        "word": "Яйце",
+        "level": 1,
+        "icon": "🥚"
+    },
+    {
+        "id": "rice",
+        "word": "Ориз",
+        "level": 1,
+        "icon": "🍚"
+    },
+    {
+        "id": "pasta",
+        "word": "Макаронени изделия",
+        "level": 1,
+        "icon": "🍝"
+    },
+    {
+        "id": "fish",
+        "word": "Риба",
+        "level": 1,
+        "icon": "🐟"
+    },
+    {
+        "id": "chicken",
+        "word": "Пилешко месо",
+        "level": 1,
+        "icon": "🍗"
+    },
+    {
+        "id": "pizza",
+        "word": "Пица",
+        "level": 1,
+        "icon": "🍕"
+    },
+    {
+        "id": "soup",
+        "word": "Супа",
+        "level": 1,
+        "icon": "🍲"
+    },
+    {
+        "id": "sandwich",
+        "word": "Сандвич",
+        "level": 1,
+        "icon": "🥪"
+    },
+    {
+        "id": "butter",
+        "word": "Масло",
+        "level": 2,
+        "icon": "🧈"
+    },
+    {
+        "id": "yogurt",
+        "word": "Кисело мляко",
+        "level": 2,
+        "image": "/illustrations/food/yogurt.svg"
+    },
+    {
+        "id": "cream",
+        "word": "Сметана",
+        "level": 2,
+        "image": "/illustrations/food/cream.svg"
+    },
+    {
+        "id": "mozzarella",
+        "word": "Моцарела",
+        "level": 2,
+        "image": "/illustrations/food/mozzarella.svg"
+    },
+    {
+        "id": "ham",
+        "word": "Шунка",
+        "level": 2,
+        "image": "/illustrations/food/ham.svg"
+    },
+    {
+        "id": "beef",
+        "word": "Говеждо месо",
+        "level": 2,
+        "image": "/illustrations/food/beef.svg"
+    },
+    {
+        "id": "pork",
+        "word": "Свинско месо",
+        "level": 2,
+        "image": "/illustrations/food/pork.svg"
+    },
+    {
+        "id": "sausage",
+        "word": "Наденица",
+        "level": 2,
+        "image": "/illustrations/food/sausage.svg"
+    },
+    {
+        "id": "bacon",
+        "word": "Бекон",
+        "level": 2,
+        "icon": "🥓"
+    },
+    {
+        "id": "roll",
+        "word": "Хлебче",
+        "level": 2,
+        "image": "/illustrations/food/roll.svg"
+    },
+    {
+        "id": "baguette",
+        "word": "Багета",
+        "level": 2,
+        "icon": "🥖"
+    },
+    {
+        "id": "croissant",
+        "word": "Кроасан",
+        "level": 2,
+        "icon": "🥐"
+    },
+    {
+        "id": "pretzel",
+        "word": "Брецел",
+        "level": 2,
+        "icon": "🥨"
+    },
+    {
+        "id": "cracker",
+        "word": "Крекер",
+        "level": 2,
+        "image": "/illustrations/food/cracker.svg"
+    },
+    {
+        "id": "oatmeal",
+        "word": "Овесена каша",
+        "level": 2,
+        "image": "/illustrations/food/oatmeal.svg"
+    },
+    {
+        "id": "lasagna",
+        "word": "Лазаня",
+        "level": 3,
+        "image": "/illustrations/food/lasagna.svg"
+    },
+    {
+        "id": "risotto",
+        "word": "Ризото",
+        "level": 3,
+        "image": "/illustrations/food/risotto.svg"
+    },
+    {
+        "id": "omelette",
+        "word": "Омлет",
+        "level": 3,
+        "image": "/illustrations/food/omelette.svg"
+    },
+    {
+        "id": "fried-egg",
+        "word": "Яйце на очи",
+        "level": 3,
+        "icon": "🍳"
+    },
+    {
+        "id": "boiled-egg",
+        "word": "Варено яйце",
+        "level": 3,
+        "image": "/illustrations/food/boiled-egg.svg"
+    },
+    {
+        "id": "meatballs",
+        "word": "Кюфтета",
+        "level": 3,
+        "image": "/illustrations/food/meatballs.svg"
+    },
+    {
+        "id": "steak",
+        "word": "Стек",
+        "level": 3,
+        "icon": "🥩"
+    },
+    {
+        "id": "burger",
+        "word": "Бургер",
+        "level": 3,
+        "icon": "🍔"
+    },
+    {
+        "id": "hot-dog",
+        "word": "Хотдог",
+        "level": 3,
+        "icon": "🌭"
+    },
+    {
+        "id": "fries",
+        "word": "Пържени картофи",
+        "level": 3,
+        "icon": "🍟"
+    },
+    {
+        "id": "salad",
+        "word": "Салата",
+        "level": 3,
+        "icon": "🥗"
+    },
+    {
+        "id": "sushi",
+        "word": "Суши",
+        "level": 3,
+        "icon": "🍣"
+    },
+    {
+        "id": "taco",
+        "word": "Тако",
+        "level": 3,
+        "icon": "🌮"
+    },
+    {
+        "id": "dumpling",
+        "word": "Пелмен",
+        "level": 3,
+        "icon": "🥟"
+    },
+    {
+        "id": "pancake",
+        "word": "Палачинка",
+        "level": 3,
+        "icon": "🥞"
+    },
+    {
+        "id": "waffle",
+        "word": "Гофрета",
+        "level": 3,
+        "icon": "🧇"
+    },
+    {
+        "id": "cake",
+        "word": "Торта",
+        "level": 3,
+        "icon": "🍰"
+    },
+    {
+        "id": "cookie",
+        "word": "Бисквита",
+        "level": 3,
+        "icon": "🍪"
+    },
+    {
+        "id": "ice-cream",
+        "word": "Сладолед",
+        "level": 3,
+        "icon": "🍨"
+    },
+    {
+        "id": "chocolate",
+        "word": "Шоколад",
+        "level": 3,
+        "icon": "🍫"
+    },
+    {
+        "id": "flour",
+        "word": "Брашно",
+        "level": 4,
+        "image": "/illustrations/food/flour.svg"
+    },
+    {
+        "id": "sugar",
+        "word": "Захар",
+        "level": 4,
+        "image": "/illustrations/food/sugar.svg"
+    },
+    {
+        "id": "salt",
+        "word": "Сол",
+        "level": 4,
+        "icon": "🧂"
+    },
+    {
+        "id": "pepper",
+        "word": "Черен пипер",
+        "level": 4,
+        "image": "/illustrations/food/pepper.svg"
+    },
+    {
+        "id": "oil",
+        "word": "Олио",
+        "level": 4,
+        "image": "/illustrations/food/oil.svg"
+    },
+    {
+        "id": "vinegar",
+        "word": "Оцет",
+        "level": 4,
+        "image": "/illustrations/food/vinegar.svg"
+    },
+    {
+        "id": "honey",
+        "word": "Мед",
+        "level": 4,
+        "icon": "🍯"
+    },
+    {
+        "id": "jam",
+        "word": "Конфитюр",
+        "level": 4,
+        "image": "/illustrations/food/jam.svg"
+    },
+    {
+        "id": "sauce",
+        "word": "Сос",
+        "level": 4,
+        "image": "/illustrations/food/sauce.svg"
+    },
+    {
+        "id": "ketchup",
+        "word": "Кетчуп",
+        "level": 4,
+        "image": "/illustrations/food/ketchup.svg"
+    },
+    {
+        "id": "mustard",
+        "word": "Горчица",
+        "level": 4,
+        "image": "/illustrations/food/mustard.svg"
+    },
+    {
+        "id": "mayonnaise",
+        "word": "Майонеза",
+        "level": 4,
+        "image": "/illustrations/food/mayonnaise.svg"
+    },
+    {
+        "id": "yeast",
+        "word": "Мая",
+        "level": 4,
+        "image": "/illustrations/food/yeast.svg"
+    },
+    {
+        "id": "dough",
+        "word": "Тесто",
+        "level": 4,
+        "image": "/illustrations/food/dough.svg"
+    },
+    {
+        "id": "breadcrumbs",
+        "word": "Галета",
+        "level": 4,
+        "image": "/illustrations/food/breadcrumbs.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "Сладък",
+        "level": 4,
+        "image": "/illustrations/food/sweet.svg"
+    },
+    {
+        "id": "salty",
+        "word": "Солен",
+        "level": 4,
+        "image": "/illustrations/food/salty.svg"
+    },
+    {
+        "id": "sour",
+        "word": "Кисел",
+        "level": 4,
+        "image": "/illustrations/food/sour.svg"
+    },
+    {
+        "id": "bitter",
+        "word": "Горчив",
+        "level": 4,
+        "image": "/illustrations/food/bitter.svg"
+    },
+    {
+        "id": "spicy",
+        "word": "Лют",
+        "level": 4,
+        "image": "/illustrations/food/spicy.svg"
+    },
+    {
+        "id": "crispy",
+        "word": "Хрупкав",
+        "level": 4,
+        "image": "/illustrations/food/crispy.svg"
+    },
+    {
+        "id": "soft",
+        "word": "Мек",
+        "level": 4,
+        "image": "/illustrations/food/soft.svg"
+    },
+    {
+        "id": "creamy",
+        "word": "Кремообразен",
+        "level": 4,
+        "image": "/illustrations/food/creamy.svg"
+    },
+    {
+        "id": "fresh",
+        "word": "Пресен",
+        "level": 4,
+        "image": "/illustrations/food/fresh.svg"
+    },
+    {
+        "id": "frozen",
+        "word": "Замразен",
+        "level": 4,
+        "image": "/illustrations/food/frozen.svg"
+    },
+    {
+        "id": "cook",
+        "word": "Готвя",
+        "level": 5,
+        "image": "/illustrations/food/cook.svg"
+    },
+    {
+        "id": "bake",
+        "word": "Пека във фурна",
+        "level": 5,
+        "image": "/illustrations/food/bake.svg"
+    },
+    {
+        "id": "fry",
+        "word": "Пържа",
+        "level": 5,
+        "image": "/illustrations/food/fry.svg"
+    },
+    {
+        "id": "grill",
+        "word": "Пека на скара",
+        "level": 5,
+        "image": "/illustrations/food/grill.svg"
+    },
+    {
+        "id": "boil",
+        "word": "Варя",
+        "level": 5,
+        "image": "/illustrations/food/boil.svg"
+    },
+    {
+        "id": "steam",
+        "word": "Готвя на пара",
+        "level": 5,
+        "image": "/illustrations/food/steam.svg"
+    },
+    {
+        "id": "mix",
+        "word": "Смесвам",
+        "level": 5,
+        "image": "/illustrations/food/mix.svg"
+    },
+    {
+        "id": "stir",
+        "word": "Разбърквам",
+        "level": 5,
+        "image": "/illustrations/food/stir.svg"
+    },
+    {
+        "id": "whisk",
+        "word": "Разбивам с тел",
+        "level": 5,
+        "image": "/illustrations/food/whisk.svg"
+    },
+    {
+        "id": "knead",
+        "word": "Меся",
+        "level": 5,
+        "image": "/illustrations/food/knead.svg"
+    },
+    {
+        "id": "spread",
+        "word": "Намазвам",
+        "level": 5,
+        "image": "/illustrations/food/spread.svg"
+    },
+    {
+        "id": "slice",
+        "word": "Нарязвам на филийки",
+        "level": 5,
+        "image": "/illustrations/food/slice.svg"
+    },
+    {
+        "id": "chop",
+        "word": "Накълцвам",
+        "level": 5,
+        "image": "/illustrations/food/chop.svg"
+    },
+    {
+        "id": "grate",
+        "word": "Настъргвам",
+        "level": 5,
+        "image": "/illustrations/food/grate.svg"
+    },
+    {
+        "id": "weigh",
+        "word": "Претеглям",
+        "level": 5,
+        "image": "/illustrations/food/weigh.svg"
+    },
+    {
+        "id": "measure",
+        "word": "Измервам",
+        "level": 5,
+        "image": "/illustrations/food/measure.svg"
+    },
+    {
+        "id": "add",
+        "word": "Добавям съставка",
+        "level": 5,
+        "image": "/illustrations/food/add.svg"
+    },
+    {
+        "id": "season",
+        "word": "Овкусявам",
+        "level": 5,
+        "image": "/illustrations/food/season.svg"
+    },
+    {
+        "id": "taste",
+        "word": "Опитвам",
+        "level": 5,
+        "image": "/illustrations/food/taste.svg"
+    },
+    {
+        "id": "serve",
+        "word": "Сервирам храна",
+        "level": 5,
+        "image": "/illustrations/food/serve.svg"
+    },
+    {
+        "id": "heat",
+        "word": "Затоплям",
+        "level": 5,
+        "image": "/illustrations/food/heat.svg"
+    },
+    {
+        "id": "cool",
+        "word": "Оставям да изстине",
+        "level": 5,
+        "image": "/illustrations/food/cool.svg"
+    },
+    {
+        "id": "freeze",
+        "word": "Замразявам храна",
+        "level": 5,
+        "image": "/illustrations/food/freeze.svg"
+    },
+    {
+        "id": "defrost",
+        "word": "Размразявам",
+        "level": 5,
+        "image": "/illustrations/food/defrost.svg"
+    },
+    {
+        "id": "store",
+        "word": "Съхранявам храна",
+        "level": 5,
+        "image": "/illustrations/food/store.svg"
+    },
+    {
+        "id": "recipe",
+        "word": "Рецепта",
+        "level": 5,
+        "image": "/illustrations/food/recipe.svg"
+    },
+    {
+        "id": "ingredient",
+        "word": "Съставка",
+        "level": 5,
+        "image": "/illustrations/food/ingredient.svg"
+    },
+    {
+        "id": "portion",
+        "word": "Порция",
+        "level": 5,
+        "image": "/illustrations/food/portion.svg"
+    },
+    {
+        "id": "leftovers",
+        "word": "Остатъци от храна",
+        "level": 5,
+        "image": "/illustrations/food/leftovers.svg"
+    },
+    {
+        "id": "expiry-date",
+        "word": "Срок на годност",
+        "level": 5,
+        "image": "/illustrations/food/expiry-date.svg"
+    }
+]

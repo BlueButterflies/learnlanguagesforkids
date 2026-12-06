@@ -1,0 +1,302 @@
+[
+    {
+        "id": "apple",
+        "word": "Ябълка",
+        "level": 1,
+        "icon": "🍎"
+    },
+    {
+        "id": "pear",
+        "word": "Круша",
+        "level": 1,
+        "icon": "🍐"
+    },
+    {
+        "id": "banana",
+        "word": "Банан",
+        "level": 1,
+        "icon": "🍌"
+    },
+    {
+        "id": "orange",
+        "word": "Портокал",
+        "level": 1,
+        "icon": "🍊"
+    },
+    {
+        "id": "strawberry",
+        "word": "Ягода",
+        "level": 1,
+        "icon": "🍓"
+    },
+    {
+        "id": "grapes",
+        "word": "Грозде",
+        "level": 1,
+        "icon": "🍇"
+    },
+    {
+        "id": "cherry",
+        "word": "Череша",
+        "level": 2,
+        "icon": "🍒"
+    },
+    {
+        "id": "peach",
+        "word": "Праскова",
+        "level": 2,
+        "icon": "🍑"
+    },
+    {
+        "id": "watermelon",
+        "word": "Диня",
+        "level": 2,
+        "icon": "🍉"
+    },
+    {
+        "id": "melon",
+        "word": "Пъпеш",
+        "level": 2,
+        "icon": "🍈"
+    },
+    {
+        "id": "lemon",
+        "word": "Лимон",
+        "level": 2,
+        "icon": "🍋"
+    },
+    {
+        "id": "blueberry",
+        "word": "Боровинка",
+        "level": 2,
+        "icon": "🫐"
+    },
+    {
+        "id": "plum",
+        "word": "Слива",
+        "level": 2,
+        "image": "/illustrations/fruits/plum.svg"
+    },
+    {
+        "id": "apricot",
+        "word": "Кайсия",
+        "level": 2,
+        "image": "/illustrations/fruits/apricot.svg"
+    },
+    {
+        "id": "pineapple",
+        "word": "Ананас",
+        "level": 3,
+        "icon": "🍍"
+    },
+    {
+        "id": "mango",
+        "word": "Манго",
+        "level": 3,
+        "icon": "🥭"
+    },
+    {
+        "id": "kiwi",
+        "word": "Киви",
+        "level": 3,
+        "icon": "🥝"
+    },
+    {
+        "id": "coconut",
+        "word": "Кокосов орех",
+        "level": 3,
+        "icon": "🥥"
+    },
+    {
+        "id": "lime",
+        "word": "Лайм",
+        "level": 3,
+        "icon": "🍋‍🟩"
+    },
+    {
+        "id": "raspberry",
+        "word": "Малина",
+        "level": 3,
+        "image": "/illustrations/fruits/raspberry.svg"
+    },
+    {
+        "id": "blackberry",
+        "word": "Къпина",
+        "level": 3,
+        "image": "/illustrations/fruits/blackberry.svg"
+    },
+    {
+        "id": "fig",
+        "word": "Смокиня",
+        "level": 3,
+        "image": "/illustrations/fruits/fig.svg"
+    },
+    {
+        "id": "pomegranate",
+        "word": "Нар",
+        "level": 3,
+        "image": "/illustrations/fruits/pomegranate.svg"
+    },
+    {
+        "id": "grapefruit",
+        "word": "Грейпфрут",
+        "level": 3,
+        "image": "/illustrations/fruits/grapefruit.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "Сладък",
+        "level": 4,
+        "image": "/illustrations/fruits/sweet.svg"
+    },
+    {
+        "id": "sour",
+        "word": "Кисел",
+        "level": 4,
+        "image": "/illustrations/fruits/sour.svg"
+    },
+    {
+        "id": "juicy",
+        "word": "Сочен",
+        "level": 4,
+        "image": "/illustrations/fruits/juicy.svg"
+    },
+    {
+        "id": "ripe",
+        "word": "Узрял",
+        "level": 4,
+        "image": "/illustrations/fruits/ripe.svg"
+    },
+    {
+        "id": "unripe",
+        "word": "Неузрял",
+        "level": 4,
+        "image": "/illustrations/fruits/unripe.svg"
+    },
+    {
+        "id": "fresh-fruit",
+        "word": "Пресни плодове",
+        "level": 4,
+        "image": "/illustrations/fruits/fresh-fruit.svg"
+    },
+    {
+        "id": "dried-fruit",
+        "word": "Сушени плодове",
+        "level": 4,
+        "image": "/illustrations/fruits/dried-fruit.svg"
+    },
+    {
+        "id": "fruit-skin",
+        "word": "Кора на плод",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-skin.svg"
+    },
+    {
+        "id": "fruit-seed",
+        "word": "Семка",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-seed.svg"
+    },
+    {
+        "id": "fruit-stone",
+        "word": "Костилка",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-stone.svg"
+    },
+    {
+        "id": "fruit-slice",
+        "word": "Резен плод",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-slice.svg"
+    },
+    {
+        "id": "fruit-salad",
+        "word": "Плодова салата",
+        "level": 4,
+        "image": "/illustrations/fruits/fruit-salad.svg"
+    },
+    {
+        "id": "wash-fruit",
+        "word": "Измий плодовете.",
+        "level": 5,
+        "image": "/illustrations/fruits/wash-fruit.svg"
+    },
+    {
+        "id": "peel-banana",
+        "word": "Обели банана.",
+        "level": 5,
+        "image": "/illustrations/fruits/peel-banana.svg"
+    },
+    {
+        "id": "cut-apple",
+        "word": "Нарежи ябълката.",
+        "level": 5,
+        "image": "/illustrations/fruits/cut-apple.svg"
+    },
+    {
+        "id": "eat-pear",
+        "word": "Изяж една круша.",
+        "level": 5,
+        "image": "/illustrations/fruits/eat-pear.svg"
+    },
+    {
+        "id": "squeeze-orange",
+        "word": "Изстискай един портокал.",
+        "level": 5,
+        "image": "/illustrations/fruits/squeeze-orange.svg"
+    },
+    {
+        "id": "pick-strawberries",
+        "word": "Бери ягоди.",
+        "level": 5,
+        "image": "/illustrations/fruits/pick-strawberries.svg"
+    },
+    {
+        "id": "buy-fruit",
+        "word": "Купи плодове.",
+        "level": 5,
+        "image": "/illustrations/fruits/buy-fruit.svg"
+    },
+    {
+        "id": "like-apples",
+        "word": "Обичам ябълки.",
+        "level": 5,
+        "image": "/illustrations/fruits/like-apples.svg"
+    },
+    {
+        "id": "favourite-fruit",
+        "word": "Кой е любимият ти плод?",
+        "level": 5,
+        "image": "/illustrations/fruits/favourite-fruit.svg"
+    },
+    {
+        "id": "want-banana",
+        "word": "Искам един банан.",
+        "level": 5,
+        "image": "/illustrations/fruits/want-banana.svg"
+    },
+    {
+        "id": "ripe-mango",
+        "word": "Узряло ли е мангото?",
+        "level": 5,
+        "image": "/illustrations/fruits/ripe-mango.svg"
+    },
+    {
+        "id": "price-apples",
+        "word": "Колко струват ябълките?",
+        "level": 5,
+        "image": "/illustrations/fruits/price-apples.svg"
+    },
+    {
+        "id": "share-fruit",
+        "word": "Хайде да си поделим плодовете.",
+        "level": 5,
+        "image": "/illustrations/fruits/share-fruit.svg"
+    },
+    {
+        "id": "make-fruit-salad",
+        "word": "Хайде да направим плодова салата.",
+        "level": 5,
+        "image": "/illustrations/fruits/make-fruit-salad.svg"
+    }
+]

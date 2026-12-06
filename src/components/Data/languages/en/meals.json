@@ -1,0 +1,242 @@
+[
+    {
+        "id": "breakfast",
+        "word": "Breakfast",
+        "level": 1,
+        "icon": "🥣"
+    },
+    {
+        "id": "lunch",
+        "word": "Lunch",
+        "level": 1,
+        "icon": "🍝"
+    },
+    {
+        "id": "dinner",
+        "word": "Dinner",
+        "level": 1,
+        "icon": "🍽️"
+    },
+    {
+        "id": "snack",
+        "word": "Snack",
+        "level": 1,
+        "icon": "🍎"
+    },
+    {
+        "id": "plate",
+        "word": "Plate",
+        "level": 2,
+        "icon": "🍽️"
+    },
+    {
+        "id": "bowl",
+        "word": "Bowl",
+        "level": 2,
+        "icon": "🥣"
+    },
+    {
+        "id": "fork",
+        "word": "Fork",
+        "level": 2,
+        "image": "/illustrations/meals/fork.svg"
+    },
+    {
+        "id": "knife",
+        "word": "Knife",
+        "level": 2,
+        "image": "/illustrations/meals/knife.svg"
+    },
+    {
+        "id": "spoon",
+        "word": "Spoon",
+        "level": 2,
+        "icon": "🥄"
+    },
+    {
+        "id": "napkin",
+        "word": "Napkin",
+        "level": 2,
+        "image": "/illustrations/meals/napkin.svg"
+    },
+    {
+        "id": "picnic",
+        "word": "Picnic",
+        "level": 3,
+        "icon": "🧺"
+    },
+    {
+        "id": "packed-lunch",
+        "word": "Packed lunch",
+        "level": 3,
+        "image": "/illustrations/meals/box.svg"
+    },
+    {
+        "id": "school-lunch",
+        "word": "School lunch",
+        "level": 3,
+        "icon": "🏫🍽️"
+    },
+    {
+        "id": "family-meal",
+        "word": "Family meal",
+        "level": 3,
+        "icon": "👨‍👩‍👧‍👦🍽️"
+    },
+    {
+        "id": "hungry",
+        "word": "Hungry",
+        "level": 3,
+        "icon": "😋🍽️"
+    },
+    {
+        "id": "full",
+        "word": "Full",
+        "level": 3,
+        "icon": "😊🍽️"
+    },
+    {
+        "id": "healthy-meal",
+        "word": "Healthy meal",
+        "level": 3,
+        "icon": "🥗"
+    },
+    {
+        "id": "portion",
+        "word": "Portion",
+        "level": 3,
+        "image": "/illustrations/meals/portion.svg"
+    },
+    {
+        "id": "restaurant",
+        "word": "Restaurant",
+        "level": 4,
+        "icon": "🍽️🏠"
+    },
+    {
+        "id": "menu",
+        "word": "Menu",
+        "level": 4,
+        "image": "/illustrations/meals/menu.svg"
+    },
+    {
+        "id": "starter",
+        "word": "Starter",
+        "level": 4,
+        "icon": "🥗"
+    },
+    {
+        "id": "main-course",
+        "word": "Main course",
+        "level": 4,
+        "icon": "🍛"
+    },
+    {
+        "id": "dessert",
+        "word": "Dessert",
+        "level": 4,
+        "icon": "🍰"
+    },
+    {
+        "id": "waiter",
+        "word": "Waiter",
+        "level": 4,
+        "icon": "🧑‍🍳"
+    },
+    {
+        "id": "bill",
+        "word": "Bill",
+        "level": 4,
+        "icon": "🧾"
+    },
+    {
+        "id": "tablecloth",
+        "word": "Tablecloth",
+        "level": 4,
+        "image": "/illustrations/meals/cloth.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Set the table",
+        "level": 4,
+        "image": "/illustrations/meals/table.svg"
+    },
+    {
+        "id": "clear-table",
+        "word": "Clear the table",
+        "level": 4,
+        "image": "/illustrations/meals/clear.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Wash your hands",
+        "level": 5,
+        "icon": "🧼👐"
+    },
+    {
+        "id": "come-to-table",
+        "word": "Come to the table",
+        "level": 5,
+        "icon": "🪑🍽️"
+    },
+    {
+        "id": "enjoy-meal",
+        "word": "Enjoy your meal!",
+        "level": 5,
+        "icon": "😊🍽️"
+    },
+    {
+        "id": "pass-salt",
+        "word": "Pass the salt, please.",
+        "level": 5,
+        "icon": "🧂🤲"
+    },
+    {
+        "id": "more-please",
+        "word": "More, please.",
+        "level": 5,
+        "icon": "🍽️➕"
+    },
+    {
+        "id": "no-thanks",
+        "word": "No, thank you.",
+        "level": 5,
+        "icon": "🙅🍽️"
+    },
+    {
+        "id": "very-tasty",
+        "word": "It's delicious!",
+        "level": 5,
+        "icon": "😋"
+    },
+    {
+        "id": "not-hungry",
+        "word": "I'm not hungry.",
+        "level": 5,
+        "icon": "🙅🍽️"
+    },
+    {
+        "id": "share-food",
+        "word": "Let's share.",
+        "level": 5,
+        "image": "/illustrations/meals/share.svg"
+    },
+    {
+        "id": "order-food",
+        "word": "I'd like to order.",
+        "level": 5,
+        "icon": "📋🍽️"
+    },
+    {
+        "id": "ask-bill",
+        "word": "The bill, please.",
+        "level": 5,
+        "icon": "🧾🤲"
+    },
+    {
+        "id": "thank-meal",
+        "word": "Thank you for the meal.",
+        "level": 5,
+        "icon": "🙏🍽️"
+    }
+]

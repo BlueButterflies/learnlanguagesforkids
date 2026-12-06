@@ -1,0 +1,242 @@
+[
+    {
+        "id": "breakfast",
+        "word": "Закуска",
+        "level": 1,
+        "icon": "🥣"
+    },
+    {
+        "id": "lunch",
+        "word": "Обяд",
+        "level": 1,
+        "icon": "🍝"
+    },
+    {
+        "id": "dinner",
+        "word": "Вечеря",
+        "level": 1,
+        "icon": "🍽️"
+    },
+    {
+        "id": "snack",
+        "word": "Междинна закуска",
+        "level": 1,
+        "icon": "🍎"
+    },
+    {
+        "id": "plate",
+        "word": "Чиния",
+        "level": 2,
+        "icon": "🍽️"
+    },
+    {
+        "id": "bowl",
+        "word": "Купа",
+        "level": 2,
+        "icon": "🥣"
+    },
+    {
+        "id": "fork",
+        "word": "Вилица",
+        "level": 2,
+        "image": "/illustrations/meals/fork.svg"
+    },
+    {
+        "id": "knife",
+        "word": "Нож",
+        "level": 2,
+        "image": "/illustrations/meals/knife.svg"
+    },
+    {
+        "id": "spoon",
+        "word": "Лъжица",
+        "level": 2,
+        "icon": "🥄"
+    },
+    {
+        "id": "napkin",
+        "word": "Салфетка",
+        "level": 2,
+        "image": "/illustrations/meals/napkin.svg"
+    },
+    {
+        "id": "picnic",
+        "word": "Пикник",
+        "level": 3,
+        "icon": "🧺"
+    },
+    {
+        "id": "packed-lunch",
+        "word": "Пакетиран обяд",
+        "level": 3,
+        "image": "/illustrations/meals/box.svg"
+    },
+    {
+        "id": "school-lunch",
+        "word": "Училищен обяд",
+        "level": 3,
+        "icon": "🏫🍽️"
+    },
+    {
+        "id": "family-meal",
+        "word": "Семейно хранене",
+        "level": 3,
+        "icon": "👨‍👩‍👧‍👦🍽️"
+    },
+    {
+        "id": "hungry",
+        "word": "Гладен",
+        "level": 3,
+        "icon": "😋🍽️"
+    },
+    {
+        "id": "full",
+        "word": "Сит",
+        "level": 3,
+        "icon": "😊🍽️"
+    },
+    {
+        "id": "healthy-meal",
+        "word": "Здравословно хранене",
+        "level": 3,
+        "icon": "🥗"
+    },
+    {
+        "id": "portion",
+        "word": "Порция",
+        "level": 3,
+        "image": "/illustrations/meals/portion.svg"
+    },
+    {
+        "id": "restaurant",
+        "word": "Ресторант",
+        "level": 4,
+        "icon": "🍽️🏠"
+    },
+    {
+        "id": "menu",
+        "word": "Меню",
+        "level": 4,
+        "image": "/illustrations/meals/menu.svg"
+    },
+    {
+        "id": "starter",
+        "word": "Предястие",
+        "level": 4,
+        "icon": "🥗"
+    },
+    {
+        "id": "main-course",
+        "word": "Основно ястие",
+        "level": 4,
+        "icon": "🍛"
+    },
+    {
+        "id": "dessert",
+        "word": "Десерт",
+        "level": 4,
+        "icon": "🍰"
+    },
+    {
+        "id": "waiter",
+        "word": "Сервитьор",
+        "level": 4,
+        "icon": "🧑‍🍳"
+    },
+    {
+        "id": "bill",
+        "word": "Сметка",
+        "level": 4,
+        "icon": "🧾"
+    },
+    {
+        "id": "tablecloth",
+        "word": "Покривка",
+        "level": 4,
+        "image": "/illustrations/meals/cloth.svg"
+    },
+    {
+        "id": "set-table",
+        "word": "Подреждам масата",
+        "level": 4,
+        "image": "/illustrations/meals/table.svg"
+    },
+    {
+        "id": "clear-table",
+        "word": "Разчиствам масата",
+        "level": 4,
+        "image": "/illustrations/meals/clear.svg"
+    },
+    {
+        "id": "wash-hands",
+        "word": "Измий си ръцете",
+        "level": 5,
+        "icon": "🧼👐"
+    },
+    {
+        "id": "come-to-table",
+        "word": "Ела на масата",
+        "level": 5,
+        "icon": "🪑🍽️"
+    },
+    {
+        "id": "enjoy-meal",
+        "word": "Добър апетит!",
+        "level": 5,
+        "icon": "😊🍽️"
+    },
+    {
+        "id": "pass-salt",
+        "word": "Подай солта, моля.",
+        "level": 5,
+        "icon": "🧂🤲"
+    },
+    {
+        "id": "more-please",
+        "word": "Още, моля.",
+        "level": 5,
+        "icon": "🍽️➕"
+    },
+    {
+        "id": "no-thanks",
+        "word": "Не, благодаря.",
+        "level": 5,
+        "icon": "🙅🍽️"
+    },
+    {
+        "id": "very-tasty",
+        "word": "Много е вкусно!",
+        "level": 5,
+        "icon": "😋"
+    },
+    {
+        "id": "not-hungry",
+        "word": "Не съм гладен.",
+        "level": 5,
+        "icon": "🙅🍽️"
+    },
+    {
+        "id": "share-food",
+        "word": "Нека си поделим храната.",
+        "level": 5,
+        "image": "/illustrations/meals/share.svg"
+    },
+    {
+        "id": "order-food",
+        "word": "Искам да поръчам.",
+        "level": 5,
+        "icon": "📋🍽️"
+    },
+    {
+        "id": "ask-bill",
+        "word": "Сметката, моля.",
+        "level": 5,
+        "icon": "🧾🤲"
+    },
+    {
+        "id": "thank-meal",
+        "word": "Благодаря за храната.",
+        "level": 5,
+        "icon": "🙏🍽️"
+    }
+]
