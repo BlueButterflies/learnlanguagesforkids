@@ -1,0 +1,302 @@
+[
+    {
+        "id": "pencil",
+        "word": "Молив",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "pen",
+        "word": "Химикалка",
+        "level": 1,
+        "icon": "🖊️"
+    },
+    {
+        "id": "book",
+        "word": "Книга",
+        "level": 1,
+        "icon": "📕"
+    },
+    {
+        "id": "notebook",
+        "word": "Тетрадка",
+        "level": 1,
+        "icon": "📓"
+    },
+    {
+        "id": "backpack",
+        "word": "Ученическа раница",
+        "level": 1,
+        "icon": "🎒"
+    },
+    {
+        "id": "scissors",
+        "word": "Ножица",
+        "level": 1,
+        "icon": "✂️"
+    },
+    {
+        "id": "ruler",
+        "word": "Линия",
+        "level": 2,
+        "icon": "📏"
+    },
+    {
+        "id": "eraser",
+        "word": "Гума",
+        "level": 2,
+        "image": "/illustrations/school/eraser.svg"
+    },
+    {
+        "id": "sharpener",
+        "word": "Острилка",
+        "level": 2,
+        "image": "/illustrations/school/sharpener.svg"
+    },
+    {
+        "id": "glue",
+        "word": "Лепило",
+        "level": 2,
+        "image": "/illustrations/school/glue.svg"
+    },
+    {
+        "id": "classroom",
+        "word": "Класна стая",
+        "level": 2,
+        "icon": "🏫🪑"
+    },
+    {
+        "id": "blackboard",
+        "word": "Черна дъска",
+        "level": 2,
+        "image": "/illustrations/school/blackboard.svg"
+    },
+    {
+        "id": "desk",
+        "word": "Чин",
+        "level": 2,
+        "image": "/illustrations/school/desk.svg"
+    },
+    {
+        "id": "playground",
+        "word": "Игрище",
+        "level": 2,
+        "icon": "🛝"
+    },
+    {
+        "id": "maths",
+        "word": "Математика",
+        "level": 3,
+        "icon": "➕➗"
+    },
+    {
+        "id": "reading",
+        "word": "Четене",
+        "level": 3,
+        "icon": "📖"
+    },
+    {
+        "id": "writing",
+        "word": "Писане",
+        "level": 3,
+        "icon": "✍️"
+    },
+    {
+        "id": "art",
+        "word": "Изобразително изкуство",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "music",
+        "word": "Музика",
+        "level": 3,
+        "icon": "🎵"
+    },
+    {
+        "id": "physical-education",
+        "word": "Физическо възпитание",
+        "level": 3,
+        "icon": "🤸"
+    },
+    {
+        "id": "science",
+        "word": "Природни науки",
+        "level": 3,
+        "icon": "🔬"
+    },
+    {
+        "id": "history",
+        "word": "История",
+        "level": 3,
+        "icon": "🏺📜"
+    },
+    {
+        "id": "geography",
+        "word": "География",
+        "level": 3,
+        "icon": "🌍🗺️"
+    },
+    {
+        "id": "foreign-language",
+        "word": "Чужд език",
+        "level": 3,
+        "icon": "🌍💬"
+    },
+    {
+        "id": "read-aloud",
+        "word": "Чета на глас",
+        "level": 4,
+        "icon": "📖🗣️"
+    },
+    {
+        "id": "write-name",
+        "word": "Напиши името си",
+        "level": 4,
+        "icon": "✍️🏷️"
+    },
+    {
+        "id": "draw",
+        "word": "Нарисувай картина",
+        "level": 4,
+        "icon": "🎨🖼️"
+    },
+    {
+        "id": "colour",
+        "word": "Оцвети картинката",
+        "level": 4,
+        "icon": "🖍️🖼️"
+    },
+    {
+        "id": "cut-paper",
+        "word": "Изрежи хартията",
+        "level": 4,
+        "icon": "✂️📄"
+    },
+    {
+        "id": "count",
+        "word": "Брой",
+        "level": 4,
+        "icon": "🔢"
+    },
+    {
+        "id": "listen",
+        "word": "Слушай внимателно",
+        "level": 4,
+        "icon": "👂"
+    },
+    {
+        "id": "raise-hand",
+        "word": "Вдигни ръка",
+        "level": 4,
+        "icon": "🙋"
+    },
+    {
+        "id": "open-book",
+        "word": "Отвори книгата си",
+        "level": 4,
+        "icon": "📖"
+    },
+    {
+        "id": "close-book",
+        "word": "Затвори книгата си",
+        "level": 4,
+        "icon": "📕"
+    },
+    {
+        "id": "work-together",
+        "word": "Работете заедно",
+        "level": 4,
+        "icon": "🧑‍🤝‍🧑📝"
+    },
+    {
+        "id": "homework",
+        "word": "Напиши си домашното",
+        "level": 4,
+        "icon": "🏠📝"
+    },
+    {
+        "id": "may-i-enter",
+        "word": "Може ли да вляза?",
+        "level": 5,
+        "icon": "🚪🙋"
+    },
+    {
+        "id": "may-i-leave",
+        "word": "Може ли да изляза?",
+        "level": 5,
+        "icon": "🚪🚶"
+    },
+    {
+        "id": "help",
+        "word": "Може ли да ми помогнеш?",
+        "level": 5,
+        "icon": "🙋🤝"
+    },
+    {
+        "id": "repeat",
+        "word": "Може ли да повториш?",
+        "level": 5,
+        "icon": "🗣️🔁"
+    },
+    {
+        "id": "understand",
+        "word": "Разбирам.",
+        "level": 5,
+        "icon": "💡👍"
+    },
+    {
+        "id": "not-understand",
+        "word": "Не разбирам.",
+        "level": 5,
+        "icon": "🤔❓"
+    },
+    {
+        "id": "finished",
+        "word": "Готов съм.",
+        "level": 5,
+        "icon": "📝✅"
+    },
+    {
+        "id": "question",
+        "word": "Имам въпрос.",
+        "level": 5,
+        "icon": "🙋❓"
+    },
+    {
+        "id": "borrow-pencil",
+        "word": "Може ли да взема молив назаем?",
+        "level": 5,
+        "icon": "✏️🤝"
+    },
+    {
+        "id": "page",
+        "word": "На коя страница?",
+        "level": 5,
+        "icon": "📖❓"
+    },
+    {
+        "id": "meaning",
+        "word": "Какво означава това?",
+        "level": 5,
+        "icon": "💬❓"
+    },
+    {
+        "id": "spell",
+        "word": "Как се пише?",
+        "level": 5,
+        "icon": "🔤❓"
+    },
+    {
+        "id": "break",
+        "word": "Време е за междучасие.",
+        "level": 5,
+        "icon": "🔔🛝"
+    },
+    {
+        "id": "see-tomorrow",
+        "word": "До утре!",
+        "level": 5,
+        "icon": "👋📅"
+    }
+]

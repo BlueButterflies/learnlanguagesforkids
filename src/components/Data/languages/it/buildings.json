@@ -1,0 +1,242 @@
+[
+    {
+        "id": "house",
+        "word": "Casa",
+        "level": 1,
+        "icon": "🏠"
+    },
+    {
+        "id": "school",
+        "word": "Scuola",
+        "level": 1,
+        "icon": "🏫"
+    },
+    {
+        "id": "hospital",
+        "word": "Ospedale",
+        "level": 1,
+        "icon": "🏥"
+    },
+    {
+        "id": "supermarket",
+        "word": "Supermercato",
+        "level": 1,
+        "image": "/illustrations/buildings/supermarket.svg"
+    },
+    {
+        "id": "bakery",
+        "word": "Panetteria",
+        "level": 2,
+        "image": "/illustrations/buildings/bakery.svg"
+    },
+    {
+        "id": "pharmacy",
+        "word": "Farmacia",
+        "level": 2,
+        "image": "/illustrations/buildings/pharmacy.svg"
+    },
+    {
+        "id": "post-office",
+        "word": "Ufficio postale",
+        "level": 2,
+        "icon": "🏤"
+    },
+    {
+        "id": "bank",
+        "word": "Banca",
+        "level": 2,
+        "icon": "🏦"
+    },
+    {
+        "id": "restaurant",
+        "word": "Ristorante",
+        "level": 2,
+        "image": "/illustrations/buildings/restaurant.svg"
+    },
+    {
+        "id": "cafe",
+        "word": "Caffè",
+        "level": 2,
+        "image": "/illustrations/buildings/cafe.svg"
+    },
+    {
+        "id": "police-station",
+        "word": "Stazione di polizia",
+        "level": 3,
+        "image": "/illustrations/buildings/police-station.svg"
+    },
+    {
+        "id": "fire-station",
+        "word": "Caserma dei vigili del fuoco",
+        "level": 3,
+        "image": "/illustrations/buildings/fire-station.svg"
+    },
+    {
+        "id": "town-hall",
+        "word": "Municipio",
+        "level": 3,
+        "image": "/illustrations/buildings/town-hall.svg"
+    },
+    {
+        "id": "library",
+        "word": "Biblioteca",
+        "level": 3,
+        "image": "/illustrations/buildings/library.svg"
+    },
+    {
+        "id": "train-station",
+        "word": "Stazione ferroviaria",
+        "level": 3,
+        "image": "/illustrations/buildings/train-station.svg"
+    },
+    {
+        "id": "airport",
+        "word": "Aeroporto",
+        "level": 3,
+        "image": "/illustrations/buildings/airport.svg"
+    },
+    {
+        "id": "kindergarten",
+        "word": "Scuola dell'infanzia",
+        "level": 3,
+        "image": "/illustrations/buildings/kindergarten.svg"
+    },
+    {
+        "id": "clinic",
+        "word": "Clinica",
+        "level": 3,
+        "image": "/illustrations/buildings/clinic.svg"
+    },
+    {
+        "id": "museum",
+        "word": "Museo",
+        "level": 4,
+        "image": "/illustrations/buildings/museum.svg"
+    },
+    {
+        "id": "cinema",
+        "word": "Cinema",
+        "level": 4,
+        "image": "/illustrations/buildings/cinema.svg"
+    },
+    {
+        "id": "theatre",
+        "word": "Teatro",
+        "level": 4,
+        "image": "/illustrations/buildings/theatre.svg"
+    },
+    {
+        "id": "sports-hall",
+        "word": "Palazzetto dello sport",
+        "level": 4,
+        "image": "/illustrations/buildings/sports-hall.svg"
+    },
+    {
+        "id": "swimming-pool",
+        "word": "Piscina",
+        "level": 4,
+        "image": "/illustrations/buildings/swimming-pool.svg"
+    },
+    {
+        "id": "stadium",
+        "word": "Stadio",
+        "level": 4,
+        "icon": "🏟️"
+    },
+    {
+        "id": "church",
+        "word": "Chiesa",
+        "level": 4,
+        "icon": "⛪"
+    },
+    {
+        "id": "mosque",
+        "word": "Moschea",
+        "level": 4,
+        "icon": "🕌"
+    },
+    {
+        "id": "synagogue",
+        "word": "Sinagoga",
+        "level": 4,
+        "icon": "🕍"
+    },
+    {
+        "id": "castle",
+        "word": "Castello",
+        "level": 4,
+        "icon": "🏰"
+    },
+    {
+        "id": "hotel",
+        "word": "Albergo",
+        "level": 5,
+        "icon": "🏨"
+    },
+    {
+        "id": "factory",
+        "word": "Fabbrica",
+        "level": 5,
+        "icon": "🏭"
+    },
+    {
+        "id": "office-building",
+        "word": "Edificio per uffici",
+        "level": 5,
+        "icon": "🏢"
+    },
+    {
+        "id": "apartment-building",
+        "word": "Condominio",
+        "level": 5,
+        "image": "/illustrations/buildings/apartment-building.svg"
+    },
+    {
+        "id": "garage",
+        "word": "Garage",
+        "level": 5,
+        "image": "/illustrations/buildings/garage.svg"
+    },
+    {
+        "id": "bookshop",
+        "word": "Libreria",
+        "level": 5,
+        "image": "/illustrations/buildings/bookshop.svg"
+    },
+    {
+        "id": "florist",
+        "word": "Negozio di fiori",
+        "level": 5,
+        "image": "/illustrations/buildings/florist.svg"
+    },
+    {
+        "id": "barbershop",
+        "word": "Barbiere",
+        "level": 5,
+        "image": "/illustrations/buildings/barbershop.svg"
+    },
+    {
+        "id": "vet-clinic",
+        "word": "Clinica veterinaria",
+        "level": 5,
+        "image": "/illustrations/buildings/vet-clinic.svg"
+    },
+    {
+        "id": "shopping-centre",
+        "word": "Centro commerciale",
+        "level": 5,
+        "image": "/illustrations/buildings/shopping-centre.svg"
+    },
+    {
+        "id": "university",
+        "word": "Università",
+        "level": 5,
+        "image": "/illustrations/buildings/university.svg"
+    },
+    {
+        "id": "courthouse",
+        "word": "Palazzo di giustizia",
+        "level": 5,
+        "image": "/illustrations/buildings/courthouse.svg"
+    }
+]

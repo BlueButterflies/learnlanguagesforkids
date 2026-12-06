@@ -685,3 +685,84 @@
         block-size: 70px;
     }
 }
+
+/* ========================================
+   Compact Montessori Vocabulary Cards
+   ======================================== */
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon)) {
+    min-block-size: 250px;
+    justify-content: flex-start;
+    padding: 20px 12px;
+    gap: 12px;
+}
+
+/* Uniform visual area */
+
+.learning-vocabulary-card .learning-vocabulary-icon,
+.learning-vocabulary-card .learning-vocabulary-image {
+    inline-size: 100px;
+    block-size: 100px;
+    max-inline-size: 100%;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.learning-vocabulary-card .learning-vocabulary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(1.75rem, 28cqi, 4rem);
+    line-height: 1;
+}
+
+.learning-vocabulary-card .learning-vocabulary-image {
+    object-fit: contain;
+}
+
+/* Aligned vocabulary text */
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon))
+.learning-vocabulary-word {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 2.8em;
+    inline-size: 100%;
+    line-height: 1.4;
+    margin: 0;
+    text-align: center;
+}
+
+/* Compact audio controls */
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon))
+.learning-audio-control {
+    margin-block-start: 0;
+}
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon))
+.learning-audio-button {
+    margin-block-start: 0;
+}
+
+/* Responsive mobile layout */
+
+@media (max-width: 576px) {
+
+    .learning-vocabulary-card:not(:has(.learning-counting-icon)) {
+        min-block-size: 210px;
+        padding: 16px 8px;
+        gap: 8px;
+    }
+
+    .learning-vocabulary-card .learning-vocabulary-icon,
+    .learning-vocabulary-card .learning-vocabulary-image {
+        inline-size: 70px;
+        block-size: 70px;
+    }
+
+    .learning-vocabulary-card .learning-vocabulary-icon {
+        font-size: clamp(1.5rem, 28cqi, 2.75rem);
+    }
+}

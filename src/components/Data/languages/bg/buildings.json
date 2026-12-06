@@ -1,0 +1,242 @@
+[
+    {
+        "id": "house",
+        "word": "Къща",
+        "level": 1,
+        "icon": "🏠"
+    },
+    {
+        "id": "school",
+        "word": "Училище",
+        "level": 1,
+        "icon": "🏫"
+    },
+    {
+        "id": "hospital",
+        "word": "Болница",
+        "level": 1,
+        "icon": "🏥"
+    },
+    {
+        "id": "supermarket",
+        "word": "Супермаркет",
+        "level": 1,
+        "image": "/illustrations/buildings/supermarket.svg"
+    },
+    {
+        "id": "bakery",
+        "word": "Пекарна",
+        "level": 2,
+        "image": "/illustrations/buildings/bakery.svg"
+    },
+    {
+        "id": "pharmacy",
+        "word": "Аптека",
+        "level": 2,
+        "image": "/illustrations/buildings/pharmacy.svg"
+    },
+    {
+        "id": "post-office",
+        "word": "Поща",
+        "level": 2,
+        "icon": "🏤"
+    },
+    {
+        "id": "bank",
+        "word": "Банка",
+        "level": 2,
+        "icon": "🏦"
+    },
+    {
+        "id": "restaurant",
+        "word": "Ресторант",
+        "level": 2,
+        "image": "/illustrations/buildings/restaurant.svg"
+    },
+    {
+        "id": "cafe",
+        "word": "Кафене",
+        "level": 2,
+        "image": "/illustrations/buildings/cafe.svg"
+    },
+    {
+        "id": "police-station",
+        "word": "Полицейски участък",
+        "level": 3,
+        "image": "/illustrations/buildings/police-station.svg"
+    },
+    {
+        "id": "fire-station",
+        "word": "Пожарна станция",
+        "level": 3,
+        "image": "/illustrations/buildings/fire-station.svg"
+    },
+    {
+        "id": "town-hall",
+        "word": "Кметство",
+        "level": 3,
+        "image": "/illustrations/buildings/town-hall.svg"
+    },
+    {
+        "id": "library",
+        "word": "Библиотека",
+        "level": 3,
+        "image": "/illustrations/buildings/library.svg"
+    },
+    {
+        "id": "train-station",
+        "word": "Железопътна гара",
+        "level": 3,
+        "image": "/illustrations/buildings/train-station.svg"
+    },
+    {
+        "id": "airport",
+        "word": "Летище",
+        "level": 3,
+        "image": "/illustrations/buildings/airport.svg"
+    },
+    {
+        "id": "kindergarten",
+        "word": "Детска градина",
+        "level": 3,
+        "image": "/illustrations/buildings/kindergarten.svg"
+    },
+    {
+        "id": "clinic",
+        "word": "Клиника",
+        "level": 3,
+        "image": "/illustrations/buildings/clinic.svg"
+    },
+    {
+        "id": "museum",
+        "word": "Музей",
+        "level": 4,
+        "image": "/illustrations/buildings/museum.svg"
+    },
+    {
+        "id": "cinema",
+        "word": "Кино",
+        "level": 4,
+        "image": "/illustrations/buildings/cinema.svg"
+    },
+    {
+        "id": "theatre",
+        "word": "Театър",
+        "level": 4,
+        "image": "/illustrations/buildings/theatre.svg"
+    },
+    {
+        "id": "sports-hall",
+        "word": "Спортна зала",
+        "level": 4,
+        "image": "/illustrations/buildings/sports-hall.svg"
+    },
+    {
+        "id": "swimming-pool",
+        "word": "Плувен басейн",
+        "level": 4,
+        "image": "/illustrations/buildings/swimming-pool.svg"
+    },
+    {
+        "id": "stadium",
+        "word": "Стадион",
+        "level": 4,
+        "icon": "🏟️"
+    },
+    {
+        "id": "church",
+        "word": "Църква",
+        "level": 4,
+        "icon": "⛪"
+    },
+    {
+        "id": "mosque",
+        "word": "Джамия",
+        "level": 4,
+        "icon": "🕌"
+    },
+    {
+        "id": "synagogue",
+        "word": "Синагога",
+        "level": 4,
+        "icon": "🕍"
+    },
+    {
+        "id": "castle",
+        "word": "Замък",
+        "level": 4,
+        "icon": "🏰"
+    },
+    {
+        "id": "hotel",
+        "word": "Хотел",
+        "level": 5,
+        "icon": "🏨"
+    },
+    {
+        "id": "factory",
+        "word": "Фабрика",
+        "level": 5,
+        "icon": "🏭"
+    },
+    {
+        "id": "office-building",
+        "word": "Офис сграда",
+        "level": 5,
+        "icon": "🏢"
+    },
+    {
+        "id": "apartment-building",
+        "word": "Жилищен блок",
+        "level": 5,
+        "image": "/illustrations/buildings/apartment-building.svg"
+    },
+    {
+        "id": "garage",
+        "word": "Гараж",
+        "level": 5,
+        "image": "/illustrations/buildings/garage.svg"
+    },
+    {
+        "id": "bookshop",
+        "word": "Книжарница",
+        "level": 5,
+        "image": "/illustrations/buildings/bookshop.svg"
+    },
+    {
+        "id": "florist",
+        "word": "Цветарски магазин",
+        "level": 5,
+        "image": "/illustrations/buildings/florist.svg"
+    },
+    {
+        "id": "barbershop",
+        "word": "Бръснарница",
+        "level": 5,
+        "image": "/illustrations/buildings/barbershop.svg"
+    },
+    {
+        "id": "vet-clinic",
+        "word": "Ветеринарна клиника",
+        "level": 5,
+        "image": "/illustrations/buildings/vet-clinic.svg"
+    },
+    {
+        "id": "shopping-centre",
+        "word": "Търговски център",
+        "level": 5,
+        "image": "/illustrations/buildings/shopping-centre.svg"
+    },
+    {
+        "id": "university",
+        "word": "Университет",
+        "level": 5,
+        "image": "/illustrations/buildings/university.svg"
+    },
+    {
+        "id": "courthouse",
+        "word": "Съдебна палата",
+        "level": 5,
+        "image": "/illustrations/buildings/courthouse.svg"
+    }
+]

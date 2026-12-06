@@ -1,0 +1,242 @@
+[
+    {
+        "id": "city",
+        "word": "Città",
+        "level": 1,
+        "icon": "🏙️"
+    },
+    {
+        "id": "street",
+        "word": "Strada",
+        "level": 1,
+        "icon": "🛣️"
+    },
+    {
+        "id": "park",
+        "word": "Parco",
+        "level": 1,
+        "icon": "🌳🛝"
+    },
+    {
+        "id": "square",
+        "word": "Piazza",
+        "level": 1,
+        "icon": "⛲"
+    },
+    {
+        "id": "sidewalk",
+        "word": "Marciapiede",
+        "level": 2,
+        "image": "/illustrations/city/sidewalk.svg"
+    },
+    {
+        "id": "crossing",
+        "word": "Attraversamento pedonale",
+        "level": 2,
+        "image": "/illustrations/city/crossing.svg"
+    },
+    {
+        "id": "traffic-light",
+        "word": "Semaforo",
+        "level": 2,
+        "icon": "🚦"
+    },
+    {
+        "id": "bridge",
+        "word": "Ponte",
+        "level": 2,
+        "icon": "🌉"
+    },
+    {
+        "id": "fountain",
+        "word": "Fontana",
+        "level": 2,
+        "icon": "⛲"
+    },
+    {
+        "id": "playground",
+        "word": "Parco giochi",
+        "level": 2,
+        "icon": "🛝"
+    },
+    {
+        "id": "bench",
+        "word": "Panchina",
+        "level": 3,
+        "image": "/illustrations/city/bench.svg"
+    },
+    {
+        "id": "streetlight",
+        "word": "Lampione",
+        "level": 3,
+        "image": "/illustrations/city/streetlight.svg"
+    },
+    {
+        "id": "bike-lane",
+        "word": "Pista ciclabile",
+        "level": 3,
+        "image": "/illustrations/city/bike-lane.svg"
+    },
+    {
+        "id": "roundabout",
+        "word": "Rotatoria",
+        "level": 3,
+        "image": "/illustrations/city/roundabout.svg"
+    },
+    {
+        "id": "intersection",
+        "word": "Incrocio",
+        "level": 3,
+        "image": "/illustrations/city/intersection.svg"
+    },
+    {
+        "id": "car-park",
+        "word": "Parcheggio",
+        "level": 3,
+        "icon": "🅿️"
+    },
+    {
+        "id": "bus-stop",
+        "word": "Fermata dell’autobus",
+        "level": 3,
+        "icon": "🚏"
+    },
+    {
+        "id": "map",
+        "word": "Mappa",
+        "level": 3,
+        "icon": "🗺️"
+    },
+    {
+        "id": "left",
+        "word": "A sinistra",
+        "level": 4,
+        "icon": "⬅️"
+    },
+    {
+        "id": "right",
+        "word": "A destra",
+        "level": 4,
+        "icon": "➡️"
+    },
+    {
+        "id": "straight",
+        "word": "Sempre dritto",
+        "level": 4,
+        "icon": "⬆️"
+    },
+    {
+        "id": "near",
+        "word": "Vicino",
+        "level": 4,
+        "icon": "📍👣"
+    },
+    {
+        "id": "far",
+        "word": "Lontano",
+        "level": 4,
+        "icon": "📍↔️📍"
+    },
+    {
+        "id": "corner",
+        "word": "Angolo della strada",
+        "level": 4,
+        "image": "/illustrations/city/corner.svg"
+    },
+    {
+        "id": "opposite",
+        "word": "Di fronte",
+        "level": 4,
+        "icon": "🏠↔️🏠"
+    },
+    {
+        "id": "next-to",
+        "word": "Accanto a",
+        "level": 4,
+        "icon": "🏠🏠"
+    },
+    {
+        "id": "city-centre",
+        "word": "Centro città",
+        "level": 4,
+        "icon": "🏙️📍"
+    },
+    {
+        "id": "address",
+        "word": "Indirizzo",
+        "level": 4,
+        "icon": "🏠🔢"
+    },
+    {
+        "id": "where-park",
+        "word": "Dov’è il parco?",
+        "level": 5,
+        "icon": "❓🌳"
+    },
+    {
+        "id": "turn-left",
+        "word": "Gira a sinistra.",
+        "level": 5,
+        "icon": "↰"
+    },
+    {
+        "id": "turn-right",
+        "word": "Gira a destra.",
+        "level": 5,
+        "icon": "↱"
+    },
+    {
+        "id": "go-straight",
+        "word": "Vai sempre dritto.",
+        "level": 5,
+        "icon": "🚶⬆️"
+    },
+    {
+        "id": "cross-street",
+        "word": "Attraversa la strada.",
+        "level": 5,
+        "icon": "🚶🚸"
+    },
+    {
+        "id": "wait-green",
+        "word": "Aspetta il verde.",
+        "level": 5,
+        "icon": "🚦🟢"
+    },
+    {
+        "id": "lost",
+        "word": "Mi sono perso.",
+        "level": 5,
+        "icon": "🗺️❓"
+    },
+    {
+        "id": "help",
+        "word": "Può aiutarmi?",
+        "level": 5,
+        "icon": "🙋❓"
+    },
+    {
+        "id": "how-far",
+        "word": "Quanto dista?",
+        "level": 5,
+        "icon": "📏❓"
+    },
+    {
+        "id": "on-foot",
+        "word": "Posso andarci a piedi?",
+        "level": 5,
+        "icon": "🚶❓"
+    },
+    {
+        "id": "show-map",
+        "word": "Mi mostri sulla mappa, per favore.",
+        "level": 5,
+        "icon": "🗺️👆"
+    },
+    {
+        "id": "arrived",
+        "word": "Siamo arrivati!",
+        "level": 5,
+        "icon": "📍🎉"
+    }
+]

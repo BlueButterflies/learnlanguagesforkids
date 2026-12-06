@@ -1,0 +1,302 @@
+[
+    {
+        "id": "pencil",
+        "word": "Matita",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "pen",
+        "word": "Penna",
+        "level": 1,
+        "icon": "🖊️"
+    },
+    {
+        "id": "book",
+        "word": "Libro",
+        "level": 1,
+        "icon": "📕"
+    },
+    {
+        "id": "notebook",
+        "word": "Quaderno",
+        "level": 1,
+        "icon": "📓"
+    },
+    {
+        "id": "backpack",
+        "word": "Zaino scolastico",
+        "level": 1,
+        "icon": "🎒"
+    },
+    {
+        "id": "scissors",
+        "word": "Forbici",
+        "level": 1,
+        "icon": "✂️"
+    },
+    {
+        "id": "ruler",
+        "word": "Righello",
+        "level": 2,
+        "icon": "📏"
+    },
+    {
+        "id": "eraser",
+        "word": "Gomma",
+        "level": 2,
+        "image": "/illustrations/school/eraser.svg"
+    },
+    {
+        "id": "sharpener",
+        "word": "Temperamatite",
+        "level": 2,
+        "image": "/illustrations/school/sharpener.svg"
+    },
+    {
+        "id": "glue",
+        "word": "Colla",
+        "level": 2,
+        "image": "/illustrations/school/glue.svg"
+    },
+    {
+        "id": "classroom",
+        "word": "Aula",
+        "level": 2,
+        "icon": "🏫🪑"
+    },
+    {
+        "id": "blackboard",
+        "word": "Lavagna",
+        "level": 2,
+        "image": "/illustrations/school/blackboard.svg"
+    },
+    {
+        "id": "desk",
+        "word": "Banco",
+        "level": 2,
+        "image": "/illustrations/school/desk.svg"
+    },
+    {
+        "id": "playground",
+        "word": "Cortile della scuola",
+        "level": 2,
+        "icon": "🛝"
+    },
+    {
+        "id": "maths",
+        "word": "Matematica",
+        "level": 3,
+        "icon": "➕➗"
+    },
+    {
+        "id": "reading",
+        "word": "Lettura",
+        "level": 3,
+        "icon": "📖"
+    },
+    {
+        "id": "writing",
+        "word": "Scrittura",
+        "level": 3,
+        "icon": "✍️"
+    },
+    {
+        "id": "art",
+        "word": "Arte",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "music",
+        "word": "Musica",
+        "level": 3,
+        "icon": "🎵"
+    },
+    {
+        "id": "physical-education",
+        "word": "Educazione fisica",
+        "level": 3,
+        "icon": "🤸"
+    },
+    {
+        "id": "science",
+        "word": "Scienze",
+        "level": 3,
+        "icon": "🔬"
+    },
+    {
+        "id": "history",
+        "word": "Storia",
+        "level": 3,
+        "icon": "🏺📜"
+    },
+    {
+        "id": "geography",
+        "word": "Geografia",
+        "level": 3,
+        "icon": "🌍🗺️"
+    },
+    {
+        "id": "foreign-language",
+        "word": "Lingua straniera",
+        "level": 3,
+        "icon": "🌍💬"
+    },
+    {
+        "id": "read-aloud",
+        "word": "Leggere ad alta voce",
+        "level": 4,
+        "icon": "📖🗣️"
+    },
+    {
+        "id": "write-name",
+        "word": "Scrivi il tuo nome",
+        "level": 4,
+        "icon": "✍️🏷️"
+    },
+    {
+        "id": "draw",
+        "word": "Fai un disegno",
+        "level": 4,
+        "icon": "🎨🖼️"
+    },
+    {
+        "id": "colour",
+        "word": "Colora il disegno",
+        "level": 4,
+        "icon": "🖍️🖼️"
+    },
+    {
+        "id": "cut-paper",
+        "word": "Taglia la carta",
+        "level": 4,
+        "icon": "✂️📄"
+    },
+    {
+        "id": "count",
+        "word": "Conta",
+        "level": 4,
+        "icon": "🔢"
+    },
+    {
+        "id": "listen",
+        "word": "Ascolta attentamente",
+        "level": 4,
+        "icon": "👂"
+    },
+    {
+        "id": "raise-hand",
+        "word": "Alza la mano",
+        "level": 4,
+        "icon": "🙋"
+    },
+    {
+        "id": "open-book",
+        "word": "Apri il libro",
+        "level": 4,
+        "icon": "📖"
+    },
+    {
+        "id": "close-book",
+        "word": "Chiudi il libro",
+        "level": 4,
+        "icon": "📕"
+    },
+    {
+        "id": "work-together",
+        "word": "Lavorate insieme",
+        "level": 4,
+        "icon": "🧑‍🤝‍🧑📝"
+    },
+    {
+        "id": "homework",
+        "word": "Fai i compiti",
+        "level": 4,
+        "icon": "🏠📝"
+    },
+    {
+        "id": "may-i-enter",
+        "word": "Posso entrare?",
+        "level": 5,
+        "icon": "🚪🙋"
+    },
+    {
+        "id": "may-i-leave",
+        "word": "Posso uscire?",
+        "level": 5,
+        "icon": "🚪🚶"
+    },
+    {
+        "id": "help",
+        "word": "Puoi aiutarmi?",
+        "level": 5,
+        "icon": "🙋🤝"
+    },
+    {
+        "id": "repeat",
+        "word": "Puoi ripetere?",
+        "level": 5,
+        "icon": "🗣️🔁"
+    },
+    {
+        "id": "understand",
+        "word": "Ho capito.",
+        "level": 5,
+        "icon": "💡👍"
+    },
+    {
+        "id": "not-understand",
+        "word": "Non capisco.",
+        "level": 5,
+        "icon": "🤔❓"
+    },
+    {
+        "id": "finished",
+        "word": "Ho finito.",
+        "level": 5,
+        "icon": "📝✅"
+    },
+    {
+        "id": "question",
+        "word": "Ho una domanda.",
+        "level": 5,
+        "icon": "🙋❓"
+    },
+    {
+        "id": "borrow-pencil",
+        "word": "Posso prendere in prestito una matita?",
+        "level": 5,
+        "icon": "✏️🤝"
+    },
+    {
+        "id": "page",
+        "word": "A quale pagina?",
+        "level": 5,
+        "icon": "📖❓"
+    },
+    {
+        "id": "meaning",
+        "word": "Che cosa significa?",
+        "level": 5,
+        "icon": "💬❓"
+    },
+    {
+        "id": "spell",
+        "word": "Come si scrive?",
+        "level": 5,
+        "icon": "🔤❓"
+    },
+    {
+        "id": "break",
+        "word": "È l'ora della ricreazione.",
+        "level": 5,
+        "icon": "🔔🛝"
+    },
+    {
+        "id": "see-tomorrow",
+        "word": "A domani!",
+        "level": 5,
+        "icon": "👋📅"
+    }
+]

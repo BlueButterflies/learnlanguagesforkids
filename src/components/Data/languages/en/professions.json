@@ -1,0 +1,302 @@
+[
+  {
+    "id": "teacher",
+    "word": "teacher",
+    "icon": "🧑‍🏫",
+    "level": 1
+  },
+  {
+    "id": "doctor",
+    "word": "doctor",
+    "icon": "🧑‍⚕️",
+    "level": 1
+  },
+  {
+    "id": "firefighter",
+    "word": "firefighter",
+    "icon": "🧑‍🚒",
+    "level": 1
+  },
+  {
+    "id": "police-officer",
+    "word": "police officer",
+    "icon": "👮",
+    "level": 1
+  },
+  {
+    "id": "cook",
+    "word": "cook",
+    "icon": "🧑‍🍳",
+    "level": 1
+  },
+  {
+    "id": "farmer",
+    "word": "farmer",
+    "icon": "🧑‍🌾",
+    "level": 1
+  },
+  {
+    "id": "nurse",
+    "word": "nurse",
+    "level": 2,
+    "image": "/illustrations/professions/nurse.svg"
+  },
+  {
+    "id": "baker",
+    "word": "baker",
+    "level": 2,
+    "image": "/illustrations/professions/baker.svg"
+  },
+  {
+    "id": "dentist",
+    "word": "dentist",
+    "level": 2,
+    "image": "/illustrations/professions/dentist.svg"
+  },
+  {
+    "id": "veterinarian",
+    "word": "veterinarian",
+    "level": 2,
+    "image": "/illustrations/professions/veterinarian.svg"
+  },
+  {
+    "id": "bus-driver",
+    "word": "bus driver",
+    "level": 2,
+    "image": "/illustrations/professions/bus-driver.svg"
+  },
+  {
+    "id": "postman",
+    "word": "postman",
+    "level": 2,
+    "image": "/illustrations/professions/postman.svg"
+  },
+  {
+    "id": "shop-assistant",
+    "word": "shop assistant",
+    "level": 2,
+    "image": "/illustrations/professions/shop-assistant.svg"
+  },
+  {
+    "id": "waiter",
+    "word": "waiter",
+    "level": 2,
+    "image": "/illustrations/professions/waiter.svg"
+  },
+  {
+    "id": "hairdresser",
+    "word": "hairdresser",
+    "icon": "💇",
+    "level": 3
+  },
+  {
+    "id": "mechanic",
+    "word": "mechanic",
+    "icon": "🧑‍🔧",
+    "level": 3
+  },
+  {
+    "id": "carpenter",
+    "word": "carpenter",
+    "level": 3,
+    "image": "/illustrations/professions/carpenter.svg"
+  },
+  {
+    "id": "plumber",
+    "word": "plumber",
+    "level": 3,
+    "image": "/illustrations/professions/plumber.svg"
+  },
+  {
+    "id": "electrician",
+    "word": "electrician",
+    "level": 3,
+    "image": "/illustrations/professions/electrician.svg"
+  },
+  {
+    "id": "bricklayer",
+    "word": "bricklayer",
+    "level": 3,
+    "image": "/illustrations/professions/bricklayer.svg"
+  },
+  {
+    "id": "tailor",
+    "word": "tailor",
+    "level": 3,
+    "image": "/illustrations/professions/tailor.svg"
+  },
+  {
+    "id": "gardener",
+    "word": "gardener",
+    "level": 3,
+    "image": "/illustrations/professions/gardener.svg"
+  },
+  {
+    "id": "painter-and-decorator",
+    "word": "painter and decorator",
+    "level": 3,
+    "image": "/illustrations/professions/painter-and-decorator.svg"
+  },
+  {
+    "id": "florist",
+    "word": "florist",
+    "level": 3,
+    "image": "/illustrations/professions/florist.svg"
+  },
+  {
+    "id": "scientist",
+    "word": "scientist",
+    "icon": "🧑‍🔬",
+    "level": 4
+  },
+  {
+    "id": "engineer",
+    "word": "engineer",
+    "level": 4,
+    "image": "/illustrations/professions/engineer.svg"
+  },
+  {
+    "id": "programmer",
+    "word": "programmer",
+    "icon": "🧑‍💻",
+    "level": 4
+  },
+  {
+    "id": "artist",
+    "word": "artist",
+    "icon": "🧑‍🎨",
+    "level": 4
+  },
+  {
+    "id": "musician",
+    "word": "musician",
+    "level": 4,
+    "image": "/illustrations/professions/musician.svg"
+  },
+  {
+    "id": "actor",
+    "word": "actor",
+    "level": 4,
+    "image": "/illustrations/professions/actor.svg"
+  },
+  {
+    "id": "photographer",
+    "word": "photographer",
+    "level": 4,
+    "image": "/illustrations/professions/photographer.svg"
+  },
+  {
+    "id": "writer",
+    "word": "writer",
+    "level": 4,
+    "image": "/illustrations/professions/writer.svg"
+  },
+  {
+    "id": "librarian",
+    "word": "librarian",
+    "level": 4,
+    "image": "/illustrations/professions/librarian.svg"
+  },
+  {
+    "id": "architect",
+    "word": "architect",
+    "level": 4,
+    "image": "/illustrations/professions/architect.svg"
+  },
+  {
+    "id": "pilot",
+    "word": "pilot",
+    "icon": "🧑‍✈️",
+    "level": 4
+  },
+  {
+    "id": "astronaut",
+    "word": "astronaut",
+    "icon": "🧑‍🚀",
+    "level": 4
+  },
+  {
+    "id": "translator",
+    "word": "translator",
+    "level": 5,
+    "image": "/illustrations/professions/translator.svg"
+  },
+  {
+    "id": "journalist",
+    "word": "journalist",
+    "level": 5,
+    "image": "/illustrations/professions/journalist.svg"
+  },
+  {
+    "id": "lawyer",
+    "word": "lawyer",
+    "level": 5,
+    "image": "/illustrations/professions/lawyer.svg"
+  },
+  {
+    "id": "judge",
+    "word": "judge",
+    "icon": "🧑‍⚖️",
+    "level": 5
+  },
+  {
+    "id": "accountant",
+    "word": "accountant",
+    "level": 5,
+    "image": "/illustrations/professions/accountant.svg"
+  },
+  {
+    "id": "pharmacist",
+    "word": "pharmacist",
+    "level": 5,
+    "image": "/illustrations/professions/pharmacist.svg"
+  },
+  {
+    "id": "paramedic",
+    "word": "paramedic",
+    "level": 5,
+    "image": "/illustrations/professions/paramedic.svg"
+  },
+  {
+    "id": "lifeguard",
+    "word": "lifeguard",
+    "level": 5,
+    "image": "/illustrations/professions/lifeguard.svg"
+  },
+  {
+    "id": "train-driver",
+    "word": "train driver",
+    "level": 5,
+    "image": "/illustrations/professions/train-driver.svg"
+  },
+  {
+    "id": "sailor",
+    "word": "sailor",
+    "level": 5,
+    "image": "/illustrations/professions/sailor.svg"
+  },
+  {
+    "id": "fisherman",
+    "word": "fisherman",
+    "level": 5,
+    "image": "/illustrations/professions/fisherman.svg"
+  },
+  {
+    "id": "cleaner",
+    "word": "cleaner",
+    "level": 5,
+    "image": "/illustrations/professions/cleaner.svg"
+  },
+  {
+    "id": "security-guard",
+    "word": "security guard",
+    "level": 5,
+    "image": "/illustrations/professions/security-guard.svg"
+  },
+  {
+    "id": "sports-coach",
+    "word": "sports coach",
+    "level": 5,
+    "image": "/illustrations/professions/sports-coach.svg"
+  }
+]

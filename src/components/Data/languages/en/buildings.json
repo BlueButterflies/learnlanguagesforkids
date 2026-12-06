@@ -1,0 +1,242 @@
+[
+    {
+        "id": "house",
+        "word": "House",
+        "level": 1,
+        "icon": "🏠"
+    },
+    {
+        "id": "school",
+        "word": "School",
+        "level": 1,
+        "icon": "🏫"
+    },
+    {
+        "id": "hospital",
+        "word": "Hospital",
+        "level": 1,
+        "icon": "🏥"
+    },
+    {
+        "id": "supermarket",
+        "word": "Supermarket",
+        "level": 1,
+        "image": "/illustrations/buildings/supermarket.svg"
+    },
+    {
+        "id": "bakery",
+        "word": "Bakery",
+        "level": 2,
+        "image": "/illustrations/buildings/bakery.svg"
+    },
+    {
+        "id": "pharmacy",
+        "word": "Pharmacy",
+        "level": 2,
+        "image": "/illustrations/buildings/pharmacy.svg"
+    },
+    {
+        "id": "post-office",
+        "word": "Post office",
+        "level": 2,
+        "icon": "🏤"
+    },
+    {
+        "id": "bank",
+        "word": "Bank",
+        "level": 2,
+        "icon": "🏦"
+    },
+    {
+        "id": "restaurant",
+        "word": "Restaurant",
+        "level": 2,
+        "image": "/illustrations/buildings/restaurant.svg"
+    },
+    {
+        "id": "cafe",
+        "word": "Café",
+        "level": 2,
+        "image": "/illustrations/buildings/cafe.svg"
+    },
+    {
+        "id": "police-station",
+        "word": "Police station",
+        "level": 3,
+        "image": "/illustrations/buildings/police-station.svg"
+    },
+    {
+        "id": "fire-station",
+        "word": "Fire station",
+        "level": 3,
+        "image": "/illustrations/buildings/fire-station.svg"
+    },
+    {
+        "id": "town-hall",
+        "word": "Town hall",
+        "level": 3,
+        "image": "/illustrations/buildings/town-hall.svg"
+    },
+    {
+        "id": "library",
+        "word": "Library",
+        "level": 3,
+        "image": "/illustrations/buildings/library.svg"
+    },
+    {
+        "id": "train-station",
+        "word": "Train station",
+        "level": 3,
+        "image": "/illustrations/buildings/train-station.svg"
+    },
+    {
+        "id": "airport",
+        "word": "Airport",
+        "level": 3,
+        "image": "/illustrations/buildings/airport.svg"
+    },
+    {
+        "id": "kindergarten",
+        "word": "Kindergarten",
+        "level": 3,
+        "image": "/illustrations/buildings/kindergarten.svg"
+    },
+    {
+        "id": "clinic",
+        "word": "Clinic",
+        "level": 3,
+        "image": "/illustrations/buildings/clinic.svg"
+    },
+    {
+        "id": "museum",
+        "word": "Museum",
+        "level": 4,
+        "image": "/illustrations/buildings/museum.svg"
+    },
+    {
+        "id": "cinema",
+        "word": "Cinema",
+        "level": 4,
+        "image": "/illustrations/buildings/cinema.svg"
+    },
+    {
+        "id": "theatre",
+        "word": "Theatre",
+        "level": 4,
+        "image": "/illustrations/buildings/theatre.svg"
+    },
+    {
+        "id": "sports-hall",
+        "word": "Sports hall",
+        "level": 4,
+        "image": "/illustrations/buildings/sports-hall.svg"
+    },
+    {
+        "id": "swimming-pool",
+        "word": "Swimming pool",
+        "level": 4,
+        "image": "/illustrations/buildings/swimming-pool.svg"
+    },
+    {
+        "id": "stadium",
+        "word": "Stadium",
+        "level": 4,
+        "icon": "🏟️"
+    },
+    {
+        "id": "church",
+        "word": "Church",
+        "level": 4,
+        "icon": "⛪"
+    },
+    {
+        "id": "mosque",
+        "word": "Mosque",
+        "level": 4,
+        "icon": "🕌"
+    },
+    {
+        "id": "synagogue",
+        "word": "Synagogue",
+        "level": 4,
+        "icon": "🕍"
+    },
+    {
+        "id": "castle",
+        "word": "Castle",
+        "level": 4,
+        "icon": "🏰"
+    },
+    {
+        "id": "hotel",
+        "word": "Hotel",
+        "level": 5,
+        "icon": "🏨"
+    },
+    {
+        "id": "factory",
+        "word": "Factory",
+        "level": 5,
+        "icon": "🏭"
+    },
+    {
+        "id": "office-building",
+        "word": "Office building",
+        "level": 5,
+        "icon": "🏢"
+    },
+    {
+        "id": "apartment-building",
+        "word": "Apartment building",
+        "level": 5,
+        "image": "/illustrations/buildings/apartment-building.svg"
+    },
+    {
+        "id": "garage",
+        "word": "Garage",
+        "level": 5,
+        "image": "/illustrations/buildings/garage.svg"
+    },
+    {
+        "id": "bookshop",
+        "word": "Bookshop",
+        "level": 5,
+        "image": "/illustrations/buildings/bookshop.svg"
+    },
+    {
+        "id": "florist",
+        "word": "Flower shop",
+        "level": 5,
+        "image": "/illustrations/buildings/florist.svg"
+    },
+    {
+        "id": "barbershop",
+        "word": "Barbershop",
+        "level": 5,
+        "image": "/illustrations/buildings/barbershop.svg"
+    },
+    {
+        "id": "vet-clinic",
+        "word": "Veterinary clinic",
+        "level": 5,
+        "image": "/illustrations/buildings/vet-clinic.svg"
+    },
+    {
+        "id": "shopping-centre",
+        "word": "Shopping centre",
+        "level": 5,
+        "image": "/illustrations/buildings/shopping-centre.svg"
+    },
+    {
+        "id": "university",
+        "word": "University",
+        "level": 5,
+        "image": "/illustrations/buildings/university.svg"
+    },
+    {
+        "id": "courthouse",
+        "word": "Courthouse",
+        "level": 5,
+        "image": "/illustrations/buildings/courthouse.svg"
+    }
+]

@@ -1,0 +1,362 @@
+[
+    {
+        "id": "car",
+        "word": "Кола",
+        "level": 1,
+        "icon": "🚗"
+    },
+    {
+        "id": "bus",
+        "word": "Автобус",
+        "level": 1,
+        "icon": "🚌"
+    },
+    {
+        "id": "train",
+        "word": "Влак",
+        "level": 1,
+        "icon": "🚆"
+    },
+    {
+        "id": "bicycle",
+        "word": "Велосипед",
+        "level": 1,
+        "icon": "🚲"
+    },
+    {
+        "id": "airplane",
+        "word": "Самолет",
+        "level": 1,
+        "icon": "✈️"
+    },
+    {
+        "id": "boat",
+        "word": "Лодка",
+        "level": 1,
+        "icon": "🛶"
+    },
+    {
+        "id": "truck",
+        "word": "Камион",
+        "level": 1,
+        "icon": "🚚"
+    },
+    {
+        "id": "motorcycle",
+        "word": "Мотоциклет",
+        "level": 1,
+        "icon": "🏍️"
+    },
+    {
+        "id": "taxi",
+        "word": "Такси",
+        "level": 2,
+        "icon": "🚕"
+    },
+    {
+        "id": "tram",
+        "word": "Трамвай",
+        "level": 2,
+        "icon": "🚊"
+    },
+    {
+        "id": "underground-train",
+        "word": "Метро",
+        "level": 2,
+        "icon": "🚇"
+    },
+    {
+        "id": "helicopter",
+        "word": "Хеликоптер",
+        "level": 2,
+        "icon": "🚁"
+    },
+    {
+        "id": "ambulance",
+        "word": "Линейка",
+        "level": 2,
+        "icon": "🚑"
+    },
+    {
+        "id": "fire-engine",
+        "word": "Пожарна кола",
+        "level": 2,
+        "icon": "🚒"
+    },
+    {
+        "id": "police-car",
+        "word": "Полицейска кола",
+        "level": 2,
+        "icon": "🚓"
+    },
+    {
+        "id": "tractor",
+        "word": "Трактор",
+        "level": 2,
+        "icon": "🚜"
+    },
+    {
+        "id": "scooter",
+        "word": "Тротинетка",
+        "level": 2,
+        "icon": "🛴"
+    },
+    {
+        "id": "sailing-boat",
+        "word": "Платноходка",
+        "level": 2,
+        "icon": "⛵"
+    },
+    {
+        "id": "wheel",
+        "word": "Колело",
+        "level": 3,
+        "image": "/illustrations/transport/wheel.svg"
+    },
+    {
+        "id": "steering-wheel",
+        "word": "Волан",
+        "level": 3,
+        "image": "/illustrations/transport/steering-wheel.svg"
+    },
+    {
+        "id": "seat",
+        "word": "Седалка",
+        "level": 3,
+        "icon": "💺"
+    },
+    {
+        "id": "door",
+        "word": "Врата",
+        "level": 3,
+        "icon": "🚪"
+    },
+    {
+        "id": "engine",
+        "word": "Двигател",
+        "level": 3,
+        "icon": "⚙️"
+    },
+    {
+        "id": "brake",
+        "word": "Спирачка",
+        "level": 3,
+        "image": "/illustrations/transport/brake.svg"
+    },
+    {
+        "id": "road",
+        "word": "Път",
+        "level": 3,
+        "icon": "🛣️"
+    },
+    {
+        "id": "bridge",
+        "word": "Мост",
+        "level": 3,
+        "image": "/illustrations/transport/bridge.svg"
+    },
+    {
+        "id": "tunnel",
+        "word": "Тунел",
+        "level": 3,
+        "image": "/illustrations/transport/tunnel.svg"
+    },
+    {
+        "id": "railway-tracks",
+        "word": "Железопътни релси",
+        "level": 3,
+        "icon": "🛤️"
+    },
+    {
+        "id": "bus-stop",
+        "word": "Автобусна спирка",
+        "level": 3,
+        "icon": "🚏"
+    },
+    {
+        "id": "airport",
+        "word": "Летище",
+        "level": 3,
+        "icon": "🛫"
+    },
+    {
+        "id": "ticket",
+        "word": "Билет",
+        "level": 4,
+        "icon": "🎫"
+    },
+    {
+        "id": "suitcase",
+        "word": "Куфар",
+        "level": 4,
+        "icon": "🧳"
+    },
+    {
+        "id": "map",
+        "word": "Карта",
+        "level": 4,
+        "icon": "🗺️"
+    },
+    {
+        "id": "traffic-light",
+        "word": "Светофар",
+        "level": 4,
+        "icon": "🚦"
+    },
+    {
+        "id": "stop-sign",
+        "word": "Знак стоп",
+        "level": 4,
+        "icon": "🛑"
+    },
+    {
+        "id": "pedestrian-crossing",
+        "word": "Пешеходна пътека",
+        "level": 4,
+        "image": "/illustrations/transport/pedestrian-crossing.svg"
+    },
+    {
+        "id": "helmet",
+        "word": "Каска",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "seat-belt",
+        "word": "Предпазен колан",
+        "level": 4,
+        "image": "/illustrations/transport/seat-belt.svg"
+    },
+    {
+        "id": "parking",
+        "word": "Паркинг",
+        "level": 4,
+        "icon": "🅿️"
+    },
+    {
+        "id": "petrol-station",
+        "word": "Бензиностанция",
+        "level": 4,
+        "icon": "⛽"
+    },
+    {
+        "id": "station",
+        "word": "Гара",
+        "level": 4,
+        "icon": "🚉"
+    },
+    {
+        "id": "platform",
+        "word": "Перон",
+        "level": 4,
+        "icon": "🚉"
+    },
+    {
+        "id": "traffic-jam",
+        "word": "Задръстване",
+        "level": 4,
+        "icon": "🚗🚗🚗"
+    },
+    {
+        "id": "speed-limit",
+        "word": "Ограничение на скоростта",
+        "level": 4,
+        "image": "/illustrations/transport/speed-limit.svg"
+    },
+    {
+        "id": "to-walk",
+        "word": "Вървя пеша",
+        "level": 5,
+        "icon": "🚶"
+    },
+    {
+        "id": "to-cycle",
+        "word": "Карам велосипед",
+        "level": 5,
+        "icon": "🚴"
+    },
+    {
+        "id": "to-drive",
+        "word": "Шофирам",
+        "level": 5,
+        "icon": "🚗"
+    },
+    {
+        "id": "to-fly",
+        "word": "Летя",
+        "level": 5,
+        "icon": "✈️"
+    },
+    {
+        "id": "to-board-the-bus",
+        "word": "Качвам се в автобуса",
+        "level": 5,
+        "icon": "🚌"
+    },
+    {
+        "id": "to-get-off-the-bus",
+        "word": "Слизам от автобуса",
+        "level": 5,
+        "icon": "🚌"
+    },
+    {
+        "id": "to-cross-the-road",
+        "word": "Пресичам улицата",
+        "level": 5,
+        "icon": "🚶🛣️"
+    },
+    {
+        "id": "to-buy-a-ticket",
+        "word": "Купувам билет",
+        "level": 5,
+        "icon": "🎫"
+    },
+    {
+        "id": "to-wait-for-the-train",
+        "word": "Чакам влака",
+        "level": 5,
+        "icon": "🚆🕒"
+    },
+    {
+        "id": "to-change-trains",
+        "word": "Сменям влака",
+        "level": 5,
+        "icon": "🚆➡️🚆"
+    },
+    {
+        "id": "where-is-the-station",
+        "word": "Къде е гарата?",
+        "level": 5,
+        "icon": "🚉❓"
+    },
+    {
+        "id": "how-much-is-a-ticket",
+        "word": "Колко струва билетът?",
+        "level": 5,
+        "icon": "🎫❓"
+    },
+    {
+        "id": "turn-left",
+        "word": "Завий наляво",
+        "level": 5,
+        "icon": "⬅️"
+    },
+    {
+        "id": "turn-right",
+        "word": "Завий надясно",
+        "level": 5,
+        "icon": "➡️"
+    },
+    {
+        "id": "go-straight-ahead",
+        "word": "Продължи направо",
+        "level": 5,
+        "icon": "⬆️"
+    },
+    {
+        "id": "have-a-good-trip",
+        "word": "Приятно пътуване!",
+        "level": 5,
+        "icon": "🧳"
+    }
+]

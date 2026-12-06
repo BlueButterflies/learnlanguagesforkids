@@ -1,0 +1,242 @@
+[
+    {
+        "id": "city",
+        "word": "Град",
+        "level": 1,
+        "icon": "🏙️"
+    },
+    {
+        "id": "street",
+        "word": "Улица",
+        "level": 1,
+        "icon": "🛣️"
+    },
+    {
+        "id": "park",
+        "word": "Парк",
+        "level": 1,
+        "icon": "🌳🛝"
+    },
+    {
+        "id": "square",
+        "word": "Площад",
+        "level": 1,
+        "icon": "⛲"
+    },
+    {
+        "id": "sidewalk",
+        "word": "Тротоар",
+        "level": 2,
+        "image": "/illustrations/city/sidewalk.svg"
+    },
+    {
+        "id": "crossing",
+        "word": "Пешеходна пътека",
+        "level": 2,
+        "image": "/illustrations/city/crossing.svg"
+    },
+    {
+        "id": "traffic-light",
+        "word": "Светофар",
+        "level": 2,
+        "icon": "🚦"
+    },
+    {
+        "id": "bridge",
+        "word": "Мост",
+        "level": 2,
+        "icon": "🌉"
+    },
+    {
+        "id": "fountain",
+        "word": "Фонтан",
+        "level": 2,
+        "icon": "⛲"
+    },
+    {
+        "id": "playground",
+        "word": "Детска площадка",
+        "level": 2,
+        "icon": "🛝"
+    },
+    {
+        "id": "bench",
+        "word": "Пейка",
+        "level": 3,
+        "image": "/illustrations/city/bench.svg"
+    },
+    {
+        "id": "streetlight",
+        "word": "Улична лампа",
+        "level": 3,
+        "image": "/illustrations/city/streetlight.svg"
+    },
+    {
+        "id": "bike-lane",
+        "word": "Велоалея",
+        "level": 3,
+        "image": "/illustrations/city/bike-lane.svg"
+    },
+    {
+        "id": "roundabout",
+        "word": "Кръгово кръстовище",
+        "level": 3,
+        "image": "/illustrations/city/roundabout.svg"
+    },
+    {
+        "id": "intersection",
+        "word": "Кръстовище",
+        "level": 3,
+        "image": "/illustrations/city/intersection.svg"
+    },
+    {
+        "id": "car-park",
+        "word": "Паркинг",
+        "level": 3,
+        "icon": "🅿️"
+    },
+    {
+        "id": "bus-stop",
+        "word": "Автобусна спирка",
+        "level": 3,
+        "icon": "🚏"
+    },
+    {
+        "id": "map",
+        "word": "Карта",
+        "level": 3,
+        "icon": "🗺️"
+    },
+    {
+        "id": "left",
+        "word": "Наляво",
+        "level": 4,
+        "icon": "⬅️"
+    },
+    {
+        "id": "right",
+        "word": "Надясно",
+        "level": 4,
+        "icon": "➡️"
+    },
+    {
+        "id": "straight",
+        "word": "Направо",
+        "level": 4,
+        "icon": "⬆️"
+    },
+    {
+        "id": "near",
+        "word": "Наблизо",
+        "level": 4,
+        "icon": "📍👣"
+    },
+    {
+        "id": "far",
+        "word": "Далеч",
+        "level": 4,
+        "icon": "📍↔️📍"
+    },
+    {
+        "id": "corner",
+        "word": "Ъгъл на улицата",
+        "level": 4,
+        "image": "/illustrations/city/corner.svg"
+    },
+    {
+        "id": "opposite",
+        "word": "Срещу",
+        "level": 4,
+        "icon": "🏠↔️🏠"
+    },
+    {
+        "id": "next-to",
+        "word": "До",
+        "level": 4,
+        "icon": "🏠🏠"
+    },
+    {
+        "id": "city-centre",
+        "word": "Център на града",
+        "level": 4,
+        "icon": "🏙️📍"
+    },
+    {
+        "id": "address",
+        "word": "Адрес",
+        "level": 4,
+        "icon": "🏠🔢"
+    },
+    {
+        "id": "where-park",
+        "word": "Къде е паркът?",
+        "level": 5,
+        "icon": "❓🌳"
+    },
+    {
+        "id": "turn-left",
+        "word": "Завий наляво.",
+        "level": 5,
+        "icon": "↰"
+    },
+    {
+        "id": "turn-right",
+        "word": "Завий надясно.",
+        "level": 5,
+        "icon": "↱"
+    },
+    {
+        "id": "go-straight",
+        "word": "Върви направо.",
+        "level": 5,
+        "icon": "🚶⬆️"
+    },
+    {
+        "id": "cross-street",
+        "word": "Пресечи улицата.",
+        "level": 5,
+        "icon": "🚶🚸"
+    },
+    {
+        "id": "wait-green",
+        "word": "Изчакай зеления сигнал.",
+        "level": 5,
+        "icon": "🚦🟢"
+    },
+    {
+        "id": "lost",
+        "word": "Изгубих се.",
+        "level": 5,
+        "icon": "🗺️❓"
+    },
+    {
+        "id": "help",
+        "word": "Можете ли да ми помогнете?",
+        "level": 5,
+        "icon": "🙋❓"
+    },
+    {
+        "id": "how-far",
+        "word": "Колко е далеч?",
+        "level": 5,
+        "icon": "📏❓"
+    },
+    {
+        "id": "on-foot",
+        "word": "Мога ли да стигна пеша?",
+        "level": 5,
+        "icon": "🚶❓"
+    },
+    {
+        "id": "show-map",
+        "word": "Покажете ми на картата, моля.",
+        "level": 5,
+        "icon": "🗺️👆"
+    },
+    {
+        "id": "arrived",
+        "word": "Пристигнахме!",
+        "level": 5,
+        "icon": "📍🎉"
+    }
+]

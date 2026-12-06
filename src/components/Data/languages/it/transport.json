@@ -1,0 +1,362 @@
+[
+    {
+        "id": "car",
+        "word": "Automobile",
+        "level": 1,
+        "icon": "🚗"
+    },
+    {
+        "id": "bus",
+        "word": "Autobus",
+        "level": 1,
+        "icon": "🚌"
+    },
+    {
+        "id": "train",
+        "word": "Treno",
+        "level": 1,
+        "icon": "🚆"
+    },
+    {
+        "id": "bicycle",
+        "word": "Bicicletta",
+        "level": 1,
+        "icon": "🚲"
+    },
+    {
+        "id": "airplane",
+        "word": "Aereo",
+        "level": 1,
+        "icon": "✈️"
+    },
+    {
+        "id": "boat",
+        "word": "Barca",
+        "level": 1,
+        "icon": "🛶"
+    },
+    {
+        "id": "truck",
+        "word": "Camion",
+        "level": 1,
+        "icon": "🚚"
+    },
+    {
+        "id": "motorcycle",
+        "word": "Motocicletta",
+        "level": 1,
+        "icon": "🏍️"
+    },
+    {
+        "id": "taxi",
+        "word": "Taxi",
+        "level": 2,
+        "icon": "🚕"
+    },
+    {
+        "id": "tram",
+        "word": "Tram",
+        "level": 2,
+        "icon": "🚊"
+    },
+    {
+        "id": "underground-train",
+        "word": "Metropolitana",
+        "level": 2,
+        "icon": "🚇"
+    },
+    {
+        "id": "helicopter",
+        "word": "Elicottero",
+        "level": 2,
+        "icon": "🚁"
+    },
+    {
+        "id": "ambulance",
+        "word": "Ambulanza",
+        "level": 2,
+        "icon": "🚑"
+    },
+    {
+        "id": "fire-engine",
+        "word": "Autopompa",
+        "level": 2,
+        "icon": "🚒"
+    },
+    {
+        "id": "police-car",
+        "word": "Auto della polizia",
+        "level": 2,
+        "icon": "🚓"
+    },
+    {
+        "id": "tractor",
+        "word": "Trattore",
+        "level": 2,
+        "icon": "🚜"
+    },
+    {
+        "id": "scooter",
+        "word": "Monopattino",
+        "level": 2,
+        "icon": "🛴"
+    },
+    {
+        "id": "sailing-boat",
+        "word": "Barca a vela",
+        "level": 2,
+        "icon": "⛵"
+    },
+    {
+        "id": "wheel",
+        "word": "Ruota",
+        "level": 3,
+        "image": "/illustrations/transport/wheel.svg"
+    },
+    {
+        "id": "steering-wheel",
+        "word": "Volante",
+        "level": 3,
+        "image": "/illustrations/transport/steering-wheel.svg"
+    },
+    {
+        "id": "seat",
+        "word": "Sedile",
+        "level": 3,
+        "icon": "💺"
+    },
+    {
+        "id": "door",
+        "word": "Portiera",
+        "level": 3,
+        "icon": "🚪"
+    },
+    {
+        "id": "engine",
+        "word": "Motore",
+        "level": 3,
+        "icon": "⚙️"
+    },
+    {
+        "id": "brake",
+        "word": "Freno",
+        "level": 3,
+        "image": "/illustrations/transport/brake.svg"
+    },
+    {
+        "id": "road",
+        "word": "Strada",
+        "level": 3,
+        "icon": "🛣️"
+    },
+    {
+        "id": "bridge",
+        "word": "Ponte",
+        "level": 3,
+        "image": "/illustrations/transport/bridge.svg"
+    },
+    {
+        "id": "tunnel",
+        "word": "Galleria",
+        "level": 3,
+        "image": "/illustrations/transport/tunnel.svg"
+    },
+    {
+        "id": "railway-tracks",
+        "word": "Binari",
+        "level": 3,
+        "icon": "🛤️"
+    },
+    {
+        "id": "bus-stop",
+        "word": "Fermata dell’autobus",
+        "level": 3,
+        "icon": "🚏"
+    },
+    {
+        "id": "airport",
+        "word": "Aeroporto",
+        "level": 3,
+        "icon": "🛫"
+    },
+    {
+        "id": "ticket",
+        "word": "Biglietto",
+        "level": 4,
+        "icon": "🎫"
+    },
+    {
+        "id": "suitcase",
+        "word": "Valigia",
+        "level": 4,
+        "icon": "🧳"
+    },
+    {
+        "id": "map",
+        "word": "Mappa",
+        "level": 4,
+        "icon": "🗺️"
+    },
+    {
+        "id": "traffic-light",
+        "word": "Semaforo",
+        "level": 4,
+        "icon": "🚦"
+    },
+    {
+        "id": "stop-sign",
+        "word": "Segnale di stop",
+        "level": 4,
+        "icon": "🛑"
+    },
+    {
+        "id": "pedestrian-crossing",
+        "word": "Strisce pedonali",
+        "level": 4,
+        "image": "/illustrations/transport/pedestrian-crossing.svg"
+    },
+    {
+        "id": "helmet",
+        "word": "Casco",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "seat-belt",
+        "word": "Cintura di sicurezza",
+        "level": 4,
+        "image": "/illustrations/transport/seat-belt.svg"
+    },
+    {
+        "id": "parking",
+        "word": "Parcheggio",
+        "level": 4,
+        "icon": "🅿️"
+    },
+    {
+        "id": "petrol-station",
+        "word": "Distributore di benzina",
+        "level": 4,
+        "icon": "⛽"
+    },
+    {
+        "id": "station",
+        "word": "Stazione",
+        "level": 4,
+        "icon": "🚉"
+    },
+    {
+        "id": "platform",
+        "word": "Binario di partenza",
+        "level": 4,
+        "icon": "🚉"
+    },
+    {
+        "id": "traffic-jam",
+        "word": "Ingorgo",
+        "level": 4,
+        "icon": "🚗🚗🚗"
+    },
+    {
+        "id": "speed-limit",
+        "word": "Limite di velocità",
+        "level": 4,
+        "image": "/illustrations/transport/speed-limit.svg"
+    },
+    {
+        "id": "to-walk",
+        "word": "Andare a piedi",
+        "level": 5,
+        "icon": "🚶"
+    },
+    {
+        "id": "to-cycle",
+        "word": "Andare in bicicletta",
+        "level": 5,
+        "icon": "🚴"
+    },
+    {
+        "id": "to-drive",
+        "word": "Guidare",
+        "level": 5,
+        "icon": "🚗"
+    },
+    {
+        "id": "to-fly",
+        "word": "Volare",
+        "level": 5,
+        "icon": "✈️"
+    },
+    {
+        "id": "to-board-the-bus",
+        "word": "Salire sull’autobus",
+        "level": 5,
+        "icon": "🚌"
+    },
+    {
+        "id": "to-get-off-the-bus",
+        "word": "Scendere dall’autobus",
+        "level": 5,
+        "icon": "🚌"
+    },
+    {
+        "id": "to-cross-the-road",
+        "word": "Attraversare la strada",
+        "level": 5,
+        "icon": "🚶🛣️"
+    },
+    {
+        "id": "to-buy-a-ticket",
+        "word": "Comprare un biglietto",
+        "level": 5,
+        "icon": "🎫"
+    },
+    {
+        "id": "to-wait-for-the-train",
+        "word": "Aspettare il treno",
+        "level": 5,
+        "icon": "🚆🕒"
+    },
+    {
+        "id": "to-change-trains",
+        "word": "Cambiare treno",
+        "level": 5,
+        "icon": "🚆➡️🚆"
+    },
+    {
+        "id": "where-is-the-station",
+        "word": "Dov’è la stazione?",
+        "level": 5,
+        "icon": "🚉❓"
+    },
+    {
+        "id": "how-much-is-a-ticket",
+        "word": "Quanto costa un biglietto?",
+        "level": 5,
+        "icon": "🎫❓"
+    },
+    {
+        "id": "turn-left",
+        "word": "Gira a sinistra",
+        "level": 5,
+        "icon": "⬅️"
+    },
+    {
+        "id": "turn-right",
+        "word": "Gira a destra",
+        "level": 5,
+        "icon": "➡️"
+    },
+    {
+        "id": "go-straight-ahead",
+        "word": "Vai sempre dritto",
+        "level": 5,
+        "icon": "⬆️"
+    },
+    {
+        "id": "have-a-good-trip",
+        "word": "Buon viaggio!",
+        "level": 5,
+        "icon": "🧳"
+    }
+]
