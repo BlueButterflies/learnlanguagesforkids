@@ -1,0 +1,152 @@
+[
+    {
+        "id": "tyrannosaurus",
+        "word": "Тиранозавър",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/tyrannosaurus.svg"
+    },
+    {
+        "id": "triceratops",
+        "word": "Трицератопс",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/triceratops.svg"
+    },
+    {
+        "id": "stegosaurus",
+        "word": "Стегозавър",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/stegosaurus.svg"
+    },
+    {
+        "id": "brachiosaurus",
+        "word": "Брахиозавър",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/brachiosaurus.svg"
+    },
+    {
+        "id": "velociraptor",
+        "word": "Велоцираптор",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/velociraptor.svg"
+    },
+    {
+        "id": "ankylosaurus",
+        "word": "Анкилозавър",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/ankylosaurus.svg"
+    },
+    {
+        "id": "spinosaurus",
+        "word": "Спинозавър",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/spinosaurus.svg"
+    },
+    {
+        "id": "diplodocus",
+        "word": "Диплодок",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/diplodocus.svg"
+    },
+    {
+        "id": "parasaurolophus",
+        "word": "Паразауролоф",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/parasaurolophus.svg"
+    },
+    {
+        "id": "iguanodon",
+        "word": "Игуанодон",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/iguanodon.svg"
+    },
+    {
+        "id": "long-neck",
+        "word": "Дълъг врат",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/long-neck.svg"
+    },
+    {
+        "id": "long-tail",
+        "word": "Дълга опашка",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/long-tail.svg"
+    },
+    {
+        "id": "horn",
+        "word": "Рог",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/horn.svg"
+    },
+    {
+        "id": "claw",
+        "word": "Нокът",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/claw.svg"
+    },
+    {
+        "id": "sharp-teeth",
+        "word": "Остри зъби",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/sharp-teeth.svg"
+    },
+    {
+        "id": "plant-eater",
+        "word": "Растителноядно животно",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/plant-eater.svg"
+    },
+    {
+        "id": "meat-eater",
+        "word": "Месоядно животно",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/meat-eater.svg"
+    },
+    {
+        "id": "egg",
+        "word": "Яйце на динозавър",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/egg.svg"
+    },
+    {
+        "id": "nest",
+        "word": "Гнездо",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/nest.svg"
+    },
+    {
+        "id": "hatchling",
+        "word": "Бебе динозавър",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/hatchling.svg"
+    },
+    {
+        "id": "fossil",
+        "word": "Вкаменелост",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/fossil.svg"
+    },
+    {
+        "id": "skeleton",
+        "word": "Скелет",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/skeleton.svg"
+    },
+    {
+        "id": "footprint",
+        "word": "Отпечатък от стъпка",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/footprint.svg"
+    },
+    {
+        "id": "excavation",
+        "word": "Разкопки",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/excavation.svg"
+    },
+    {
+        "id": "meteorite",
+        "word": "Метеорит",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/meteorite.svg"
+    }
+]

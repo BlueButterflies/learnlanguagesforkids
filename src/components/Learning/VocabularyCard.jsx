@@ -4,6 +4,36 @@ import ShapeIcon from './ShapeIcon';
 import CountingIcon from './CountingIcon';
 import { getLanguageAttributes } from '../../utils/languageAttributes';
 
+const flagImages = import.meta.glob(
+    '/node_modules/flag-icons/flags/4x3/*.svg',
+    {
+        eager: true,
+        query: '?url',
+        import: 'default'
+    }
+);
+
+const getFlagImage = (icon) => {
+    if (
+        typeof icon !== 'string' ||
+        !/^[\u{1F1E6}-\u{1F1FF}]{2}$/u.test(icon)
+    ) {
+        return null;
+    }
+
+    const countryCode = Array.from(icon)
+        .map(character =>
+            String.fromCharCode(
+                character.codePointAt(0) - 0x1F1E6 + 97
+            )
+        )
+        .join('');
+
+    return flagImages[
+        `/node_modules/flag-icons/flags/4x3/${countryCode}.svg`
+    ] ?? null;
+};
+
 const VocabularyCard = ({
     item,
     color,
@@ -15,6 +45,8 @@ const VocabularyCard = ({
         locale,
         direction
     });
+
+    const flagImage = getFlagImage(item.icon);
 
     return (
         <PronunciationCard
@@ -40,6 +72,14 @@ const VocabularyCard = ({
                 <img
                     className="learning-vocabulary-image"
                     src={item.image}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                />
+            ) : flagImage ? (
+                <img
+                    className="learning-vocabulary-image learning-country-flag"
+                    src={flagImage}
                     alt=""
                     loading="lazy"
                     decoding="async"

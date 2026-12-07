@@ -1,0 +1,122 @@
+[
+    {
+        "id": "earth",
+        "word": "Земя",
+        "level": 1,
+        "image": "/illustrations/continents/earth.svg"
+    },
+    {
+        "id": "europe",
+        "word": "Европа",
+        "level": 1,
+        "image": "/illustrations/continents/europe.svg"
+    },
+    {
+        "id": "asia",
+        "word": "Азия",
+        "level": 1,
+        "image": "/illustrations/continents/asia.svg"
+    },
+    {
+        "id": "africa",
+        "word": "Африка",
+        "level": 1,
+        "image": "/illustrations/continents/africa.svg"
+    },
+    {
+        "id": "north-america",
+        "word": "Северна Америка",
+        "level": 2,
+        "image": "/illustrations/continents/north-america.svg"
+    },
+    {
+        "id": "south-america",
+        "word": "Южна Америка",
+        "level": 2,
+        "image": "/illustrations/continents/south-america.svg"
+    },
+    {
+        "id": "australia",
+        "word": "Австралия",
+        "level": 2,
+        "image": "/illustrations/continents/australia.svg"
+    },
+    {
+        "id": "antarctica",
+        "word": "Антарктида",
+        "level": 2,
+        "image": "/illustrations/continents/antarctica.svg"
+    },
+    {
+        "id": "central-america",
+        "word": "Централна Америка",
+        "level": 3,
+        "image": "/illustrations/continents/central-america.svg"
+    },
+    {
+        "id": "western-europe",
+        "word": "Западна Европа",
+        "level": 3,
+        "image": "/illustrations/continents/western-europe.svg"
+    },
+    {
+        "id": "eastern-europe",
+        "word": "Източна Европа",
+        "level": 3,
+        "image": "/illustrations/continents/eastern-europe.svg"
+    },
+    {
+        "id": "southeast-asia",
+        "word": "Югоизточна Азия",
+        "level": 3,
+        "image": "/illustrations/continents/southeast-asia.svg"
+    },
+    {
+        "id": "northern-hemisphere",
+        "word": "Северно полукълбо",
+        "level": 4,
+        "image": "/illustrations/continents/northern-hemisphere.svg"
+    },
+    {
+        "id": "southern-hemisphere",
+        "word": "Южно полукълбо",
+        "level": 4,
+        "image": "/illustrations/continents/southern-hemisphere.svg"
+    },
+    {
+        "id": "north-pole",
+        "word": "Северен полюс",
+        "level": 4,
+        "image": "/illustrations/continents/north-pole.svg"
+    },
+    {
+        "id": "south-pole",
+        "word": "Южен полюс",
+        "level": 4,
+        "image": "/illustrations/continents/south-pole.svg"
+    },
+    {
+        "id": "equator",
+        "word": "Екватор",
+        "level": 5,
+        "image": "/illustrations/continents/equator.svg"
+    },
+    {
+        "id": "world-map",
+        "word": "Карта на света",
+        "level": 5,
+        "image": "/illustrations/continents/world-map.svg"
+    },
+    {
+        "id": "island",
+        "word": "Остров",
+        "level": 5,
+        "image": "/illustrations/continents/island.svg"
+    },
+    {
+        "id": "peninsula",
+        "word": "Полуостров",
+        "level": 5,
+        "image": "/illustrations/continents/peninsula.svg"
+    }
+]

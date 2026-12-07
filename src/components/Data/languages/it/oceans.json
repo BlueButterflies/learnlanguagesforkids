@@ -1,0 +1,152 @@
+[
+    {
+        "id": "sea",
+        "word": "Mare",
+        "level": 1,
+        "image": "/illustrations/oceans/sea.svg"
+    },
+    {
+        "id": "beach",
+        "word": "Spiaggia",
+        "level": 1,
+        "image": "/illustrations/oceans/beach.svg"
+    },
+    {
+        "id": "wave",
+        "word": "Onda",
+        "level": 1,
+        "image": "/illustrations/oceans/wave.svg"
+    },
+    {
+        "id": "seawater",
+        "word": "Acqua di mare",
+        "level": 1,
+        "image": "/illustrations/oceans/seawater.svg"
+    },
+    {
+        "id": "island",
+        "word": "Isola",
+        "level": 1,
+        "image": "/illustrations/oceans/island.svg"
+    },
+    {
+        "id": "pacific",
+        "word": "Oceano Pacifico",
+        "level": 2,
+        "image": "/illustrations/oceans/pacific.svg"
+    },
+    {
+        "id": "atlantic",
+        "word": "Oceano Atlantico",
+        "level": 2,
+        "image": "/illustrations/oceans/atlantic.svg"
+    },
+    {
+        "id": "indian",
+        "word": "Oceano Indiano",
+        "level": 2,
+        "image": "/illustrations/oceans/indian.svg"
+    },
+    {
+        "id": "arctic",
+        "word": "Oceano Artico",
+        "level": 2,
+        "image": "/illustrations/oceans/arctic.svg"
+    },
+    {
+        "id": "southern",
+        "word": "Oceano Australe",
+        "level": 2,
+        "image": "/illustrations/oceans/southern.svg"
+    },
+    {
+        "id": "coast",
+        "word": "Costa",
+        "level": 3,
+        "image": "/illustrations/oceans/coast.svg"
+    },
+    {
+        "id": "bay",
+        "word": "Baia",
+        "level": 3,
+        "image": "/illustrations/oceans/bay.svg"
+    },
+    {
+        "id": "peninsula",
+        "word": "Penisola",
+        "level": 3,
+        "image": "/illustrations/oceans/peninsula.svg"
+    },
+    {
+        "id": "strait",
+        "word": "Stretto",
+        "level": 3,
+        "image": "/illustrations/oceans/strait.svg"
+    },
+    {
+        "id": "seabed",
+        "word": "Fondale marino",
+        "level": 3,
+        "image": "/illustrations/oceans/seabed.svg"
+    },
+    {
+        "id": "high-tide",
+        "word": "Alta marea",
+        "level": 4,
+        "image": "/illustrations/oceans/high-tide.svg"
+    },
+    {
+        "id": "low-tide",
+        "word": "Bassa marea",
+        "level": 4,
+        "image": "/illustrations/oceans/low-tide.svg"
+    },
+    {
+        "id": "current",
+        "word": "Corrente oceanica",
+        "level": 4,
+        "image": "/illustrations/oceans/current.svg"
+    },
+    {
+        "id": "iceberg",
+        "word": "Iceberg",
+        "level": 4,
+        "image": "/illustrations/oceans/iceberg.svg"
+    },
+    {
+        "id": "storm-at-sea",
+        "word": "Tempesta in mare",
+        "level": 4,
+        "image": "/illustrations/oceans/storm-at-sea.svg"
+    },
+    {
+        "id": "coral-reef",
+        "word": "Barriera corallina",
+        "level": 5,
+        "image": "/illustrations/oceans/coral-reef.svg"
+    },
+    {
+        "id": "diving",
+        "word": "Immersione",
+        "level": 5,
+        "image": "/illustrations/oceans/diving.svg"
+    },
+    {
+        "id": "submarine",
+        "word": "Sottomarino",
+        "level": 5,
+        "image": "/illustrations/oceans/submarine.svg"
+    },
+    {
+        "id": "marine-pollution",
+        "word": "Inquinamento marino",
+        "level": 5,
+        "image": "/illustrations/oceans/marine-pollution.svg"
+    },
+    {
+        "id": "protect-the-ocean",
+        "word": "Proteggere l’oceano",
+        "level": 5,
+        "image": "/illustrations/oceans/protect-the-ocean.svg"
+    }
+]

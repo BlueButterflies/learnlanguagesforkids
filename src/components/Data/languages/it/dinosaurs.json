@@ -1,0 +1,152 @@
+[
+    {
+        "id": "tyrannosaurus",
+        "word": "Tirannosauro",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/tyrannosaurus.svg"
+    },
+    {
+        "id": "triceratops",
+        "word": "Triceratopo",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/triceratops.svg"
+    },
+    {
+        "id": "stegosaurus",
+        "word": "Stegosauro",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/stegosaurus.svg"
+    },
+    {
+        "id": "brachiosaurus",
+        "word": "Brachiosauro",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/brachiosaurus.svg"
+    },
+    {
+        "id": "velociraptor",
+        "word": "Velociraptor",
+        "level": 1,
+        "image": "/illustrations/dinosaurs/velociraptor.svg"
+    },
+    {
+        "id": "ankylosaurus",
+        "word": "Anchilosauro",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/ankylosaurus.svg"
+    },
+    {
+        "id": "spinosaurus",
+        "word": "Spinosauro",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/spinosaurus.svg"
+    },
+    {
+        "id": "diplodocus",
+        "word": "Diplodoco",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/diplodocus.svg"
+    },
+    {
+        "id": "parasaurolophus",
+        "word": "Parasaurolofo",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/parasaurolophus.svg"
+    },
+    {
+        "id": "iguanodon",
+        "word": "Iguanodonte",
+        "level": 2,
+        "image": "/illustrations/dinosaurs/iguanodon.svg"
+    },
+    {
+        "id": "long-neck",
+        "word": "Collo lungo",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/long-neck.svg"
+    },
+    {
+        "id": "long-tail",
+        "word": "Coda lunga",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/long-tail.svg"
+    },
+    {
+        "id": "horn",
+        "word": "Corno",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/horn.svg"
+    },
+    {
+        "id": "claw",
+        "word": "Artiglio",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/claw.svg"
+    },
+    {
+        "id": "sharp-teeth",
+        "word": "Denti affilati",
+        "level": 3,
+        "image": "/illustrations/dinosaurs/sharp-teeth.svg"
+    },
+    {
+        "id": "plant-eater",
+        "word": "Erbivoro",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/plant-eater.svg"
+    },
+    {
+        "id": "meat-eater",
+        "word": "Carnivoro",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/meat-eater.svg"
+    },
+    {
+        "id": "egg",
+        "word": "Uovo di dinosauro",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/egg.svg"
+    },
+    {
+        "id": "nest",
+        "word": "Nido",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/nest.svg"
+    },
+    {
+        "id": "hatchling",
+        "word": "Cucciolo di dinosauro",
+        "level": 4,
+        "image": "/illustrations/dinosaurs/hatchling.svg"
+    },
+    {
+        "id": "fossil",
+        "word": "Fossile",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/fossil.svg"
+    },
+    {
+        "id": "skeleton",
+        "word": "Scheletro",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/skeleton.svg"
+    },
+    {
+        "id": "footprint",
+        "word": "Impronta",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/footprint.svg"
+    },
+    {
+        "id": "excavation",
+        "word": "Scavo",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/excavation.svg"
+    },
+    {
+        "id": "meteorite",
+        "word": "Meteorite",
+        "level": 5,
+        "image": "/illustrations/dinosaurs/meteorite.svg"
+    }
+]

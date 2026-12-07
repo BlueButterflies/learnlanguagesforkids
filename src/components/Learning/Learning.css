@@ -790,3 +790,101 @@
         font-size: clamp(1rem, 19cqi, 2.75rem);
     }
 }
+
+/* Universal country flags */
+
+.learning-vocabulary-card .learning-country-flag {
+    inline-size: 120px;
+    block-size: 100px;
+    max-inline-size: 100%;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card .learning-country-flag {
+        inline-size: 90px;
+        block-size: 70px;
+    }
+}
+/* Larger geographic maps */
+
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/continents/"] {
+    inline-size: 100%;
+    block-size: 140px;
+    max-inline-size: 220px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/continents/"] {
+        inline-size: 100%;
+        block-size: 100px;
+        max-inline-size: 160px;
+    }
+}
+/* Larger ocean illustrations */
+
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/oceans/"] {
+    inline-size: 100%;
+    block-size: 180px;
+    max-inline-size: 280px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/oceans/"] {
+        inline-size: 100%;
+        block-size: 130px;
+        max-inline-size: 200px;
+    }
+}
+/* Larger space illustrations */
+
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/space/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/space/"] {
+        inline-size: 100%;
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+/* Larger dinosaur illustrations */
+
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/dinosaurs/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/dinosaurs/"] {
+        inline-size: 100%;
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}

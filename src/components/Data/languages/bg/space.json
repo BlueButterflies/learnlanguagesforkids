@@ -1,0 +1,182 @@
+[
+    {
+        "id": "sun",
+        "word": "Слънце",
+        "level": 1,
+        "image": "/illustrations/space/sun.svg"
+    },
+    {
+        "id": "moon",
+        "word": "Луна",
+        "level": 1,
+        "image": "/illustrations/space/moon.svg"
+    },
+    {
+        "id": "star",
+        "word": "Звезда",
+        "level": 1,
+        "image": "/illustrations/space/star.svg"
+    },
+    {
+        "id": "sky",
+        "word": "Небе",
+        "level": 1,
+        "image": "/illustrations/space/sky.svg"
+    },
+    {
+        "id": "earth",
+        "word": "Земя",
+        "level": 1,
+        "image": "/illustrations/space/earth.svg"
+    },
+    {
+        "id": "space",
+        "word": "Космос",
+        "level": 1,
+        "image": "/illustrations/space/space.svg"
+    },
+    {
+        "id": "mercury",
+        "word": "Меркурий",
+        "level": 2,
+        "image": "/illustrations/space/mercury.svg"
+    },
+    {
+        "id": "venus",
+        "word": "Венера",
+        "level": 2,
+        "image": "/illustrations/space/venus.svg"
+    },
+    {
+        "id": "mars",
+        "word": "Марс",
+        "level": 2,
+        "image": "/illustrations/space/mars.svg"
+    },
+    {
+        "id": "jupiter",
+        "word": "Юпитер",
+        "level": 2,
+        "image": "/illustrations/space/jupiter.svg"
+    },
+    {
+        "id": "saturn",
+        "word": "Сатурн",
+        "level": 2,
+        "image": "/illustrations/space/saturn.svg"
+    },
+    {
+        "id": "neptune",
+        "word": "Нептун",
+        "level": 2,
+        "image": "/illustrations/space/neptune.svg"
+    },
+    {
+        "id": "uranus",
+        "word": "Уран",
+        "level": 3,
+        "image": "/illustrations/space/uranus.svg"
+    },
+    {
+        "id": "comet",
+        "word": "Комета",
+        "level": 3,
+        "image": "/illustrations/space/comet.svg"
+    },
+    {
+        "id": "asteroid",
+        "word": "Астероид",
+        "level": 3,
+        "image": "/illustrations/space/asteroid.svg"
+    },
+    {
+        "id": "galaxy",
+        "word": "Галактика",
+        "level": 3,
+        "image": "/illustrations/space/galaxy.svg"
+    },
+    {
+        "id": "solar-system",
+        "word": "Слънчева система",
+        "level": 3,
+        "image": "/illustrations/space/solar-system.svg"
+    },
+    {
+        "id": "constellation",
+        "word": "Съзвездие",
+        "level": 3,
+        "image": "/illustrations/space/constellation.svg"
+    },
+    {
+        "id": "rocket",
+        "word": "Ракета",
+        "level": 4,
+        "image": "/illustrations/space/rocket.svg"
+    },
+    {
+        "id": "astronaut",
+        "word": "Космонавт",
+        "level": 4,
+        "image": "/illustrations/space/astronaut.svg"
+    },
+    {
+        "id": "satellite",
+        "word": "Спътник",
+        "level": 4,
+        "image": "/illustrations/space/satellite.svg"
+    },
+    {
+        "id": "telescope",
+        "word": "Телескоп",
+        "level": 4,
+        "image": "/illustrations/space/telescope.svg"
+    },
+    {
+        "id": "space-station",
+        "word": "Космическа станция",
+        "level": 4,
+        "image": "/illustrations/space/space-station.svg"
+    },
+    {
+        "id": "moon-rover",
+        "word": "Луноход",
+        "level": 4,
+        "image": "/illustrations/space/moon-rover.svg"
+    },
+    {
+        "id": "orbit",
+        "word": "Орбита",
+        "level": 5,
+        "image": "/illustrations/space/orbit.svg"
+    },
+    {
+        "id": "solar-eclipse",
+        "word": "Слънчево затъмнение",
+        "level": 5,
+        "image": "/illustrations/space/solar-eclipse.svg"
+    },
+    {
+        "id": "lunar-eclipse",
+        "word": "Лунно затъмнение",
+        "level": 5,
+        "image": "/illustrations/space/lunar-eclipse.svg"
+    },
+    {
+        "id": "shooting-star",
+        "word": "Падаща звезда",
+        "level": 5,
+        "image": "/illustrations/space/shooting-star.svg"
+    },
+    {
+        "id": "black-hole",
+        "word": "Черна дупка",
+        "level": 5,
+        "image": "/illustrations/space/black-hole.svg"
+    },
+    {
+        "id": "moon-phases",
+        "word": "Фази на Луната",
+        "level": 5,
+        "image": "/illustrations/space/moon-phases.svg"
+    }
+]

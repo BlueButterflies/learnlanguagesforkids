@@ -1,0 +1,122 @@
+[
+    {
+        "id": "earth",
+        "word": "Terra",
+        "level": 1,
+        "image": "/illustrations/continents/earth.svg"
+    },
+    {
+        "id": "europe",
+        "word": "Europa",
+        "level": 1,
+        "image": "/illustrations/continents/europe.svg"
+    },
+    {
+        "id": "asia",
+        "word": "Asia",
+        "level": 1,
+        "image": "/illustrations/continents/asia.svg"
+    },
+    {
+        "id": "africa",
+        "word": "Africa",
+        "level": 1,
+        "image": "/illustrations/continents/africa.svg"
+    },
+    {
+        "id": "north-america",
+        "word": "America settentrionale",
+        "level": 2,
+        "image": "/illustrations/continents/north-america.svg"
+    },
+    {
+        "id": "south-america",
+        "word": "America meridionale",
+        "level": 2,
+        "image": "/illustrations/continents/south-america.svg"
+    },
+    {
+        "id": "australia",
+        "word": "Australia",
+        "level": 2,
+        "image": "/illustrations/continents/australia.svg"
+    },
+    {
+        "id": "antarctica",
+        "word": "Antartide",
+        "level": 2,
+        "image": "/illustrations/continents/antarctica.svg"
+    },
+    {
+        "id": "central-america",
+        "word": "America centrale",
+        "level": 3,
+        "image": "/illustrations/continents/central-america.svg"
+    },
+    {
+        "id": "western-europe",
+        "word": "Europa occidentale",
+        "level": 3,
+        "image": "/illustrations/continents/western-europe.svg"
+    },
+    {
+        "id": "eastern-europe",
+        "word": "Europa orientale",
+        "level": 3,
+        "image": "/illustrations/continents/eastern-europe.svg"
+    },
+    {
+        "id": "southeast-asia",
+        "word": "Sud-est asiatico",
+        "level": 3,
+        "image": "/illustrations/continents/southeast-asia.svg"
+    },
+    {
+        "id": "northern-hemisphere",
+        "word": "Emisfero boreale",
+        "level": 4,
+        "image": "/illustrations/continents/northern-hemisphere.svg"
+    },
+    {
+        "id": "southern-hemisphere",
+        "word": "Emisfero australe",
+        "level": 4,
+        "image": "/illustrations/continents/southern-hemisphere.svg"
+    },
+    {
+        "id": "north-pole",
+        "word": "Polo Nord",
+        "level": 4,
+        "image": "/illustrations/continents/north-pole.svg"
+    },
+    {
+        "id": "south-pole",
+        "word": "Polo Sud",
+        "level": 4,
+        "image": "/illustrations/continents/south-pole.svg"
+    },
+    {
+        "id": "equator",
+        "word": "Equatore",
+        "level": 5,
+        "image": "/illustrations/continents/equator.svg"
+    },
+    {
+        "id": "world-map",
+        "word": "Carta del mondo",
+        "level": 5,
+        "image": "/illustrations/continents/world-map.svg"
+    },
+    {
+        "id": "island",
+        "word": "Isola",
+        "level": 5,
+        "image": "/illustrations/continents/island.svg"
+    },
+    {
+        "id": "peninsula",
+        "word": "Penisola",
+        "level": 5,
+        "image": "/illustrations/continents/peninsula.svg"
+    }
+]

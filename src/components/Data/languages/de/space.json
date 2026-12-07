@@ -1,0 +1,182 @@
+[
+    {
+        "id": "sun",
+        "word": "Sonne",
+        "level": 1,
+        "image": "/illustrations/space/sun.svg"
+    },
+    {
+        "id": "moon",
+        "word": "Mond",
+        "level": 1,
+        "image": "/illustrations/space/moon.svg"
+    },
+    {
+        "id": "star",
+        "word": "Stern",
+        "level": 1,
+        "image": "/illustrations/space/star.svg"
+    },
+    {
+        "id": "sky",
+        "word": "Himmel",
+        "level": 1,
+        "image": "/illustrations/space/sky.svg"
+    },
+    {
+        "id": "earth",
+        "word": "Erde",
+        "level": 1,
+        "image": "/illustrations/space/earth.svg"
+    },
+    {
+        "id": "space",
+        "word": "Weltraum",
+        "level": 1,
+        "image": "/illustrations/space/space.svg"
+    },
+    {
+        "id": "mercury",
+        "word": "Merkur",
+        "level": 2,
+        "image": "/illustrations/space/mercury.svg"
+    },
+    {
+        "id": "venus",
+        "word": "Venus",
+        "level": 2,
+        "image": "/illustrations/space/venus.svg"
+    },
+    {
+        "id": "mars",
+        "word": "Mars",
+        "level": 2,
+        "image": "/illustrations/space/mars.svg"
+    },
+    {
+        "id": "jupiter",
+        "word": "Jupiter",
+        "level": 2,
+        "image": "/illustrations/space/jupiter.svg"
+    },
+    {
+        "id": "saturn",
+        "word": "Saturn",
+        "level": 2,
+        "image": "/illustrations/space/saturn.svg"
+    },
+    {
+        "id": "neptune",
+        "word": "Neptun",
+        "level": 2,
+        "image": "/illustrations/space/neptune.svg"
+    },
+    {
+        "id": "uranus",
+        "word": "Uranus",
+        "level": 3,
+        "image": "/illustrations/space/uranus.svg"
+    },
+    {
+        "id": "comet",
+        "word": "Komet",
+        "level": 3,
+        "image": "/illustrations/space/comet.svg"
+    },
+    {
+        "id": "asteroid",
+        "word": "Asteroid",
+        "level": 3,
+        "image": "/illustrations/space/asteroid.svg"
+    },
+    {
+        "id": "galaxy",
+        "word": "Galaxie",
+        "level": 3,
+        "image": "/illustrations/space/galaxy.svg"
+    },
+    {
+        "id": "solar-system",
+        "word": "Sonnensystem",
+        "level": 3,
+        "image": "/illustrations/space/solar-system.svg"
+    },
+    {
+        "id": "constellation",
+        "word": "Sternbild",
+        "level": 3,
+        "image": "/illustrations/space/constellation.svg"
+    },
+    {
+        "id": "rocket",
+        "word": "Rakete",
+        "level": 4,
+        "image": "/illustrations/space/rocket.svg"
+    },
+    {
+        "id": "astronaut",
+        "word": "Astronaut",
+        "level": 4,
+        "image": "/illustrations/space/astronaut.svg"
+    },
+    {
+        "id": "satellite",
+        "word": "Satellit",
+        "level": 4,
+        "image": "/illustrations/space/satellite.svg"
+    },
+    {
+        "id": "telescope",
+        "word": "Teleskop",
+        "level": 4,
+        "image": "/illustrations/space/telescope.svg"
+    },
+    {
+        "id": "space-station",
+        "word": "Raumstation",
+        "level": 4,
+        "image": "/illustrations/space/space-station.svg"
+    },
+    {
+        "id": "moon-rover",
+        "word": "Mondfahrzeug",
+        "level": 4,
+        "image": "/illustrations/space/moon-rover.svg"
+    },
+    {
+        "id": "orbit",
+        "word": "Umlaufbahn",
+        "level": 5,
+        "image": "/illustrations/space/orbit.svg"
+    },
+    {
+        "id": "solar-eclipse",
+        "word": "Sonnenfinsternis",
+        "level": 5,
+        "image": "/illustrations/space/solar-eclipse.svg"
+    },
+    {
+        "id": "lunar-eclipse",
+        "word": "Mondfinsternis",
+        "level": 5,
+        "image": "/illustrations/space/lunar-eclipse.svg"
+    },
+    {
+        "id": "shooting-star",
+        "word": "Sternschnuppe",
+        "level": 5,
+        "image": "/illustrations/space/shooting-star.svg"
+    },
+    {
+        "id": "black-hole",
+        "word": "Schwarzes Loch",
+        "level": 5,
+        "image": "/illustrations/space/black-hole.svg"
+    },
+    {
+        "id": "moon-phases",
+        "word": "Mondphasen",
+        "level": 5,
+        "image": "/illustrations/space/moon-phases.svg"
+    }
+]

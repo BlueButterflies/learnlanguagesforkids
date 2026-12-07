@@ -1,0 +1,302 @@
+[
+    {
+        "id": "country-it",
+        "word": "Италия",
+        "icon": "🇮🇹",
+        "level": 1
+    },
+    {
+        "id": "country-de",
+        "word": "Германия",
+        "icon": "🇩🇪",
+        "level": 1
+    },
+    {
+        "id": "country-bg",
+        "word": "България",
+        "icon": "🇧🇬",
+        "level": 1
+    },
+    {
+        "id": "country-gb",
+        "word": "Обединеното кралство",
+        "icon": "🇬🇧",
+        "level": 1
+    },
+    {
+        "id": "country-fr",
+        "word": "Франция",
+        "icon": "🇫🇷",
+        "level": 1
+    },
+    {
+        "id": "country-es",
+        "word": "Испания",
+        "icon": "🇪🇸",
+        "level": 1
+    },
+    {
+        "id": "country-pt",
+        "word": "Португалия",
+        "icon": "🇵🇹",
+        "level": 2
+    },
+    {
+        "id": "country-gr",
+        "word": "Гърция",
+        "icon": "🇬🇷",
+        "level": 2
+    },
+    {
+        "id": "country-at",
+        "word": "Австрия",
+        "icon": "🇦🇹",
+        "level": 2
+    },
+    {
+        "id": "country-ch",
+        "word": "Швейцария",
+        "icon": "🇨🇭",
+        "level": 2
+    },
+    {
+        "id": "country-nl",
+        "word": "Нидерландия",
+        "icon": "🇳🇱",
+        "level": 2
+    },
+    {
+        "id": "country-be",
+        "word": "Белгия",
+        "icon": "🇧🇪",
+        "level": 2
+    },
+    {
+        "id": "country-ro",
+        "word": "Румъния",
+        "icon": "🇷🇴",
+        "level": 2
+    },
+    {
+        "id": "country-pl",
+        "word": "Полша",
+        "icon": "🇵🇱",
+        "level": 2
+    },
+    {
+        "id": "country-us",
+        "word": "Съединените американски щати",
+        "icon": "🇺🇸",
+        "level": 3
+    },
+    {
+        "id": "country-ca",
+        "word": "Канада",
+        "icon": "🇨🇦",
+        "level": 3
+    },
+    {
+        "id": "country-mx",
+        "word": "Мексико",
+        "icon": "🇲🇽",
+        "level": 3
+    },
+    {
+        "id": "country-br",
+        "word": "Бразилия",
+        "icon": "🇧🇷",
+        "level": 3
+    },
+    {
+        "id": "country-ar",
+        "word": "Аржентина",
+        "icon": "🇦🇷",
+        "level": 3
+    },
+    {
+        "id": "country-cn",
+        "word": "Китай",
+        "icon": "🇨🇳",
+        "level": 3
+    },
+    {
+        "id": "country-jp",
+        "word": "Япония",
+        "icon": "🇯🇵",
+        "level": 3
+    },
+    {
+        "id": "country-in",
+        "word": "Индия",
+        "icon": "🇮🇳",
+        "level": 3
+    },
+    {
+        "id": "country-au",
+        "word": "Австралия",
+        "icon": "🇦🇺",
+        "level": 3
+    },
+    {
+        "id": "country-eg",
+        "word": "Египет",
+        "icon": "🇪🇬",
+        "level": 3
+    },
+    {
+        "id": "country-ie",
+        "word": "Ирландия",
+        "icon": "🇮🇪",
+        "level": 4
+    },
+    {
+        "id": "country-dk",
+        "word": "Дания",
+        "icon": "🇩🇰",
+        "level": 4
+    },
+    {
+        "id": "country-se",
+        "word": "Швеция",
+        "icon": "🇸🇪",
+        "level": 4
+    },
+    {
+        "id": "country-no",
+        "word": "Норвегия",
+        "icon": "🇳🇴",
+        "level": 4
+    },
+    {
+        "id": "country-fi",
+        "word": "Финландия",
+        "icon": "🇫🇮",
+        "level": 4
+    },
+    {
+        "id": "country-cz",
+        "word": "Чехия",
+        "icon": "🇨🇿",
+        "level": 4
+    },
+    {
+        "id": "country-sk",
+        "word": "Словакия",
+        "icon": "🇸🇰",
+        "level": 4
+    },
+    {
+        "id": "country-hu",
+        "word": "Унгария",
+        "icon": "🇭🇺",
+        "level": 4
+    },
+    {
+        "id": "country-hr",
+        "word": "Хърватия",
+        "icon": "🇭🇷",
+        "level": 4
+    },
+    {
+        "id": "country-si",
+        "word": "Словения",
+        "icon": "🇸🇮",
+        "level": 4
+    },
+    {
+        "id": "country-tr",
+        "word": "Турция",
+        "icon": "🇹🇷",
+        "level": 4
+    },
+    {
+        "id": "country-ua",
+        "word": "Украйна",
+        "icon": "🇺🇦",
+        "level": 4
+    },
+    {
+        "id": "country-is",
+        "word": "Исландия",
+        "icon": "🇮🇸",
+        "level": 5
+    },
+    {
+        "id": "country-nz",
+        "word": "Нова Зеландия",
+        "icon": "🇳🇿",
+        "level": 5
+    },
+    {
+        "id": "country-kr",
+        "word": "Южна Корея",
+        "icon": "🇰🇷",
+        "level": 5
+    },
+    {
+        "id": "country-th",
+        "word": "Тайланд",
+        "icon": "🇹🇭",
+        "level": 5
+    },
+    {
+        "id": "country-vn",
+        "word": "Виетнам",
+        "icon": "🇻🇳",
+        "level": 5
+    },
+    {
+        "id": "country-id",
+        "word": "Индонезия",
+        "icon": "🇮🇩",
+        "level": 5
+    },
+    {
+        "id": "country-ph",
+        "word": "Филипините",
+        "icon": "🇵🇭",
+        "level": 5
+    },
+    {
+        "id": "country-ma",
+        "word": "Мароко",
+        "icon": "🇲🇦",
+        "level": 5
+    },
+    {
+        "id": "country-ke",
+        "word": "Кения",
+        "icon": "🇰🇪",
+        "level": 5
+    },
+    {
+        "id": "country-za",
+        "word": "Южна Африка",
+        "icon": "🇿🇦",
+        "level": 5
+    },
+    {
+        "id": "country-cl",
+        "word": "Чили",
+        "icon": "🇨🇱",
+        "level": 5
+    },
+    {
+        "id": "country-pe",
+        "word": "Перу",
+        "icon": "🇵🇪",
+        "level": 5
+    },
+    {
+        "id": "country-co",
+        "word": "Колумбия",
+        "icon": "🇨🇴",
+        "level": 5
+    },
+    {
+        "id": "country-cr",
+        "word": "Коста Рика",
+        "icon": "🇨🇷",
+        "level": 5
+    }
+]

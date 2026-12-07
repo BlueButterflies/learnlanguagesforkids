@@ -1,0 +1,152 @@
+[
+    {
+        "id": "sea",
+        "word": "Море",
+        "level": 1,
+        "image": "/illustrations/oceans/sea.svg"
+    },
+    {
+        "id": "beach",
+        "word": "Плаж",
+        "level": 1,
+        "image": "/illustrations/oceans/beach.svg"
+    },
+    {
+        "id": "wave",
+        "word": "Вълна",
+        "level": 1,
+        "image": "/illustrations/oceans/wave.svg"
+    },
+    {
+        "id": "seawater",
+        "word": "Морска вода",
+        "level": 1,
+        "image": "/illustrations/oceans/seawater.svg"
+    },
+    {
+        "id": "island",
+        "word": "Остров",
+        "level": 1,
+        "image": "/illustrations/oceans/island.svg"
+    },
+    {
+        "id": "pacific",
+        "word": "Тих океан",
+        "level": 2,
+        "image": "/illustrations/oceans/pacific.svg"
+    },
+    {
+        "id": "atlantic",
+        "word": "Атлантически океан",
+        "level": 2,
+        "image": "/illustrations/oceans/atlantic.svg"
+    },
+    {
+        "id": "indian",
+        "word": "Индийски океан",
+        "level": 2,
+        "image": "/illustrations/oceans/indian.svg"
+    },
+    {
+        "id": "arctic",
+        "word": "Северен ледовит океан",
+        "level": 2,
+        "image": "/illustrations/oceans/arctic.svg"
+    },
+    {
+        "id": "southern",
+        "word": "Южен океан",
+        "level": 2,
+        "image": "/illustrations/oceans/southern.svg"
+    },
+    {
+        "id": "coast",
+        "word": "Крайбрежие",
+        "level": 3,
+        "image": "/illustrations/oceans/coast.svg"
+    },
+    {
+        "id": "bay",
+        "word": "Залив",
+        "level": 3,
+        "image": "/illustrations/oceans/bay.svg"
+    },
+    {
+        "id": "peninsula",
+        "word": "Полуостров",
+        "level": 3,
+        "image": "/illustrations/oceans/peninsula.svg"
+    },
+    {
+        "id": "strait",
+        "word": "Проток",
+        "level": 3,
+        "image": "/illustrations/oceans/strait.svg"
+    },
+    {
+        "id": "seabed",
+        "word": "Морско дъно",
+        "level": 3,
+        "image": "/illustrations/oceans/seabed.svg"
+    },
+    {
+        "id": "high-tide",
+        "word": "Прилив",
+        "level": 4,
+        "image": "/illustrations/oceans/high-tide.svg"
+    },
+    {
+        "id": "low-tide",
+        "word": "Отлив",
+        "level": 4,
+        "image": "/illustrations/oceans/low-tide.svg"
+    },
+    {
+        "id": "current",
+        "word": "Океанско течение",
+        "level": 4,
+        "image": "/illustrations/oceans/current.svg"
+    },
+    {
+        "id": "iceberg",
+        "word": "Айсберг",
+        "level": 4,
+        "image": "/illustrations/oceans/iceberg.svg"
+    },
+    {
+        "id": "storm-at-sea",
+        "word": "Буря в морето",
+        "level": 4,
+        "image": "/illustrations/oceans/storm-at-sea.svg"
+    },
+    {
+        "id": "coral-reef",
+        "word": "Коралов риф",
+        "level": 5,
+        "image": "/illustrations/oceans/coral-reef.svg"
+    },
+    {
+        "id": "diving",
+        "word": "Гмуркане",
+        "level": 5,
+        "image": "/illustrations/oceans/diving.svg"
+    },
+    {
+        "id": "submarine",
+        "word": "Подводница",
+        "level": 5,
+        "image": "/illustrations/oceans/submarine.svg"
+    },
+    {
+        "id": "marine-pollution",
+        "word": "Замърсяване на морето",
+        "level": 5,
+        "image": "/illustrations/oceans/marine-pollution.svg"
+    },
+    {
+        "id": "protect-the-ocean",
+        "word": "Опазвам океана",
+        "level": 5,
+        "image": "/illustrations/oceans/protect-the-ocean.svg"
+    }
+]

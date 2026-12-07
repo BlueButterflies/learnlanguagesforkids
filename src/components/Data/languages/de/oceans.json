@@ -1,0 +1,152 @@
+[
+    {
+        "id": "sea",
+        "word": "Meer",
+        "level": 1,
+        "image": "/illustrations/oceans/sea.svg"
+    },
+    {
+        "id": "beach",
+        "word": "Strand",
+        "level": 1,
+        "image": "/illustrations/oceans/beach.svg"
+    },
+    {
+        "id": "wave",
+        "word": "Welle",
+        "level": 1,
+        "image": "/illustrations/oceans/wave.svg"
+    },
+    {
+        "id": "seawater",
+        "word": "Meerwasser",
+        "level": 1,
+        "image": "/illustrations/oceans/seawater.svg"
+    },
+    {
+        "id": "island",
+        "word": "Insel",
+        "level": 1,
+        "image": "/illustrations/oceans/island.svg"
+    },
+    {
+        "id": "pacific",
+        "word": "Pazifischer Ozean",
+        "level": 2,
+        "image": "/illustrations/oceans/pacific.svg"
+    },
+    {
+        "id": "atlantic",
+        "word": "Atlantischer Ozean",
+        "level": 2,
+        "image": "/illustrations/oceans/atlantic.svg"
+    },
+    {
+        "id": "indian",
+        "word": "Indischer Ozean",
+        "level": 2,
+        "image": "/illustrations/oceans/indian.svg"
+    },
+    {
+        "id": "arctic",
+        "word": "Arktischer Ozean",
+        "level": 2,
+        "image": "/illustrations/oceans/arctic.svg"
+    },
+    {
+        "id": "southern",
+        "word": "Südlicher Ozean",
+        "level": 2,
+        "image": "/illustrations/oceans/southern.svg"
+    },
+    {
+        "id": "coast",
+        "word": "Küste",
+        "level": 3,
+        "image": "/illustrations/oceans/coast.svg"
+    },
+    {
+        "id": "bay",
+        "word": "Bucht",
+        "level": 3,
+        "image": "/illustrations/oceans/bay.svg"
+    },
+    {
+        "id": "peninsula",
+        "word": "Halbinsel",
+        "level": 3,
+        "image": "/illustrations/oceans/peninsula.svg"
+    },
+    {
+        "id": "strait",
+        "word": "Meerenge",
+        "level": 3,
+        "image": "/illustrations/oceans/strait.svg"
+    },
+    {
+        "id": "seabed",
+        "word": "Meeresboden",
+        "level": 3,
+        "image": "/illustrations/oceans/seabed.svg"
+    },
+    {
+        "id": "high-tide",
+        "word": "Flut",
+        "level": 4,
+        "image": "/illustrations/oceans/high-tide.svg"
+    },
+    {
+        "id": "low-tide",
+        "word": "Ebbe",
+        "level": 4,
+        "image": "/illustrations/oceans/low-tide.svg"
+    },
+    {
+        "id": "current",
+        "word": "Meeresströmung",
+        "level": 4,
+        "image": "/illustrations/oceans/current.svg"
+    },
+    {
+        "id": "iceberg",
+        "word": "Eisberg",
+        "level": 4,
+        "image": "/illustrations/oceans/iceberg.svg"
+    },
+    {
+        "id": "storm-at-sea",
+        "word": "Seesturm",
+        "level": 4,
+        "image": "/illustrations/oceans/storm-at-sea.svg"
+    },
+    {
+        "id": "coral-reef",
+        "word": "Korallenriff",
+        "level": 5,
+        "image": "/illustrations/oceans/coral-reef.svg"
+    },
+    {
+        "id": "diving",
+        "word": "Tauchen",
+        "level": 5,
+        "image": "/illustrations/oceans/diving.svg"
+    },
+    {
+        "id": "submarine",
+        "word": "U-Boot",
+        "level": 5,
+        "image": "/illustrations/oceans/submarine.svg"
+    },
+    {
+        "id": "marine-pollution",
+        "word": "Meeresverschmutzung",
+        "level": 5,
+        "image": "/illustrations/oceans/marine-pollution.svg"
+    },
+    {
+        "id": "protect-the-ocean",
+        "word": "Das Meer schützen",
+        "level": 5,
+        "image": "/illustrations/oceans/protect-the-ocean.svg"
+    }
+]
