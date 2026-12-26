@@ -1,0 +1,242 @@
+[
+    {
+        "id": "pencil",
+        "word": "Pencil",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "paintbrush",
+        "word": "Paintbrush",
+        "level": 1,
+        "icon": "🖌️"
+    },
+    {
+        "id": "crayon",
+        "word": "Crayon",
+        "level": 1,
+        "image": "/illustrations/art/crayon.svg"
+    },
+    {
+        "id": "paper",
+        "word": "Paper",
+        "level": 1,
+        "icon": "📄"
+    },
+    {
+        "id": "scissors",
+        "word": "Scissors",
+        "level": 1,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "Glue",
+        "level": 1,
+        "image": "/illustrations/art/glue.svg"
+    },
+    {
+        "id": "paint",
+        "word": "Paint",
+        "level": 1,
+        "image": "/illustrations/art/paint.svg"
+    },
+    {
+        "id": "palette",
+        "word": "Palette",
+        "level": 1,
+        "icon": "🎨"
+    },
+    {
+        "id": "draw",
+        "word": "To draw",
+        "level": 2,
+        "image": "/illustrations/art/draw.svg"
+    },
+    {
+        "id": "paint-action",
+        "word": "To paint",
+        "level": 2,
+        "image": "/illustrations/art/paint-action.svg"
+    },
+    {
+        "id": "cut",
+        "word": "To cut",
+        "level": 2,
+        "image": "/illustrations/art/cut.svg"
+    },
+    {
+        "id": "fold",
+        "word": "To fold",
+        "level": 2,
+        "image": "/illustrations/art/fold.svg"
+    },
+    {
+        "id": "colour-in",
+        "word": "To colour in",
+        "level": 2,
+        "image": "/illustrations/art/colour-in.svg"
+    },
+    {
+        "id": "mix-colours",
+        "word": "To mix colours",
+        "level": 2,
+        "image": "/illustrations/art/mix-colours.svg"
+    },
+    {
+        "id": "model-clay",
+        "word": "To model clay",
+        "level": 2,
+        "image": "/illustrations/art/model-clay.svg"
+    },
+    {
+        "id": "print",
+        "word": "To print",
+        "level": 2,
+        "image": "/illustrations/art/print.svg"
+    },
+    {
+        "id": "watercolour",
+        "word": "Watercolour",
+        "level": 3,
+        "image": "/illustrations/art/watercolour.svg"
+    },
+    {
+        "id": "collage",
+        "word": "Collage",
+        "level": 3,
+        "image": "/illustrations/art/collage.svg"
+    },
+    {
+        "id": "origami",
+        "word": "Origami",
+        "level": 3,
+        "image": "/illustrations/art/origami.svg"
+    },
+    {
+        "id": "mosaic",
+        "word": "Mosaic",
+        "level": 3,
+        "image": "/illustrations/art/mosaic.svg"
+    },
+    {
+        "id": "stencil",
+        "word": "Stencil",
+        "level": 3,
+        "image": "/illustrations/art/stencil.svg"
+    },
+    {
+        "id": "shading",
+        "word": "Shading",
+        "level": 3,
+        "image": "/illustrations/art/shading.svg"
+    },
+    {
+        "id": "finger-painting",
+        "word": "Finger painting",
+        "level": 3,
+        "image": "/illustrations/art/finger-painting.svg"
+    },
+    {
+        "id": "sketch",
+        "word": "Sketch",
+        "level": 3,
+        "image": "/illustrations/art/sketch.svg"
+    },
+    {
+        "id": "portrait",
+        "word": "Portrait",
+        "level": 4,
+        "image": "/illustrations/art/portrait.svg"
+    },
+    {
+        "id": "landscape",
+        "word": "Landscape painting",
+        "level": 4,
+        "image": "/illustrations/art/landscape.svg"
+    },
+    {
+        "id": "still-life",
+        "word": "Still life",
+        "level": 4,
+        "image": "/illustrations/art/still-life.svg"
+    },
+    {
+        "id": "sculpture",
+        "word": "Sculpture",
+        "level": 4,
+        "image": "/illustrations/art/sculpture.svg"
+    },
+    {
+        "id": "photograph",
+        "word": "Photograph",
+        "level": 4,
+        "icon": "📷"
+    },
+    {
+        "id": "poster",
+        "word": "Poster",
+        "level": 4,
+        "image": "/illustrations/art/poster.svg"
+    },
+    {
+        "id": "comic",
+        "word": "Comic",
+        "level": 4,
+        "image": "/illustrations/art/comic.svg"
+    },
+    {
+        "id": "ceramics",
+        "word": "Ceramics",
+        "level": 4,
+        "icon": "🏺"
+    },
+    {
+        "id": "artist",
+        "word": "Artist",
+        "level": 5,
+        "icon": "🧑‍🎨"
+    },
+    {
+        "id": "museum",
+        "word": "Art museum",
+        "level": 5,
+        "icon": "🏛️"
+    },
+    {
+        "id": "gallery",
+        "word": "Art gallery",
+        "level": 5,
+        "image": "/illustrations/art/gallery.svg"
+    },
+    {
+        "id": "exhibition",
+        "word": "Exhibition",
+        "level": 5,
+        "image": "/illustrations/art/exhibition.svg"
+    },
+    {
+        "id": "frame",
+        "word": "Frame",
+        "level": 5,
+        "image": "/illustrations/art/frame.svg"
+    },
+    {
+        "id": "canvas",
+        "word": "Canvas",
+        "level": 5,
+        "image": "/illustrations/art/canvas.svg"
+    },
+    {
+        "id": "easel",
+        "word": "Easel",
+        "level": 5,
+        "image": "/illustrations/art/easel.svg"
+    },
+    {
+        "id": "pattern",
+        "word": "Pattern",
+        "level": 5,
+        "image": "/illustrations/art/pattern.svg"
+    }
+]

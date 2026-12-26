@@ -1,0 +1,182 @@
+[
+    {
+        "id": "music",
+        "word": "Music",
+        "level": 1,
+        "icon": "🎵"
+    },
+    {
+        "id": "song",
+        "word": "Song",
+        "level": 1,
+        "icon": "🎶"
+    },
+    {
+        "id": "singing",
+        "word": "Singing",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "sound",
+        "word": "Sound",
+        "level": 1,
+        "icon": "🔊"
+    },
+    {
+        "id": "silence",
+        "word": "Silence",
+        "level": 1,
+        "icon": "🔇"
+    },
+    {
+        "id": "dance",
+        "word": "Dance",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "rhythm",
+        "word": "Rhythm",
+        "level": 2,
+        "image": "/illustrations/music/rhythm.svg"
+    },
+    {
+        "id": "melody",
+        "word": "Melody",
+        "level": 2,
+        "image": "/illustrations/music/melody.svg"
+    },
+    {
+        "id": "beat",
+        "word": "Beat",
+        "level": 2,
+        "image": "/illustrations/music/beat.svg"
+    },
+    {
+        "id": "tempo",
+        "word": "Tempo",
+        "level": 2,
+        "image": "/illustrations/music/tempo.svg"
+    },
+    {
+        "id": "loud",
+        "word": "Loud",
+        "level": 2,
+        "image": "/illustrations/music/loud.svg"
+    },
+    {
+        "id": "soft",
+        "word": "Soft",
+        "level": 2,
+        "image": "/illustrations/music/soft.svg"
+    },
+    {
+        "id": "note",
+        "word": "Musical note",
+        "level": 3,
+        "image": "/illustrations/music/note.svg"
+    },
+    {
+        "id": "staff",
+        "word": "Staff",
+        "level": 3,
+        "image": "/illustrations/music/staff.svg"
+    },
+    {
+        "id": "treble-clef",
+        "word": "Treble clef",
+        "level": 3,
+        "image": "/illustrations/music/treble-clef.svg"
+    },
+    {
+        "id": "bass-clef",
+        "word": "Bass clef",
+        "level": 3,
+        "image": "/illustrations/music/bass-clef.svg"
+    },
+    {
+        "id": "rest",
+        "word": "Musical rest",
+        "level": 3,
+        "image": "/illustrations/music/rest.svg"
+    },
+    {
+        "id": "chord",
+        "word": "Chord",
+        "level": 3,
+        "image": "/illustrations/music/chord.svg"
+    },
+    {
+        "id": "classical",
+        "word": "Classical music",
+        "level": 4,
+        "icon": "🎻"
+    },
+    {
+        "id": "rock",
+        "word": "Rock music",
+        "level": 4,
+        "icon": "🎸"
+    },
+    {
+        "id": "jazz",
+        "word": "Jazz",
+        "level": 4,
+        "icon": "🎷"
+    },
+    {
+        "id": "pop",
+        "word": "Pop music",
+        "level": 4,
+        "image": "/illustrations/music/pop.svg"
+    },
+    {
+        "id": "folk",
+        "word": "Folk music",
+        "level": 4,
+        "icon": "🪗"
+    },
+    {
+        "id": "hip-hop",
+        "word": "Hip-hop",
+        "level": 4,
+        "icon": "🎧"
+    },
+    {
+        "id": "concert",
+        "word": "Concert",
+        "level": 5,
+        "image": "/illustrations/music/concert.svg"
+    },
+    {
+        "id": "orchestra",
+        "word": "Orchestra",
+        "level": 5,
+        "image": "/illustrations/music/orchestra.svg"
+    },
+    {
+        "id": "choir",
+        "word": "Choir",
+        "level": 5,
+        "image": "/illustrations/music/choir.svg"
+    },
+    {
+        "id": "conductor",
+        "word": "Conductor",
+        "level": 5,
+        "image": "/illustrations/music/conductor.svg"
+    },
+    {
+        "id": "composer",
+        "word": "Composer",
+        "level": 5,
+        "image": "/illustrations/music/composer.svg"
+    },
+    {
+        "id": "score",
+        "word": "Musical score",
+        "level": 5,
+        "image": "/illustrations/music/score.svg"
+    }
+]

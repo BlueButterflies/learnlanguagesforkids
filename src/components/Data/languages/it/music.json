@@ -1,0 +1,182 @@
+[
+    {
+        "id": "music",
+        "word": "Musica",
+        "level": 1,
+        "icon": "🎵"
+    },
+    {
+        "id": "song",
+        "word": "Canzone",
+        "level": 1,
+        "icon": "🎶"
+    },
+    {
+        "id": "singing",
+        "word": "Canto",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "sound",
+        "word": "Suono",
+        "level": 1,
+        "icon": "🔊"
+    },
+    {
+        "id": "silence",
+        "word": "Silenzio",
+        "level": 1,
+        "icon": "🔇"
+    },
+    {
+        "id": "dance",
+        "word": "Danza",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "rhythm",
+        "word": "Ritmo",
+        "level": 2,
+        "image": "/illustrations/music/rhythm.svg"
+    },
+    {
+        "id": "melody",
+        "word": "Melodia",
+        "level": 2,
+        "image": "/illustrations/music/melody.svg"
+    },
+    {
+        "id": "beat",
+        "word": "Pulsazione",
+        "level": 2,
+        "image": "/illustrations/music/beat.svg"
+    },
+    {
+        "id": "tempo",
+        "word": "Tempo",
+        "level": 2,
+        "image": "/illustrations/music/tempo.svg"
+    },
+    {
+        "id": "loud",
+        "word": "Forte",
+        "level": 2,
+        "image": "/illustrations/music/loud.svg"
+    },
+    {
+        "id": "soft",
+        "word": "Piano",
+        "level": 2,
+        "image": "/illustrations/music/soft.svg"
+    },
+    {
+        "id": "note",
+        "word": "Nota musicale",
+        "level": 3,
+        "image": "/illustrations/music/note.svg"
+    },
+    {
+        "id": "staff",
+        "word": "Pentagramma",
+        "level": 3,
+        "image": "/illustrations/music/staff.svg"
+    },
+    {
+        "id": "treble-clef",
+        "word": "Chiave di violino",
+        "level": 3,
+        "image": "/illustrations/music/treble-clef.svg"
+    },
+    {
+        "id": "bass-clef",
+        "word": "Chiave di basso",
+        "level": 3,
+        "image": "/illustrations/music/bass-clef.svg"
+    },
+    {
+        "id": "rest",
+        "word": "Pausa musicale",
+        "level": 3,
+        "image": "/illustrations/music/rest.svg"
+    },
+    {
+        "id": "chord",
+        "word": "Accordo",
+        "level": 3,
+        "image": "/illustrations/music/chord.svg"
+    },
+    {
+        "id": "classical",
+        "word": "Musica classica",
+        "level": 4,
+        "icon": "🎻"
+    },
+    {
+        "id": "rock",
+        "word": "Musica rock",
+        "level": 4,
+        "icon": "🎸"
+    },
+    {
+        "id": "jazz",
+        "word": "Jazz",
+        "level": 4,
+        "icon": "🎷"
+    },
+    {
+        "id": "pop",
+        "word": "Musica pop",
+        "level": 4,
+        "image": "/illustrations/music/pop.svg"
+    },
+    {
+        "id": "folk",
+        "word": "Musica popolare",
+        "level": 4,
+        "icon": "🪗"
+    },
+    {
+        "id": "hip-hop",
+        "word": "Hip hop",
+        "level": 4,
+        "icon": "🎧"
+    },
+    {
+        "id": "concert",
+        "word": "Concerto",
+        "level": 5,
+        "image": "/illustrations/music/concert.svg"
+    },
+    {
+        "id": "orchestra",
+        "word": "Orchestra",
+        "level": 5,
+        "image": "/illustrations/music/orchestra.svg"
+    },
+    {
+        "id": "choir",
+        "word": "Coro",
+        "level": 5,
+        "image": "/illustrations/music/choir.svg"
+    },
+    {
+        "id": "conductor",
+        "word": "Direttore d’orchestra",
+        "level": 5,
+        "image": "/illustrations/music/conductor.svg"
+    },
+    {
+        "id": "composer",
+        "word": "Compositore",
+        "level": 5,
+        "image": "/illustrations/music/composer.svg"
+    },
+    {
+        "id": "score",
+        "word": "Partitura",
+        "level": 5,
+        "image": "/illustrations/music/score.svg"
+    }
+]

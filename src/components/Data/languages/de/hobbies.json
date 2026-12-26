@@ -1,0 +1,302 @@
+[
+    {
+        "id": "reading",
+        "word": "Lesen",
+        "level": 1,
+        "icon": "📚"
+    },
+    {
+        "id": "drawing",
+        "word": "Zeichnen",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "singing",
+        "word": "Singen",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dancing",
+        "word": "Tanzen",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "playing",
+        "word": "Spielen",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "cycling",
+        "word": "Radfahren",
+        "level": 1,
+        "icon": "🚲"
+    },
+    {
+        "id": "painting",
+        "word": "Malen",
+        "level": 2,
+        "icon": "🎨"
+    },
+    {
+        "id": "cooking",
+        "word": "Kochen",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "baking",
+        "word": "Backen",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "photography",
+        "word": "Fotografieren",
+        "level": 2,
+        "icon": "📷"
+    },
+    {
+        "id": "puzzles",
+        "word": "Puzzeln",
+        "level": 2,
+        "icon": "🧩"
+    },
+    {
+        "id": "board-games",
+        "word": "Brettspiele",
+        "level": 2,
+        "icon": "🎲"
+    },
+    {
+        "id": "video-games",
+        "word": "Videospiele",
+        "level": 2,
+        "icon": "🎮"
+    },
+    {
+        "id": "knitting",
+        "word": "Stricken",
+        "level": 2,
+        "icon": "🧶"
+    },
+    {
+        "id": "gardening",
+        "word": "Gärtnern",
+        "level": 3,
+        "icon": "🪴"
+    },
+    {
+        "id": "hiking",
+        "word": "Wandern",
+        "level": 3,
+        "icon": "🥾"
+    },
+    {
+        "id": "camping",
+        "word": "Campen",
+        "level": 3,
+        "icon": "⛺"
+    },
+    {
+        "id": "fishing",
+        "word": "Angeln",
+        "level": 3,
+        "icon": "🎣"
+    },
+    {
+        "id": "swimming",
+        "word": "Schwimmen",
+        "level": 3,
+        "icon": "🏊"
+    },
+    {
+        "id": "skating",
+        "word": "Schlittschuhlaufen",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "kite-flying",
+        "word": "Drachensteigen",
+        "level": 3,
+        "icon": "🪁"
+    },
+    {
+        "id": "skateboarding",
+        "word": "Skateboardfahren",
+        "level": 3,
+        "icon": "🛹"
+    },
+    {
+        "id": "horse-riding",
+        "word": "Reiten",
+        "level": 3,
+        "icon": "🏇"
+    },
+    {
+        "id": "surfing",
+        "word": "Surfen",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "origami",
+        "word": "Origami",
+        "level": 4,
+        "image": "/illustrations/hobbies/origami.svg"
+    },
+    {
+        "id": "sewing",
+        "word": "Nähen",
+        "level": 4,
+        "icon": "🪡"
+    },
+    {
+        "id": "embroidery",
+        "word": "Sticken",
+        "level": 4,
+        "image": "/illustrations/hobbies/embroidery.svg"
+    },
+    {
+        "id": "pottery",
+        "word": "Töpfern",
+        "level": 4,
+        "image": "/illustrations/hobbies/pottery.svg"
+    },
+    {
+        "id": "woodworking",
+        "word": "Holzbearbeitung",
+        "level": 4,
+        "icon": "🪚"
+    },
+    {
+        "id": "jewelry-making",
+        "word": "Schmuckherstellung",
+        "level": 4,
+        "image": "/illustrations/hobbies/jewelry-making.svg"
+    },
+    {
+        "id": "stamp-collecting",
+        "word": "Briefmarkensammeln",
+        "level": 4,
+        "image": "/illustrations/hobbies/stamp-collecting.svg"
+    },
+    {
+        "id": "coin-collecting",
+        "word": "Münzensammeln",
+        "level": 4,
+        "icon": "🪙"
+    },
+    {
+        "id": "shell-collecting",
+        "word": "Muschelsammeln",
+        "level": 4,
+        "icon": "🐚"
+    },
+    {
+        "id": "model-building",
+        "word": "Modellbau",
+        "level": 4,
+        "image": "/illustrations/hobbies/model-building.svg"
+    },
+    {
+        "id": "chess",
+        "word": "Schach",
+        "level": 4,
+        "icon": "♟️"
+    },
+    {
+        "id": "card-games",
+        "word": "Kartenspiele",
+        "level": 4,
+        "icon": "🃏"
+    },
+    {
+        "id": "stargazing",
+        "word": "Sternebeobachtung",
+        "level": 5,
+        "icon": "🔭"
+    },
+    {
+        "id": "birdwatching",
+        "word": "Vogelbeobachtung",
+        "level": 5,
+        "image": "/illustrations/hobbies/birdwatching.svg"
+    },
+    {
+        "id": "writing-stories",
+        "word": "Geschichten schreiben",
+        "level": 5,
+        "icon": "📝"
+    },
+    {
+        "id": "calligraphy",
+        "word": "Kalligrafie",
+        "level": 5,
+        "image": "/illustrations/hobbies/calligraphy.svg"
+    },
+    {
+        "id": "acting",
+        "word": "Schauspiel",
+        "level": 5,
+        "icon": "🎭"
+    },
+    {
+        "id": "magic-tricks",
+        "word": "Zaubertricks",
+        "level": 5,
+        "icon": "🪄"
+    },
+    {
+        "id": "juggling",
+        "word": "Jonglieren",
+        "level": 5,
+        "icon": "🤹"
+    },
+    {
+        "id": "yoga",
+        "word": "Yoga",
+        "level": 5,
+        "icon": "🧘"
+    },
+    {
+        "id": "learning-languages",
+        "word": "Sprachen lernen",
+        "level": 5,
+        "image": "/illustrations/hobbies/learning-languages.svg"
+    },
+    {
+        "id": "traveling",
+        "word": "Reisen",
+        "level": 5,
+        "icon": "🧳"
+    },
+    {
+        "id": "filmmaking",
+        "word": "Filmemachen",
+        "level": 5,
+        "icon": "🎬"
+    },
+    {
+        "id": "robotics",
+        "word": "Robotik",
+        "level": 5,
+        "icon": "🤖"
+    },
+    {
+        "id": "coding",
+        "word": "Programmieren",
+        "level": 5,
+        "image": "/illustrations/hobbies/coding.svg"
+    },
+    {
+        "id": "flower-arranging",
+        "word": "Blumenarrangieren",
+        "level": 5,
+        "icon": "💐"
+    }
+]

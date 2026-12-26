@@ -1,0 +1,242 @@
+[
+    {
+        "id": "pencil",
+        "word": "Matita",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "paintbrush",
+        "word": "Pennello",
+        "level": 1,
+        "icon": "🖌️"
+    },
+    {
+        "id": "crayon",
+        "word": "Pastello a cera",
+        "level": 1,
+        "image": "/illustrations/art/crayon.svg"
+    },
+    {
+        "id": "paper",
+        "word": "Carta",
+        "level": 1,
+        "icon": "📄"
+    },
+    {
+        "id": "scissors",
+        "word": "Forbici",
+        "level": 1,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "Colla",
+        "level": 1,
+        "image": "/illustrations/art/glue.svg"
+    },
+    {
+        "id": "paint",
+        "word": "Pittura",
+        "level": 1,
+        "image": "/illustrations/art/paint.svg"
+    },
+    {
+        "id": "palette",
+        "word": "Tavolozza",
+        "level": 1,
+        "icon": "🎨"
+    },
+    {
+        "id": "draw",
+        "word": "Disegnare",
+        "level": 2,
+        "image": "/illustrations/art/draw.svg"
+    },
+    {
+        "id": "paint-action",
+        "word": "Dipingere",
+        "level": 2,
+        "image": "/illustrations/art/paint-action.svg"
+    },
+    {
+        "id": "cut",
+        "word": "Tagliare",
+        "level": 2,
+        "image": "/illustrations/art/cut.svg"
+    },
+    {
+        "id": "fold",
+        "word": "Piegare",
+        "level": 2,
+        "image": "/illustrations/art/fold.svg"
+    },
+    {
+        "id": "colour-in",
+        "word": "Colorare",
+        "level": 2,
+        "image": "/illustrations/art/colour-in.svg"
+    },
+    {
+        "id": "mix-colours",
+        "word": "Mescolare i colori",
+        "level": 2,
+        "image": "/illustrations/art/mix-colours.svg"
+    },
+    {
+        "id": "model-clay",
+        "word": "Modellare la creta",
+        "level": 2,
+        "image": "/illustrations/art/model-clay.svg"
+    },
+    {
+        "id": "print",
+        "word": "Stampare",
+        "level": 2,
+        "image": "/illustrations/art/print.svg"
+    },
+    {
+        "id": "watercolour",
+        "word": "Acquerello",
+        "level": 3,
+        "image": "/illustrations/art/watercolour.svg"
+    },
+    {
+        "id": "collage",
+        "word": "Collage",
+        "level": 3,
+        "image": "/illustrations/art/collage.svg"
+    },
+    {
+        "id": "origami",
+        "word": "Origami",
+        "level": 3,
+        "image": "/illustrations/art/origami.svg"
+    },
+    {
+        "id": "mosaic",
+        "word": "Mosaico",
+        "level": 3,
+        "image": "/illustrations/art/mosaic.svg"
+    },
+    {
+        "id": "stencil",
+        "word": "Stencil",
+        "level": 3,
+        "image": "/illustrations/art/stencil.svg"
+    },
+    {
+        "id": "shading",
+        "word": "Ombreggiatura",
+        "level": 3,
+        "image": "/illustrations/art/shading.svg"
+    },
+    {
+        "id": "finger-painting",
+        "word": "Pittura con le dita",
+        "level": 3,
+        "image": "/illustrations/art/finger-painting.svg"
+    },
+    {
+        "id": "sketch",
+        "word": "Schizzo",
+        "level": 3,
+        "image": "/illustrations/art/sketch.svg"
+    },
+    {
+        "id": "portrait",
+        "word": "Ritratto",
+        "level": 4,
+        "image": "/illustrations/art/portrait.svg"
+    },
+    {
+        "id": "landscape",
+        "word": "Paesaggio",
+        "level": 4,
+        "image": "/illustrations/art/landscape.svg"
+    },
+    {
+        "id": "still-life",
+        "word": "Natura morta",
+        "level": 4,
+        "image": "/illustrations/art/still-life.svg"
+    },
+    {
+        "id": "sculpture",
+        "word": "Scultura",
+        "level": 4,
+        "image": "/illustrations/art/sculpture.svg"
+    },
+    {
+        "id": "photograph",
+        "word": "Fotografia",
+        "level": 4,
+        "icon": "📷"
+    },
+    {
+        "id": "poster",
+        "word": "Manifesto",
+        "level": 4,
+        "image": "/illustrations/art/poster.svg"
+    },
+    {
+        "id": "comic",
+        "word": "Fumetto",
+        "level": 4,
+        "image": "/illustrations/art/comic.svg"
+    },
+    {
+        "id": "ceramics",
+        "word": "Ceramica",
+        "level": 4,
+        "icon": "🏺"
+    },
+    {
+        "id": "artist",
+        "word": "Artista",
+        "level": 5,
+        "icon": "🧑‍🎨"
+    },
+    {
+        "id": "museum",
+        "word": "Museo d'arte",
+        "level": 5,
+        "icon": "🏛️"
+    },
+    {
+        "id": "gallery",
+        "word": "Galleria d'arte",
+        "level": 5,
+        "image": "/illustrations/art/gallery.svg"
+    },
+    {
+        "id": "exhibition",
+        "word": "Mostra",
+        "level": 5,
+        "image": "/illustrations/art/exhibition.svg"
+    },
+    {
+        "id": "frame",
+        "word": "Cornice",
+        "level": 5,
+        "image": "/illustrations/art/frame.svg"
+    },
+    {
+        "id": "canvas",
+        "word": "Tela",
+        "level": 5,
+        "image": "/illustrations/art/canvas.svg"
+    },
+    {
+        "id": "easel",
+        "word": "Cavalletto",
+        "level": 5,
+        "image": "/illustrations/art/easel.svg"
+    },
+    {
+        "id": "pattern",
+        "word": "Motivo decorativo",
+        "level": 5,
+        "image": "/illustrations/art/pattern.svg"
+    }
+]

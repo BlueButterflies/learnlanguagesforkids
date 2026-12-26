@@ -1,0 +1,242 @@
+[
+    {
+        "id": "pencil",
+        "word": "Молив",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "paintbrush",
+        "word": "Четка за рисуване",
+        "level": 1,
+        "icon": "🖌️"
+    },
+    {
+        "id": "crayon",
+        "word": "Пастел",
+        "level": 1,
+        "image": "/illustrations/art/crayon.svg"
+    },
+    {
+        "id": "paper",
+        "word": "Хартия",
+        "level": 1,
+        "icon": "📄"
+    },
+    {
+        "id": "scissors",
+        "word": "Ножица",
+        "level": 1,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "Лепило",
+        "level": 1,
+        "image": "/illustrations/art/glue.svg"
+    },
+    {
+        "id": "paint",
+        "word": "Боя",
+        "level": 1,
+        "image": "/illustrations/art/paint.svg"
+    },
+    {
+        "id": "palette",
+        "word": "Палитра",
+        "level": 1,
+        "icon": "🎨"
+    },
+    {
+        "id": "draw",
+        "word": "Рисувам",
+        "level": 2,
+        "image": "/illustrations/art/draw.svg"
+    },
+    {
+        "id": "paint-action",
+        "word": "Рисувам с бои",
+        "level": 2,
+        "image": "/illustrations/art/paint-action.svg"
+    },
+    {
+        "id": "cut",
+        "word": "Режа",
+        "level": 2,
+        "image": "/illustrations/art/cut.svg"
+    },
+    {
+        "id": "fold",
+        "word": "Сгъвам",
+        "level": 2,
+        "image": "/illustrations/art/fold.svg"
+    },
+    {
+        "id": "colour-in",
+        "word": "Оцветявам",
+        "level": 2,
+        "image": "/illustrations/art/colour-in.svg"
+    },
+    {
+        "id": "mix-colours",
+        "word": "Смесвам цветове",
+        "level": 2,
+        "image": "/illustrations/art/mix-colours.svg"
+    },
+    {
+        "id": "model-clay",
+        "word": "Моделирам глина",
+        "level": 2,
+        "image": "/illustrations/art/model-clay.svg"
+    },
+    {
+        "id": "print",
+        "word": "Отпечатвам",
+        "level": 2,
+        "image": "/illustrations/art/print.svg"
+    },
+    {
+        "id": "watercolour",
+        "word": "Акварел",
+        "level": 3,
+        "image": "/illustrations/art/watercolour.svg"
+    },
+    {
+        "id": "collage",
+        "word": "Колаж",
+        "level": 3,
+        "image": "/illustrations/art/collage.svg"
+    },
+    {
+        "id": "origami",
+        "word": "Оригами",
+        "level": 3,
+        "image": "/illustrations/art/origami.svg"
+    },
+    {
+        "id": "mosaic",
+        "word": "Мозайка",
+        "level": 3,
+        "image": "/illustrations/art/mosaic.svg"
+    },
+    {
+        "id": "stencil",
+        "word": "Шаблон",
+        "level": 3,
+        "image": "/illustrations/art/stencil.svg"
+    },
+    {
+        "id": "shading",
+        "word": "Щриховане",
+        "level": 3,
+        "image": "/illustrations/art/shading.svg"
+    },
+    {
+        "id": "finger-painting",
+        "word": "Рисуване с пръсти",
+        "level": 3,
+        "image": "/illustrations/art/finger-painting.svg"
+    },
+    {
+        "id": "sketch",
+        "word": "Скица",
+        "level": 3,
+        "image": "/illustrations/art/sketch.svg"
+    },
+    {
+        "id": "portrait",
+        "word": "Портрет",
+        "level": 4,
+        "image": "/illustrations/art/portrait.svg"
+    },
+    {
+        "id": "landscape",
+        "word": "Пейзаж",
+        "level": 4,
+        "image": "/illustrations/art/landscape.svg"
+    },
+    {
+        "id": "still-life",
+        "word": "Натюрморт",
+        "level": 4,
+        "image": "/illustrations/art/still-life.svg"
+    },
+    {
+        "id": "sculpture",
+        "word": "Скулптура",
+        "level": 4,
+        "image": "/illustrations/art/sculpture.svg"
+    },
+    {
+        "id": "photograph",
+        "word": "Снимка",
+        "level": 4,
+        "icon": "📷"
+    },
+    {
+        "id": "poster",
+        "word": "Плакат",
+        "level": 4,
+        "image": "/illustrations/art/poster.svg"
+    },
+    {
+        "id": "comic",
+        "word": "Комикс",
+        "level": 4,
+        "image": "/illustrations/art/comic.svg"
+    },
+    {
+        "id": "ceramics",
+        "word": "Керамика",
+        "level": 4,
+        "icon": "🏺"
+    },
+    {
+        "id": "artist",
+        "word": "Художник",
+        "level": 5,
+        "icon": "🧑‍🎨"
+    },
+    {
+        "id": "museum",
+        "word": "Музей на изкуството",
+        "level": 5,
+        "icon": "🏛️"
+    },
+    {
+        "id": "gallery",
+        "word": "Художествена галерия",
+        "level": 5,
+        "image": "/illustrations/art/gallery.svg"
+    },
+    {
+        "id": "exhibition",
+        "word": "Изложба",
+        "level": 5,
+        "image": "/illustrations/art/exhibition.svg"
+    },
+    {
+        "id": "frame",
+        "word": "Рамка",
+        "level": 5,
+        "image": "/illustrations/art/frame.svg"
+    },
+    {
+        "id": "canvas",
+        "word": "Платно",
+        "level": 5,
+        "image": "/illustrations/art/canvas.svg"
+    },
+    {
+        "id": "easel",
+        "word": "Статив",
+        "level": 5,
+        "image": "/illustrations/art/easel.svg"
+    },
+    {
+        "id": "pattern",
+        "word": "Десен",
+        "level": 5,
+        "image": "/illustrations/art/pattern.svg"
+    }
+]

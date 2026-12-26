@@ -1,0 +1,302 @@
+[
+    {
+        "id": "football",
+        "word": "Футбол",
+        "level": 1,
+        "icon": "⚽"
+    },
+    {
+        "id": "basketball",
+        "word": "Баскетбол",
+        "level": 1,
+        "icon": "🏀"
+    },
+    {
+        "id": "tennis",
+        "word": "Тенис",
+        "level": 1,
+        "icon": "🎾"
+    },
+    {
+        "id": "swimming",
+        "word": "Плуване",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "running",
+        "word": "Бягане",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "cycling",
+        "word": "Колоездене",
+        "level": 1,
+        "icon": "🚴"
+    },
+    {
+        "id": "volleyball",
+        "word": "Волейбол",
+        "level": 2,
+        "icon": "🏐"
+    },
+    {
+        "id": "baseball",
+        "word": "Бейзбол",
+        "level": 2,
+        "icon": "⚾"
+    },
+    {
+        "id": "handball",
+        "word": "Хандбал",
+        "level": 2,
+        "icon": "🤾"
+    },
+    {
+        "id": "badminton",
+        "word": "Бадминтон",
+        "level": 2,
+        "icon": "🏸"
+    },
+    {
+        "id": "table-tennis",
+        "word": "Тенис на маса",
+        "level": 2,
+        "icon": "🏓"
+    },
+    {
+        "id": "hockey",
+        "word": "Хокей на трева",
+        "level": 2,
+        "icon": "🏑"
+    },
+    {
+        "id": "boxing",
+        "word": "Бокс",
+        "level": 2,
+        "icon": "🥊"
+    },
+    {
+        "id": "gymnastics",
+        "word": "Гимнастика",
+        "level": 2,
+        "icon": "🤸"
+    },
+    {
+        "id": "skiing",
+        "word": "Каране на ски",
+        "level": 3,
+        "icon": "⛷️"
+    },
+    {
+        "id": "snowboarding",
+        "word": "Сноуборд",
+        "level": 3,
+        "icon": "🏂"
+    },
+    {
+        "id": "skating",
+        "word": "Кънки на лед",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "surfing",
+        "word": "Сърф",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "rowing",
+        "word": "Гребане",
+        "level": 3,
+        "icon": "🚣"
+    },
+    {
+        "id": "climbing",
+        "word": "Катерене",
+        "level": 3,
+        "icon": "🧗"
+    },
+    {
+        "id": "archery",
+        "word": "Стрелба с лък",
+        "level": 3,
+        "icon": "🏹"
+    },
+    {
+        "id": "fencing",
+        "word": "Фехтовка",
+        "level": 3,
+        "icon": "🤺"
+    },
+    {
+        "id": "weightlifting",
+        "word": "Вдигане на тежести",
+        "level": 3,
+        "icon": "🏋️"
+    },
+    {
+        "id": "golf",
+        "word": "Голф",
+        "level": 3,
+        "icon": "🏌️"
+    },
+    {
+        "id": "helmet",
+        "word": "Каска",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "medal",
+        "word": "Медал",
+        "level": 4,
+        "icon": "🏅"
+    },
+    {
+        "id": "trophy",
+        "word": "Купа",
+        "level": 4,
+        "icon": "🏆"
+    },
+    {
+        "id": "whistle",
+        "word": "Свирка",
+        "level": 4,
+        "image": "/illustrations/sports/whistle.svg"
+    },
+    {
+        "id": "net",
+        "word": "Мрежа",
+        "level": 4,
+        "image": "/illustrations/sports/net.svg"
+    },
+    {
+        "id": "racket",
+        "word": "Ракета",
+        "level": 4,
+        "image": "/illustrations/sports/racket.svg"
+    },
+    {
+        "id": "skis",
+        "word": "Ски",
+        "level": 4,
+        "icon": "🎿"
+    },
+    {
+        "id": "skateboard",
+        "word": "Скейтборд",
+        "level": 4,
+        "icon": "🛹"
+    },
+    {
+        "id": "roller-skate",
+        "word": "Ролкова кънка",
+        "level": 4,
+        "icon": "🛼"
+    },
+    {
+        "id": "boxing-glove",
+        "word": "Боксова ръкавица",
+        "level": 4,
+        "image": "/illustrations/sports/boxing-glove.svg"
+    },
+    {
+        "id": "running-shoe",
+        "word": "Маратонка",
+        "level": 4,
+        "icon": "👟"
+    },
+    {
+        "id": "stopwatch",
+        "word": "Хронометър",
+        "level": 4,
+        "icon": "⏱️"
+    },
+    {
+        "id": "jump",
+        "word": "Скачам",
+        "level": 5,
+        "image": "/illustrations/sports/jump.svg"
+    },
+    {
+        "id": "kick",
+        "word": "Ритам топката",
+        "level": 5,
+        "image": "/illustrations/sports/kick.svg"
+    },
+    {
+        "id": "throw",
+        "word": "Хвърлям топката",
+        "level": 5,
+        "image": "/illustrations/sports/throw.svg"
+    },
+    {
+        "id": "catch",
+        "word": "Хващам топката",
+        "level": 5,
+        "image": "/illustrations/sports/catch.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Разтягам се",
+        "level": 5,
+        "image": "/illustrations/sports/stretch.svg"
+    },
+    {
+        "id": "warm-up",
+        "word": "Загрявам",
+        "level": 5,
+        "image": "/illustrations/sports/warm-up.svg"
+    },
+    {
+        "id": "score",
+        "word": "Вкарвам гол",
+        "level": 5,
+        "image": "/illustrations/sports/score.svg"
+    },
+    {
+        "id": "win",
+        "word": "Печеля",
+        "level": 5,
+        "image": "/illustrations/sports/win.svg"
+    },
+    {
+        "id": "lose",
+        "word": "Губя",
+        "level": 5,
+        "image": "/illustrations/sports/lose.svg"
+    },
+    {
+        "id": "cheer",
+        "word": "Подкрепям отбора",
+        "level": 5,
+        "icon": "📣"
+    },
+    {
+        "id": "team",
+        "word": "Отбор",
+        "level": 5,
+        "image": "/illustrations/sports/team.svg"
+    },
+    {
+        "id": "referee",
+        "word": "Съдия",
+        "level": 5,
+        "image": "/illustrations/sports/referee.svg"
+    },
+    {
+        "id": "finish-line",
+        "word": "Финална линия",
+        "level": 5,
+        "icon": "🏁"
+    },
+    {
+        "id": "drink-water",
+        "word": "Пия вода",
+        "level": 5,
+        "image": "/illustrations/sports/drink-water.svg"
+    }
+]

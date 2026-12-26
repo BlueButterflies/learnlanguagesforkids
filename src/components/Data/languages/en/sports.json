@@ -1,0 +1,302 @@
+[
+    {
+        "id": "football",
+        "word": "Football",
+        "level": 1,
+        "icon": "⚽"
+    },
+    {
+        "id": "basketball",
+        "word": "Basketball",
+        "level": 1,
+        "icon": "🏀"
+    },
+    {
+        "id": "tennis",
+        "word": "Tennis",
+        "level": 1,
+        "icon": "🎾"
+    },
+    {
+        "id": "swimming",
+        "word": "Swimming",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "running",
+        "word": "Running",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "cycling",
+        "word": "Cycling",
+        "level": 1,
+        "icon": "🚴"
+    },
+    {
+        "id": "volleyball",
+        "word": "Volleyball",
+        "level": 2,
+        "icon": "🏐"
+    },
+    {
+        "id": "baseball",
+        "word": "Baseball",
+        "level": 2,
+        "icon": "⚾"
+    },
+    {
+        "id": "handball",
+        "word": "Handball",
+        "level": 2,
+        "icon": "🤾"
+    },
+    {
+        "id": "badminton",
+        "word": "Badminton",
+        "level": 2,
+        "icon": "🏸"
+    },
+    {
+        "id": "table-tennis",
+        "word": "Table tennis",
+        "level": 2,
+        "icon": "🏓"
+    },
+    {
+        "id": "hockey",
+        "word": "Field hockey",
+        "level": 2,
+        "icon": "🏑"
+    },
+    {
+        "id": "boxing",
+        "word": "Boxing",
+        "level": 2,
+        "icon": "🥊"
+    },
+    {
+        "id": "gymnastics",
+        "word": "Gymnastics",
+        "level": 2,
+        "icon": "🤸"
+    },
+    {
+        "id": "skiing",
+        "word": "Skiing",
+        "level": 3,
+        "icon": "⛷️"
+    },
+    {
+        "id": "snowboarding",
+        "word": "Snowboarding",
+        "level": 3,
+        "icon": "🏂"
+    },
+    {
+        "id": "skating",
+        "word": "Ice skating",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "surfing",
+        "word": "Surfing",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "rowing",
+        "word": "Rowing",
+        "level": 3,
+        "icon": "🚣"
+    },
+    {
+        "id": "climbing",
+        "word": "Climbing",
+        "level": 3,
+        "icon": "🧗"
+    },
+    {
+        "id": "archery",
+        "word": "Archery",
+        "level": 3,
+        "icon": "🏹"
+    },
+    {
+        "id": "fencing",
+        "word": "Fencing",
+        "level": 3,
+        "icon": "🤺"
+    },
+    {
+        "id": "weightlifting",
+        "word": "Weightlifting",
+        "level": 3,
+        "icon": "🏋️"
+    },
+    {
+        "id": "golf",
+        "word": "Golf",
+        "level": 3,
+        "icon": "🏌️"
+    },
+    {
+        "id": "helmet",
+        "word": "Helmet",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "medal",
+        "word": "Medal",
+        "level": 4,
+        "icon": "🏅"
+    },
+    {
+        "id": "trophy",
+        "word": "Trophy",
+        "level": 4,
+        "icon": "🏆"
+    },
+    {
+        "id": "whistle",
+        "word": "Whistle",
+        "level": 4,
+        "image": "/illustrations/sports/whistle.svg"
+    },
+    {
+        "id": "net",
+        "word": "Net",
+        "level": 4,
+        "image": "/illustrations/sports/net.svg"
+    },
+    {
+        "id": "racket",
+        "word": "Racket",
+        "level": 4,
+        "image": "/illustrations/sports/racket.svg"
+    },
+    {
+        "id": "skis",
+        "word": "Skis",
+        "level": 4,
+        "icon": "🎿"
+    },
+    {
+        "id": "skateboard",
+        "word": "Skateboard",
+        "level": 4,
+        "icon": "🛹"
+    },
+    {
+        "id": "roller-skate",
+        "word": "Roller skate",
+        "level": 4,
+        "icon": "🛼"
+    },
+    {
+        "id": "boxing-glove",
+        "word": "Boxing glove",
+        "level": 4,
+        "image": "/illustrations/sports/boxing-glove.svg"
+    },
+    {
+        "id": "running-shoe",
+        "word": "Running shoe",
+        "level": 4,
+        "icon": "👟"
+    },
+    {
+        "id": "stopwatch",
+        "word": "Stopwatch",
+        "level": 4,
+        "icon": "⏱️"
+    },
+    {
+        "id": "jump",
+        "word": "Jump",
+        "level": 5,
+        "image": "/illustrations/sports/jump.svg"
+    },
+    {
+        "id": "kick",
+        "word": "Kick the ball",
+        "level": 5,
+        "image": "/illustrations/sports/kick.svg"
+    },
+    {
+        "id": "throw",
+        "word": "Throw the ball",
+        "level": 5,
+        "image": "/illustrations/sports/throw.svg"
+    },
+    {
+        "id": "catch",
+        "word": "Catch the ball",
+        "level": 5,
+        "image": "/illustrations/sports/catch.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Stretch",
+        "level": 5,
+        "image": "/illustrations/sports/stretch.svg"
+    },
+    {
+        "id": "warm-up",
+        "word": "Warm up",
+        "level": 5,
+        "image": "/illustrations/sports/warm-up.svg"
+    },
+    {
+        "id": "score",
+        "word": "Score a goal",
+        "level": 5,
+        "image": "/illustrations/sports/score.svg"
+    },
+    {
+        "id": "win",
+        "word": "Win",
+        "level": 5,
+        "image": "/illustrations/sports/win.svg"
+    },
+    {
+        "id": "lose",
+        "word": "Lose",
+        "level": 5,
+        "image": "/illustrations/sports/lose.svg"
+    },
+    {
+        "id": "cheer",
+        "word": "Cheer",
+        "level": 5,
+        "icon": "📣"
+    },
+    {
+        "id": "team",
+        "word": "Team",
+        "level": 5,
+        "image": "/illustrations/sports/team.svg"
+    },
+    {
+        "id": "referee",
+        "word": "Referee",
+        "level": 5,
+        "image": "/illustrations/sports/referee.svg"
+    },
+    {
+        "id": "finish-line",
+        "word": "Finish line",
+        "level": 5,
+        "icon": "🏁"
+    },
+    {
+        "id": "drink-water",
+        "word": "Drink water",
+        "level": 5,
+        "image": "/illustrations/sports/drink-water.svg"
+    }
+]

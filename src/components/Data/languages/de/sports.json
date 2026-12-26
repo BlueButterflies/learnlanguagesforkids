@@ -1,0 +1,302 @@
+[
+    {
+        "id": "football",
+        "word": "Fußball",
+        "level": 1,
+        "icon": "⚽"
+    },
+    {
+        "id": "basketball",
+        "word": "Basketball",
+        "level": 1,
+        "icon": "🏀"
+    },
+    {
+        "id": "tennis",
+        "word": "Tennis",
+        "level": 1,
+        "icon": "🎾"
+    },
+    {
+        "id": "swimming",
+        "word": "Schwimmen",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "running",
+        "word": "Laufen",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "cycling",
+        "word": "Radfahren",
+        "level": 1,
+        "icon": "🚴"
+    },
+    {
+        "id": "volleyball",
+        "word": "Volleyball",
+        "level": 2,
+        "icon": "🏐"
+    },
+    {
+        "id": "baseball",
+        "word": "Baseball",
+        "level": 2,
+        "icon": "⚾"
+    },
+    {
+        "id": "handball",
+        "word": "Handball",
+        "level": 2,
+        "icon": "🤾"
+    },
+    {
+        "id": "badminton",
+        "word": "Badminton",
+        "level": 2,
+        "icon": "🏸"
+    },
+    {
+        "id": "table-tennis",
+        "word": "Tischtennis",
+        "level": 2,
+        "icon": "🏓"
+    },
+    {
+        "id": "hockey",
+        "word": "Feldhockey",
+        "level": 2,
+        "icon": "🏑"
+    },
+    {
+        "id": "boxing",
+        "word": "Boxen",
+        "level": 2,
+        "icon": "🥊"
+    },
+    {
+        "id": "gymnastics",
+        "word": "Turnen",
+        "level": 2,
+        "icon": "🤸"
+    },
+    {
+        "id": "skiing",
+        "word": "Skifahren",
+        "level": 3,
+        "icon": "⛷️"
+    },
+    {
+        "id": "snowboarding",
+        "word": "Snowboarden",
+        "level": 3,
+        "icon": "🏂"
+    },
+    {
+        "id": "skating",
+        "word": "Eislaufen",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "surfing",
+        "word": "Surfen",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "rowing",
+        "word": "Rudern",
+        "level": 3,
+        "icon": "🚣"
+    },
+    {
+        "id": "climbing",
+        "word": "Klettern",
+        "level": 3,
+        "icon": "🧗"
+    },
+    {
+        "id": "archery",
+        "word": "Bogenschießen",
+        "level": 3,
+        "icon": "🏹"
+    },
+    {
+        "id": "fencing",
+        "word": "Fechten",
+        "level": 3,
+        "icon": "🤺"
+    },
+    {
+        "id": "weightlifting",
+        "word": "Gewichtheben",
+        "level": 3,
+        "icon": "🏋️"
+    },
+    {
+        "id": "golf",
+        "word": "Golf",
+        "level": 3,
+        "icon": "🏌️"
+    },
+    {
+        "id": "helmet",
+        "word": "Helm",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "medal",
+        "word": "Medaille",
+        "level": 4,
+        "icon": "🏅"
+    },
+    {
+        "id": "trophy",
+        "word": "Pokal",
+        "level": 4,
+        "icon": "🏆"
+    },
+    {
+        "id": "whistle",
+        "word": "Pfeife",
+        "level": 4,
+        "image": "/illustrations/sports/whistle.svg"
+    },
+    {
+        "id": "net",
+        "word": "Netz",
+        "level": 4,
+        "image": "/illustrations/sports/net.svg"
+    },
+    {
+        "id": "racket",
+        "word": "Schläger",
+        "level": 4,
+        "image": "/illustrations/sports/racket.svg"
+    },
+    {
+        "id": "skis",
+        "word": "Skier",
+        "level": 4,
+        "icon": "🎿"
+    },
+    {
+        "id": "skateboard",
+        "word": "Skateboard",
+        "level": 4,
+        "icon": "🛹"
+    },
+    {
+        "id": "roller-skate",
+        "word": "Rollschuh",
+        "level": 4,
+        "icon": "🛼"
+    },
+    {
+        "id": "boxing-glove",
+        "word": "Boxhandschuh",
+        "level": 4,
+        "image": "/illustrations/sports/boxing-glove.svg"
+    },
+    {
+        "id": "running-shoe",
+        "word": "Laufschuh",
+        "level": 4,
+        "icon": "👟"
+    },
+    {
+        "id": "stopwatch",
+        "word": "Stoppuhr",
+        "level": 4,
+        "icon": "⏱️"
+    },
+    {
+        "id": "jump",
+        "word": "Springen",
+        "level": 5,
+        "image": "/illustrations/sports/jump.svg"
+    },
+    {
+        "id": "kick",
+        "word": "Den Ball schießen",
+        "level": 5,
+        "image": "/illustrations/sports/kick.svg"
+    },
+    {
+        "id": "throw",
+        "word": "Den Ball werfen",
+        "level": 5,
+        "image": "/illustrations/sports/throw.svg"
+    },
+    {
+        "id": "catch",
+        "word": "Den Ball fangen",
+        "level": 5,
+        "image": "/illustrations/sports/catch.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Sich dehnen",
+        "level": 5,
+        "image": "/illustrations/sports/stretch.svg"
+    },
+    {
+        "id": "warm-up",
+        "word": "Sich aufwärmen",
+        "level": 5,
+        "image": "/illustrations/sports/warm-up.svg"
+    },
+    {
+        "id": "score",
+        "word": "Ein Tor schießen",
+        "level": 5,
+        "image": "/illustrations/sports/score.svg"
+    },
+    {
+        "id": "win",
+        "word": "Gewinnen",
+        "level": 5,
+        "image": "/illustrations/sports/win.svg"
+    },
+    {
+        "id": "lose",
+        "word": "Verlieren",
+        "level": 5,
+        "image": "/illustrations/sports/lose.svg"
+    },
+    {
+        "id": "cheer",
+        "word": "Anfeuern",
+        "level": 5,
+        "icon": "📣"
+    },
+    {
+        "id": "team",
+        "word": "Mannschaft",
+        "level": 5,
+        "image": "/illustrations/sports/team.svg"
+    },
+    {
+        "id": "referee",
+        "word": "Schiedsrichter",
+        "level": 5,
+        "image": "/illustrations/sports/referee.svg"
+    },
+    {
+        "id": "finish-line",
+        "word": "Ziellinie",
+        "level": 5,
+        "icon": "🏁"
+    },
+    {
+        "id": "drink-water",
+        "word": "Wasser trinken",
+        "level": 5,
+        "image": "/illustrations/sports/drink-water.svg"
+    }
+]

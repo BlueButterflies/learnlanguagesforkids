@@ -888,3 +888,117 @@
         max-inline-size: 180px;
     }
 }
+/* Larger sports illustrations */
+
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/sports/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/sports/"] {
+        inline-size: 100%;
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/instruments/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/instruments/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/art/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/art/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+/* Larger single emoji illustrations */
+.learning-vocabulary-card
+.learning-vocabulary-icon {
+    font-size: clamp(2.5rem, 38cqi, 6rem);
+    block-size: 160px;
+    line-height: 1;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-icon {
+        font-size: clamp(2rem, 38cqi, 4rem);
+        block-size: 110px;
+    }
+}
+/* Unified vocabulary card layout */
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon)) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+.learning-vocabulary-card .learning-vocabulary-icon,
+.learning-vocabulary-card .learning-vocabulary-image {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.learning-vocabulary-card .learning-vocabulary-image {
+    object-fit: contain;
+}
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon))
+.learning-vocabulary-word {
+    min-block-size: 2.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0;
+}
+
+.learning-vocabulary-card:not(:has(.learning-counting-icon))
+.learning-audio-control {
+    margin-block-start: auto;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card .learning-vocabulary-icon,
+    .learning-vocabulary-card .learning-vocabulary-image {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}

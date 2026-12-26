@@ -1,0 +1,302 @@
+[
+    {
+        "id": "reading",
+        "word": "Четене",
+        "level": 1,
+        "icon": "📚"
+    },
+    {
+        "id": "drawing",
+        "word": "Рисуване",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "singing",
+        "word": "Пеене",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dancing",
+        "word": "Танцуване",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "playing",
+        "word": "Игра",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "cycling",
+        "word": "Колоездене",
+        "level": 1,
+        "icon": "🚲"
+    },
+    {
+        "id": "painting",
+        "word": "Живопис",
+        "level": 2,
+        "icon": "🎨"
+    },
+    {
+        "id": "cooking",
+        "word": "Готвене",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "baking",
+        "word": "Печене на сладкиши",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "photography",
+        "word": "Фотография",
+        "level": 2,
+        "icon": "📷"
+    },
+    {
+        "id": "puzzles",
+        "word": "Редене на пъзели",
+        "level": 2,
+        "icon": "🧩"
+    },
+    {
+        "id": "board-games",
+        "word": "Настолни игри",
+        "level": 2,
+        "icon": "🎲"
+    },
+    {
+        "id": "video-games",
+        "word": "Видеоигри",
+        "level": 2,
+        "icon": "🎮"
+    },
+    {
+        "id": "knitting",
+        "word": "Плетене",
+        "level": 2,
+        "icon": "🧶"
+    },
+    {
+        "id": "gardening",
+        "word": "Градинарство",
+        "level": 3,
+        "icon": "🪴"
+    },
+    {
+        "id": "hiking",
+        "word": "Пешеходен туризъм",
+        "level": 3,
+        "icon": "🥾"
+    },
+    {
+        "id": "camping",
+        "word": "Къмпингуване",
+        "level": 3,
+        "icon": "⛺"
+    },
+    {
+        "id": "fishing",
+        "word": "Риболов",
+        "level": 3,
+        "icon": "🎣"
+    },
+    {
+        "id": "swimming",
+        "word": "Плуване",
+        "level": 3,
+        "icon": "🏊"
+    },
+    {
+        "id": "skating",
+        "word": "Кънки на лед",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "kite-flying",
+        "word": "Пускане на хвърчило",
+        "level": 3,
+        "icon": "🪁"
+    },
+    {
+        "id": "skateboarding",
+        "word": "Каране на скейтборд",
+        "level": 3,
+        "icon": "🛹"
+    },
+    {
+        "id": "horse-riding",
+        "word": "Конна езда",
+        "level": 3,
+        "icon": "🏇"
+    },
+    {
+        "id": "surfing",
+        "word": "Сърфиране",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "origami",
+        "word": "Оригами",
+        "level": 4,
+        "image": "/illustrations/hobbies/origami.svg"
+    },
+    {
+        "id": "sewing",
+        "word": "Шиене",
+        "level": 4,
+        "icon": "🪡"
+    },
+    {
+        "id": "embroidery",
+        "word": "Бродиране",
+        "level": 4,
+        "image": "/illustrations/hobbies/embroidery.svg"
+    },
+    {
+        "id": "pottery",
+        "word": "Грънчарство",
+        "level": 4,
+        "image": "/illustrations/hobbies/pottery.svg"
+    },
+    {
+        "id": "woodworking",
+        "word": "Дървообработване",
+        "level": 4,
+        "icon": "🪚"
+    },
+    {
+        "id": "jewelry-making",
+        "word": "Изработка на бижута",
+        "level": 4,
+        "image": "/illustrations/hobbies/jewelry-making.svg"
+    },
+    {
+        "id": "stamp-collecting",
+        "word": "Колекциониране на марки",
+        "level": 4,
+        "image": "/illustrations/hobbies/stamp-collecting.svg"
+    },
+    {
+        "id": "coin-collecting",
+        "word": "Колекциониране на монети",
+        "level": 4,
+        "icon": "🪙"
+    },
+    {
+        "id": "shell-collecting",
+        "word": "Събиране на миди",
+        "level": 4,
+        "icon": "🐚"
+    },
+    {
+        "id": "model-building",
+        "word": "Моделизъм",
+        "level": 4,
+        "image": "/illustrations/hobbies/model-building.svg"
+    },
+    {
+        "id": "chess",
+        "word": "Шах",
+        "level": 4,
+        "icon": "♟️"
+    },
+    {
+        "id": "card-games",
+        "word": "Игри с карти",
+        "level": 4,
+        "icon": "🃏"
+    },
+    {
+        "id": "stargazing",
+        "word": "Наблюдение на звездите",
+        "level": 5,
+        "icon": "🔭"
+    },
+    {
+        "id": "birdwatching",
+        "word": "Наблюдение на птици",
+        "level": 5,
+        "image": "/illustrations/hobbies/birdwatching.svg"
+    },
+    {
+        "id": "writing-stories",
+        "word": "Писане на истории",
+        "level": 5,
+        "icon": "📝"
+    },
+    {
+        "id": "calligraphy",
+        "word": "Калиграфия",
+        "level": 5,
+        "image": "/illustrations/hobbies/calligraphy.svg"
+    },
+    {
+        "id": "acting",
+        "word": "Актьорско майсторство",
+        "level": 5,
+        "icon": "🎭"
+    },
+    {
+        "id": "magic-tricks",
+        "word": "Фокуси",
+        "level": 5,
+        "icon": "🪄"
+    },
+    {
+        "id": "juggling",
+        "word": "Жонглиране",
+        "level": 5,
+        "icon": "🤹"
+    },
+    {
+        "id": "yoga",
+        "word": "Йога",
+        "level": 5,
+        "icon": "🧘"
+    },
+    {
+        "id": "learning-languages",
+        "word": "Изучаване на езици",
+        "level": 5,
+        "image": "/illustrations/hobbies/learning-languages.svg"
+    },
+    {
+        "id": "traveling",
+        "word": "Пътуване",
+        "level": 5,
+        "icon": "🧳"
+    },
+    {
+        "id": "filmmaking",
+        "word": "Създаване на филми",
+        "level": 5,
+        "icon": "🎬"
+    },
+    {
+        "id": "robotics",
+        "word": "Роботика",
+        "level": 5,
+        "icon": "🤖"
+    },
+    {
+        "id": "coding",
+        "word": "Програмиране",
+        "level": 5,
+        "image": "/illustrations/hobbies/coding.svg"
+    },
+    {
+        "id": "flower-arranging",
+        "word": "Аранжиране на цветя",
+        "level": 5,
+        "icon": "💐"
+    }
+]

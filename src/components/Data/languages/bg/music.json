@@ -1,0 +1,182 @@
+[
+    {
+        "id": "music",
+        "word": "Музика",
+        "level": 1,
+        "icon": "🎵"
+    },
+    {
+        "id": "song",
+        "word": "Песен",
+        "level": 1,
+        "icon": "🎶"
+    },
+    {
+        "id": "singing",
+        "word": "Пеене",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "sound",
+        "word": "Звук",
+        "level": 1,
+        "icon": "🔊"
+    },
+    {
+        "id": "silence",
+        "word": "Тишина",
+        "level": 1,
+        "icon": "🔇"
+    },
+    {
+        "id": "dance",
+        "word": "Танц",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "rhythm",
+        "word": "Ритъм",
+        "level": 2,
+        "image": "/illustrations/music/rhythm.svg"
+    },
+    {
+        "id": "melody",
+        "word": "Мелодия",
+        "level": 2,
+        "image": "/illustrations/music/melody.svg"
+    },
+    {
+        "id": "beat",
+        "word": "Пулс",
+        "level": 2,
+        "image": "/illustrations/music/beat.svg"
+    },
+    {
+        "id": "tempo",
+        "word": "Темпо",
+        "level": 2,
+        "image": "/illustrations/music/tempo.svg"
+    },
+    {
+        "id": "loud",
+        "word": "Силно",
+        "level": 2,
+        "image": "/illustrations/music/loud.svg"
+    },
+    {
+        "id": "soft",
+        "word": "Тихо",
+        "level": 2,
+        "image": "/illustrations/music/soft.svg"
+    },
+    {
+        "id": "note",
+        "word": "Музикална нота",
+        "level": 3,
+        "image": "/illustrations/music/note.svg"
+    },
+    {
+        "id": "staff",
+        "word": "Петолиние",
+        "level": 3,
+        "image": "/illustrations/music/staff.svg"
+    },
+    {
+        "id": "treble-clef",
+        "word": "Ключ сол",
+        "level": 3,
+        "image": "/illustrations/music/treble-clef.svg"
+    },
+    {
+        "id": "bass-clef",
+        "word": "Ключ фа",
+        "level": 3,
+        "image": "/illustrations/music/bass-clef.svg"
+    },
+    {
+        "id": "rest",
+        "word": "Пауза",
+        "level": 3,
+        "image": "/illustrations/music/rest.svg"
+    },
+    {
+        "id": "chord",
+        "word": "Акорд",
+        "level": 3,
+        "image": "/illustrations/music/chord.svg"
+    },
+    {
+        "id": "classical",
+        "word": "Класическа музика",
+        "level": 4,
+        "icon": "🎻"
+    },
+    {
+        "id": "rock",
+        "word": "Рок музика",
+        "level": 4,
+        "icon": "🎸"
+    },
+    {
+        "id": "jazz",
+        "word": "Джаз",
+        "level": 4,
+        "icon": "🎷"
+    },
+    {
+        "id": "pop",
+        "word": "Поп музика",
+        "level": 4,
+        "image": "/illustrations/music/pop.svg"
+    },
+    {
+        "id": "folk",
+        "word": "Народна музика",
+        "level": 4,
+        "icon": "🪗"
+    },
+    {
+        "id": "hip-hop",
+        "word": "Хип-хоп",
+        "level": 4,
+        "icon": "🎧"
+    },
+    {
+        "id": "concert",
+        "word": "Концерт",
+        "level": 5,
+        "image": "/illustrations/music/concert.svg"
+    },
+    {
+        "id": "orchestra",
+        "word": "Оркестър",
+        "level": 5,
+        "image": "/illustrations/music/orchestra.svg"
+    },
+    {
+        "id": "choir",
+        "word": "Хор",
+        "level": 5,
+        "image": "/illustrations/music/choir.svg"
+    },
+    {
+        "id": "conductor",
+        "word": "Диригент",
+        "level": 5,
+        "image": "/illustrations/music/conductor.svg"
+    },
+    {
+        "id": "composer",
+        "word": "Композитор",
+        "level": 5,
+        "image": "/illustrations/music/composer.svg"
+    },
+    {
+        "id": "score",
+        "word": "Партитура",
+        "level": 5,
+        "image": "/illustrations/music/score.svg"
+    }
+]

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "piano",
+        "word": "Klavier",
+        "level": 1,
+        "image": "/illustrations/instruments/piano.svg"
+    },
+    {
+        "id": "guitar",
+        "word": "Gitarre",
+        "level": 1,
+        "image": "/illustrations/instruments/guitar.svg"
+    },
+    {
+        "id": "violin",
+        "word": "Geige",
+        "level": 1,
+        "image": "/illustrations/instruments/violin.svg"
+    },
+    {
+        "id": "drum",
+        "word": "Trommel",
+        "level": 1,
+        "image": "/illustrations/instruments/drum.svg"
+    },
+    {
+        "id": "flute",
+        "word": "Querflöte",
+        "level": 1,
+        "image": "/illustrations/instruments/flute.svg"
+    },
+    {
+        "id": "trumpet",
+        "word": "Trompete",
+        "level": 1,
+        "image": "/illustrations/instruments/trumpet.svg"
+    },
+    {
+        "id": "harp",
+        "word": "Harfe",
+        "level": 2,
+        "image": "/illustrations/instruments/harp.svg"
+    },
+    {
+        "id": "accordion",
+        "word": "Akkordeon",
+        "level": 2,
+        "image": "/illustrations/instruments/accordion.svg"
+    },
+    {
+        "id": "saxophone",
+        "word": "Saxofon",
+        "level": 2,
+        "image": "/illustrations/instruments/saxophone.svg"
+    },
+    {
+        "id": "clarinet",
+        "word": "Klarinette",
+        "level": 2,
+        "image": "/illustrations/instruments/clarinet.svg"
+    },
+    {
+        "id": "xylophone",
+        "word": "Xylofon",
+        "level": 2,
+        "image": "/illustrations/instruments/xylophone.svg"
+    },
+    {
+        "id": "tambourine",
+        "word": "Tamburin",
+        "level": 2,
+        "image": "/illustrations/instruments/tambourine.svg"
+    },
+    {
+        "id": "cello",
+        "word": "Cello",
+        "level": 3,
+        "image": "/illustrations/instruments/cello.svg"
+    },
+    {
+        "id": "viola",
+        "word": "Bratsche",
+        "level": 3,
+        "image": "/illustrations/instruments/viola.svg"
+    },
+    {
+        "id": "double-bass",
+        "word": "Kontrabass",
+        "level": 3,
+        "image": "/illustrations/instruments/double-bass.svg"
+    },
+    {
+        "id": "trombone",
+        "word": "Posaune",
+        "level": 3,
+        "image": "/illustrations/instruments/trombone.svg"
+    },
+    {
+        "id": "oboe",
+        "word": "Oboe",
+        "level": 3,
+        "image": "/illustrations/instruments/oboe.svg"
+    },
+    {
+        "id": "bassoon",
+        "word": "Fagott",
+        "level": 3,
+        "image": "/illustrations/instruments/bassoon.svg"
+    },
+    {
+        "id": "ukulele",
+        "word": "Ukulele",
+        "level": 4,
+        "image": "/illustrations/instruments/ukulele.svg"
+    },
+    {
+        "id": "banjo",
+        "word": "Banjo",
+        "level": 4,
+        "image": "/illustrations/instruments/banjo.svg"
+    },
+    {
+        "id": "mandolin",
+        "word": "Mandoline",
+        "level": 4,
+        "image": "/illustrations/instruments/mandolin.svg"
+    },
+    {
+        "id": "harmonica",
+        "word": "Mundharmonika",
+        "level": 4,
+        "image": "/illustrations/instruments/harmonica.svg"
+    },
+    {
+        "id": "triangle",
+        "word": "Triangel",
+        "level": 4,
+        "image": "/illustrations/instruments/triangle.svg"
+    },
+    {
+        "id": "maracas",
+        "word": "Maracas",
+        "level": 4,
+        "image": "/illustrations/instruments/maracas.svg"
+    },
+    {
+        "id": "organ",
+        "word": "Orgel",
+        "level": 5,
+        "image": "/illustrations/instruments/organ.svg"
+    },
+    {
+        "id": "synthesizer",
+        "word": "Synthesizer",
+        "level": 5,
+        "image": "/illustrations/instruments/synthesizer.svg"
+    },
+    {
+        "id": "timpani",
+        "word": "Pauken",
+        "level": 5,
+        "image": "/illustrations/instruments/timpani.svg"
+    },
+    {
+        "id": "gong",
+        "word": "Gong",
+        "level": 5,
+        "image": "/illustrations/instruments/gong.svg"
+    },
+    {
+        "id": "cymbals",
+        "word": "Becken",
+        "level": 5,
+        "image": "/illustrations/instruments/cymbals.svg"
+    },
+    {
+        "id": "french-horn",
+        "word": "Horn",
+        "level": 5,
+        "image": "/illustrations/instruments/french-horn.svg"
+    }
+]

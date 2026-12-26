@@ -1,0 +1,182 @@
+[
+    {
+        "id": "piano",
+        "word": "Пиано",
+        "level": 1,
+        "image": "/illustrations/instruments/piano.svg"
+    },
+    {
+        "id": "guitar",
+        "word": "Китара",
+        "level": 1,
+        "image": "/illustrations/instruments/guitar.svg"
+    },
+    {
+        "id": "violin",
+        "word": "Цигулка",
+        "level": 1,
+        "image": "/illustrations/instruments/violin.svg"
+    },
+    {
+        "id": "drum",
+        "word": "Барабан",
+        "level": 1,
+        "image": "/illustrations/instruments/drum.svg"
+    },
+    {
+        "id": "flute",
+        "word": "Флейта",
+        "level": 1,
+        "image": "/illustrations/instruments/flute.svg"
+    },
+    {
+        "id": "trumpet",
+        "word": "Тромпет",
+        "level": 1,
+        "image": "/illustrations/instruments/trumpet.svg"
+    },
+    {
+        "id": "harp",
+        "word": "Арфа",
+        "level": 2,
+        "image": "/illustrations/instruments/harp.svg"
+    },
+    {
+        "id": "accordion",
+        "word": "Акордеон",
+        "level": 2,
+        "image": "/illustrations/instruments/accordion.svg"
+    },
+    {
+        "id": "saxophone",
+        "word": "Саксофон",
+        "level": 2,
+        "image": "/illustrations/instruments/saxophone.svg"
+    },
+    {
+        "id": "clarinet",
+        "word": "Кларинет",
+        "level": 2,
+        "image": "/illustrations/instruments/clarinet.svg"
+    },
+    {
+        "id": "xylophone",
+        "word": "Ксилофон",
+        "level": 2,
+        "image": "/illustrations/instruments/xylophone.svg"
+    },
+    {
+        "id": "tambourine",
+        "word": "Тамбурин",
+        "level": 2,
+        "image": "/illustrations/instruments/tambourine.svg"
+    },
+    {
+        "id": "cello",
+        "word": "Виолончело",
+        "level": 3,
+        "image": "/illustrations/instruments/cello.svg"
+    },
+    {
+        "id": "viola",
+        "word": "Виола",
+        "level": 3,
+        "image": "/illustrations/instruments/viola.svg"
+    },
+    {
+        "id": "double-bass",
+        "word": "Контрабас",
+        "level": 3,
+        "image": "/illustrations/instruments/double-bass.svg"
+    },
+    {
+        "id": "trombone",
+        "word": "Тромбон",
+        "level": 3,
+        "image": "/illustrations/instruments/trombone.svg"
+    },
+    {
+        "id": "oboe",
+        "word": "Обой",
+        "level": 3,
+        "image": "/illustrations/instruments/oboe.svg"
+    },
+    {
+        "id": "bassoon",
+        "word": "Фагот",
+        "level": 3,
+        "image": "/illustrations/instruments/bassoon.svg"
+    },
+    {
+        "id": "ukulele",
+        "word": "Укулеле",
+        "level": 4,
+        "image": "/illustrations/instruments/ukulele.svg"
+    },
+    {
+        "id": "banjo",
+        "word": "Банджо",
+        "level": 4,
+        "image": "/illustrations/instruments/banjo.svg"
+    },
+    {
+        "id": "mandolin",
+        "word": "Мандолина",
+        "level": 4,
+        "image": "/illustrations/instruments/mandolin.svg"
+    },
+    {
+        "id": "harmonica",
+        "word": "Устна хармоника",
+        "level": 4,
+        "image": "/illustrations/instruments/harmonica.svg"
+    },
+    {
+        "id": "triangle",
+        "word": "Триангел",
+        "level": 4,
+        "image": "/illustrations/instruments/triangle.svg"
+    },
+    {
+        "id": "maracas",
+        "word": "Маракаси",
+        "level": 4,
+        "image": "/illustrations/instruments/maracas.svg"
+    },
+    {
+        "id": "organ",
+        "word": "Орган",
+        "level": 5,
+        "image": "/illustrations/instruments/organ.svg"
+    },
+    {
+        "id": "synthesizer",
+        "word": "Синтезатор",
+        "level": 5,
+        "image": "/illustrations/instruments/synthesizer.svg"
+    },
+    {
+        "id": "timpani",
+        "word": "Тимпани",
+        "level": 5,
+        "image": "/illustrations/instruments/timpani.svg"
+    },
+    {
+        "id": "gong",
+        "word": "Гонг",
+        "level": 5,
+        "image": "/illustrations/instruments/gong.svg"
+    },
+    {
+        "id": "cymbals",
+        "word": "Чинели",
+        "level": 5,
+        "image": "/illustrations/instruments/cymbals.svg"
+    },
+    {
+        "id": "french-horn",
+        "word": "Валдхорна",
+        "level": 5,
+        "image": "/illustrations/instruments/french-horn.svg"
+    }
+]

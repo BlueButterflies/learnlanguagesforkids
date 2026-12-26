@@ -1,0 +1,302 @@
+[
+    {
+        "id": "reading",
+        "word": "Lettura",
+        "level": 1,
+        "icon": "📚"
+    },
+    {
+        "id": "drawing",
+        "word": "Disegno",
+        "level": 1,
+        "icon": "✏️"
+    },
+    {
+        "id": "singing",
+        "word": "Canto",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dancing",
+        "word": "Ballo",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "playing",
+        "word": "Giocare",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "cycling",
+        "word": "Ciclismo",
+        "level": 1,
+        "icon": "🚲"
+    },
+    {
+        "id": "painting",
+        "word": "Pittura",
+        "level": 2,
+        "icon": "🎨"
+    },
+    {
+        "id": "cooking",
+        "word": "Cucinare",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "baking",
+        "word": "Preparare dolci",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "photography",
+        "word": "Fotografia",
+        "level": 2,
+        "icon": "📷"
+    },
+    {
+        "id": "puzzles",
+        "word": "Fare puzzle",
+        "level": 2,
+        "icon": "🧩"
+    },
+    {
+        "id": "board-games",
+        "word": "Giochi da tavolo",
+        "level": 2,
+        "icon": "🎲"
+    },
+    {
+        "id": "video-games",
+        "word": "Videogiochi",
+        "level": 2,
+        "icon": "🎮"
+    },
+    {
+        "id": "knitting",
+        "word": "Lavoro a maglia",
+        "level": 2,
+        "icon": "🧶"
+    },
+    {
+        "id": "gardening",
+        "word": "Giardinaggio",
+        "level": 3,
+        "icon": "🪴"
+    },
+    {
+        "id": "hiking",
+        "word": "Escursionismo",
+        "level": 3,
+        "icon": "🥾"
+    },
+    {
+        "id": "camping",
+        "word": "Campeggio",
+        "level": 3,
+        "icon": "⛺"
+    },
+    {
+        "id": "fishing",
+        "word": "Pesca",
+        "level": 3,
+        "icon": "🎣"
+    },
+    {
+        "id": "swimming",
+        "word": "Nuoto",
+        "level": 3,
+        "icon": "🏊"
+    },
+    {
+        "id": "skating",
+        "word": "Pattinaggio sul ghiaccio",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "kite-flying",
+        "word": "Far volare un aquilone",
+        "level": 3,
+        "icon": "🪁"
+    },
+    {
+        "id": "skateboarding",
+        "word": "Skateboard",
+        "level": 3,
+        "icon": "🛹"
+    },
+    {
+        "id": "horse-riding",
+        "word": "Equitazione",
+        "level": 3,
+        "icon": "🏇"
+    },
+    {
+        "id": "surfing",
+        "word": "Surf",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "origami",
+        "word": "Origami",
+        "level": 4,
+        "image": "/illustrations/hobbies/origami.svg"
+    },
+    {
+        "id": "sewing",
+        "word": "Cucito",
+        "level": 4,
+        "icon": "🪡"
+    },
+    {
+        "id": "embroidery",
+        "word": "Ricamo",
+        "level": 4,
+        "image": "/illustrations/hobbies/embroidery.svg"
+    },
+    {
+        "id": "pottery",
+        "word": "Ceramica",
+        "level": 4,
+        "image": "/illustrations/hobbies/pottery.svg"
+    },
+    {
+        "id": "woodworking",
+        "word": "Lavorazione del legno",
+        "level": 4,
+        "icon": "🪚"
+    },
+    {
+        "id": "jewelry-making",
+        "word": "Creazione di gioielli",
+        "level": 4,
+        "image": "/illustrations/hobbies/jewelry-making.svg"
+    },
+    {
+        "id": "stamp-collecting",
+        "word": "Filatelia",
+        "level": 4,
+        "image": "/illustrations/hobbies/stamp-collecting.svg"
+    },
+    {
+        "id": "coin-collecting",
+        "word": "Numismatica",
+        "level": 4,
+        "icon": "🪙"
+    },
+    {
+        "id": "shell-collecting",
+        "word": "Collezionare conchiglie",
+        "level": 4,
+        "icon": "🐚"
+    },
+    {
+        "id": "model-building",
+        "word": "Modellismo",
+        "level": 4,
+        "image": "/illustrations/hobbies/model-building.svg"
+    },
+    {
+        "id": "chess",
+        "word": "Scacchi",
+        "level": 4,
+        "icon": "♟️"
+    },
+    {
+        "id": "card-games",
+        "word": "Giochi di carte",
+        "level": 4,
+        "icon": "🃏"
+    },
+    {
+        "id": "stargazing",
+        "word": "Osservazione delle stelle",
+        "level": 5,
+        "icon": "🔭"
+    },
+    {
+        "id": "birdwatching",
+        "word": "Osservazione degli uccelli",
+        "level": 5,
+        "image": "/illustrations/hobbies/birdwatching.svg"
+    },
+    {
+        "id": "writing-stories",
+        "word": "Scrivere racconti",
+        "level": 5,
+        "icon": "📝"
+    },
+    {
+        "id": "calligraphy",
+        "word": "Calligrafia",
+        "level": 5,
+        "image": "/illustrations/hobbies/calligraphy.svg"
+    },
+    {
+        "id": "acting",
+        "word": "Recitazione",
+        "level": 5,
+        "icon": "🎭"
+    },
+    {
+        "id": "magic-tricks",
+        "word": "Giochi di prestigio",
+        "level": 5,
+        "icon": "🪄"
+    },
+    {
+        "id": "juggling",
+        "word": "Giocoleria",
+        "level": 5,
+        "icon": "🤹"
+    },
+    {
+        "id": "yoga",
+        "word": "Yoga",
+        "level": 5,
+        "icon": "🧘"
+    },
+    {
+        "id": "learning-languages",
+        "word": "Imparare le lingue",
+        "level": 5,
+        "image": "/illustrations/hobbies/learning-languages.svg"
+    },
+    {
+        "id": "traveling",
+        "word": "Viaggiare",
+        "level": 5,
+        "icon": "🧳"
+    },
+    {
+        "id": "filmmaking",
+        "word": "Realizzazione di film",
+        "level": 5,
+        "icon": "🎬"
+    },
+    {
+        "id": "robotics",
+        "word": "Robotica",
+        "level": 5,
+        "icon": "🤖"
+    },
+    {
+        "id": "coding",
+        "word": "Programmazione",
+        "level": 5,
+        "image": "/illustrations/hobbies/coding.svg"
+    },
+    {
+        "id": "flower-arranging",
+        "word": "Composizioni floreali",
+        "level": 5,
+        "icon": "💐"
+    }
+]

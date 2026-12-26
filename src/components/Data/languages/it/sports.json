@@ -1,0 +1,302 @@
+[
+    {
+        "id": "football",
+        "word": "Calcio",
+        "level": 1,
+        "icon": "⚽"
+    },
+    {
+        "id": "basketball",
+        "word": "Pallacanestro",
+        "level": 1,
+        "icon": "🏀"
+    },
+    {
+        "id": "tennis",
+        "word": "Tennis",
+        "level": 1,
+        "icon": "🎾"
+    },
+    {
+        "id": "swimming",
+        "word": "Nuoto",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "running",
+        "word": "Corsa",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "cycling",
+        "word": "Ciclismo",
+        "level": 1,
+        "icon": "🚴"
+    },
+    {
+        "id": "volleyball",
+        "word": "Pallavolo",
+        "level": 2,
+        "icon": "🏐"
+    },
+    {
+        "id": "baseball",
+        "word": "Baseball",
+        "level": 2,
+        "icon": "⚾"
+    },
+    {
+        "id": "handball",
+        "word": "Pallamano",
+        "level": 2,
+        "icon": "🤾"
+    },
+    {
+        "id": "badminton",
+        "word": "Badminton",
+        "level": 2,
+        "icon": "🏸"
+    },
+    {
+        "id": "table-tennis",
+        "word": "Tennistavolo",
+        "level": 2,
+        "icon": "🏓"
+    },
+    {
+        "id": "hockey",
+        "word": "Hockey su prato",
+        "level": 2,
+        "icon": "🏑"
+    },
+    {
+        "id": "boxing",
+        "word": "Pugilato",
+        "level": 2,
+        "icon": "🥊"
+    },
+    {
+        "id": "gymnastics",
+        "word": "Ginnastica",
+        "level": 2,
+        "icon": "🤸"
+    },
+    {
+        "id": "skiing",
+        "word": "Sci",
+        "level": 3,
+        "icon": "⛷️"
+    },
+    {
+        "id": "snowboarding",
+        "word": "Snowboard",
+        "level": 3,
+        "icon": "🏂"
+    },
+    {
+        "id": "skating",
+        "word": "Pattinaggio sul ghiaccio",
+        "level": 3,
+        "icon": "⛸️"
+    },
+    {
+        "id": "surfing",
+        "word": "Surf",
+        "level": 3,
+        "icon": "🏄"
+    },
+    {
+        "id": "rowing",
+        "word": "Canottaggio",
+        "level": 3,
+        "icon": "🚣"
+    },
+    {
+        "id": "climbing",
+        "word": "Arrampicata",
+        "level": 3,
+        "icon": "🧗"
+    },
+    {
+        "id": "archery",
+        "word": "Tiro con l’arco",
+        "level": 3,
+        "icon": "🏹"
+    },
+    {
+        "id": "fencing",
+        "word": "Scherma",
+        "level": 3,
+        "icon": "🤺"
+    },
+    {
+        "id": "weightlifting",
+        "word": "Sollevamento pesi",
+        "level": 3,
+        "icon": "🏋️"
+    },
+    {
+        "id": "golf",
+        "word": "Golf",
+        "level": 3,
+        "icon": "🏌️"
+    },
+    {
+        "id": "helmet",
+        "word": "Casco",
+        "level": 4,
+        "icon": "⛑️"
+    },
+    {
+        "id": "medal",
+        "word": "Medaglia",
+        "level": 4,
+        "icon": "🏅"
+    },
+    {
+        "id": "trophy",
+        "word": "Trofeo",
+        "level": 4,
+        "icon": "🏆"
+    },
+    {
+        "id": "whistle",
+        "word": "Fischietto",
+        "level": 4,
+        "image": "/illustrations/sports/whistle.svg"
+    },
+    {
+        "id": "net",
+        "word": "Rete",
+        "level": 4,
+        "image": "/illustrations/sports/net.svg"
+    },
+    {
+        "id": "racket",
+        "word": "Racchetta",
+        "level": 4,
+        "image": "/illustrations/sports/racket.svg"
+    },
+    {
+        "id": "skis",
+        "word": "Sci",
+        "level": 4,
+        "icon": "🎿"
+    },
+    {
+        "id": "skateboard",
+        "word": "Skateboard",
+        "level": 4,
+        "icon": "🛹"
+    },
+    {
+        "id": "roller-skate",
+        "word": "Pattino a rotelle",
+        "level": 4,
+        "icon": "🛼"
+    },
+    {
+        "id": "boxing-glove",
+        "word": "Guantone da boxe",
+        "level": 4,
+        "image": "/illustrations/sports/boxing-glove.svg"
+    },
+    {
+        "id": "running-shoe",
+        "word": "Scarpa da corsa",
+        "level": 4,
+        "icon": "👟"
+    },
+    {
+        "id": "stopwatch",
+        "word": "Cronometro",
+        "level": 4,
+        "icon": "⏱️"
+    },
+    {
+        "id": "jump",
+        "word": "Saltare",
+        "level": 5,
+        "image": "/illustrations/sports/jump.svg"
+    },
+    {
+        "id": "kick",
+        "word": "Calciare la palla",
+        "level": 5,
+        "image": "/illustrations/sports/kick.svg"
+    },
+    {
+        "id": "throw",
+        "word": "Lanciare la palla",
+        "level": 5,
+        "image": "/illustrations/sports/throw.svg"
+    },
+    {
+        "id": "catch",
+        "word": "Prendere la palla",
+        "level": 5,
+        "image": "/illustrations/sports/catch.svg"
+    },
+    {
+        "id": "stretch",
+        "word": "Fare stretching",
+        "level": 5,
+        "image": "/illustrations/sports/stretch.svg"
+    },
+    {
+        "id": "warm-up",
+        "word": "Riscaldarsi",
+        "level": 5,
+        "image": "/illustrations/sports/warm-up.svg"
+    },
+    {
+        "id": "score",
+        "word": "Segnare un gol",
+        "level": 5,
+        "image": "/illustrations/sports/score.svg"
+    },
+    {
+        "id": "win",
+        "word": "Vincere",
+        "level": 5,
+        "image": "/illustrations/sports/win.svg"
+    },
+    {
+        "id": "lose",
+        "word": "Perdere",
+        "level": 5,
+        "image": "/illustrations/sports/lose.svg"
+    },
+    {
+        "id": "cheer",
+        "word": "Fare il tifo",
+        "level": 5,
+        "icon": "📣"
+    },
+    {
+        "id": "team",
+        "word": "Squadra",
+        "level": 5,
+        "image": "/illustrations/sports/team.svg"
+    },
+    {
+        "id": "referee",
+        "word": "Arbitro",
+        "level": 5,
+        "image": "/illustrations/sports/referee.svg"
+    },
+    {
+        "id": "finish-line",
+        "word": "Traguardo",
+        "level": 5,
+        "icon": "🏁"
+    },
+    {
+        "id": "drink-water",
+        "word": "Bere acqua",
+        "level": 5,
+        "image": "/illustrations/sports/drink-water.svg"
+    }
+]
