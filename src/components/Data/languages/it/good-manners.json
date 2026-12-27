@@ -1,0 +1,182 @@
+[
+    {
+        "id": "please",
+        "phrase": "Per favore.",
+        "icon": "🙏",
+        "level": 1
+    },
+    {
+        "id": "thanks",
+        "phrase": "Grazie.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sorry",
+        "phrase": "Mi dispiace.",
+        "icon": "😔",
+        "level": 1
+    },
+    {
+        "id": "excuse-me",
+        "phrase": "Mi scusi.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "welcome",
+        "phrase": "Prego.",
+        "icon": "🤗",
+        "level": 1
+    },
+    {
+        "id": "after-you",
+        "phrase": "Dopo di lei.",
+        "icon": "🚪",
+        "level": 1
+    },
+    {
+        "id": "thanks-help",
+        "phrase": "Grazie per l'aiuto.",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "very-kind",
+        "phrase": "È molto gentile da parte tua.",
+        "icon": "💛",
+        "level": 2
+    },
+    {
+        "id": "no-problem",
+        "phrase": "Nessun problema.",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "sorry-late",
+        "phrase": "Scusa per il ritardo.",
+        "icon": "⏰",
+        "level": 2
+    },
+    {
+        "id": "thanks-gift",
+        "phrase": "Grazie per il regalo.",
+        "icon": "🎁",
+        "level": 2
+    },
+    {
+        "id": "may-i",
+        "phrase": "Posso entrare?",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "share",
+        "phrase": "Possiamo condividerlo.",
+        "icon": "🧸",
+        "level": 3
+    },
+    {
+        "id": "your-turn",
+        "phrase": "È il tuo turno.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "wait-turn",
+        "phrase": "Aspetterò il mio turno.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "borrow",
+        "phrase": "Posso prendere in prestito la tua matita?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "join",
+        "phrase": "Vuoi unirti a noi?",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "listen",
+        "phrase": "Ti sto ascoltando.",
+        "icon": "👂",
+        "level": 3
+    },
+    {
+        "id": "offer-help",
+        "phrase": "Vuoi una mano?",
+        "icon": "🤝",
+        "level": 4
+    },
+    {
+        "id": "feel-better",
+        "phrase": "Spero che tu ti senta meglio presto.",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "work-together",
+        "phrase": "Lavoriamo insieme.",
+        "icon": "🧩",
+        "level": 4
+    },
+    {
+        "id": "sorry-interrupt",
+        "phrase": "Scusa se ti ho interrotto.",
+        "icon": "🙋",
+        "level": 4
+    },
+    {
+        "id": "respect-opinion",
+        "phrase": "Rispetto la tua opinione.",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "make-room",
+        "phrase": "Ti faccio spazio.",
+        "icon": "🪑",
+        "level": 4
+    },
+    {
+        "id": "repeat-politely",
+        "phrase": "Potrebbe ripetere, per favore?",
+        "icon": "👂",
+        "level": 5
+    },
+    {
+        "id": "thanks-invitation",
+        "phrase": "Grazie per l'invito.",
+        "icon": "💌",
+        "level": 5
+    },
+    {
+        "id": "polite-disagreement",
+        "phrase": "Capisco, ma la penso diversamente.",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "polite-refusal",
+        "phrase": "No, grazie. Magari un'altra volta.",
+        "icon": "🙏",
+        "level": 5
+    },
+    {
+        "id": "thanks-patience",
+        "phrase": "Grazie per la pazienza.",
+        "icon": "⏳",
+        "level": 5
+    },
+    {
+        "id": "make-amends",
+        "phrase": "Cosa posso fare per rimediare?",
+        "icon": "💛",
+        "level": 5
+    }
+]

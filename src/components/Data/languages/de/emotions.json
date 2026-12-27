@@ -1,0 +1,302 @@
+[
+    {
+        "id": "happy",
+        "word": "Glücklich",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sad",
+        "word": "Traurig",
+        "icon": "😢",
+        "level": 1
+    },
+    {
+        "id": "angry",
+        "word": "Wütend",
+        "icon": "😠",
+        "level": 1
+    },
+    {
+        "id": "scared",
+        "word": "Ängstlich",
+        "icon": "😨",
+        "level": 1
+    },
+    {
+        "id": "surprised",
+        "word": "Überrascht",
+        "icon": "😮",
+        "level": 1
+    },
+    {
+        "id": "calm",
+        "word": "Ruhig",
+        "icon": "😌",
+        "level": 1
+    },
+    {
+        "id": "excited",
+        "word": "Aufgeregt",
+        "icon": "🤩",
+        "level": 2
+    },
+    {
+        "id": "bored",
+        "word": "Gelangweilt",
+        "icon": "😑",
+        "level": 2
+    },
+    {
+        "id": "tired",
+        "word": "Müde",
+        "icon": "😩",
+        "level": 2
+    },
+    {
+        "id": "sleepy",
+        "word": "Schläfrig",
+        "icon": "😴",
+        "level": 2
+    },
+    {
+        "id": "worried",
+        "word": "Besorgt",
+        "icon": "😟",
+        "level": 2
+    },
+    {
+        "id": "shy",
+        "word": "Schüchtern",
+        "icon": "😳",
+        "level": 2
+    },
+    {
+        "id": "confused",
+        "word": "Verwirrt",
+        "icon": "😕",
+        "level": 2
+    },
+    {
+        "id": "proud",
+        "word": "Stolz",
+        "icon": "😌",
+        "level": 2
+    },
+    {
+        "id": "curious",
+        "word": "Neugierig",
+        "icon": "🧐",
+        "level": 3
+    },
+    {
+        "id": "nervous",
+        "word": "Nervös",
+        "icon": "😬",
+        "level": 3
+    },
+    {
+        "id": "relaxed",
+        "word": "Entspannt",
+        "icon": "😌",
+        "level": 3
+    },
+    {
+        "id": "lonely",
+        "word": "Einsam",
+        "icon": "😔",
+        "level": 3
+    },
+    {
+        "id": "upset",
+        "word": "Aufgewühlt",
+        "icon": "😣",
+        "level": 3
+    },
+    {
+        "id": "disappointed",
+        "word": "Enttäuscht",
+        "icon": "😞",
+        "level": 3
+    },
+    {
+        "id": "frustrated",
+        "word": "Frustriert",
+        "icon": "😤",
+        "level": 3
+    },
+    {
+        "id": "cheerful",
+        "word": "Fröhlich",
+        "icon": "😄",
+        "level": 3
+    },
+    {
+        "id": "hopeful",
+        "word": "Hoffnungsvoll",
+        "icon": "🌈",
+        "level": 3
+    },
+    {
+        "id": "relieved",
+        "word": "Erleichtert",
+        "icon": "😮‍💨",
+        "level": 3
+    },
+    {
+        "id": "grateful",
+        "word": "Dankbar",
+        "icon": "🙏",
+        "level": 4
+    },
+    {
+        "id": "jealous",
+        "word": "Eifersüchtig",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "envious",
+        "word": "Neidisch",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "embarrassed",
+        "word": "Verlegen",
+        "icon": "😳",
+        "level": 4
+    },
+    {
+        "id": "ashamed",
+        "word": "Beschämt",
+        "icon": "😔",
+        "level": 4
+    },
+    {
+        "id": "guilty",
+        "word": "Ich fühle mich schuldig",
+        "icon": "😞",
+        "level": 4
+    },
+    {
+        "id": "loved",
+        "word": "Geliebt",
+        "icon": "🥰",
+        "level": 4
+    },
+    {
+        "id": "left-out",
+        "word": "Ich fühle mich ausgeschlossen",
+        "icon": "😢",
+        "level": 4
+    },
+    {
+        "id": "annoyed",
+        "word": "Genervt",
+        "icon": "🙄",
+        "level": 4
+    },
+    {
+        "id": "pleased",
+        "word": "Erfreut",
+        "icon": "🙂",
+        "level": 4
+    },
+    {
+        "id": "hurt",
+        "word": "Verletzte Gefühle",
+        "icon": "💔",
+        "level": 4
+    },
+    {
+        "id": "amused",
+        "word": "Amüsiert",
+        "icon": "😆",
+        "level": 4
+    },
+    {
+        "id": "overwhelmed",
+        "word": "Überfordert",
+        "icon": "😵‍💫",
+        "level": 5
+    },
+    {
+        "id": "uneasy",
+        "word": "Unruhig",
+        "icon": "😟",
+        "level": 5
+    },
+    {
+        "id": "discouraged",
+        "word": "Entmutigt",
+        "icon": "😔",
+        "level": 5
+    },
+    {
+        "id": "content",
+        "word": "Zufrieden",
+        "icon": "🙂",
+        "level": 5
+    },
+    {
+        "id": "enthusiastic",
+        "word": "Begeistert",
+        "icon": "🤩",
+        "level": 5
+    },
+    {
+        "id": "delighted",
+        "word": "Hocherfreut",
+        "icon": "😃",
+        "level": 5
+    },
+    {
+        "id": "astonished",
+        "word": "Verblüfft",
+        "icon": "😲",
+        "level": 5
+    },
+    {
+        "id": "terrified",
+        "word": "Entsetzt",
+        "icon": "😱",
+        "level": 5
+    },
+    {
+        "id": "furious",
+        "word": "Rasend vor Wut",
+        "icon": "😡",
+        "level": 5
+    },
+    {
+        "id": "disgusted",
+        "word": "Angeekelt",
+        "icon": "🤢",
+        "level": 5
+    },
+    {
+        "id": "nostalgic",
+        "word": "Nostalgisch",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "touched",
+        "word": "Gerührt",
+        "icon": "🥹",
+        "level": 5
+    },
+    {
+        "id": "missing-someone",
+        "word": "Ich vermisse jemanden",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "peaceful",
+        "word": "Innerlich ruhig",
+        "icon": "🕊️",
+        "level": 5
+    }
+]

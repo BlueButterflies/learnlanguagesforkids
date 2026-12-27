@@ -1,0 +1,302 @@
+[
+    {
+        "id": "happy",
+        "word": "Щастлив",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sad",
+        "word": "Тъжен",
+        "icon": "😢",
+        "level": 1
+    },
+    {
+        "id": "angry",
+        "word": "Ядосан",
+        "icon": "😠",
+        "level": 1
+    },
+    {
+        "id": "scared",
+        "word": "Уплашен",
+        "icon": "😨",
+        "level": 1
+    },
+    {
+        "id": "surprised",
+        "word": "Изненадан",
+        "icon": "😮",
+        "level": 1
+    },
+    {
+        "id": "calm",
+        "word": "Спокоен",
+        "icon": "😌",
+        "level": 1
+    },
+    {
+        "id": "excited",
+        "word": "Развълнуван",
+        "icon": "🤩",
+        "level": 2
+    },
+    {
+        "id": "bored",
+        "word": "Отегчен",
+        "icon": "😑",
+        "level": 2
+    },
+    {
+        "id": "tired",
+        "word": "Уморен",
+        "icon": "😩",
+        "level": 2
+    },
+    {
+        "id": "sleepy",
+        "word": "Сънлив",
+        "icon": "😴",
+        "level": 2
+    },
+    {
+        "id": "worried",
+        "word": "Разтревожен",
+        "icon": "😟",
+        "level": 2
+    },
+    {
+        "id": "shy",
+        "word": "Срамежлив",
+        "icon": "😳",
+        "level": 2
+    },
+    {
+        "id": "confused",
+        "word": "Объркан",
+        "icon": "😕",
+        "level": 2
+    },
+    {
+        "id": "proud",
+        "word": "Горд",
+        "icon": "😌",
+        "level": 2
+    },
+    {
+        "id": "curious",
+        "word": "Любопитен",
+        "icon": "🧐",
+        "level": 3
+    },
+    {
+        "id": "nervous",
+        "word": "Нервен",
+        "icon": "😬",
+        "level": 3
+    },
+    {
+        "id": "relaxed",
+        "word": "Отпуснат",
+        "icon": "😌",
+        "level": 3
+    },
+    {
+        "id": "lonely",
+        "word": "Самотен",
+        "icon": "😔",
+        "level": 3
+    },
+    {
+        "id": "upset",
+        "word": "Разстроен",
+        "icon": "😣",
+        "level": 3
+    },
+    {
+        "id": "disappointed",
+        "word": "Разочарован",
+        "icon": "😞",
+        "level": 3
+    },
+    {
+        "id": "frustrated",
+        "word": "Фрустриран",
+        "icon": "😤",
+        "level": 3
+    },
+    {
+        "id": "cheerful",
+        "word": "Весел",
+        "icon": "😄",
+        "level": 3
+    },
+    {
+        "id": "hopeful",
+        "word": "Обнадежден",
+        "icon": "🌈",
+        "level": 3
+    },
+    {
+        "id": "relieved",
+        "word": "Облекчен",
+        "icon": "😮‍💨",
+        "level": 3
+    },
+    {
+        "id": "grateful",
+        "word": "Благодарен",
+        "icon": "🙏",
+        "level": 4
+    },
+    {
+        "id": "jealous",
+        "word": "Ревнив",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "envious",
+        "word": "Завистлив",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "embarrassed",
+        "word": "Смутен",
+        "icon": "😳",
+        "level": 4
+    },
+    {
+        "id": "ashamed",
+        "word": "Засрамен",
+        "icon": "😔",
+        "level": 4
+    },
+    {
+        "id": "guilty",
+        "word": "Чувствам се виновен",
+        "icon": "😞",
+        "level": 4
+    },
+    {
+        "id": "loved",
+        "word": "Обичан",
+        "icon": "🥰",
+        "level": 4
+    },
+    {
+        "id": "left-out",
+        "word": "Чувствам се изолиран",
+        "icon": "😢",
+        "level": 4
+    },
+    {
+        "id": "annoyed",
+        "word": "Раздразнен",
+        "icon": "🙄",
+        "level": 4
+    },
+    {
+        "id": "pleased",
+        "word": "Доволен",
+        "icon": "🙂",
+        "level": 4
+    },
+    {
+        "id": "hurt",
+        "word": "Наранени чувства",
+        "icon": "💔",
+        "level": 4
+    },
+    {
+        "id": "amused",
+        "word": "Развеселен",
+        "icon": "😆",
+        "level": 4
+    },
+    {
+        "id": "overwhelmed",
+        "word": "Претоварен",
+        "icon": "😵‍💫",
+        "level": 5
+    },
+    {
+        "id": "uneasy",
+        "word": "Неспокоен",
+        "icon": "😟",
+        "level": 5
+    },
+    {
+        "id": "discouraged",
+        "word": "Обезсърчен",
+        "icon": "😔",
+        "level": 5
+    },
+    {
+        "id": "content",
+        "word": "Удовлетворен",
+        "icon": "🙂",
+        "level": 5
+    },
+    {
+        "id": "enthusiastic",
+        "word": "Ентусиазиран",
+        "icon": "🤩",
+        "level": 5
+    },
+    {
+        "id": "delighted",
+        "word": "Възхитен",
+        "icon": "😃",
+        "level": 5
+    },
+    {
+        "id": "astonished",
+        "word": "Смаян",
+        "icon": "😲",
+        "level": 5
+    },
+    {
+        "id": "terrified",
+        "word": "Ужасен",
+        "icon": "😱",
+        "level": 5
+    },
+    {
+        "id": "furious",
+        "word": "Бесен",
+        "icon": "😡",
+        "level": 5
+    },
+    {
+        "id": "disgusted",
+        "word": "Отвратен",
+        "icon": "🤢",
+        "level": 5
+    },
+    {
+        "id": "nostalgic",
+        "word": "Носталгичен",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "touched",
+        "word": "Трогнат",
+        "icon": "🥹",
+        "level": 5
+    },
+    {
+        "id": "missing-someone",
+        "word": "Някой ми липсва",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "peaceful",
+        "word": "Умиротворен",
+        "icon": "🕊️",
+        "level": 5
+    }
+]

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "please",
+        "phrase": "Моля.",
+        "icon": "🙏",
+        "level": 1
+    },
+    {
+        "id": "thanks",
+        "phrase": "Благодаря.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sorry",
+        "phrase": "Съжалявам.",
+        "icon": "😔",
+        "level": 1
+    },
+    {
+        "id": "excuse-me",
+        "phrase": "Извинете.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "welcome",
+        "phrase": "Няма защо.",
+        "icon": "🤗",
+        "level": 1
+    },
+    {
+        "id": "after-you",
+        "phrase": "След вас.",
+        "icon": "🚪",
+        "level": 1
+    },
+    {
+        "id": "thanks-help",
+        "phrase": "Благодаря за помощта.",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "very-kind",
+        "phrase": "Много мило от твоя страна.",
+        "icon": "💛",
+        "level": 2
+    },
+    {
+        "id": "no-problem",
+        "phrase": "Няма проблем.",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "sorry-late",
+        "phrase": "Извинявай, че закъснях.",
+        "icon": "⏰",
+        "level": 2
+    },
+    {
+        "id": "thanks-gift",
+        "phrase": "Благодаря за подаръка.",
+        "icon": "🎁",
+        "level": 2
+    },
+    {
+        "id": "may-i",
+        "phrase": "Може ли да вляза?",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "share",
+        "phrase": "Можем да си поделим това.",
+        "icon": "🧸",
+        "level": 3
+    },
+    {
+        "id": "your-turn",
+        "phrase": "Твой ред е.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "wait-turn",
+        "phrase": "Ще изчакам реда си.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "borrow",
+        "phrase": "Може ли да взема молива ти назаем?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "join",
+        "phrase": "Искаш ли да се присъединиш към нас?",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "listen",
+        "phrase": "Слушам те.",
+        "icon": "👂",
+        "level": 3
+    },
+    {
+        "id": "offer-help",
+        "phrase": "Искаш ли помощ?",
+        "icon": "🤝",
+        "level": 4
+    },
+    {
+        "id": "feel-better",
+        "phrase": "Надявам се скоро да се почувстваш по-добре.",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "work-together",
+        "phrase": "Нека работим заедно.",
+        "icon": "🧩",
+        "level": 4
+    },
+    {
+        "id": "sorry-interrupt",
+        "phrase": "Извинявай, че те прекъснах.",
+        "icon": "🙋",
+        "level": 4
+    },
+    {
+        "id": "respect-opinion",
+        "phrase": "Уважавам мнението ти.",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "make-room",
+        "phrase": "Ще ти направя място.",
+        "icon": "🪑",
+        "level": 4
+    },
+    {
+        "id": "repeat-politely",
+        "phrase": "Може ли да повторите, моля?",
+        "icon": "👂",
+        "level": 5
+    },
+    {
+        "id": "thanks-invitation",
+        "phrase": "Благодаря за поканата.",
+        "icon": "💌",
+        "level": 5
+    },
+    {
+        "id": "polite-disagreement",
+        "phrase": "Разбирам, но мисля по друг начин.",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "polite-refusal",
+        "phrase": "Не, благодаря. Може би друг път.",
+        "icon": "🙏",
+        "level": 5
+    },
+    {
+        "id": "thanks-patience",
+        "phrase": "Благодаря за търпението.",
+        "icon": "⏳",
+        "level": 5
+    },
+    {
+        "id": "make-amends",
+        "phrase": "Какво мога да направя, за да поправя нещата?",
+        "icon": "💛",
+        "level": 5
+    }
+]

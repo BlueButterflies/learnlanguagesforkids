@@ -1,0 +1,302 @@
+[
+    {
+        "id": "name",
+        "phrase": "Come ti chiami?",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "age",
+        "phrase": "Quanti anni hai?",
+        "icon": "🎂",
+        "level": 1
+    },
+    {
+        "id": "how-are-you",
+        "phrase": "Come stai?",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "what-is-this",
+        "phrase": "Che cos'è questo?",
+        "icon": "❓",
+        "level": 1
+    },
+    {
+        "id": "who-is-that",
+        "phrase": "Chi è quello?",
+        "icon": "👤",
+        "level": 1
+    },
+    {
+        "id": "where-live",
+        "phrase": "Dove abiti?",
+        "icon": "🏠",
+        "level": 1
+    },
+    {
+        "id": "siblings",
+        "phrase": "Hai fratelli o sorelle?",
+        "icon": "👨‍👩‍👧‍👦",
+        "level": 2
+    },
+    {
+        "id": "pet",
+        "phrase": "Hai un animale domestico?",
+        "icon": "🐶",
+        "level": 2
+    },
+    {
+        "id": "favourite-colour",
+        "phrase": "Qual è il tuo colore preferito?",
+        "icon": "🎨",
+        "level": 2
+    },
+    {
+        "id": "favourite-food",
+        "phrase": "Qual è il tuo cibo preferito?",
+        "icon": "🍎",
+        "level": 2
+    },
+    {
+        "id": "like-music",
+        "phrase": "Ti piace la musica?",
+        "icon": "🎵",
+        "level": 2
+    },
+    {
+        "id": "play",
+        "phrase": "A cosa ti piace giocare?",
+        "icon": "🧸",
+        "level": 2
+    },
+    {
+        "id": "hungry",
+        "phrase": "Hai fame?",
+        "icon": "🍽️",
+        "level": 2
+    },
+    {
+        "id": "thirsty",
+        "phrase": "Hai sete?",
+        "icon": "💧",
+        "level": 2
+    },
+    {
+        "id": "school",
+        "phrase": "Dov'è la tua scuola?",
+        "icon": "🏫",
+        "level": 3
+    },
+    {
+        "id": "subject",
+        "phrase": "Qual è la tua materia preferita?",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "help",
+        "phrase": "Puoi aiutarmi?",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "repeat",
+        "phrase": "Puoi ripeterlo?",
+        "icon": "🔁",
+        "level": 3
+    },
+    {
+        "id": "meaning",
+        "phrase": "Che cosa significa questa parola?",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "spell",
+        "phrase": "Come si scrive?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "wake-up",
+        "phrase": "Quando ti alzi?",
+        "icon": "⏰",
+        "level": 3
+    },
+    {
+        "id": "breakfast",
+        "phrase": "Cosa mangi a colazione?",
+        "icon": "🥣",
+        "level": 3
+    },
+    {
+        "id": "after-school",
+        "phrase": "Cosa fai dopo la scuola?",
+        "icon": "🎒",
+        "level": 3
+    },
+    {
+        "id": "permission",
+        "phrase": "Posso entrare?",
+        "icon": "🚪",
+        "level": 3
+    },
+    {
+        "id": "time",
+        "phrase": "Che ore sono?",
+        "icon": "🕒",
+        "level": 4
+    },
+    {
+        "id": "day",
+        "phrase": "Che giorno è oggi?",
+        "icon": "📅",
+        "level": 4
+    },
+    {
+        "id": "weather",
+        "phrase": "Com'è il tempo oggi?",
+        "icon": "🌤️",
+        "level": 4
+    },
+    {
+        "id": "toilet",
+        "phrase": "Dov'è il bagno?",
+        "icon": "🚻",
+        "level": 4
+    },
+    {
+        "id": "station",
+        "phrase": "Dov'è la stazione ferroviaria?",
+        "icon": "🚉",
+        "level": 4
+    },
+    {
+        "id": "price",
+        "phrase": "Quanto costa questo?",
+        "icon": "🏷️",
+        "level": 4
+    },
+    {
+        "id": "quantity",
+        "phrase": "Quanti te ne servono?",
+        "icon": "🔢",
+        "level": 4
+    },
+    {
+        "id": "transport",
+        "phrase": "Come ci arriviamo?",
+        "icon": "🚌",
+        "level": 4
+    },
+    {
+        "id": "distance",
+        "phrase": "È lontano da qui?",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "opening",
+        "phrase": "Quando apre il negozio?",
+        "icon": "🏪",
+        "level": 4
+    },
+    {
+        "id": "duration",
+        "phrase": "Quanto tempo ci vuole?",
+        "icon": "⏳",
+        "level": 4
+    },
+    {
+        "id": "meeting",
+        "phrase": "Dove ci incontriamo?",
+        "icon": "📍",
+        "level": 4
+    },
+    {
+        "id": "yesterday",
+        "phrase": "Cosa hai fatto ieri?",
+        "icon": "📆",
+        "level": 5
+    },
+    {
+        "id": "weekend",
+        "phrase": "Com'è andato il tuo fine settimana?",
+        "icon": "🌞",
+        "level": 5
+    },
+    {
+        "id": "trip",
+        "phrase": "Dove sei andato in vacanza?",
+        "icon": "🧳",
+        "level": 5
+    },
+    {
+        "id": "book",
+        "phrase": "Quale libro hai letto?",
+        "icon": "📚",
+        "level": 5
+    },
+    {
+        "id": "film",
+        "phrase": "Ti è piaciuto il film?",
+        "icon": "🎬",
+        "level": 5
+    },
+    {
+        "id": "why",
+        "phrase": "Perché ti piace?",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "opinion",
+        "phrase": "Cosa ne pensi?",
+        "icon": "🤔",
+        "level": 5
+    },
+    {
+        "id": "choice",
+        "phrase": "Quale preferisci?",
+        "icon": "✨",
+        "level": 5
+    },
+    {
+        "id": "feeling",
+        "phrase": "Come ti senti oggi?",
+        "icon": "💛",
+        "level": 5
+    },
+    {
+        "id": "tomorrow",
+        "phrase": "Cosa farai domani?",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "learn",
+        "phrase": "Cosa vorresti imparare?",
+        "icon": "📖",
+        "level": 5
+    },
+    {
+        "id": "future-job",
+        "phrase": "Cosa vuoi fare da grande?",
+        "icon": "🌟",
+        "level": 5
+    },
+    {
+        "id": "invitation",
+        "phrase": "Ti piacerebbe venire con noi?",
+        "icon": "👋",
+        "level": 5
+    },
+    {
+        "id": "explain",
+        "phrase": "Puoi spiegare come funziona?",
+        "icon": "💡",
+        "level": 5
+    }
+]

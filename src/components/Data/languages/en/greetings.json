@@ -1,0 +1,182 @@
+[
+    {
+        "id": "hello",
+        "phrase": "Hello!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "good-morning",
+        "phrase": "Good morning!",
+        "icon": "🌅",
+        "level": 1
+    },
+    {
+        "id": "good-evening",
+        "phrase": "Good evening!",
+        "icon": "🌆",
+        "level": 1
+    },
+    {
+        "id": "good-night",
+        "phrase": "Good night!",
+        "icon": "🌙",
+        "level": 1
+    },
+    {
+        "id": "goodbye",
+        "phrase": "Goodbye!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "see-you-soon",
+        "phrase": "See you soon!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "how-are-you",
+        "phrase": "How are you?",
+        "icon": "🙂",
+        "level": 2
+    },
+    {
+        "id": "fine",
+        "phrase": "I'm fine, thanks!",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "my-name",
+        "phrase": "My name is …",
+        "icon": "🏷️",
+        "level": 2
+    },
+    {
+        "id": "your-name",
+        "phrase": "What's your name?",
+        "icon": "💬",
+        "level": 2
+    },
+    {
+        "id": "nice-to-meet",
+        "phrase": "Nice to meet you!",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "welcome",
+        "phrase": "Welcome!",
+        "icon": "🎉",
+        "level": 2
+    },
+    {
+        "id": "good-afternoon",
+        "phrase": "Good afternoon!",
+        "icon": "☀️",
+        "level": 3
+    },
+    {
+        "id": "see-you-tomorrow",
+        "phrase": "See you tomorrow!",
+        "icon": "📅",
+        "level": 3
+    },
+    {
+        "id": "see-you-tonight",
+        "phrase": "See you this evening!",
+        "icon": "🌆",
+        "level": 3
+    },
+    {
+        "id": "see-you-later",
+        "phrase": "See you later!",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "have-a-nice-day",
+        "phrase": "Have a nice day!",
+        "icon": "☀️",
+        "level": 3
+    },
+    {
+        "id": "have-a-nice-evening",
+        "phrase": "Have a nice evening!",
+        "icon": "🌆",
+        "level": 3
+    },
+    {
+        "id": "hi-everyone",
+        "phrase": "Hi, everyone!",
+        "icon": "👋",
+        "level": 4
+    },
+    {
+        "id": "whats-new",
+        "phrase": "What's new?",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "long-time",
+        "phrase": "Long time no see!",
+        "icon": "🤗",
+        "level": 4
+    },
+    {
+        "id": "glad-to-see",
+        "phrase": "I'm glad to see you!",
+        "icon": "😊",
+        "level": 4
+    },
+    {
+        "id": "take-care",
+        "phrase": "Take care!",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "have-a-good-weekend",
+        "phrase": "Have a good weekend!",
+        "icon": "📅",
+        "level": 4
+    },
+    {
+        "id": "welcome-back",
+        "phrase": "Welcome back!",
+        "icon": "🎉",
+        "level": 5
+    },
+    {
+        "id": "formal-how-are-you",
+        "phrase": "How are you today?",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "introduce-myself",
+        "phrase": "Let me introduce myself.",
+        "icon": "🤝",
+        "level": 5
+    },
+    {
+        "id": "pleased-to-meet",
+        "phrase": "I'm pleased to meet you.",
+        "icon": "🤝",
+        "level": 5
+    },
+    {
+        "id": "hope-to-see",
+        "phrase": "I hope to see you again soon.",
+        "icon": "👋",
+        "level": 5
+    },
+    {
+        "id": "have-a-safe-trip",
+        "phrase": "Have a safe trip!",
+        "icon": "🧳",
+        "level": 5
+    }
+]

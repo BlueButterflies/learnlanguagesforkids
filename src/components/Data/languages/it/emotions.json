@@ -1,0 +1,302 @@
+[
+    {
+        "id": "happy",
+        "word": "Felice",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sad",
+        "word": "Triste",
+        "icon": "😢",
+        "level": 1
+    },
+    {
+        "id": "angry",
+        "word": "Arrabbiato",
+        "icon": "😠",
+        "level": 1
+    },
+    {
+        "id": "scared",
+        "word": "Spaventato",
+        "icon": "😨",
+        "level": 1
+    },
+    {
+        "id": "surprised",
+        "word": "Sorpreso",
+        "icon": "😮",
+        "level": 1
+    },
+    {
+        "id": "calm",
+        "word": "Calmo",
+        "icon": "😌",
+        "level": 1
+    },
+    {
+        "id": "excited",
+        "word": "Emozionato",
+        "icon": "🤩",
+        "level": 2
+    },
+    {
+        "id": "bored",
+        "word": "Annoiato",
+        "icon": "😑",
+        "level": 2
+    },
+    {
+        "id": "tired",
+        "word": "Stanco",
+        "icon": "😩",
+        "level": 2
+    },
+    {
+        "id": "sleepy",
+        "word": "Assonnato",
+        "icon": "😴",
+        "level": 2
+    },
+    {
+        "id": "worried",
+        "word": "Preoccupato",
+        "icon": "😟",
+        "level": 2
+    },
+    {
+        "id": "shy",
+        "word": "Timido",
+        "icon": "😳",
+        "level": 2
+    },
+    {
+        "id": "confused",
+        "word": "Confuso",
+        "icon": "😕",
+        "level": 2
+    },
+    {
+        "id": "proud",
+        "word": "Orgoglioso",
+        "icon": "😌",
+        "level": 2
+    },
+    {
+        "id": "curious",
+        "word": "Curioso",
+        "icon": "🧐",
+        "level": 3
+    },
+    {
+        "id": "nervous",
+        "word": "Nervoso",
+        "icon": "😬",
+        "level": 3
+    },
+    {
+        "id": "relaxed",
+        "word": "Rilassato",
+        "icon": "😌",
+        "level": 3
+    },
+    {
+        "id": "lonely",
+        "word": "Solo",
+        "icon": "😔",
+        "level": 3
+    },
+    {
+        "id": "upset",
+        "word": "Turbato",
+        "icon": "😣",
+        "level": 3
+    },
+    {
+        "id": "disappointed",
+        "word": "Deluso",
+        "icon": "😞",
+        "level": 3
+    },
+    {
+        "id": "frustrated",
+        "word": "Frustrato",
+        "icon": "😤",
+        "level": 3
+    },
+    {
+        "id": "cheerful",
+        "word": "Allegro",
+        "icon": "😄",
+        "level": 3
+    },
+    {
+        "id": "hopeful",
+        "word": "Fiducioso",
+        "icon": "🌈",
+        "level": 3
+    },
+    {
+        "id": "relieved",
+        "word": "Sollevato",
+        "icon": "😮‍💨",
+        "level": 3
+    },
+    {
+        "id": "grateful",
+        "word": "Grato",
+        "icon": "🙏",
+        "level": 4
+    },
+    {
+        "id": "jealous",
+        "word": "Geloso",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "envious",
+        "word": "Invidioso",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "embarrassed",
+        "word": "Imbarazzato",
+        "icon": "😳",
+        "level": 4
+    },
+    {
+        "id": "ashamed",
+        "word": "Vergognoso",
+        "icon": "😔",
+        "level": 4
+    },
+    {
+        "id": "guilty",
+        "word": "Mi sento in colpa",
+        "icon": "😞",
+        "level": 4
+    },
+    {
+        "id": "loved",
+        "word": "Amato",
+        "icon": "🥰",
+        "level": 4
+    },
+    {
+        "id": "left-out",
+        "word": "Mi sento escluso",
+        "icon": "😢",
+        "level": 4
+    },
+    {
+        "id": "annoyed",
+        "word": "Infastidito",
+        "icon": "🙄",
+        "level": 4
+    },
+    {
+        "id": "pleased",
+        "word": "Contento",
+        "icon": "🙂",
+        "level": 4
+    },
+    {
+        "id": "hurt",
+        "word": "Sentimenti feriti",
+        "icon": "💔",
+        "level": 4
+    },
+    {
+        "id": "amused",
+        "word": "Divertito",
+        "icon": "😆",
+        "level": 4
+    },
+    {
+        "id": "overwhelmed",
+        "word": "Sopraffatto",
+        "icon": "😵‍💫",
+        "level": 5
+    },
+    {
+        "id": "uneasy",
+        "word": "Inquieto",
+        "icon": "😟",
+        "level": 5
+    },
+    {
+        "id": "discouraged",
+        "word": "Scoraggiato",
+        "icon": "😔",
+        "level": 5
+    },
+    {
+        "id": "content",
+        "word": "Soddisfatto",
+        "icon": "🙂",
+        "level": 5
+    },
+    {
+        "id": "enthusiastic",
+        "word": "Entusiasta",
+        "icon": "🤩",
+        "level": 5
+    },
+    {
+        "id": "delighted",
+        "word": "Raggiante",
+        "icon": "😃",
+        "level": 5
+    },
+    {
+        "id": "astonished",
+        "word": "Stupefatto",
+        "icon": "😲",
+        "level": 5
+    },
+    {
+        "id": "terrified",
+        "word": "Terrorizzato",
+        "icon": "😱",
+        "level": 5
+    },
+    {
+        "id": "furious",
+        "word": "Furioso",
+        "icon": "😡",
+        "level": 5
+    },
+    {
+        "id": "disgusted",
+        "word": "Disgustato",
+        "icon": "🤢",
+        "level": 5
+    },
+    {
+        "id": "nostalgic",
+        "word": "Nostalgico",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "touched",
+        "word": "Commosso",
+        "icon": "🥹",
+        "level": 5
+    },
+    {
+        "id": "missing-someone",
+        "word": "Mi manca qualcuno",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "peaceful",
+        "word": "Sereno",
+        "icon": "🕊️",
+        "level": 5
+    }
+]

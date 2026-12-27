@@ -1,0 +1,182 @@
+[
+    {
+        "id": "please",
+        "phrase": "Please.",
+        "icon": "🙏",
+        "level": 1
+    },
+    {
+        "id": "thanks",
+        "phrase": "Thank you.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sorry",
+        "phrase": "I'm sorry.",
+        "icon": "😔",
+        "level": 1
+    },
+    {
+        "id": "excuse-me",
+        "phrase": "Excuse me.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "welcome",
+        "phrase": "You're welcome.",
+        "icon": "🤗",
+        "level": 1
+    },
+    {
+        "id": "after-you",
+        "phrase": "After you.",
+        "icon": "🚪",
+        "level": 1
+    },
+    {
+        "id": "thanks-help",
+        "phrase": "Thank you for your help.",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "very-kind",
+        "phrase": "That's very kind of you.",
+        "icon": "💛",
+        "level": 2
+    },
+    {
+        "id": "no-problem",
+        "phrase": "No problem.",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "sorry-late",
+        "phrase": "Sorry I'm late.",
+        "icon": "⏰",
+        "level": 2
+    },
+    {
+        "id": "thanks-gift",
+        "phrase": "Thank you for the gift.",
+        "icon": "🎁",
+        "level": 2
+    },
+    {
+        "id": "may-i",
+        "phrase": "May I come in?",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "share",
+        "phrase": "We can share.",
+        "icon": "🧸",
+        "level": 3
+    },
+    {
+        "id": "your-turn",
+        "phrase": "It's your turn.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "wait-turn",
+        "phrase": "I'll wait for my turn.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "borrow",
+        "phrase": "May I borrow your pencil?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "join",
+        "phrase": "Would you like to join us?",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "listen",
+        "phrase": "I'm listening to you.",
+        "icon": "👂",
+        "level": 3
+    },
+    {
+        "id": "offer-help",
+        "phrase": "Would you like some help?",
+        "icon": "🤝",
+        "level": 4
+    },
+    {
+        "id": "feel-better",
+        "phrase": "I hope you feel better soon.",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "work-together",
+        "phrase": "Let's work together.",
+        "icon": "🧩",
+        "level": 4
+    },
+    {
+        "id": "sorry-interrupt",
+        "phrase": "Sorry for interrupting.",
+        "icon": "🙋",
+        "level": 4
+    },
+    {
+        "id": "respect-opinion",
+        "phrase": "I respect your opinion.",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "make-room",
+        "phrase": "I'll make room for you.",
+        "icon": "🪑",
+        "level": 4
+    },
+    {
+        "id": "repeat-politely",
+        "phrase": "Could you repeat that, please?",
+        "icon": "👂",
+        "level": 5
+    },
+    {
+        "id": "thanks-invitation",
+        "phrase": "Thank you for inviting me.",
+        "icon": "💌",
+        "level": 5
+    },
+    {
+        "id": "polite-disagreement",
+        "phrase": "I understand, but I think differently.",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "polite-refusal",
+        "phrase": "No, thank you. Maybe another time.",
+        "icon": "🙏",
+        "level": 5
+    },
+    {
+        "id": "thanks-patience",
+        "phrase": "Thank you for your patience.",
+        "icon": "⏳",
+        "level": 5
+    },
+    {
+        "id": "make-amends",
+        "phrase": "What can I do to make things right?",
+        "icon": "💛",
+        "level": 5
+    }
+]

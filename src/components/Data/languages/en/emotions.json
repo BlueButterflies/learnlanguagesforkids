@@ -1,0 +1,302 @@
+[
+    {
+        "id": "happy",
+        "word": "Happy",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sad",
+        "word": "Sad",
+        "icon": "😢",
+        "level": 1
+    },
+    {
+        "id": "angry",
+        "word": "Angry",
+        "icon": "😠",
+        "level": 1
+    },
+    {
+        "id": "scared",
+        "word": "Scared",
+        "icon": "😨",
+        "level": 1
+    },
+    {
+        "id": "surprised",
+        "word": "Surprised",
+        "icon": "😮",
+        "level": 1
+    },
+    {
+        "id": "calm",
+        "word": "Calm",
+        "icon": "😌",
+        "level": 1
+    },
+    {
+        "id": "excited",
+        "word": "Excited",
+        "icon": "🤩",
+        "level": 2
+    },
+    {
+        "id": "bored",
+        "word": "Bored",
+        "icon": "😑",
+        "level": 2
+    },
+    {
+        "id": "tired",
+        "word": "Tired",
+        "icon": "😩",
+        "level": 2
+    },
+    {
+        "id": "sleepy",
+        "word": "Sleepy",
+        "icon": "😴",
+        "level": 2
+    },
+    {
+        "id": "worried",
+        "word": "Worried",
+        "icon": "😟",
+        "level": 2
+    },
+    {
+        "id": "shy",
+        "word": "Shy",
+        "icon": "😳",
+        "level": 2
+    },
+    {
+        "id": "confused",
+        "word": "Confused",
+        "icon": "😕",
+        "level": 2
+    },
+    {
+        "id": "proud",
+        "word": "Proud",
+        "icon": "😌",
+        "level": 2
+    },
+    {
+        "id": "curious",
+        "word": "Curious",
+        "icon": "🧐",
+        "level": 3
+    },
+    {
+        "id": "nervous",
+        "word": "Nervous",
+        "icon": "😬",
+        "level": 3
+    },
+    {
+        "id": "relaxed",
+        "word": "Relaxed",
+        "icon": "😌",
+        "level": 3
+    },
+    {
+        "id": "lonely",
+        "word": "Lonely",
+        "icon": "😔",
+        "level": 3
+    },
+    {
+        "id": "upset",
+        "word": "Upset",
+        "icon": "😣",
+        "level": 3
+    },
+    {
+        "id": "disappointed",
+        "word": "Disappointed",
+        "icon": "😞",
+        "level": 3
+    },
+    {
+        "id": "frustrated",
+        "word": "Frustrated",
+        "icon": "😤",
+        "level": 3
+    },
+    {
+        "id": "cheerful",
+        "word": "Cheerful",
+        "icon": "😄",
+        "level": 3
+    },
+    {
+        "id": "hopeful",
+        "word": "Hopeful",
+        "icon": "🌈",
+        "level": 3
+    },
+    {
+        "id": "relieved",
+        "word": "Relieved",
+        "icon": "😮‍💨",
+        "level": 3
+    },
+    {
+        "id": "grateful",
+        "word": "Grateful",
+        "icon": "🙏",
+        "level": 4
+    },
+    {
+        "id": "jealous",
+        "word": "Jealous",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "envious",
+        "word": "Envious",
+        "icon": "😒",
+        "level": 4
+    },
+    {
+        "id": "embarrassed",
+        "word": "Embarrassed",
+        "icon": "😳",
+        "level": 4
+    },
+    {
+        "id": "ashamed",
+        "word": "Ashamed",
+        "icon": "😔",
+        "level": 4
+    },
+    {
+        "id": "guilty",
+        "word": "Feeling guilty",
+        "icon": "😞",
+        "level": 4
+    },
+    {
+        "id": "loved",
+        "word": "Loved",
+        "icon": "🥰",
+        "level": 4
+    },
+    {
+        "id": "left-out",
+        "word": "Feeling left out",
+        "icon": "😢",
+        "level": 4
+    },
+    {
+        "id": "annoyed",
+        "word": "Annoyed",
+        "icon": "🙄",
+        "level": 4
+    },
+    {
+        "id": "pleased",
+        "word": "Pleased",
+        "icon": "🙂",
+        "level": 4
+    },
+    {
+        "id": "hurt",
+        "word": "Hurt feelings",
+        "icon": "💔",
+        "level": 4
+    },
+    {
+        "id": "amused",
+        "word": "Amused",
+        "icon": "😆",
+        "level": 4
+    },
+    {
+        "id": "overwhelmed",
+        "word": "Overwhelmed",
+        "icon": "😵‍💫",
+        "level": 5
+    },
+    {
+        "id": "uneasy",
+        "word": "Uneasy",
+        "icon": "😟",
+        "level": 5
+    },
+    {
+        "id": "discouraged",
+        "word": "Discouraged",
+        "icon": "😔",
+        "level": 5
+    },
+    {
+        "id": "content",
+        "word": "Content",
+        "icon": "🙂",
+        "level": 5
+    },
+    {
+        "id": "enthusiastic",
+        "word": "Enthusiastic",
+        "icon": "🤩",
+        "level": 5
+    },
+    {
+        "id": "delighted",
+        "word": "Delighted",
+        "icon": "😃",
+        "level": 5
+    },
+    {
+        "id": "astonished",
+        "word": "Astonished",
+        "icon": "😲",
+        "level": 5
+    },
+    {
+        "id": "terrified",
+        "word": "Terrified",
+        "icon": "😱",
+        "level": 5
+    },
+    {
+        "id": "furious",
+        "word": "Furious",
+        "icon": "😡",
+        "level": 5
+    },
+    {
+        "id": "disgusted",
+        "word": "Disgusted",
+        "icon": "🤢",
+        "level": 5
+    },
+    {
+        "id": "nostalgic",
+        "word": "Nostalgic",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "touched",
+        "word": "Moved",
+        "icon": "🥹",
+        "level": 5
+    },
+    {
+        "id": "missing-someone",
+        "word": "Missing someone",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "peaceful",
+        "word": "Peaceful",
+        "icon": "🕊️",
+        "level": 5
+    }
+]

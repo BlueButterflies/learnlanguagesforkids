@@ -1,0 +1,602 @@
+[
+    {
+        "id": "common-phrase-001",
+        "phrase": "Гладен съм.",
+        "icon": "🍎",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-002",
+        "phrase": "Жаден съм.",
+        "icon": "💧",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-003",
+        "phrase": "Уморен съм.",
+        "icon": "😴",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-004",
+        "phrase": "Студено ми е.",
+        "icon": "🥶",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-005",
+        "phrase": "Топло ми е.",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-006",
+        "phrase": "Имам нужда от помощ.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-007",
+        "phrase": "Имам нужда от вода.",
+        "icon": "💧",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-008",
+        "phrase": "Чувствам се добре.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-009",
+        "phrase": "Не се чувствам добре.",
+        "icon": "🤒",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-010",
+        "phrase": "Разбирам.",
+        "icon": "💡",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-011",
+        "phrase": "Не разбирам.",
+        "icon": "🤔",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-012",
+        "phrase": "Знам.",
+        "icon": "💡",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-013",
+        "phrase": "Не знам.",
+        "icon": "🤷",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-014",
+        "phrase": "Готов съм.",
+        "icon": "👍",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-015",
+        "phrase": "Тук съм.",
+        "icon": "📍",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-016",
+        "phrase": "Ела тук.",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-017",
+        "phrase": "Изчакай малко.",
+        "icon": "⏳",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-018",
+        "phrase": "Виж това.",
+        "icon": "👀",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-019",
+        "phrase": "Слушай ме.",
+        "icon": "👂",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-020",
+        "phrase": "Да вървим!",
+        "icon": "🚶",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-021",
+        "phrase": "Живея тук.",
+        "icon": "🏠",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-022",
+        "phrase": "Обичам ябълки.",
+        "icon": "🍎",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-023",
+        "phrase": "Не обичам мляко.",
+        "icon": "🥛",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-024",
+        "phrase": "Имам куче.",
+        "icon": "🐶",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-025",
+        "phrase": "Имам брат.",
+        "icon": "👦",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-026",
+        "phrase": "Искам да играя.",
+        "icon": "🧸",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-027",
+        "phrase": "Искам да спя.",
+        "icon": "🛏️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-028",
+        "phrase": "Вали дъжд.",
+        "icon": "🌧️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-029",
+        "phrase": "Слънчево е.",
+        "icon": "☀️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-030",
+        "phrase": "Късно е.",
+        "icon": "🕒",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-031",
+        "phrase": "Време е за ядене.",
+        "icon": "🍽️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-032",
+        "phrase": "Прибирам се вкъщи.",
+        "icon": "🏠",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-033",
+        "phrase": "Обличам се.",
+        "icon": "👕",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-034",
+        "phrase": "Мия си зъбите.",
+        "icon": "🪥",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-035",
+        "phrase": "Мия си ръцете.",
+        "icon": "🧼",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-036",
+        "phrase": "Чета книга.",
+        "icon": "📖",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-037",
+        "phrase": "Рисувам картина.",
+        "icon": "🎨",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-038",
+        "phrase": "Търся чантата си.",
+        "icon": "🎒",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-039",
+        "phrase": "Това е мое.",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-040",
+        "phrase": "Това е достатъчно.",
+        "icon": "✋",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-041",
+        "phrase": "Забравих молива си.",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-042",
+        "phrase": "Написах си домашното.",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-043",
+        "phrase": "Имам идея.",
+        "icon": "💡",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-044",
+        "phrase": "Направих грешка.",
+        "icon": "📝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-045",
+        "phrase": "Ще опитам отново.",
+        "icon": "🔄",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-046",
+        "phrase": "Да работим заедно.",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-047",
+        "phrase": "Твой ред е.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-048",
+        "phrase": "Мой ред е.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-049",
+        "phrase": "Мога да се справя.",
+        "icon": "💪",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-050",
+        "phrase": "Не мога да го намеря.",
+        "icon": "🔍",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-051",
+        "phrase": "Говори по-бавно.",
+        "icon": "🐢",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-052",
+        "phrase": "Кажи го отново.",
+        "icon": "🔁",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-053",
+        "phrase": "Запиши го.",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-054",
+        "phrase": "Отвори книгата си.",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-055",
+        "phrase": "Затвори вратата.",
+        "icon": "🚪",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-056",
+        "phrase": "Имам нужда от повече време.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-057",
+        "phrase": "Уча немски.",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-058",
+        "phrase": "Това е лесно.",
+        "icon": "👍",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-059",
+        "phrase": "Това е трудно.",
+        "icon": "🧩",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-060",
+        "phrase": "Съгласен съм с теб.",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-061",
+        "phrase": "Изгубих се.",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-062",
+        "phrase": "Търся гарата.",
+        "icon": "🚉",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-063",
+        "phrase": "Върви направо.",
+        "icon": "⬆️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-064",
+        "phrase": "Завий наляво.",
+        "icon": "⬅️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-065",
+        "phrase": "Завий надясно.",
+        "icon": "➡️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-066",
+        "phrase": "Близо е до тук.",
+        "icon": "📍",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-067",
+        "phrase": "Далече е.",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-068",
+        "phrase": "Автобусът идва.",
+        "icon": "🚌",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-069",
+        "phrase": "Искам един билет.",
+        "icon": "🎫",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-070",
+        "phrase": "Искам малко супа.",
+        "icon": "🍲",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-071",
+        "phrase": "Не ям месо.",
+        "icon": "🥦",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-072",
+        "phrase": "Имам алергия към ядки.",
+        "icon": "⚠️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-073",
+        "phrase": "Струва пет евро.",
+        "icon": "💶",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-074",
+        "phrase": "Това е прекалено скъпо.",
+        "icon": "💰",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-075",
+        "phrase": "Само разглеждам.",
+        "icon": "👀",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-076",
+        "phrase": "Имам нужда от лекар.",
+        "icon": "🩺",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-077",
+        "phrase": "Боли ме коремът.",
+        "icon": "🤒",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-078",
+        "phrase": "Изгубих си ключовете.",
+        "icon": "🔑",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-079",
+        "phrase": "Магазинът е затворен.",
+        "icon": "🏪",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-080",
+        "phrase": "Скоро ще се върна.",
+        "icon": "🕒",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-081",
+        "phrase": "Мисля, че е добра идея.",
+        "icon": "💡",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-082",
+        "phrase": "Предпочитам това.",
+        "icon": "👍",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-083",
+        "phrase": "Не съм сигурен.",
+        "icon": "🤔",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-084",
+        "phrase": "Зависи от времето.",
+        "icon": "🌦️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-085",
+        "phrase": "Интересувам се от животни.",
+        "icon": "🐾",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-086",
+        "phrase": "Любимият ми предмет е математиката.",
+        "icon": "🔢",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-087",
+        "phrase": "Вчера бях в парка.",
+        "icon": "🌳",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-088",
+        "phrase": "Прекарахме си чудесно.",
+        "icon": "🎉",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-089",
+        "phrase": "Никога не съм бил там.",
+        "icon": "🗺️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-090",
+        "phrase": "Научих нещо ново.",
+        "icon": "💡",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-091",
+        "phrase": "Ще посетя баба и дядо.",
+        "icon": "🏠",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-092",
+        "phrase": "Очаквам ваканцията с нетърпение.",
+        "icon": "🏖️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-093",
+        "phrase": "Надявам се да не вали.",
+        "icon": "🌧️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-094",
+        "phrase": "Ще го направя утре.",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-095",
+        "phrase": "Искам да науча повече.",
+        "icon": "📚",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-096",
+        "phrase": "Трябва да се упражнявам всеки ден.",
+        "icon": "📝",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-097",
+        "phrase": "Останах вкъщи, защото бях болен.",
+        "icon": "🏠",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-098",
+        "phrase": "Предпочитам да чета, отколкото да гледам телевизия.",
+        "icon": "📖",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-099",
+        "phrase": "Първо ще ядем, после ще играем.",
+        "icon": "🍽️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-100",
+        "phrase": "Бих искал да пътувам по света.",
+        "icon": "🌍",
+        "level": 5
+    }
+]

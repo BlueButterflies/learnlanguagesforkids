@@ -1,0 +1,602 @@
+[
+    {
+        "id": "common-phrase-001",
+        "phrase": "Ich habe Hunger.",
+        "icon": "🍎",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-002",
+        "phrase": "Ich habe Durst.",
+        "icon": "💧",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-003",
+        "phrase": "Ich bin müde.",
+        "icon": "😴",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-004",
+        "phrase": "Mir ist kalt.",
+        "icon": "🥶",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-005",
+        "phrase": "Mir ist warm.",
+        "icon": "☀️",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-006",
+        "phrase": "Ich brauche Hilfe.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-007",
+        "phrase": "Ich brauche Wasser.",
+        "icon": "💧",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-008",
+        "phrase": "Ich fühle mich gut.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-009",
+        "phrase": "Mir ist schlecht.",
+        "icon": "🤒",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-010",
+        "phrase": "Ich verstehe.",
+        "icon": "💡",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-011",
+        "phrase": "Ich verstehe nicht.",
+        "icon": "🤔",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-012",
+        "phrase": "Ich weiß es.",
+        "icon": "💡",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-013",
+        "phrase": "Ich weiß es nicht.",
+        "icon": "🤷",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-014",
+        "phrase": "Ich bin bereit.",
+        "icon": "👍",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-015",
+        "phrase": "Ich bin hier.",
+        "icon": "📍",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-016",
+        "phrase": "Komm her.",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-017",
+        "phrase": "Warte kurz.",
+        "icon": "⏳",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-018",
+        "phrase": "Schau dir das an.",
+        "icon": "👀",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-019",
+        "phrase": "Hör mir zu.",
+        "icon": "👂",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-020",
+        "phrase": "Los geht's!",
+        "icon": "🚶",
+        "level": 1
+    },
+    {
+        "id": "common-phrase-021",
+        "phrase": "Ich wohne hier.",
+        "icon": "🏠",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-022",
+        "phrase": "Ich mag Äpfel.",
+        "icon": "🍎",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-023",
+        "phrase": "Ich mag keine Milch.",
+        "icon": "🥛",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-024",
+        "phrase": "Ich habe einen Hund.",
+        "icon": "🐶",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-025",
+        "phrase": "Ich habe einen Bruder.",
+        "icon": "👦",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-026",
+        "phrase": "Ich möchte spielen.",
+        "icon": "🧸",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-027",
+        "phrase": "Ich möchte schlafen.",
+        "icon": "🛏️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-028",
+        "phrase": "Es regnet.",
+        "icon": "🌧️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-029",
+        "phrase": "Die Sonne scheint.",
+        "icon": "☀️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-030",
+        "phrase": "Es ist spät.",
+        "icon": "🕒",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-031",
+        "phrase": "Es ist Zeit zu essen.",
+        "icon": "🍽️",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-032",
+        "phrase": "Ich gehe nach Hause.",
+        "icon": "🏠",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-033",
+        "phrase": "Ich ziehe mich an.",
+        "icon": "👕",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-034",
+        "phrase": "Ich putze mir die Zähne.",
+        "icon": "🪥",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-035",
+        "phrase": "Ich wasche mir die Hände.",
+        "icon": "🧼",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-036",
+        "phrase": "Ich lese ein Buch.",
+        "icon": "📖",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-037",
+        "phrase": "Ich male ein Bild.",
+        "icon": "🎨",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-038",
+        "phrase": "Ich suche meine Tasche.",
+        "icon": "🎒",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-039",
+        "phrase": "Das gehört mir.",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-040",
+        "phrase": "Das reicht.",
+        "icon": "✋",
+        "level": 2
+    },
+    {
+        "id": "common-phrase-041",
+        "phrase": "Ich habe meinen Bleistift vergessen.",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-042",
+        "phrase": "Ich bin mit meinen Hausaufgaben fertig.",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-043",
+        "phrase": "Ich habe eine Idee.",
+        "icon": "💡",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-044",
+        "phrase": "Ich habe einen Fehler gemacht.",
+        "icon": "📝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-045",
+        "phrase": "Ich versuche es noch einmal.",
+        "icon": "🔄",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-046",
+        "phrase": "Arbeiten wir zusammen.",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-047",
+        "phrase": "Du bist dran.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-048",
+        "phrase": "Ich bin dran.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-049",
+        "phrase": "Ich schaffe das.",
+        "icon": "💪",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-050",
+        "phrase": "Ich kann es nicht finden.",
+        "icon": "🔍",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-051",
+        "phrase": "Sprich langsamer.",
+        "icon": "🐢",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-052",
+        "phrase": "Sag es noch einmal.",
+        "icon": "🔁",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-053",
+        "phrase": "Schreib es auf.",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-054",
+        "phrase": "Öffne dein Buch.",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-055",
+        "phrase": "Mach die Tür zu.",
+        "icon": "🚪",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-056",
+        "phrase": "Ich brauche mehr Zeit.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-057",
+        "phrase": "Ich lerne Deutsch.",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-058",
+        "phrase": "Das ist einfach.",
+        "icon": "👍",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-059",
+        "phrase": "Das ist schwierig.",
+        "icon": "🧩",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-060",
+        "phrase": "Ich stimme dir zu.",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "common-phrase-061",
+        "phrase": "Ich habe mich verirrt.",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-062",
+        "phrase": "Ich suche den Bahnhof.",
+        "icon": "🚉",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-063",
+        "phrase": "Geh geradeaus.",
+        "icon": "⬆️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-064",
+        "phrase": "Bieg links ab.",
+        "icon": "⬅️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-065",
+        "phrase": "Bieg rechts ab.",
+        "icon": "➡️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-066",
+        "phrase": "Es ist ganz in der Nähe.",
+        "icon": "📍",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-067",
+        "phrase": "Es ist weit weg.",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-068",
+        "phrase": "Der Bus kommt.",
+        "icon": "🚌",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-069",
+        "phrase": "Ich hätte gern eine Fahrkarte.",
+        "icon": "🎫",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-070",
+        "phrase": "Ich hätte gern etwas Suppe.",
+        "icon": "🍲",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-071",
+        "phrase": "Ich esse kein Fleisch.",
+        "icon": "🥦",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-072",
+        "phrase": "Ich bin allergisch gegen Nüsse.",
+        "icon": "⚠️",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-073",
+        "phrase": "Es kostet fünf Euro.",
+        "icon": "💶",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-074",
+        "phrase": "Das ist zu teuer.",
+        "icon": "💰",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-075",
+        "phrase": "Ich schaue mich nur um.",
+        "icon": "👀",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-076",
+        "phrase": "Ich brauche einen Arzt.",
+        "icon": "🩺",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-077",
+        "phrase": "Ich habe Bauchschmerzen.",
+        "icon": "🤒",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-078",
+        "phrase": "Ich habe meine Schlüssel verloren.",
+        "icon": "🔑",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-079",
+        "phrase": "Das Geschäft ist geschlossen.",
+        "icon": "🏪",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-080",
+        "phrase": "Ich bin bald zurück.",
+        "icon": "🕒",
+        "level": 4
+    },
+    {
+        "id": "common-phrase-081",
+        "phrase": "Ich denke, das ist eine gute Idee.",
+        "icon": "💡",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-082",
+        "phrase": "Ich mag dieses lieber.",
+        "icon": "👍",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-083",
+        "phrase": "Ich bin mir nicht sicher.",
+        "icon": "🤔",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-084",
+        "phrase": "Es hängt vom Wetter ab.",
+        "icon": "🌦️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-085",
+        "phrase": "Ich interessiere mich für Tiere.",
+        "icon": "🐾",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-086",
+        "phrase": "Mein Lieblingsfach ist Mathematik.",
+        "icon": "🔢",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-087",
+        "phrase": "Gestern war ich im Park.",
+        "icon": "🌳",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-088",
+        "phrase": "Wir hatten viel Spaß.",
+        "icon": "🎉",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-089",
+        "phrase": "Ich war noch nie dort.",
+        "icon": "🗺️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-090",
+        "phrase": "Ich habe etwas Neues gelernt.",
+        "icon": "💡",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-091",
+        "phrase": "Ich werde meine Großeltern besuchen.",
+        "icon": "🏠",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-092",
+        "phrase": "Ich freue mich auf die Ferien.",
+        "icon": "🏖️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-093",
+        "phrase": "Ich hoffe, dass es nicht regnet.",
+        "icon": "🌧️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-094",
+        "phrase": "Ich mache es morgen.",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-095",
+        "phrase": "Ich möchte mehr lernen.",
+        "icon": "📚",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-096",
+        "phrase": "Ich muss jeden Tag üben.",
+        "icon": "📝",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-097",
+        "phrase": "Ich bin zu Hause geblieben, weil ich krank war.",
+        "icon": "🏠",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-098",
+        "phrase": "Ich lese lieber, als dass ich fernsehe.",
+        "icon": "📖",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-099",
+        "phrase": "Zuerst essen wir, dann spielen wir.",
+        "icon": "🍽️",
+        "level": 5
+    },
+    {
+        "id": "common-phrase-100",
+        "phrase": "Ich würde gern um die Welt reisen.",
+        "icon": "🌍",
+        "level": 5
+    }
+]

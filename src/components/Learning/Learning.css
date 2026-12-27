@@ -1002,3 +1002,40 @@
         max-inline-size: 180px;
     }
 }
+/* Compact responsive phrase cards */
+.learning-grid-phrase {
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 280px), 1fr)
+    );
+    gap: 20px;
+}
+
+.learning-phrase-card {
+    min-height: 240px;
+    padding: 20px 16px;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+.learning-phrase-card .learning-audio-control {
+    margin-block-start: auto;
+}
+
+@media (max-width: 576px) {
+    .learning-grid-phrase {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .learning-phrase-card {
+        min-height: 210px;
+        padding: 16px 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .learning-grid-phrase {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "please",
+        "phrase": "Bitte.",
+        "icon": "🙏",
+        "level": 1
+    },
+    {
+        "id": "thanks",
+        "phrase": "Danke.",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "sorry",
+        "phrase": "Es tut mir leid.",
+        "icon": "😔",
+        "level": 1
+    },
+    {
+        "id": "excuse-me",
+        "phrase": "Entschuldigung.",
+        "icon": "🙋",
+        "level": 1
+    },
+    {
+        "id": "welcome",
+        "phrase": "Gern geschehen.",
+        "icon": "🤗",
+        "level": 1
+    },
+    {
+        "id": "after-you",
+        "phrase": "Nach Ihnen.",
+        "icon": "🚪",
+        "level": 1
+    },
+    {
+        "id": "thanks-help",
+        "phrase": "Danke für deine Hilfe.",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "very-kind",
+        "phrase": "Das ist sehr nett von dir.",
+        "icon": "💛",
+        "level": 2
+    },
+    {
+        "id": "no-problem",
+        "phrase": "Kein Problem.",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "sorry-late",
+        "phrase": "Entschuldige die Verspätung.",
+        "icon": "⏰",
+        "level": 2
+    },
+    {
+        "id": "thanks-gift",
+        "phrase": "Danke für das Geschenk.",
+        "icon": "🎁",
+        "level": 2
+    },
+    {
+        "id": "may-i",
+        "phrase": "Darf ich hereinkommen?",
+        "icon": "🙋",
+        "level": 2
+    },
+    {
+        "id": "share",
+        "phrase": "Wir können das teilen.",
+        "icon": "🧸",
+        "level": 3
+    },
+    {
+        "id": "your-turn",
+        "phrase": "Du bist dran.",
+        "icon": "🎲",
+        "level": 3
+    },
+    {
+        "id": "wait-turn",
+        "phrase": "Ich warte, bis ich dran bin.",
+        "icon": "⏳",
+        "level": 3
+    },
+    {
+        "id": "borrow",
+        "phrase": "Darf ich deinen Bleistift ausleihen?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "join",
+        "phrase": "Möchtest du mitmachen?",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "listen",
+        "phrase": "Ich höre dir zu.",
+        "icon": "👂",
+        "level": 3
+    },
+    {
+        "id": "offer-help",
+        "phrase": "Möchtest du Hilfe?",
+        "icon": "🤝",
+        "level": 4
+    },
+    {
+        "id": "feel-better",
+        "phrase": "Ich hoffe, dass es dir bald besser geht.",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "work-together",
+        "phrase": "Lass uns zusammenarbeiten.",
+        "icon": "🧩",
+        "level": 4
+    },
+    {
+        "id": "sorry-interrupt",
+        "phrase": "Entschuldige, dass ich dich unterbrochen habe.",
+        "icon": "🙋",
+        "level": 4
+    },
+    {
+        "id": "respect-opinion",
+        "phrase": "Ich respektiere deine Meinung.",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "make-room",
+        "phrase": "Ich mache Platz für dich.",
+        "icon": "🪑",
+        "level": 4
+    },
+    {
+        "id": "repeat-politely",
+        "phrase": "Könnten Sie das bitte wiederholen?",
+        "icon": "👂",
+        "level": 5
+    },
+    {
+        "id": "thanks-invitation",
+        "phrase": "Danke für die Einladung.",
+        "icon": "💌",
+        "level": 5
+    },
+    {
+        "id": "polite-disagreement",
+        "phrase": "Ich verstehe, aber ich denke anders darüber.",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "polite-refusal",
+        "phrase": "Nein, danke. Vielleicht ein anderes Mal.",
+        "icon": "🙏",
+        "level": 5
+    },
+    {
+        "id": "thanks-patience",
+        "phrase": "Danke für Ihre Geduld.",
+        "icon": "⏳",
+        "level": 5
+    },
+    {
+        "id": "make-amends",
+        "phrase": "Was kann ich tun, um das wiedergutzumachen?",
+        "icon": "💛",
+        "level": 5
+    }
+]

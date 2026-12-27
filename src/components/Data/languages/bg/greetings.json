@@ -1,0 +1,182 @@
+[
+    {
+        "id": "hello",
+        "phrase": "Здравей!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "good-morning",
+        "phrase": "Добро утро!",
+        "icon": "🌅",
+        "level": 1
+    },
+    {
+        "id": "good-evening",
+        "phrase": "Добър вечер!",
+        "icon": "🌆",
+        "level": 1
+    },
+    {
+        "id": "good-night",
+        "phrase": "Лека нощ!",
+        "icon": "🌙",
+        "level": 1
+    },
+    {
+        "id": "goodbye",
+        "phrase": "Довиждане!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "see-you-soon",
+        "phrase": "До скоро!",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "how-are-you",
+        "phrase": "Как си?",
+        "icon": "🙂",
+        "level": 2
+    },
+    {
+        "id": "fine",
+        "phrase": "Добре съм, благодаря!",
+        "icon": "😊",
+        "level": 2
+    },
+    {
+        "id": "my-name",
+        "phrase": "Казвам се …",
+        "icon": "🏷️",
+        "level": 2
+    },
+    {
+        "id": "your-name",
+        "phrase": "Как се казваш?",
+        "icon": "💬",
+        "level": 2
+    },
+    {
+        "id": "nice-to-meet",
+        "phrase": "Приятно ми е!",
+        "icon": "🤝",
+        "level": 2
+    },
+    {
+        "id": "welcome",
+        "phrase": "Добре дошли!",
+        "icon": "🎉",
+        "level": 2
+    },
+    {
+        "id": "good-afternoon",
+        "phrase": "Добър ден!",
+        "icon": "☀️",
+        "level": 3
+    },
+    {
+        "id": "see-you-tomorrow",
+        "phrase": "До утре!",
+        "icon": "📅",
+        "level": 3
+    },
+    {
+        "id": "see-you-tonight",
+        "phrase": "До довечера!",
+        "icon": "🌆",
+        "level": 3
+    },
+    {
+        "id": "see-you-later",
+        "phrase": "До по-късно!",
+        "icon": "👋",
+        "level": 3
+    },
+    {
+        "id": "have-a-nice-day",
+        "phrase": "Приятен ден!",
+        "icon": "☀️",
+        "level": 3
+    },
+    {
+        "id": "have-a-nice-evening",
+        "phrase": "Приятна вечер!",
+        "icon": "🌆",
+        "level": 3
+    },
+    {
+        "id": "hi-everyone",
+        "phrase": "Здравейте, всички!",
+        "icon": "👋",
+        "level": 4
+    },
+    {
+        "id": "whats-new",
+        "phrase": "Какво ново?",
+        "icon": "💬",
+        "level": 4
+    },
+    {
+        "id": "long-time",
+        "phrase": "Отдавна не сме се виждали!",
+        "icon": "🤗",
+        "level": 4
+    },
+    {
+        "id": "glad-to-see",
+        "phrase": "Радвам се да те видя!",
+        "icon": "😊",
+        "level": 4
+    },
+    {
+        "id": "take-care",
+        "phrase": "Пази се!",
+        "icon": "💛",
+        "level": 4
+    },
+    {
+        "id": "have-a-good-weekend",
+        "phrase": "Приятен уикенд!",
+        "icon": "📅",
+        "level": 4
+    },
+    {
+        "id": "welcome-back",
+        "phrase": "Радвам се, че отново сте тук!",
+        "icon": "🎉",
+        "level": 5
+    },
+    {
+        "id": "formal-how-are-you",
+        "phrase": "Как сте днес?",
+        "icon": "💬",
+        "level": 5
+    },
+    {
+        "id": "introduce-myself",
+        "phrase": "Позволете ми да се представя.",
+        "icon": "🤝",
+        "level": 5
+    },
+    {
+        "id": "pleased-to-meet",
+        "phrase": "Радвам се да се запознаем.",
+        "icon": "🤝",
+        "level": 5
+    },
+    {
+        "id": "hope-to-see",
+        "phrase": "Надявам се скоро да се видим отново.",
+        "icon": "👋",
+        "level": 5
+    },
+    {
+        "id": "have-a-safe-trip",
+        "phrase": "Приятно пътуване!",
+        "icon": "🧳",
+        "level": 5
+    }
+]

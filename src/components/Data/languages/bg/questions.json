@@ -1,0 +1,302 @@
+[
+    {
+        "id": "name",
+        "phrase": "Как се казваш?",
+        "icon": "👋",
+        "level": 1
+    },
+    {
+        "id": "age",
+        "phrase": "На колко години си?",
+        "icon": "🎂",
+        "level": 1
+    },
+    {
+        "id": "how-are-you",
+        "phrase": "Как си?",
+        "icon": "😊",
+        "level": 1
+    },
+    {
+        "id": "what-is-this",
+        "phrase": "Какво е това?",
+        "icon": "❓",
+        "level": 1
+    },
+    {
+        "id": "who-is-that",
+        "phrase": "Кой е това?",
+        "icon": "👤",
+        "level": 1
+    },
+    {
+        "id": "where-live",
+        "phrase": "Къде живееш?",
+        "icon": "🏠",
+        "level": 1
+    },
+    {
+        "id": "siblings",
+        "phrase": "Имаш ли братя или сестри?",
+        "icon": "👨‍👩‍👧‍👦",
+        "level": 2
+    },
+    {
+        "id": "pet",
+        "phrase": "Имаш ли домашен любимец?",
+        "icon": "🐶",
+        "level": 2
+    },
+    {
+        "id": "favourite-colour",
+        "phrase": "Кой е любимият ти цвят?",
+        "icon": "🎨",
+        "level": 2
+    },
+    {
+        "id": "favourite-food",
+        "phrase": "Коя е любимата ти храна?",
+        "icon": "🍎",
+        "level": 2
+    },
+    {
+        "id": "like-music",
+        "phrase": "Обичаш ли музика?",
+        "icon": "🎵",
+        "level": 2
+    },
+    {
+        "id": "play",
+        "phrase": "На какво обичаш да играеш?",
+        "icon": "🧸",
+        "level": 2
+    },
+    {
+        "id": "hungry",
+        "phrase": "Гладен ли си?",
+        "icon": "🍽️",
+        "level": 2
+    },
+    {
+        "id": "thirsty",
+        "phrase": "Жаден ли си?",
+        "icon": "💧",
+        "level": 2
+    },
+    {
+        "id": "school",
+        "phrase": "Къде е твоето училище?",
+        "icon": "🏫",
+        "level": 3
+    },
+    {
+        "id": "subject",
+        "phrase": "Кой е любимият ти учебен предмет?",
+        "icon": "📚",
+        "level": 3
+    },
+    {
+        "id": "help",
+        "phrase": "Можеш ли да ми помогнеш?",
+        "icon": "🤝",
+        "level": 3
+    },
+    {
+        "id": "repeat",
+        "phrase": "Можеш ли да повториш?",
+        "icon": "🔁",
+        "level": 3
+    },
+    {
+        "id": "meaning",
+        "phrase": "Какво означава тази дума?",
+        "icon": "📖",
+        "level": 3
+    },
+    {
+        "id": "spell",
+        "phrase": "Как се пише това?",
+        "icon": "✏️",
+        "level": 3
+    },
+    {
+        "id": "wake-up",
+        "phrase": "Кога ставаш?",
+        "icon": "⏰",
+        "level": 3
+    },
+    {
+        "id": "breakfast",
+        "phrase": "Какво ядеш за закуска?",
+        "icon": "🥣",
+        "level": 3
+    },
+    {
+        "id": "after-school",
+        "phrase": "Какво правиш след училище?",
+        "icon": "🎒",
+        "level": 3
+    },
+    {
+        "id": "permission",
+        "phrase": "Може ли да вляза?",
+        "icon": "🚪",
+        "level": 3
+    },
+    {
+        "id": "time",
+        "phrase": "Колко е часът?",
+        "icon": "🕒",
+        "level": 4
+    },
+    {
+        "id": "day",
+        "phrase": "Кой ден е днес?",
+        "icon": "📅",
+        "level": 4
+    },
+    {
+        "id": "weather",
+        "phrase": "Какво е времето днес?",
+        "icon": "🌤️",
+        "level": 4
+    },
+    {
+        "id": "toilet",
+        "phrase": "Къде е тоалетната?",
+        "icon": "🚻",
+        "level": 4
+    },
+    {
+        "id": "station",
+        "phrase": "Къде е гарата?",
+        "icon": "🚉",
+        "level": 4
+    },
+    {
+        "id": "price",
+        "phrase": "Колко струва това?",
+        "icon": "🏷️",
+        "level": 4
+    },
+    {
+        "id": "quantity",
+        "phrase": "Колко ти трябват?",
+        "icon": "🔢",
+        "level": 4
+    },
+    {
+        "id": "transport",
+        "phrase": "Как да стигнем дотам?",
+        "icon": "🚌",
+        "level": 4
+    },
+    {
+        "id": "distance",
+        "phrase": "Далече ли е оттук?",
+        "icon": "🗺️",
+        "level": 4
+    },
+    {
+        "id": "opening",
+        "phrase": "Кога отваря магазинът?",
+        "icon": "🏪",
+        "level": 4
+    },
+    {
+        "id": "duration",
+        "phrase": "Колко време отнема?",
+        "icon": "⏳",
+        "level": 4
+    },
+    {
+        "id": "meeting",
+        "phrase": "Къде да се срещнем?",
+        "icon": "📍",
+        "level": 4
+    },
+    {
+        "id": "yesterday",
+        "phrase": "Какво прави вчера?",
+        "icon": "📆",
+        "level": 5
+    },
+    {
+        "id": "weekend",
+        "phrase": "Как мина уикендът ти?",
+        "icon": "🌞",
+        "level": 5
+    },
+    {
+        "id": "trip",
+        "phrase": "Къде ходи на почивка?",
+        "icon": "🧳",
+        "level": 5
+    },
+    {
+        "id": "book",
+        "phrase": "Коя книга прочете?",
+        "icon": "📚",
+        "level": 5
+    },
+    {
+        "id": "film",
+        "phrase": "Хареса ли ти филмът?",
+        "icon": "🎬",
+        "level": 5
+    },
+    {
+        "id": "why",
+        "phrase": "Защо ти харесва?",
+        "icon": "💭",
+        "level": 5
+    },
+    {
+        "id": "opinion",
+        "phrase": "Какво мислиш за това?",
+        "icon": "🤔",
+        "level": 5
+    },
+    {
+        "id": "choice",
+        "phrase": "Кое предпочиташ?",
+        "icon": "✨",
+        "level": 5
+    },
+    {
+        "id": "feeling",
+        "phrase": "Как се чувстваш днес?",
+        "icon": "💛",
+        "level": 5
+    },
+    {
+        "id": "tomorrow",
+        "phrase": "Какво ще правиш утре?",
+        "icon": "📅",
+        "level": 5
+    },
+    {
+        "id": "learn",
+        "phrase": "Какво искаш да научиш?",
+        "icon": "📖",
+        "level": 5
+    },
+    {
+        "id": "future-job",
+        "phrase": "Какъв искаш да станеш, когато пораснеш?",
+        "icon": "🌟",
+        "level": 5
+    },
+    {
+        "id": "invitation",
+        "phrase": "Искаш ли да дойдеш с нас?",
+        "icon": "👋",
+        "level": 5
+    },
+    {
+        "id": "explain",
+        "phrase": "Можеш ли да обясниш как работи?",
+        "icon": "💡",
+        "level": 5
+    }
+]
