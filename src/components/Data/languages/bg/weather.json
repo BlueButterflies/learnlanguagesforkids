@@ -37,13 +37,13 @@
     },
     {
         "id": "hot",
-        "word": "Горещо",
+        "word": "Горещо време",
         "level": 2,
         "icon": "🥵"
     },
     {
         "id": "cold",
-        "word": "Студено",
+        "word": "Студено време",
         "level": 2,
         "icon": "🥶"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "cool",
-        "word": "Хладно",
+        "word": "Хладно време",
         "level": 2,
         "icon": "🌡️"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "frost",
-        "word": "Слана",
+        "word": "Скреж",
         "level": 3,
         "image": "/illustrations/weather/frost.svg"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "shower",
-        "word": "Краткотраен дъжд",
+        "word": "Кратък дъжд",
         "level": 3,
         "icon": "🌦️"
     },
@@ -151,7 +151,7 @@
     },
     {
         "id": "sunshine",
-        "word": "Слънчева светлина",
+        "word": "Ярка слънчева светлина",
         "level": 3,
         "icon": "☀️"
     },
@@ -247,7 +247,7 @@
     },
     {
         "id": "shade",
-        "word": "Сянка",
+        "word": "Сянка от слънцето",
         "level": 4,
         "image": "/illustrations/weather/shade.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "it-s-raining",
-        "word": "Вали дъжд.",
+        "word": "Пада дъжд.",
         "level": 5,
         "icon": "🌧️"
     },
@@ -319,7 +319,7 @@
     },
     {
         "id": "the-sun-is-shining",
-        "word": "Слънцето грее.",
+        "word": "Слънцето грее ярко.",
         "level": 5,
         "icon": "☀️"
     },

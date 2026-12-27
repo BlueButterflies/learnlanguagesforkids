@@ -25,31 +25,31 @@
     },
     {
         "id": "plate",
-        "word": "Plate",
+        "word": "Dinner plate",
         "level": 2,
         "icon": "🍽️"
     },
     {
         "id": "bowl",
-        "word": "Bowl",
+        "word": "Soup bowl",
         "level": 2,
         "icon": "🥣"
     },
     {
         "id": "fork",
-        "word": "Fork",
+        "word": "Dinner fork",
         "level": 2,
         "image": "/illustrations/meals/fork.svg"
     },
     {
         "id": "knife",
-        "word": "Knife",
+        "word": "Table knife",
         "level": 2,
         "image": "/illustrations/meals/knife.svg"
     },
     {
         "id": "spoon",
-        "word": "Spoon",
+        "word": "Soup spoon",
         "level": 2,
         "icon": "🥄"
     },
@@ -79,7 +79,7 @@
     },
     {
         "id": "family-meal",
-        "word": "Family meal",
+        "word": "Eating together as a family",
         "level": 3,
         "icon": "👨‍👩‍👧‍👦🍽️"
     },
@@ -91,7 +91,7 @@
     },
     {
         "id": "full",
-        "word": "Full",
+        "word": "I am full.",
         "level": 3,
         "icon": "😊🍽️"
     },
@@ -103,13 +103,13 @@
     },
     {
         "id": "portion",
-        "word": "Portion",
+        "word": "A portion of food",
         "level": 3,
         "image": "/illustrations/meals/portion.svg"
     },
     {
         "id": "restaurant",
-        "word": "Restaurant",
+        "word": "Eating at a restaurant",
         "level": 4,
         "icon": "🍽️🏠"
     },
@@ -139,7 +139,7 @@
     },
     {
         "id": "waiter",
-        "word": "Waiter",
+        "word": "The waiter serves food.",
         "level": 4,
         "icon": "🧑‍🍳"
     },
@@ -157,19 +157,19 @@
     },
     {
         "id": "set-table",
-        "word": "Set the table",
+        "word": "Set the table for dinner",
         "level": 4,
         "image": "/illustrations/meals/table.svg"
     },
     {
         "id": "clear-table",
-        "word": "Clear the table",
+        "word": "Clear the table after dinner",
         "level": 4,
         "image": "/illustrations/meals/clear.svg"
     },
     {
         "id": "wash-hands",
-        "word": "Wash your hands",
+        "word": "Wash your hands before eating.",
         "level": 5,
         "icon": "🧼👐"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "share-food",
-        "word": "Let's share.",
+        "word": "Let's share our meal.",
         "level": 5,
         "image": "/illustrations/meals/share.svg"
     },

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "in",
+        "word": "in",
+        "level": 1,
+        "image": "/illustrations/prepositions/in.svg"
+    },
+    {
+        "id": "on",
+        "word": "auf",
+        "level": 1,
+        "image": "/illustrations/prepositions/on.svg"
+    },
+    {
+        "id": "under",
+        "word": "unter",
+        "level": 1,
+        "image": "/illustrations/prepositions/under.svg"
+    },
+    {
+        "id": "above",
+        "word": "oberhalb von",
+        "level": 1,
+        "image": "/illustrations/prepositions/above.svg"
+    },
+    {
+        "id": "behind",
+        "word": "hinter",
+        "level": 1,
+        "image": "/illustrations/prepositions/behind.svg"
+    },
+    {
+        "id": "in-front-of",
+        "word": "vor",
+        "level": 1,
+        "image": "/illustrations/prepositions/in-front-of.svg"
+    },
+    {
+        "id": "beside",
+        "word": "neben",
+        "level": 2,
+        "image": "/illustrations/prepositions/beside.svg"
+    },
+    {
+        "id": "between",
+        "word": "zwischen",
+        "level": 2,
+        "image": "/illustrations/prepositions/between.svg"
+    },
+    {
+        "id": "among",
+        "word": "inmitten von",
+        "level": 2,
+        "image": "/illustrations/prepositions/among.svg"
+    },
+    {
+        "id": "opposite",
+        "word": "gegenüber",
+        "level": 2,
+        "image": "/illustrations/prepositions/opposite.svg"
+    },
+    {
+        "id": "near",
+        "word": "nahe bei",
+        "level": 2,
+        "image": "/illustrations/prepositions/near.svg"
+    },
+    {
+        "id": "far-from",
+        "word": "weit entfernt von",
+        "level": 2,
+        "image": "/illustrations/prepositions/far-from.svg"
+    },
+    {
+        "id": "into",
+        "word": "hinein in",
+        "level": 3,
+        "image": "/illustrations/prepositions/into.svg"
+    },
+    {
+        "id": "out-of",
+        "word": "heraus aus",
+        "level": 3,
+        "image": "/illustrations/prepositions/out-of.svg"
+    },
+    {
+        "id": "through",
+        "word": "durch",
+        "level": 3,
+        "image": "/illustrations/prepositions/through.svg"
+    },
+    {
+        "id": "across",
+        "word": "quer über",
+        "level": 3,
+        "image": "/illustrations/prepositions/across.svg"
+    },
+    {
+        "id": "along",
+        "word": "entlang",
+        "level": 3,
+        "image": "/illustrations/prepositions/along.svg"
+    },
+    {
+        "id": "around",
+        "word": "um ... herum",
+        "level": 3,
+        "image": "/illustrations/prepositions/around.svg"
+    },
+    {
+        "id": "before",
+        "word": "vor dem Beginn von",
+        "level": 4,
+        "image": "/illustrations/prepositions/before.svg"
+    },
+    {
+        "id": "after",
+        "word": "nach",
+        "level": 4,
+        "image": "/illustrations/prepositions/after.svg"
+    },
+    {
+        "id": "during",
+        "word": "während",
+        "level": 4,
+        "image": "/illustrations/prepositions/during.svg"
+    },
+    {
+        "id": "until",
+        "word": "bis",
+        "level": 4,
+        "image": "/illustrations/prepositions/until.svg"
+    },
+    {
+        "id": "since",
+        "word": "seit",
+        "level": 4,
+        "image": "/illustrations/prepositions/since.svg"
+    },
+    {
+        "id": "within",
+        "word": "innerhalb von",
+        "level": 4,
+        "image": "/illustrations/prepositions/within.svg"
+    },
+    {
+        "id": "with",
+        "word": "mit",
+        "level": 5,
+        "image": "/illustrations/prepositions/with.svg"
+    },
+    {
+        "id": "without",
+        "word": "ohne",
+        "level": 5,
+        "image": "/illustrations/prepositions/without.svg"
+    },
+    {
+        "id": "because-of",
+        "word": "wegen",
+        "level": 5,
+        "image": "/illustrations/prepositions/because-of.svg"
+    },
+    {
+        "id": "despite",
+        "word": "trotz",
+        "level": 5,
+        "image": "/illustrations/prepositions/despite.svg"
+    },
+    {
+        "id": "instead-of",
+        "word": "anstelle von",
+        "level": 5,
+        "image": "/illustrations/prepositions/instead-of.svg"
+    },
+    {
+        "id": "according-to",
+        "word": "gemäß",
+        "level": 5,
+        "image": "/illustrations/prepositions/according-to.svg"
+    }
+]

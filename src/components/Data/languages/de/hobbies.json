@@ -1,61 +1,61 @@
 [
     {
         "id": "reading",
-        "word": "Lesen",
+        "word": "Lesen zum Vergnügen",
         "level": 1,
         "icon": "📚"
     },
     {
         "id": "drawing",
-        "word": "Zeichnen",
+        "word": "Zeichnen zum Spaß",
         "level": 1,
         "icon": "✏️"
     },
     {
         "id": "singing",
-        "word": "Singen",
+        "word": "Singen zum Spaß",
         "level": 1,
         "icon": "🎤"
     },
     {
         "id": "dancing",
-        "word": "Tanzen",
+        "word": "Tanzen zum Spaß",
         "level": 1,
         "icon": "💃"
     },
     {
         "id": "playing",
-        "word": "Spielen",
+        "word": "Spiele spielen",
         "level": 1,
         "icon": "🧸"
     },
     {
         "id": "cycling",
-        "word": "Radfahren",
+        "word": "Eine Radtour machen",
         "level": 1,
         "icon": "🚲"
     },
     {
         "id": "painting",
-        "word": "Malen",
+        "word": "Malen zum Spaß",
         "level": 2,
         "icon": "🎨"
     },
     {
         "id": "cooking",
-        "word": "Kochen",
+        "word": "Kochen zum Spaß",
         "level": 2,
         "icon": "🍳"
     },
     {
         "id": "baking",
-        "word": "Backen",
+        "word": "Kuchen backen",
         "level": 2,
         "icon": "🧁"
     },
     {
         "id": "photography",
-        "word": "Fotografieren",
+        "word": "Fotos machen",
         "level": 2,
         "icon": "📷"
     },
@@ -103,19 +103,19 @@
     },
     {
         "id": "fishing",
-        "word": "Angeln",
+        "word": "Angeln gehen",
         "level": 3,
         "icon": "🎣"
     },
     {
         "id": "swimming",
-        "word": "Schwimmen",
+        "word": "Schwimmen zum Spaß",
         "level": 3,
         "icon": "🏊"
     },
     {
         "id": "skating",
-        "word": "Schlittschuhlaufen",
+        "word": "Schlittschuhlaufen gehen",
         "level": 3,
         "icon": "⛸️"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "skateboarding",
-        "word": "Skateboardfahren",
+        "word": "Skateboard fahren",
         "level": 3,
         "icon": "🛹"
     },
@@ -139,13 +139,13 @@
     },
     {
         "id": "surfing",
-        "word": "Surfen",
+        "word": "Auf Wellen surfen",
         "level": 3,
         "icon": "🏄"
     },
     {
         "id": "origami",
-        "word": "Origami",
+        "word": "Origami falten",
         "level": 4,
         "image": "/illustrations/hobbies/origami.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "pottery",
-        "word": "Töpfern",
+        "word": "Töpferwaren herstellen",
         "level": 4,
         "image": "/illustrations/hobbies/pottery.svg"
     },

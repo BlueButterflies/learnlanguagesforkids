@@ -7,7 +7,7 @@
     },
     {
         "id": "paintbrush",
-        "word": "Paintbrush",
+        "word": "Artist’s paintbrush",
         "level": 1,
         "icon": "🖌️"
     },
@@ -31,13 +31,13 @@
     },
     {
         "id": "glue",
-        "word": "Glue",
+        "word": "Craft glue",
         "level": 1,
         "image": "/illustrations/art/glue.svg"
     },
     {
         "id": "paint",
-        "word": "Paint",
+        "word": "Artist’s paint",
         "level": 1,
         "image": "/illustrations/art/paint.svg"
     },
@@ -49,31 +49,31 @@
     },
     {
         "id": "draw",
-        "word": "To draw",
+        "word": "Draw with a pencil",
         "level": 2,
         "image": "/illustrations/art/draw.svg"
     },
     {
         "id": "paint-action",
-        "word": "To paint",
+        "word": "Paint a picture",
         "level": 2,
         "image": "/illustrations/art/paint-action.svg"
     },
     {
         "id": "cut",
-        "word": "To cut",
+        "word": "Cut paper",
         "level": 2,
         "image": "/illustrations/art/cut.svg"
     },
     {
         "id": "fold",
-        "word": "To fold",
+        "word": "Fold paper",
         "level": 2,
         "image": "/illustrations/art/fold.svg"
     },
     {
         "id": "colour-in",
-        "word": "To colour in",
+        "word": "Colour in a picture",
         "level": 2,
         "image": "/illustrations/art/colour-in.svg"
     },
@@ -169,7 +169,7 @@
     },
     {
         "id": "photograph",
-        "word": "Photograph",
+        "word": "Photographic image",
         "level": 4,
         "icon": "📷"
     },

@@ -1,0 +1,302 @@
+[
+    {
+        "id": "big",
+        "word": "groß",
+        "level": 1,
+        "image": "/illustrations/opposites/big.svg"
+    },
+    {
+        "id": "small",
+        "word": "klein",
+        "level": 1,
+        "image": "/illustrations/opposites/small.svg"
+    },
+    {
+        "id": "hot",
+        "word": "heiß",
+        "level": 1,
+        "image": "/illustrations/opposites/hot.svg"
+    },
+    {
+        "id": "cold",
+        "word": "kalt",
+        "level": 1,
+        "image": "/illustrations/opposites/cold.svg"
+    },
+    {
+        "id": "long",
+        "word": "lang",
+        "level": 1,
+        "image": "/illustrations/opposites/long.svg"
+    },
+    {
+        "id": "short",
+        "word": "kurz",
+        "level": 1,
+        "image": "/illustrations/opposites/short.svg"
+    },
+    {
+        "id": "heavy",
+        "word": "schwer",
+        "level": 1,
+        "image": "/illustrations/opposites/heavy.svg"
+    },
+    {
+        "id": "light",
+        "word": "leicht",
+        "level": 1,
+        "image": "/illustrations/opposites/light.svg"
+    },
+    {
+        "id": "full",
+        "word": "voll",
+        "level": 1,
+        "image": "/illustrations/opposites/full.svg"
+    },
+    {
+        "id": "empty",
+        "word": "leer",
+        "level": 1,
+        "image": "/illustrations/opposites/empty.svg"
+    },
+    {
+        "id": "up",
+        "word": "nach oben",
+        "level": 2,
+        "image": "/illustrations/opposites/up.svg"
+    },
+    {
+        "id": "down",
+        "word": "nach unten",
+        "level": 2,
+        "image": "/illustrations/opposites/down.svg"
+    },
+    {
+        "id": "left",
+        "word": "nach links",
+        "level": 2,
+        "image": "/illustrations/opposites/left.svg"
+    },
+    {
+        "id": "right",
+        "word": "nach rechts",
+        "level": 2,
+        "image": "/illustrations/opposites/right.svg"
+    },
+    {
+        "id": "inside",
+        "word": "drinnen",
+        "level": 2,
+        "image": "/illustrations/opposites/inside.svg"
+    },
+    {
+        "id": "outside",
+        "word": "draußen",
+        "level": 2,
+        "image": "/illustrations/opposites/outside.svg"
+    },
+    {
+        "id": "near",
+        "word": "nah",
+        "level": 2,
+        "image": "/illustrations/opposites/near.svg"
+    },
+    {
+        "id": "far",
+        "word": "weit entfernt",
+        "level": 2,
+        "image": "/illustrations/opposites/far.svg"
+    },
+    {
+        "id": "fast",
+        "word": "schnell",
+        "level": 2,
+        "image": "/illustrations/opposites/fast.svg"
+    },
+    {
+        "id": "slow",
+        "word": "langsam",
+        "level": 2,
+        "image": "/illustrations/opposites/slow.svg"
+    },
+    {
+        "id": "open",
+        "word": "offen",
+        "level": 3,
+        "image": "/illustrations/opposites/open.svg"
+    },
+    {
+        "id": "closed",
+        "word": "geschlossen",
+        "level": 3,
+        "image": "/illustrations/opposites/closed.svg"
+    },
+    {
+        "id": "clean",
+        "word": "sauber",
+        "level": 3,
+        "image": "/illustrations/opposites/clean.svg"
+    },
+    {
+        "id": "dirty",
+        "word": "schmutzig",
+        "level": 3,
+        "image": "/illustrations/opposites/dirty.svg"
+    },
+    {
+        "id": "wet",
+        "word": "nass",
+        "level": 3,
+        "image": "/illustrations/opposites/wet.svg"
+    },
+    {
+        "id": "dry",
+        "word": "trocken",
+        "level": 3,
+        "image": "/illustrations/opposites/dry.svg"
+    },
+    {
+        "id": "hard",
+        "word": "hart",
+        "level": 3,
+        "image": "/illustrations/opposites/hard.svg"
+    },
+    {
+        "id": "soft",
+        "word": "weich",
+        "level": 3,
+        "image": "/illustrations/opposites/soft.svg"
+    },
+    {
+        "id": "straight",
+        "word": "gerade",
+        "level": 3,
+        "image": "/illustrations/opposites/straight.svg"
+    },
+    {
+        "id": "curved",
+        "word": "gebogen",
+        "level": 3,
+        "image": "/illustrations/opposites/curved.svg"
+    },
+    {
+        "id": "day",
+        "word": "Tag",
+        "level": 4,
+        "image": "/illustrations/opposites/day.svg"
+    },
+    {
+        "id": "night",
+        "word": "Nacht",
+        "level": 4,
+        "image": "/illustrations/opposites/night.svg"
+    },
+    {
+        "id": "early",
+        "word": "früh",
+        "level": 4,
+        "image": "/illustrations/opposites/early.svg"
+    },
+    {
+        "id": "late",
+        "word": "spät",
+        "level": 4,
+        "image": "/illustrations/opposites/late.svg"
+    },
+    {
+        "id": "start",
+        "word": "anfangen",
+        "level": 4,
+        "image": "/illustrations/opposites/start.svg"
+    },
+    {
+        "id": "finish",
+        "word": "beenden",
+        "level": 4,
+        "image": "/illustrations/opposites/finish.svg"
+    },
+    {
+        "id": "push",
+        "word": "schieben",
+        "level": 4,
+        "image": "/illustrations/opposites/push.svg"
+    },
+    {
+        "id": "pull",
+        "word": "ziehen",
+        "level": 4,
+        "image": "/illustrations/opposites/pull.svg"
+    },
+    {
+        "id": "enter",
+        "word": "hineingehen",
+        "level": 4,
+        "image": "/illustrations/opposites/enter.svg"
+    },
+    {
+        "id": "exit",
+        "word": "hinausgehen",
+        "level": 4,
+        "image": "/illustrations/opposites/exit.svg"
+    },
+    {
+        "id": "same",
+        "word": "gleich",
+        "level": 5,
+        "image": "/illustrations/opposites/same.svg"
+    },
+    {
+        "id": "different",
+        "word": "verschieden",
+        "level": 5,
+        "image": "/illustrations/opposites/different.svg"
+    },
+    {
+        "id": "possible",
+        "word": "möglich",
+        "level": 5,
+        "image": "/illustrations/opposites/possible.svg"
+    },
+    {
+        "id": "impossible",
+        "word": "unmöglich",
+        "level": 5,
+        "image": "/illustrations/opposites/impossible.svg"
+    },
+    {
+        "id": "more",
+        "word": "mehr",
+        "level": 5,
+        "image": "/illustrations/opposites/more.svg"
+    },
+    {
+        "id": "less",
+        "word": "weniger",
+        "level": 5,
+        "image": "/illustrations/opposites/less.svg"
+    },
+    {
+        "id": "connected",
+        "word": "verbunden",
+        "level": 5,
+        "image": "/illustrations/opposites/connected.svg"
+    },
+    {
+        "id": "disconnected",
+        "word": "getrennt",
+        "level": 5,
+        "image": "/illustrations/opposites/disconnected.svg"
+    },
+    {
+        "id": "whole",
+        "word": "ganz",
+        "level": 5,
+        "image": "/illustrations/opposites/whole.svg"
+    },
+    {
+        "id": "broken",
+        "word": "kaputt",
+        "level": 5,
+        "image": "/illustrations/opposites/broken.svg"
+    }
+]

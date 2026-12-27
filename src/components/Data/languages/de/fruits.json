@@ -145,13 +145,13 @@
     },
     {
         "id": "sweet",
-        "word": "Süß",
+        "word": "Süßes Obst",
         "level": 4,
         "image": "/illustrations/fruits/sweet.svg"
     },
     {
         "id": "sour",
-        "word": "Sauer",
+        "word": "Saures Obst",
         "level": 4,
         "image": "/illustrations/fruits/sour.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "ripe",
-        "word": "Reif",
+        "word": "Reifes Obst",
         "level": 4,
         "image": "/illustrations/fruits/ripe.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "like-apples",
-        "word": "Ich mag Äpfel.",
+        "word": "Ich esse gern Äpfel.",
         "level": 5,
         "image": "/illustrations/fruits/like-apples.svg"
     },

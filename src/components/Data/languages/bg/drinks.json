@@ -109,13 +109,13 @@
     },
     {
         "id": "glass",
-        "word": "Чаша",
+        "word": "Чаша за сок",
         "level": 4,
         "icon": "🥛"
     },
     {
         "id": "cup",
-        "word": "Чашка",
+        "word": "Чаша за чай",
         "level": 4,
         "icon": "☕"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "drink-water",
-        "word": "Пия вода",
+        "word": "Изпивам чаша вода",
         "level": 5,
         "image": "/illustrations/drinks/drink-water.svg"
     },

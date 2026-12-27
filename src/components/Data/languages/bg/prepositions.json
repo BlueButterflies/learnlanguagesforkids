@@ -1,0 +1,182 @@
+[
+    {
+        "id": "in",
+        "word": "в",
+        "level": 1,
+        "image": "/illustrations/prepositions/in.svg"
+    },
+    {
+        "id": "on",
+        "word": "върху",
+        "level": 1,
+        "image": "/illustrations/prepositions/on.svg"
+    },
+    {
+        "id": "under",
+        "word": "под нивото на",
+        "level": 1,
+        "image": "/illustrations/prepositions/under.svg"
+    },
+    {
+        "id": "above",
+        "word": "над",
+        "level": 1,
+        "image": "/illustrations/prepositions/above.svg"
+    },
+    {
+        "id": "behind",
+        "word": "зад",
+        "level": 1,
+        "image": "/illustrations/prepositions/behind.svg"
+    },
+    {
+        "id": "in-front-of",
+        "word": "пред",
+        "level": 1,
+        "image": "/illustrations/prepositions/in-front-of.svg"
+    },
+    {
+        "id": "beside",
+        "word": "до",
+        "level": 2,
+        "image": "/illustrations/prepositions/beside.svg"
+    },
+    {
+        "id": "between",
+        "word": "между",
+        "level": 2,
+        "image": "/illustrations/prepositions/between.svg"
+    },
+    {
+        "id": "among",
+        "word": "сред",
+        "level": 2,
+        "image": "/illustrations/prepositions/among.svg"
+    },
+    {
+        "id": "opposite",
+        "word": "срещу",
+        "level": 2,
+        "image": "/illustrations/prepositions/opposite.svg"
+    },
+    {
+        "id": "near",
+        "word": "близо до",
+        "level": 2,
+        "image": "/illustrations/prepositions/near.svg"
+    },
+    {
+        "id": "far-from",
+        "word": "далеч от",
+        "level": 2,
+        "image": "/illustrations/prepositions/far-from.svg"
+    },
+    {
+        "id": "into",
+        "word": "навътре в",
+        "level": 3,
+        "image": "/illustrations/prepositions/into.svg"
+    },
+    {
+        "id": "out-of",
+        "word": "навън от",
+        "level": 3,
+        "image": "/illustrations/prepositions/out-of.svg"
+    },
+    {
+        "id": "through",
+        "word": "през",
+        "level": 3,
+        "image": "/illustrations/prepositions/through.svg"
+    },
+    {
+        "id": "across",
+        "word": "напряко през",
+        "level": 3,
+        "image": "/illustrations/prepositions/across.svg"
+    },
+    {
+        "id": "along",
+        "word": "по протежение на",
+        "level": 3,
+        "image": "/illustrations/prepositions/along.svg"
+    },
+    {
+        "id": "around",
+        "word": "около",
+        "level": 3,
+        "image": "/illustrations/prepositions/around.svg"
+    },
+    {
+        "id": "before",
+        "word": "преди",
+        "level": 4,
+        "image": "/illustrations/prepositions/before.svg"
+    },
+    {
+        "id": "after",
+        "word": "след",
+        "level": 4,
+        "image": "/illustrations/prepositions/after.svg"
+    },
+    {
+        "id": "during",
+        "word": "по време на",
+        "level": 4,
+        "image": "/illustrations/prepositions/during.svg"
+    },
+    {
+        "id": "until",
+        "word": "до момента на",
+        "level": 4,
+        "image": "/illustrations/prepositions/until.svg"
+    },
+    {
+        "id": "since",
+        "word": "от момента на",
+        "level": 4,
+        "image": "/illustrations/prepositions/since.svg"
+    },
+    {
+        "id": "within",
+        "word": "в рамките на",
+        "level": 4,
+        "image": "/illustrations/prepositions/within.svg"
+    },
+    {
+        "id": "with",
+        "word": "с",
+        "level": 5,
+        "image": "/illustrations/prepositions/with.svg"
+    },
+    {
+        "id": "without",
+        "word": "без",
+        "level": 5,
+        "image": "/illustrations/prepositions/without.svg"
+    },
+    {
+        "id": "because-of",
+        "word": "поради",
+        "level": 5,
+        "image": "/illustrations/prepositions/because-of.svg"
+    },
+    {
+        "id": "despite",
+        "word": "въпреки",
+        "level": 5,
+        "image": "/illustrations/prepositions/despite.svg"
+    },
+    {
+        "id": "instead-of",
+        "word": "вместо",
+        "level": 5,
+        "image": "/illustrations/prepositions/instead-of.svg"
+    },
+    {
+        "id": "according-to",
+        "word": "според",
+        "level": 5,
+        "image": "/illustrations/prepositions/according-to.svg"
+    }
+]

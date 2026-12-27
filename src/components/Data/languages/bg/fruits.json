@@ -145,13 +145,13 @@
     },
     {
         "id": "sweet",
-        "word": "Сладък",
+        "word": "Сладки плодове",
         "level": 4,
         "image": "/illustrations/fruits/sweet.svg"
     },
     {
         "id": "sour",
-        "word": "Кисел",
+        "word": "Кисели плодове",
         "level": 4,
         "image": "/illustrations/fruits/sour.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "ripe",
-        "word": "Узрял",
+        "word": "Узрели плодове",
         "level": 4,
         "image": "/illustrations/fruits/ripe.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "like-apples",
-        "word": "Обичам ябълки.",
+        "word": "Обичам да ям ябълки.",
         "level": 5,
         "image": "/illustrations/fruits/like-apples.svg"
     },

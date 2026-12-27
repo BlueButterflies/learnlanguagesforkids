@@ -55,7 +55,7 @@
     },
     {
         "id": "common-phrase-010",
-        "phrase": "Capisco.",
+        "phrase": "Capisco la domanda.",
         "icon": "💡",
         "level": 1
     },
@@ -67,7 +67,7 @@
     },
     {
         "id": "common-phrase-012",
-        "phrase": "Lo so.",
+        "phrase": "So la risposta.",
         "icon": "💡",
         "level": 1
     },
@@ -271,7 +271,7 @@
     },
     {
         "id": "common-phrase-046",
-        "phrase": "Lavoriamo insieme.",
+        "phrase": "Siamo una bella squadra.",
         "icon": "🤝",
         "level": 3
     },
@@ -361,7 +361,7 @@
     },
     {
         "id": "common-phrase-061",
-        "phrase": "Mi sono perso.",
+        "phrase": "Non riesco a trovare la strada di casa.",
         "icon": "🗺️",
         "level": 4
     },
@@ -457,7 +457,7 @@
     },
     {
         "id": "common-phrase-077",
-        "phrase": "Mi fa male la pancia.",
+        "phrase": "Mi fa male la pancia dopo aver mangiato.",
         "icon": "🤒",
         "level": 4
     },

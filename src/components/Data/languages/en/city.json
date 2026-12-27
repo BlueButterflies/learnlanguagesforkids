@@ -19,7 +19,7 @@
     },
     {
         "id": "square",
-        "word": "Square",
+        "word": "Town square",
         "level": 1,
         "icon": "⛲"
     },
@@ -61,7 +61,7 @@
     },
     {
         "id": "bench",
-        "word": "Bench",
+        "word": "Park bench",
         "level": 3,
         "image": "/illustrations/city/bench.svg"
     },
@@ -109,13 +109,13 @@
     },
     {
         "id": "left",
-        "word": "Left",
+        "word": "On the left side",
         "level": 4,
         "icon": "⬅️"
     },
     {
         "id": "right",
-        "word": "Right",
+        "word": "On the right side",
         "level": 4,
         "icon": "➡️"
     },
@@ -127,13 +127,13 @@
     },
     {
         "id": "near",
-        "word": "Nearby",
+        "word": "Close by",
         "level": 4,
         "icon": "📍👣"
     },
     {
         "id": "far",
-        "word": "Far away",
+        "word": "Far from here",
         "level": 4,
         "icon": "📍↔️📍"
     },
@@ -145,13 +145,13 @@
     },
     {
         "id": "opposite",
-        "word": "Opposite",
+        "word": "Across the street",
         "level": 4,
         "icon": "🏠↔️🏠"
     },
     {
         "id": "next-to",
-        "word": "Next to",
+        "word": "Right next door",
         "level": 4,
         "icon": "🏠🏠"
     },
@@ -175,19 +175,19 @@
     },
     {
         "id": "turn-left",
-        "word": "Turn left.",
+        "word": "Turn left here.",
         "level": 5,
         "icon": "↰"
     },
     {
         "id": "turn-right",
-        "word": "Turn right.",
+        "word": "Turn right here.",
         "level": 5,
         "icon": "↱"
     },
     {
         "id": "go-straight",
-        "word": "Go straight ahead.",
+        "word": "Keep going straight.",
         "level": 5,
         "icon": "🚶⬆️"
     },
@@ -205,13 +205,13 @@
     },
     {
         "id": "lost",
-        "word": "I am lost.",
+        "word": "I have lost my way.",
         "level": 5,
         "icon": "🗺️❓"
     },
     {
         "id": "help",
-        "word": "Can you help me?",
+        "word": "Can you show me the way?",
         "level": 5,
         "icon": "🙋❓"
     },

@@ -19,13 +19,13 @@
     },
     {
         "id": "swimming",
-        "word": "Nuoto",
+        "word": "Nuoto sportivo",
         "level": 1,
         "icon": "🏊"
     },
     {
         "id": "running",
-        "word": "Corsa",
+        "word": "Corsa agonistica",
         "level": 1,
         "icon": "🏃"
     },
@@ -85,7 +85,7 @@
     },
     {
         "id": "skiing",
-        "word": "Sci",
+        "word": "Sciare",
         "level": 3,
         "icon": "⛷️"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "climbing",
-        "word": "Arrampicata",
+        "word": "Arrampicata sportiva",
         "level": 3,
         "icon": "🧗"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "jump",
-        "word": "Saltare",
+        "word": "Saltare nello sport",
         "level": 5,
         "image": "/illustrations/sports/jump.svg"
     },
@@ -229,13 +229,13 @@
     },
     {
         "id": "throw",
-        "word": "Lanciare la palla",
+        "word": "Lanciare una palla da gioco",
         "level": 5,
         "image": "/illustrations/sports/throw.svg"
     },
     {
         "id": "catch",
-        "word": "Prendere la palla",
+        "word": "Afferrare una palla da gioco",
         "level": 5,
         "image": "/illustrations/sports/catch.svg"
     },

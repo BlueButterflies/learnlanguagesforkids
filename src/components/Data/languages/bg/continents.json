@@ -1,7 +1,7 @@
 [
     {
         "id": "earth",
-        "word": "Земя",
+        "word": "Земното кълбо",
         "level": 1,
         "image": "/illustrations/continents/earth.svg"
     },
@@ -37,7 +37,7 @@
     },
     {
         "id": "australia",
-        "word": "Австралия",
+        "word": "Австралийски континент",
         "level": 2,
         "image": "/illustrations/continents/australia.svg"
     },

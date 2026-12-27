@@ -55,7 +55,7 @@
     },
     {
         "id": "common-phrase-010",
-        "phrase": "Ich verstehe.",
+        "phrase": "Ich verstehe die Frage.",
         "icon": "💡",
         "level": 1
     },
@@ -67,7 +67,7 @@
     },
     {
         "id": "common-phrase-012",
-        "phrase": "Ich weiß es.",
+        "phrase": "Ich kenne die Antwort.",
         "icon": "💡",
         "level": 1
     },
@@ -271,7 +271,7 @@
     },
     {
         "id": "common-phrase-046",
-        "phrase": "Arbeiten wir zusammen.",
+        "phrase": "Wir sind ein gutes Team.",
         "icon": "🤝",
         "level": 3
     },
@@ -361,7 +361,7 @@
     },
     {
         "id": "common-phrase-061",
-        "phrase": "Ich habe mich verirrt.",
+        "phrase": "Ich finde den Weg nach Hause nicht.",
         "icon": "🗺️",
         "level": 4
     },
@@ -457,7 +457,7 @@
     },
     {
         "id": "common-phrase-077",
-        "phrase": "Ich habe Bauchschmerzen.",
+        "phrase": "Nach dem Essen tut mir der Bauch weh.",
         "icon": "🤒",
         "level": 4
     },

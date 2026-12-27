@@ -1,49 +1,49 @@
 [
     {
         "id": "reading",
-        "word": "Lettura",
+        "word": "Leggere per piacere",
         "level": 1,
         "icon": "📚"
     },
     {
         "id": "drawing",
-        "word": "Disegno",
+        "word": "Disegnare per divertimento",
         "level": 1,
         "icon": "✏️"
     },
     {
         "id": "singing",
-        "word": "Canto",
+        "word": "Cantare per divertimento",
         "level": 1,
         "icon": "🎤"
     },
     {
         "id": "dancing",
-        "word": "Ballo",
+        "word": "Ballare per divertimento",
         "level": 1,
         "icon": "💃"
     },
     {
         "id": "playing",
-        "word": "Giocare",
+        "word": "Fare giochi",
         "level": 1,
         "icon": "🧸"
     },
     {
         "id": "cycling",
-        "word": "Ciclismo",
+        "word": "Fare un giro in bicicletta",
         "level": 1,
         "icon": "🚲"
     },
     {
         "id": "painting",
-        "word": "Pittura",
+        "word": "Dipingere per divertimento",
         "level": 2,
         "icon": "🎨"
     },
     {
         "id": "cooking",
-        "word": "Cucinare",
+        "word": "Cucinare per divertimento",
         "level": 2,
         "icon": "🍳"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "photography",
-        "word": "Fotografia",
+        "word": "Scattare fotografie",
         "level": 2,
         "icon": "📷"
     },
@@ -103,19 +103,19 @@
     },
     {
         "id": "fishing",
-        "word": "Pesca",
+        "word": "Andare a pesca",
         "level": 3,
         "icon": "🎣"
     },
     {
         "id": "swimming",
-        "word": "Nuoto",
+        "word": "Nuotare per divertimento",
         "level": 3,
         "icon": "🏊"
     },
     {
         "id": "skating",
-        "word": "Pattinaggio sul ghiaccio",
+        "word": "Andare a pattinare sul ghiaccio",
         "level": 3,
         "icon": "⛸️"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "skateboarding",
-        "word": "Skateboard",
+        "word": "Andare sullo skateboard",
         "level": 3,
         "icon": "🛹"
     },
@@ -139,13 +139,13 @@
     },
     {
         "id": "surfing",
-        "word": "Surf",
+        "word": "Cavalcare le onde con il surf",
         "level": 3,
         "icon": "🏄"
     },
     {
         "id": "origami",
-        "word": "Origami",
+        "word": "Fare origami",
         "level": 4,
         "image": "/illustrations/hobbies/origami.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "pottery",
-        "word": "Ceramica",
+        "word": "Creare oggetti in ceramica",
         "level": 4,
         "image": "/illustrations/hobbies/pottery.svg"
     },

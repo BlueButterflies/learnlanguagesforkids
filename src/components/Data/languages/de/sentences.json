@@ -1,0 +1,602 @@
+[
+    {
+        "id": "sentence-001",
+        "phrase": "Die Katze schläft auf dem Teppich.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-001.svg"
+    },
+    {
+        "id": "sentence-002",
+        "phrase": "Ein Vogel singt im Garten.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-002.svg"
+    },
+    {
+        "id": "sentence-003",
+        "phrase": "Anna isst eine Birne.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-003.svg"
+    },
+    {
+        "id": "sentence-004",
+        "phrase": "Tom trinkt ein Glas Milch.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-004.svg"
+    },
+    {
+        "id": "sentence-005",
+        "phrase": "Meine Schwester fährt Fahrrad.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-005.svg"
+    },
+    {
+        "id": "sentence-006",
+        "phrase": "Die Bücher stehen im Regal.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-006.svg"
+    },
+    {
+        "id": "sentence-007",
+        "phrase": "Unser Hund hat einen langen Schwanz.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-007.svg"
+    },
+    {
+        "id": "sentence-008",
+        "phrase": "Am Tor steht ein Baum.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-008.svg"
+    },
+    {
+        "id": "sentence-009",
+        "phrase": "Leo trägt eine blaue Kappe.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-009.svg"
+    },
+    {
+        "id": "sentence-010",
+        "phrase": "Zwei Fische schwimmen im Teich.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-010.svg"
+    },
+    {
+        "id": "sentence-011",
+        "phrase": "Papa schneidet das Brot.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-011.svg"
+    },
+    {
+        "id": "sentence-012",
+        "phrase": "Die Blumen duften herrlich.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-012.svg"
+    },
+    {
+        "id": "sentence-013",
+        "phrase": "Der Teddybär ist weich.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-013.svg"
+    },
+    {
+        "id": "sentence-014",
+        "phrase": "Der Bus hält hier.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-014.svg"
+    },
+    {
+        "id": "sentence-015",
+        "phrase": "Mama öffnet das Fenster.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-015.svg"
+    },
+    {
+        "id": "sentence-016",
+        "phrase": "Ein Kaninchen frisst eine Karotte.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-016.svg"
+    },
+    {
+        "id": "sentence-017",
+        "phrase": "Meine Tasche liegt unter dem Schreibtisch.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-017.svg"
+    },
+    {
+        "id": "sentence-018",
+        "phrase": "Die Sterne leuchten nachts.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-018.svg"
+    },
+    {
+        "id": "sentence-019",
+        "phrase": "Wir malen bunte Häuser.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-019.svg"
+    },
+    {
+        "id": "sentence-020",
+        "phrase": "Die Schildkröte läuft langsam.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-020.svg"
+    },
+    {
+        "id": "sentence-021",
+        "phrase": "Es regnet nicht jeden Tag.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-021.svg"
+    },
+    {
+        "id": "sentence-022",
+        "phrase": "Diese Socken passen nicht zusammen.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-022.svg"
+    },
+    {
+        "id": "sentence-023",
+        "phrase": "Oma kocht sonntags Suppe.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-023.svg"
+    },
+    {
+        "id": "sentence-024",
+        "phrase": "Bienen sammeln Nektar aus Blüten.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-024.svg"
+    },
+    {
+        "id": "sentence-025",
+        "phrase": "Eis schmilzt in der Sonne.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-025.svg"
+    },
+    {
+        "id": "sentence-026",
+        "phrase": "Mein Cousin spielt gut Geige.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-026.svg"
+    },
+    {
+        "id": "sentence-027",
+        "phrase": "Eulen jagen oft nachts.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-027.svg"
+    },
+    {
+        "id": "sentence-028",
+        "phrase": "Wir tun nie Zucker in den Salat.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-028.svg"
+    },
+    {
+        "id": "sentence-029",
+        "phrase": "Diese Handschuhe halten meine Hände warm.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-029.svg"
+    },
+    {
+        "id": "sentence-030",
+        "phrase": "Die Schule beginnt um acht Uhr.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-030.svg"
+    },
+    {
+        "id": "sentence-031",
+        "phrase": "Zitronen schmecken sauer.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-031.svg"
+    },
+    {
+        "id": "sentence-032",
+        "phrase": "Elefanten haben keine Flügel.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-032.svg"
+    },
+    {
+        "id": "sentence-033",
+        "phrase": "Diese Pflanze braucht mehr Licht.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-033.svg"
+    },
+    {
+        "id": "sentence-034",
+        "phrase": "Wir fegen meistens nach dem Mittagessen den Boden.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-034.svg"
+    },
+    {
+        "id": "sentence-035",
+        "phrase": "Der Zug fährt von Gleis zwei ab.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-035.svg"
+    },
+    {
+        "id": "sentence-036",
+        "phrase": "Schmetterlinge haben zarte Flügel.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-036.svg"
+    },
+    {
+        "id": "sentence-037",
+        "phrase": "Dieses Puzzle hat zwölf Teile.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-037.svg"
+    },
+    {
+        "id": "sentence-038",
+        "phrase": "Honig ist dickflüssiger als Wasser.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-038.svg"
+    },
+    {
+        "id": "sentence-039",
+        "phrase": "Der Mond erzeugt kein eigenes Licht.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-039.svg"
+    },
+    {
+        "id": "sentence-040",
+        "phrase": "Im Korb liegen saubere Handtücher.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-040.svg"
+    },
+    {
+        "id": "sentence-041",
+        "phrase": "Wir haben drei Muscheln am Strand gefunden.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-041.svg"
+    },
+    {
+        "id": "sentence-042",
+        "phrase": "Gestern hat Mia einen Kuchen gebacken.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-042.svg"
+    },
+    {
+        "id": "sentence-043",
+        "phrase": "Eine Giraffe ist größer als ein Pferd.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-043.svg"
+    },
+    {
+        "id": "sentence-044",
+        "phrase": "In der Schüssel waren fünf Äpfel.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-044.svg"
+    },
+    {
+        "id": "sentence-045",
+        "phrase": "Wir sind nach dem Konzert zu Fuß nach Hause gegangen.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-045.svg"
+    },
+    {
+        "id": "sentence-046",
+        "phrase": "Der rote Turm ist am höchsten.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-046.svg"
+    },
+    {
+        "id": "sentence-047",
+        "phrase": "Sara hat ein Bild vom Meer gemalt.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-047.svg"
+    },
+    {
+        "id": "sentence-048",
+        "phrase": "Eine Feder ist leichter als ein Stein.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-048.svg"
+    },
+    {
+        "id": "sentence-049",
+        "phrase": "Wir haben ein halbes Dutzend Eier gekauft.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-049.svg"
+    },
+    {
+        "id": "sentence-050",
+        "phrase": "Die Samen sind im Frühling gekeimt.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-050.svg"
+    },
+    {
+        "id": "sentence-051",
+        "phrase": "Ich habe meinen Schal zu Hause gelassen.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-051.svg"
+    },
+    {
+        "id": "sentence-052",
+        "phrase": "Eine Schnecke bewegt sich langsamer als eine Maus.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-052.svg"
+    },
+    {
+        "id": "sentence-053",
+        "phrase": "Gestern Abend haben wir zwei Kapitel gelesen.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-053.svg"
+    },
+    {
+        "id": "sentence-054",
+        "phrase": "Gestern war der Wind stärker.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-054.svg"
+    },
+    {
+        "id": "sentence-055",
+        "phrase": "Es sind nur wenige Erdbeeren übrig geblieben.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-055.svg"
+    },
+    {
+        "id": "sentence-056",
+        "phrase": "Letzten Sommer haben sie eine alte Burg besucht.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-056.svg"
+    },
+    {
+        "id": "sentence-057",
+        "phrase": "Es gibt genug Saft für alle.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-057.svg"
+    },
+    {
+        "id": "sentence-058",
+        "phrase": "Der Vogel hat ein Nest im Baum gebaut.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-058.svg"
+    },
+    {
+        "id": "sentence-059",
+        "phrase": "Die Unterrichtsstunde dauerte vierzig Minuten.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-059.svg"
+    },
+    {
+        "id": "sentence-060",
+        "phrase": "Dieser Muffin ist weniger süß als jener.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-060.svg"
+    },
+    {
+        "id": "sentence-061",
+        "phrase": "Morgen werden wir Sonnenblumen pflanzen.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-061.svg"
+    },
+    {
+        "id": "sentence-062",
+        "phrase": "Ich habe einen Regenschirm mitgenommen, weil es regnete.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-062.svg"
+    },
+    {
+        "id": "sentence-063",
+        "phrase": "Wir werden das Geschenk vor dem Abendessen einpacken.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-063.svg"
+    },
+    {
+        "id": "sentence-064",
+        "phrase": "Der Hund bellte, als es klingelte.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-064.svg"
+    },
+    {
+        "id": "sentence-065",
+        "phrase": "Ich habe den grünen Faden gewählt, weil er zum Stoff passte.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-065.svg"
+    },
+    {
+        "id": "sentence-066",
+        "phrase": "Wir fahren mit dem Rad zum Park, wenn das Wetter schön ist.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-066.svg"
+    },
+    {
+        "id": "sentence-067",
+        "phrase": "Die Suppe ist heiß, deshalb müssen wir warten.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-067.svg"
+    },
+    {
+        "id": "sentence-068",
+        "phrase": "Nachdem wir die Kleidung gefaltet haben, können wir spielen.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-068.svg"
+    },
+    {
+        "id": "sentence-069",
+        "phrase": "Nina singt, während ihr Bruder Klavier spielt.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-069.svg"
+    },
+    {
+        "id": "sentence-070",
+        "phrase": "Wir blieben am Ufer, weil die Wellen hoch waren.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-070.svg"
+    },
+    {
+        "id": "sentence-071",
+        "phrase": "Nächste Woche besucht unsere Klasse ein Museum.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-071.svg"
+    },
+    {
+        "id": "sentence-072",
+        "phrase": "Obwohl das Puzzle schwierig war, haben wir es fertiggestellt.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-072.svg"
+    },
+    {
+        "id": "sentence-073",
+        "phrase": "Gib etwas Wasser dazu, damit die Limonade weniger sauer ist.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-073.svg"
+    },
+    {
+        "id": "sentence-074",
+        "phrase": "Wir beobachteten die Enten, bis die Sonne unterging.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-074.svg"
+    },
+    {
+        "id": "sentence-075",
+        "phrase": "Wir folgen dem Weg, der zum See führt.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-075.svg"
+    },
+    {
+        "id": "sentence-076",
+        "phrase": "Zieh deine Stiefel an, bevor du hinausgehst.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-076.svg"
+    },
+    {
+        "id": "sentence-077",
+        "phrase": "Der Regen hörte auf und ein Regenbogen erschien.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-077.svg"
+    },
+    {
+        "id": "sentence-078",
+        "phrase": "Die Kiste war schwer, aber wir haben sie zusammen getragen.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-078.svg"
+    },
+    {
+        "id": "sentence-079",
+        "phrase": "Ich gieße die Pflanze, damit sie gut wächst.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-079.svg"
+    },
+    {
+        "id": "sentence-080",
+        "phrase": "Wenn die Vorstellung endet, treffen wir uns draußen.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-080.svg"
+    },
+    {
+        "id": "sentence-081",
+        "phrase": "Wenn wir den kürzeren Weg nehmen, können wir früher ankommen.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-081.svg"
+    },
+    {
+        "id": "sentence-082",
+        "phrase": "Ich würde gern ein Buch über Wale ausleihen.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-082.svg"
+    },
+    {
+        "id": "sentence-083",
+        "phrase": "Du kannst die Küchlein verzieren, wie du möchtest.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-083.svg"
+    },
+    {
+        "id": "sentence-084",
+        "phrase": "Der Schlüssel, den du gefunden hast, gehört dem Hausmeister.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-084.svg"
+    },
+    {
+        "id": "sentence-085",
+        "phrase": "Es könnte später regnen, also nimm eine Jacke mit.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-085.svg"
+    },
+    {
+        "id": "sentence-086",
+        "phrase": "Wir müssen das Wasser abmessen, bevor wir es mit dem Salz mischen.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-086.svg"
+    },
+    {
+        "id": "sentence-087",
+        "phrase": "Wenn es keine Blumen gibt, finden Bienen schwer Nahrung.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-087.svg"
+    },
+    {
+        "id": "sentence-088",
+        "phrase": "Ich zeichne lieber Tiere, als Landschaften zu malen.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-088.svg"
+    },
+    {
+        "id": "sentence-089",
+        "phrase": "Das Haus, in dem meine Oma wohnt, hat einen kleinen Garten.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-089.svg"
+    },
+    {
+        "id": "sentence-090",
+        "phrase": "Du solltest Handschuhe tragen, wenn du im Garten arbeitest.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-090.svg"
+    },
+    {
+        "id": "sentence-091",
+        "phrase": "Wenn der Wind stärker wird, packen wir den Drachen ein.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-091.svg"
+    },
+    {
+        "id": "sentence-092",
+        "phrase": "Ich habe vergessen, das Heft einzupacken, das ich für den Unterricht brauchte.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-092.svg"
+    },
+    {
+        "id": "sentence-093",
+        "phrase": "Statt ein neues Spielzeug zu kaufen, können wir das alte reparieren.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-093.svg"
+    },
+    {
+        "id": "sentence-094",
+        "phrase": "Der Papagei kann Wörter wiederholen, obwohl er nicht lesen kann.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-094.svg"
+    },
+    {
+        "id": "sentence-095",
+        "phrase": "Ich hoffe, dass der Film genauso lustig ist wie das Buch.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-095.svg"
+    },
+    {
+        "id": "sentence-096",
+        "phrase": "Wir können Wasser sparen, indem wir beim Zähneputzen den Hahn zudrehen.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-096.svg"
+    },
+    {
+        "id": "sentence-097",
+        "phrase": "Wenn der Bus keine Verspätung hat, kommen wir vor Mittag an.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-097.svg"
+    },
+    {
+        "id": "sentence-098",
+        "phrase": "Je mehr ich übe, desto besser spiele ich.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-098.svg"
+    },
+    {
+        "id": "sentence-099",
+        "phrase": "Ich frage mich, warum die Blätter im Herbst ihre Farbe ändern.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-099.svg"
+    },
+    {
+        "id": "sentence-100",
+        "phrase": "Alle können etwas beitragen, auch wenn sie wenig Erfahrung haben.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-100.svg"
+    }
+]

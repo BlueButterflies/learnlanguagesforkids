@@ -1,19 +1,19 @@
 [
     {
         "id": "sun",
-        "word": "Слънце",
+        "word": "Нашата звезда Слънцето",
         "level": 1,
         "image": "/illustrations/space/sun.svg"
     },
     {
         "id": "moon",
-        "word": "Луна",
+        "word": "Луната на Земята",
         "level": 1,
         "image": "/illustrations/space/moon.svg"
     },
     {
         "id": "star",
-        "word": "Звезда",
+        "word": "Звезда в космоса",
         "level": 1,
         "image": "/illustrations/space/star.svg"
     },
@@ -109,13 +109,13 @@
     },
     {
         "id": "rocket",
-        "word": "Ракета",
+        "word": "Космическа ракета",
         "level": 4,
         "image": "/illustrations/space/rocket.svg"
     },
     {
         "id": "astronaut",
-        "word": "Космонавт",
+        "word": "Космонавт в скафандър",
         "level": 4,
         "image": "/illustrations/space/astronaut.svg"
     },

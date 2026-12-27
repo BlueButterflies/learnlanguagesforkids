@@ -7,7 +7,7 @@
     },
     {
         "id": "paintbrush",
-        "word": "Pennello",
+        "word": "Pennello da pittura",
         "level": 1,
         "icon": "🖌️"
     },
@@ -31,13 +31,13 @@
     },
     {
         "id": "glue",
-        "word": "Colla",
+        "word": "Colla per lavoretti",
         "level": 1,
         "image": "/illustrations/art/glue.svg"
     },
     {
         "id": "paint",
-        "word": "Pittura",
+        "word": "Colore per dipingere",
         "level": 1,
         "image": "/illustrations/art/paint.svg"
     },
@@ -49,31 +49,31 @@
     },
     {
         "id": "draw",
-        "word": "Disegnare",
+        "word": "Disegnare a matita",
         "level": 2,
         "image": "/illustrations/art/draw.svg"
     },
     {
         "id": "paint-action",
-        "word": "Dipingere",
+        "word": "Dipingere un quadro",
         "level": 2,
         "image": "/illustrations/art/paint-action.svg"
     },
     {
         "id": "cut",
-        "word": "Tagliare",
+        "word": "Tagliare la carta",
         "level": 2,
         "image": "/illustrations/art/cut.svg"
     },
     {
         "id": "fold",
-        "word": "Piegare",
+        "word": "Piegare la carta",
         "level": 2,
         "image": "/illustrations/art/fold.svg"
     },
     {
         "id": "colour-in",
-        "word": "Colorare",
+        "word": "Colorare un disegno",
         "level": 2,
         "image": "/illustrations/art/colour-in.svg"
     },
@@ -169,7 +169,7 @@
     },
     {
         "id": "photograph",
-        "word": "Fotografia",
+        "word": "Immagine fotografica",
         "level": 4,
         "icon": "📷"
     },

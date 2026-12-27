@@ -25,7 +25,7 @@
     },
     {
         "id": "water",
-        "word": "Вода",
+        "word": "Вода в природата",
         "level": 1,
         "icon": "💧"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "plant",
-        "word": "Растение",
+        "word": "Саксийно растение",
         "level": 1,
         "icon": "🪴"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "rose",
-        "word": "Роза",
+        "word": "Цвят на роза",
         "level": 4,
         "icon": "🌹"
     },
@@ -349,7 +349,7 @@
     },
     {
         "id": "lavender",
-        "word": "Лавандула",
+        "word": "Лавандулово растение",
         "level": 4,
         "image": "/illustrations/nature/lavender.svg"
     },
@@ -433,7 +433,7 @@
     },
     {
         "id": "landscape",
-        "word": "Пейзаж",
+        "word": "Природен пейзаж",
         "level": 5,
         "image": "/illustrations/nature/landscape.svg"
     },

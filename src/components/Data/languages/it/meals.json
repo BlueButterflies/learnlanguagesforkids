@@ -25,31 +25,31 @@
     },
     {
         "id": "plate",
-        "word": "Piatto",
+        "word": "Piatto piano",
         "level": 2,
         "icon": "🍽️"
     },
     {
         "id": "bowl",
-        "word": "Ciotola",
+        "word": "Ciotola da zuppa",
         "level": 2,
         "icon": "🥣"
     },
     {
         "id": "fork",
-        "word": "Forchetta",
+        "word": "Forchetta da tavola",
         "level": 2,
         "image": "/illustrations/meals/fork.svg"
     },
     {
         "id": "knife",
-        "word": "Coltello",
+        "word": "Coltello da tavola",
         "level": 2,
         "image": "/illustrations/meals/knife.svg"
     },
     {
         "id": "spoon",
-        "word": "Cucchiaio",
+        "word": "Cucchiaio da minestra",
         "level": 2,
         "icon": "🥄"
     },
@@ -79,7 +79,7 @@
     },
     {
         "id": "family-meal",
-        "word": "Pasto in famiglia",
+        "word": "Mangiare insieme in famiglia",
         "level": 3,
         "icon": "👨‍👩‍👧‍👦🍽️"
     },
@@ -91,7 +91,7 @@
     },
     {
         "id": "full",
-        "word": "Sazio",
+        "word": "Sono sazio.",
         "level": 3,
         "icon": "😊🍽️"
     },
@@ -103,13 +103,13 @@
     },
     {
         "id": "portion",
-        "word": "Porzione",
+        "word": "Porzione di cibo",
         "level": 3,
         "image": "/illustrations/meals/portion.svg"
     },
     {
         "id": "restaurant",
-        "word": "Ristorante",
+        "word": "Mangiare al ristorante",
         "level": 4,
         "icon": "🍽️🏠"
     },
@@ -139,7 +139,7 @@
     },
     {
         "id": "waiter",
-        "word": "Cameriere",
+        "word": "Il cameriere serve il cibo.",
         "level": 4,
         "icon": "🧑‍🍳"
     },
@@ -157,19 +157,19 @@
     },
     {
         "id": "set-table",
-        "word": "Apparecchiare la tavola",
+        "word": "Apparecchiare per cena",
         "level": 4,
         "image": "/illustrations/meals/table.svg"
     },
     {
         "id": "clear-table",
-        "word": "Sparecchiare la tavola",
+        "word": "Sparecchiare dopo cena",
         "level": 4,
         "image": "/illustrations/meals/clear.svg"
     },
     {
         "id": "wash-hands",
-        "word": "Lavati le mani",
+        "word": "Lavati le mani prima di mangiare.",
         "level": 5,
         "icon": "🧼👐"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "share-food",
-        "word": "Dividiamo il cibo.",
+        "word": "Condividiamo il nostro pasto.",
         "level": 5,
         "image": "/illustrations/meals/share.svg"
     },

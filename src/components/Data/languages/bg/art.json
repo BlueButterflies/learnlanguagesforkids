@@ -7,7 +7,7 @@
     },
     {
         "id": "paintbrush",
-        "word": "Четка за рисуване",
+        "word": "Художествена четка",
         "level": 1,
         "icon": "🖌️"
     },
@@ -31,13 +31,13 @@
     },
     {
         "id": "glue",
-        "word": "Лепило",
+        "word": "Лепило за творчество",
         "level": 1,
         "image": "/illustrations/art/glue.svg"
     },
     {
         "id": "paint",
-        "word": "Боя",
+        "word": "Художествена боя",
         "level": 1,
         "image": "/illustrations/art/paint.svg"
     },
@@ -49,31 +49,31 @@
     },
     {
         "id": "draw",
-        "word": "Рисувам",
+        "word": "Рисувам с молив",
         "level": 2,
         "image": "/illustrations/art/draw.svg"
     },
     {
         "id": "paint-action",
-        "word": "Рисувам с бои",
+        "word": "Рисувам картина с бои",
         "level": 2,
         "image": "/illustrations/art/paint-action.svg"
     },
     {
         "id": "cut",
-        "word": "Режа",
+        "word": "Режа хартия",
         "level": 2,
         "image": "/illustrations/art/cut.svg"
     },
     {
         "id": "fold",
-        "word": "Сгъвам",
+        "word": "Сгъвам хартия",
         "level": 2,
         "image": "/illustrations/art/fold.svg"
     },
     {
         "id": "colour-in",
-        "word": "Оцветявам",
+        "word": "Оцветявам рисунка",
         "level": 2,
         "image": "/illustrations/art/colour-in.svg"
     },
@@ -169,7 +169,7 @@
     },
     {
         "id": "photograph",
-        "word": "Снимка",
+        "word": "Фотографско изображение",
         "level": 4,
         "icon": "📷"
     },

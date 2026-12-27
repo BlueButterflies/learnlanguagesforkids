@@ -1,7 +1,7 @@
 [
     {
         "id": "name",
-        "phrase": "What's your name?",
+        "phrase": "What is your surname?",
         "icon": "👋",
         "level": 1
     },
@@ -25,7 +25,7 @@
     },
     {
         "id": "who-is-that",
-        "phrase": "Who is that?",
+        "phrase": "Who is your teacher?",
         "icon": "👤",
         "level": 1
     },
@@ -121,7 +121,7 @@
     },
     {
         "id": "wake-up",
-        "phrase": "When do you get up?",
+        "phrase": "When do you go to bed?",
         "icon": "⏰",
         "level": 3
     },
@@ -133,25 +133,25 @@
     },
     {
         "id": "after-school",
-        "phrase": "What do you do after school?",
+        "phrase": "Where do you go after school?",
         "icon": "🎒",
         "level": 3
     },
     {
         "id": "permission",
-        "phrase": "May I come in?",
+        "phrase": "May I close the door?",
         "icon": "🚪",
         "level": 3
     },
     {
         "id": "time",
-        "phrase": "What time is it?",
+        "phrase": "What time does school start?",
         "icon": "🕒",
         "level": 4
     },
     {
         "id": "day",
-        "phrase": "What day is it today?",
+        "phrase": "What day is your birthday?",
         "icon": "📅",
         "level": 4
     },

@@ -1,19 +1,19 @@
 [
     {
         "id": "sea",
-        "word": "Море",
+        "word": "Морски води",
         "level": 1,
         "image": "/illustrations/oceans/sea.svg"
     },
     {
         "id": "beach",
-        "word": "Плаж",
+        "word": "Морски плаж",
         "level": 1,
         "image": "/illustrations/oceans/beach.svg"
     },
     {
         "id": "wave",
-        "word": "Вълна",
+        "word": "Морска вълна",
         "level": 1,
         "image": "/illustrations/oceans/wave.svg"
     },
@@ -25,7 +25,7 @@
     },
     {
         "id": "island",
-        "word": "Остров",
+        "word": "Остров в океана",
         "level": 1,
         "image": "/illustrations/oceans/island.svg"
     },
@@ -61,25 +61,25 @@
     },
     {
         "id": "coast",
-        "word": "Крайбрежие",
+        "word": "Морско крайбрежие",
         "level": 3,
         "image": "/illustrations/oceans/coast.svg"
     },
     {
         "id": "bay",
-        "word": "Залив",
+        "word": "Морски залив",
         "level": 3,
         "image": "/illustrations/oceans/bay.svg"
     },
     {
         "id": "peninsula",
-        "word": "Полуостров",
+        "word": "Крайбрежен полуостров",
         "level": 3,
         "image": "/illustrations/oceans/peninsula.svg"
     },
     {
         "id": "strait",
-        "word": "Проток",
+        "word": "Морски проток",
         "level": 3,
         "image": "/illustrations/oceans/strait.svg"
     },
@@ -121,7 +121,7 @@
     },
     {
         "id": "coral-reef",
-        "word": "Коралов риф",
+        "word": "Морски коралов риф",
         "level": 5,
         "image": "/illustrations/oceans/coral-reef.svg"
     },

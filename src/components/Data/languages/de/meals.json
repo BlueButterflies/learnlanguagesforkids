@@ -25,31 +25,31 @@
     },
     {
         "id": "plate",
-        "word": "Teller",
+        "word": "Speiseteller",
         "level": 2,
         "icon": "🍽️"
     },
     {
         "id": "bowl",
-        "word": "Schüssel",
+        "word": "Suppenschüssel",
         "level": 2,
         "icon": "🥣"
     },
     {
         "id": "fork",
-        "word": "Gabel",
+        "word": "Essgabel",
         "level": 2,
         "image": "/illustrations/meals/fork.svg"
     },
     {
         "id": "knife",
-        "word": "Messer",
+        "word": "Tafelmesser",
         "level": 2,
         "image": "/illustrations/meals/knife.svg"
     },
     {
         "id": "spoon",
-        "word": "Löffel",
+        "word": "Suppenlöffel",
         "level": 2,
         "icon": "🥄"
     },
@@ -79,7 +79,7 @@
     },
     {
         "id": "family-meal",
-        "word": "Familienessen",
+        "word": "Gemeinsam mit der Familie essen",
         "level": 3,
         "icon": "👨‍👩‍👧‍👦🍽️"
     },
@@ -91,7 +91,7 @@
     },
     {
         "id": "full",
-        "word": "Satt",
+        "word": "Ich bin satt.",
         "level": 3,
         "icon": "😊🍽️"
     },
@@ -103,13 +103,13 @@
     },
     {
         "id": "portion",
-        "word": "Portion",
+        "word": "Eine Portion Essen",
         "level": 3,
         "image": "/illustrations/meals/portion.svg"
     },
     {
         "id": "restaurant",
-        "word": "Restaurant",
+        "word": "Im Restaurant essen",
         "level": 4,
         "icon": "🍽️🏠"
     },
@@ -139,7 +139,7 @@
     },
     {
         "id": "waiter",
-        "word": "Kellner",
+        "word": "Der Kellner serviert das Essen.",
         "level": 4,
         "icon": "🧑‍🍳"
     },
@@ -157,19 +157,19 @@
     },
     {
         "id": "set-table",
-        "word": "Den Tisch decken",
+        "word": "Den Tisch zum Abendessen decken",
         "level": 4,
         "image": "/illustrations/meals/table.svg"
     },
     {
         "id": "clear-table",
-        "word": "Den Tisch abräumen",
+        "word": "Nach dem Abendessen den Tisch abräumen",
         "level": 4,
         "image": "/illustrations/meals/clear.svg"
     },
     {
         "id": "wash-hands",
-        "word": "Wasch dir die Hände",
+        "word": "Wasch dir vor dem Essen die Hände.",
         "level": 5,
         "icon": "🧼👐"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "share-food",
-        "word": "Lass uns teilen.",
+        "word": "Teilen wir unser Essen.",
         "level": 5,
         "image": "/illustrations/meals/share.svg"
     },

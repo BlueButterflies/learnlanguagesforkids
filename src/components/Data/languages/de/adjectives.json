@@ -1,0 +1,482 @@
+[
+    {
+        "id": "fluffy",
+        "word": "flauschig",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "tiny",
+        "word": "winzig",
+        "level": 1,
+        "icon": "🐜"
+    },
+    {
+        "id": "tall",
+        "word": "hoch",
+        "level": 1,
+        "icon": "🦒"
+    },
+    {
+        "id": "bald",
+        "word": "kahl",
+        "level": 1,
+        "icon": "👨‍🦲"
+    },
+    {
+        "id": "curly",
+        "word": "lockig",
+        "level": 1,
+        "icon": "👩‍🦱"
+    },
+    {
+        "id": "wide",
+        "word": "breit",
+        "level": 1,
+        "image": "/illustrations/adjectives/wide.svg"
+    },
+    {
+        "id": "narrow",
+        "word": "schmal",
+        "level": 1,
+        "image": "/illustrations/adjectives/narrow.svg"
+    },
+    {
+        "id": "round",
+        "word": "rund",
+        "level": 1,
+        "icon": "⚪"
+    },
+    {
+        "id": "square",
+        "word": "quadratisch",
+        "level": 1,
+        "icon": "🟦"
+    },
+    {
+        "id": "wooden",
+        "word": "hölzern",
+        "level": 1,
+        "icon": "🪵"
+    },
+    {
+        "id": "woollen",
+        "word": "aus Wolle",
+        "level": 1,
+        "icon": "🧶"
+    },
+    {
+        "id": "frozen",
+        "word": "gefroren",
+        "level": 1,
+        "icon": "🧊"
+    },
+    {
+        "id": "snowy",
+        "word": "verschneit",
+        "level": 1,
+        "icon": "🏔️"
+    },
+    {
+        "id": "hairy",
+        "word": "haarig",
+        "level": 1,
+        "icon": "🐻"
+    },
+    {
+        "id": "muddy",
+        "word": "schlammig",
+        "level": 1,
+        "icon": "🥾"
+    },
+    {
+        "id": "sandy",
+        "word": "sandig",
+        "level": 1,
+        "icon": "🏖️"
+    },
+    {
+        "id": "dusty",
+        "word": "staubig",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "silky",
+        "word": "seidig",
+        "level": 2,
+        "icon": "🎀"
+    },
+    {
+        "id": "crunchy",
+        "word": "knusprig",
+        "level": 2,
+        "icon": "🥨"
+    },
+    {
+        "id": "smooth",
+        "word": "glatt",
+        "level": 2,
+        "image": "/illustrations/adjectives/smooth.svg"
+    },
+    {
+        "id": "rough",
+        "word": "rau",
+        "level": 2,
+        "image": "/illustrations/adjectives/rough.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "süß",
+        "level": 2,
+        "icon": "🍬"
+    },
+    {
+        "id": "sour",
+        "word": "sauer",
+        "level": 2,
+        "icon": "🍋"
+    },
+    {
+        "id": "salty",
+        "word": "salzig",
+        "level": 2,
+        "icon": "🧂"
+    },
+    {
+        "id": "bitter",
+        "word": "bitter",
+        "level": 2,
+        "image": "/illustrations/adjectives/bitter.svg"
+    },
+    {
+        "id": "spicy",
+        "word": "scharf",
+        "level": 2,
+        "icon": "🌶️"
+    },
+    {
+        "id": "bright",
+        "word": "hell",
+        "level": 2,
+        "icon": "☀️"
+    },
+    {
+        "id": "dark",
+        "word": "dunkel",
+        "level": 2,
+        "icon": "🌑"
+    },
+    {
+        "id": "colourful",
+        "word": "bunt",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "striped",
+        "word": "gestreift",
+        "level": 2,
+        "icon": "🦓"
+    },
+    {
+        "id": "spotted",
+        "word": "gefleckt",
+        "level": 2,
+        "icon": "🐆"
+    },
+    {
+        "id": "shiny",
+        "word": "glänzend",
+        "level": 2,
+        "icon": "✨"
+    },
+    {
+        "id": "kind",
+        "word": "nett",
+        "level": 3,
+        "icon": "💐"
+    },
+    {
+        "id": "helpful",
+        "word": "hilfsbereit",
+        "level": 3,
+        "icon": "🤝"
+    },
+    {
+        "id": "polite",
+        "word": "höflich",
+        "level": 3,
+        "icon": "🙇"
+    },
+    {
+        "id": "friendly",
+        "word": "freundlich",
+        "level": 3,
+        "icon": "👋"
+    },
+    {
+        "id": "brave",
+        "word": "mutig",
+        "level": 3,
+        "icon": "🛡️"
+    },
+    {
+        "id": "careful",
+        "word": "vorsichtig",
+        "level": 3,
+        "image": "/illustrations/adjectives/careful.svg"
+    },
+    {
+        "id": "curious",
+        "word": "neugierig",
+        "level": 3,
+        "icon": "🔍"
+    },
+    {
+        "id": "patient",
+        "word": "geduldig",
+        "level": 3,
+        "icon": "⏳"
+    },
+    {
+        "id": "quiet",
+        "word": "leise",
+        "level": 3,
+        "icon": "🤫"
+    },
+    {
+        "id": "loud",
+        "word": "laut",
+        "level": 3,
+        "icon": "📢"
+    },
+    {
+        "id": "funny",
+        "word": "lustig",
+        "level": 3,
+        "icon": "🤡"
+    },
+    {
+        "id": "serious",
+        "word": "ernst",
+        "level": 3,
+        "icon": "😐"
+    },
+    {
+        "id": "honest",
+        "word": "ehrlich",
+        "level": 3,
+        "image": "/illustrations/adjectives/honest.svg"
+    },
+    {
+        "id": "generous",
+        "word": "großzügig",
+        "level": 3,
+        "icon": "🎁"
+    },
+    {
+        "id": "creative",
+        "word": "kreativ",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "active",
+        "word": "aktiv",
+        "level": 3,
+        "icon": "🤸"
+    },
+    {
+        "id": "folded",
+        "word": "gefaltet",
+        "level": 4,
+        "icon": "👕"
+    },
+    {
+        "id": "transparent",
+        "word": "durchsichtig",
+        "level": 4,
+        "icon": "🪟"
+    },
+    {
+        "id": "pointed",
+        "word": "spitz",
+        "level": 4,
+        "icon": "✏️"
+    },
+    {
+        "id": "locked",
+        "word": "abgeschlossen",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "cracked",
+        "word": "rissig",
+        "level": 4,
+        "icon": "🥚"
+    },
+    {
+        "id": "new",
+        "word": "neu",
+        "level": 4,
+        "icon": "🆕"
+    },
+    {
+        "id": "old",
+        "word": "alt",
+        "level": 4,
+        "image": "/illustrations/adjectives/old.svg"
+    },
+    {
+        "id": "fresh",
+        "word": "frisch",
+        "level": 4,
+        "icon": "🥬"
+    },
+    {
+        "id": "ripe",
+        "word": "reif",
+        "level": 4,
+        "icon": "🍓"
+    },
+    {
+        "id": "healthy",
+        "word": "gesund",
+        "level": 4,
+        "icon": "🍎"
+    },
+    {
+        "id": "sick",
+        "word": "krank",
+        "level": 4,
+        "icon": "🤒"
+    },
+    {
+        "id": "strong",
+        "word": "stark",
+        "level": 4,
+        "icon": "💪"
+    },
+    {
+        "id": "weak",
+        "word": "schwach",
+        "level": 4,
+        "image": "/illustrations/adjectives/weak.svg"
+    },
+    {
+        "id": "wrinkled",
+        "word": "runzelig",
+        "level": 4,
+        "icon": "👵"
+    },
+    {
+        "id": "slippery",
+        "word": "rutschig",
+        "level": 4,
+        "icon": "🍌"
+    },
+    {
+        "id": "safe",
+        "word": "sicher",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "dangerous",
+        "word": "gefährlich",
+        "level": 5,
+        "icon": "⚠️"
+    },
+    {
+        "id": "easy",
+        "word": "einfach",
+        "level": 5,
+        "image": "/illustrations/adjectives/easy.svg"
+    },
+    {
+        "id": "difficult",
+        "word": "schwierig",
+        "level": 5,
+        "image": "/illustrations/adjectives/difficult.svg"
+    },
+    {
+        "id": "reusable",
+        "word": "wiederverwendbar",
+        "level": 5,
+        "icon": "♻️"
+    },
+    {
+        "id": "waterproof",
+        "word": "wasserdicht",
+        "level": 5,
+        "icon": "☔"
+    },
+    {
+        "id": "important",
+        "word": "wichtig",
+        "level": 5,
+        "icon": "❗"
+    },
+    {
+        "id": "useful",
+        "word": "nützlich",
+        "level": 5,
+        "icon": "🧰"
+    },
+    {
+        "id": "necessary",
+        "word": "notwendig",
+        "level": 5,
+        "image": "/illustrations/adjectives/necessary.svg"
+    },
+    {
+        "id": "expensive",
+        "word": "teuer",
+        "level": 5,
+        "image": "/illustrations/adjectives/expensive.svg"
+    },
+    {
+        "id": "cheap",
+        "word": "günstig",
+        "level": 5,
+        "image": "/illustrations/adjectives/cheap.svg"
+    },
+    {
+        "id": "similar",
+        "word": "ähnlich",
+        "level": 5,
+        "image": "/illustrations/adjectives/similar.svg"
+    },
+    {
+        "id": "adjustable",
+        "word": "verstellbar",
+        "level": 5,
+        "icon": "🔧"
+    },
+    {
+        "id": "correct",
+        "word": "richtig",
+        "level": 5,
+        "icon": "✅"
+    },
+    {
+        "id": "wrong",
+        "word": "falsch",
+        "level": 5,
+        "icon": "❌"
+    },
+    {
+        "id": "ready",
+        "word": "bereit",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "comfortable",
+        "word": "bequem",
+        "level": 5,
+        "icon": "🛋️"
+    }
+]

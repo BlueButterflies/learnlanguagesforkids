@@ -1,49 +1,49 @@
 [
     {
         "id": "reading",
-        "word": "Четене",
+        "word": "Четене за удоволствие",
         "level": 1,
         "icon": "📚"
     },
     {
         "id": "drawing",
-        "word": "Рисуване",
+        "word": "Рисуване за удоволствие",
         "level": 1,
         "icon": "✏️"
     },
     {
         "id": "singing",
-        "word": "Пеене",
+        "word": "Пеене за удоволствие",
         "level": 1,
         "icon": "🎤"
     },
     {
         "id": "dancing",
-        "word": "Танцуване",
+        "word": "Танцуване за удоволствие",
         "level": 1,
         "icon": "💃"
     },
     {
         "id": "playing",
-        "word": "Игра",
+        "word": "Играене на игри",
         "level": 1,
         "icon": "🧸"
     },
     {
         "id": "cycling",
-        "word": "Колоездене",
+        "word": "Разходка с велосипед",
         "level": 1,
         "icon": "🚲"
     },
     {
         "id": "painting",
-        "word": "Живопис",
+        "word": "Рисуване с бои за удоволствие",
         "level": 2,
         "icon": "🎨"
     },
     {
         "id": "cooking",
-        "word": "Готвене",
+        "word": "Готвене за удоволствие",
         "level": 2,
         "icon": "🍳"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "photography",
-        "word": "Фотография",
+        "word": "Правене на снимки",
         "level": 2,
         "icon": "📷"
     },
@@ -103,19 +103,19 @@
     },
     {
         "id": "fishing",
-        "word": "Риболов",
+        "word": "Ходене за риба",
         "level": 3,
         "icon": "🎣"
     },
     {
         "id": "swimming",
-        "word": "Плуване",
+        "word": "Плуване за удоволствие",
         "level": 3,
         "icon": "🏊"
     },
     {
         "id": "skating",
-        "word": "Кънки на лед",
+        "word": "Каране на кънки на лед",
         "level": 3,
         "icon": "⛸️"
     },
@@ -139,13 +139,13 @@
     },
     {
         "id": "surfing",
-        "word": "Сърфиране",
+        "word": "Каране по вълните със сърф",
         "level": 3,
         "icon": "🏄"
     },
     {
         "id": "origami",
-        "word": "Оригами",
+        "word": "Изработване на оригами",
         "level": 4,
         "image": "/illustrations/hobbies/origami.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "pottery",
-        "word": "Грънчарство",
+        "word": "Изработване на керамични съдове",
         "level": 4,
         "image": "/illustrations/hobbies/pottery.svg"
     },

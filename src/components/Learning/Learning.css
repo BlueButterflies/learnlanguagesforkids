@@ -1039,3 +1039,67 @@
         grid-template-columns: 1fr;
     }
 }
+/* Verb illustrations */
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/verbs/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/verbs/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+/* Adjective illustrations */
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/adjectives/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/adjectives/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+/* Opposite illustrations */
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/opposites/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/opposites/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}
+/* Preposition illustrations */
+.learning-vocabulary-card
+.learning-vocabulary-image[src*="/illustrations/prepositions/"] {
+    inline-size: 100%;
+    block-size: 160px;
+    max-inline-size: 240px;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .learning-vocabulary-card
+    .learning-vocabulary-image[src*="/illustrations/prepositions/"] {
+        block-size: 110px;
+        max-inline-size: 180px;
+    }
+}

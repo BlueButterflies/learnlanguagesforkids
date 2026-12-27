@@ -1,0 +1,602 @@
+[
+    {
+        "id": "eat",
+        "word": "essen",
+        "level": 1,
+        "icon": "🍽️"
+    },
+    {
+        "id": "drink",
+        "word": "trinken",
+        "level": 1,
+        "icon": "🥤"
+    },
+    {
+        "id": "sleep",
+        "word": "schlafen",
+        "level": 1,
+        "icon": "😴"
+    },
+    {
+        "id": "walk",
+        "word": "gehen",
+        "level": 1,
+        "icon": "🚶"
+    },
+    {
+        "id": "run",
+        "word": "laufen",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "jump",
+        "word": "springen",
+        "level": 1,
+        "icon": "🤸"
+    },
+    {
+        "id": "sit",
+        "word": "sitzen",
+        "level": 1,
+        "icon": "🪑"
+    },
+    {
+        "id": "stand",
+        "word": "stehen",
+        "level": 1,
+        "icon": "🧍"
+    },
+    {
+        "id": "look",
+        "word": "schauen",
+        "level": 1,
+        "icon": "👀"
+    },
+    {
+        "id": "listen",
+        "word": "zuhören",
+        "level": 1,
+        "icon": "👂"
+    },
+    {
+        "id": "speak",
+        "word": "sprechen",
+        "level": 1,
+        "icon": "🗣️"
+    },
+    {
+        "id": "read",
+        "word": "lesen",
+        "level": 1,
+        "icon": "📖"
+    },
+    {
+        "id": "write",
+        "word": "schreiben",
+        "level": 1,
+        "icon": "✍️"
+    },
+    {
+        "id": "play",
+        "word": "spielen",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "laugh",
+        "word": "lachen",
+        "level": 1,
+        "icon": "😂"
+    },
+    {
+        "id": "cry",
+        "word": "weinen",
+        "level": 1,
+        "icon": "😢"
+    },
+    {
+        "id": "smile",
+        "word": "lächeln",
+        "level": 1,
+        "icon": "😊"
+    },
+    {
+        "id": "sing",
+        "word": "singen",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dance",
+        "word": "tanzen",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "swim",
+        "word": "schwimmen",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "wake-up",
+        "word": "aufwachen",
+        "level": 2,
+        "icon": "⏰"
+    },
+    {
+        "id": "wash",
+        "word": "waschen",
+        "level": 2,
+        "icon": "🧼"
+    },
+    {
+        "id": "brush",
+        "word": "bürsten",
+        "level": 2,
+        "icon": "🪥"
+    },
+    {
+        "id": "get-dressed",
+        "word": "sich anziehen",
+        "level": 2,
+        "icon": "👕"
+    },
+    {
+        "id": "cook",
+        "word": "kochen",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "bake",
+        "word": "backen",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "clean",
+        "word": "putzen",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "open",
+        "word": "öffnen",
+        "level": 2,
+        "image": "/illustrations/verbs/open.svg"
+    },
+    {
+        "id": "close",
+        "word": "schließen",
+        "level": 2,
+        "image": "/illustrations/verbs/close.svg"
+    },
+    {
+        "id": "carry",
+        "word": "tragen",
+        "level": 2,
+        "icon": "📦"
+    },
+    {
+        "id": "push",
+        "word": "schieben",
+        "level": 2,
+        "image": "/illustrations/verbs/push.svg"
+    },
+    {
+        "id": "pull",
+        "word": "ziehen",
+        "level": 2,
+        "image": "/illustrations/verbs/pull.svg"
+    },
+    {
+        "id": "throw",
+        "word": "werfen",
+        "level": 2,
+        "icon": "🥎"
+    },
+    {
+        "id": "catch",
+        "word": "fangen",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "kick",
+        "word": "treten",
+        "level": 2,
+        "icon": "⚽"
+    },
+    {
+        "id": "climb",
+        "word": "klettern",
+        "level": 2,
+        "icon": "🧗"
+    },
+    {
+        "id": "ride-a-bike",
+        "word": "Rad fahren",
+        "level": 2,
+        "icon": "🚴"
+    },
+    {
+        "id": "drive",
+        "word": "Auto fahren",
+        "level": 2,
+        "icon": "🚗"
+    },
+    {
+        "id": "shop",
+        "word": "einkaufen",
+        "level": 2,
+        "icon": "🛍️"
+    },
+    {
+        "id": "wait",
+        "word": "warten",
+        "level": 2,
+        "icon": "⏳"
+    },
+    {
+        "id": "draw",
+        "word": "zeichnen",
+        "level": 3,
+        "icon": "✏️"
+    },
+    {
+        "id": "paint",
+        "word": "malen",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "cut",
+        "word": "schneiden",
+        "level": 3,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "kleben",
+        "level": 3,
+        "icon": "🧴"
+    },
+    {
+        "id": "fold",
+        "word": "falten",
+        "level": 3,
+        "icon": "📄"
+    },
+    {
+        "id": "build",
+        "word": "bauen",
+        "level": 3,
+        "icon": "🧱"
+    },
+    {
+        "id": "count",
+        "word": "zählen",
+        "level": 3,
+        "icon": "🔢"
+    },
+    {
+        "id": "measure",
+        "word": "messen",
+        "level": 3,
+        "icon": "📏"
+    },
+    {
+        "id": "learn",
+        "word": "lernen",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "teach",
+        "word": "unterrichten",
+        "level": 3,
+        "icon": "🧑‍🏫"
+    },
+    {
+        "id": "study",
+        "word": "für die Schule lernen",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "practise",
+        "word": "üben",
+        "level": 3,
+        "icon": "🎹"
+    },
+    {
+        "id": "repeat",
+        "word": "wiederholen",
+        "level": 3,
+        "icon": "🔁"
+    },
+    {
+        "id": "spell",
+        "word": "buchstabieren",
+        "level": 3,
+        "icon": "🔤"
+    },
+    {
+        "id": "calculate",
+        "word": "rechnen",
+        "level": 3,
+        "icon": "🧮"
+    },
+    {
+        "id": "colour-in",
+        "word": "ausmalen",
+        "level": 3,
+        "icon": "🖍️"
+    },
+    {
+        "id": "plant",
+        "word": "pflanzen",
+        "level": 3,
+        "icon": "🌱"
+    },
+    {
+        "id": "water",
+        "word": "gießen",
+        "level": 3,
+        "image": "/illustrations/verbs/water.svg"
+    },
+    {
+        "id": "collect",
+        "word": "sammeln",
+        "level": 3,
+        "icon": "🐚"
+    },
+    {
+        "id": "repair",
+        "word": "reparieren",
+        "level": 3,
+        "icon": "🔧"
+    },
+    {
+        "id": "ask",
+        "word": "fragen",
+        "level": 4,
+        "icon": "❓"
+    },
+    {
+        "id": "answer",
+        "word": "antworten",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "help",
+        "word": "helfen",
+        "level": 4,
+        "icon": "🤝"
+    },
+    {
+        "id": "share",
+        "word": "teilen",
+        "level": 4,
+        "icon": "🤲"
+    },
+    {
+        "id": "give",
+        "word": "geben",
+        "level": 4,
+        "icon": "🎁"
+    },
+    {
+        "id": "receive",
+        "word": "bekommen",
+        "level": 4,
+        "icon": "📬"
+    },
+    {
+        "id": "thank",
+        "word": "danken",
+        "level": 4,
+        "icon": "🙏"
+    },
+    {
+        "id": "apologise",
+        "word": "sich entschuldigen",
+        "level": 4,
+        "icon": "😔"
+    },
+    {
+        "id": "invite",
+        "word": "einladen",
+        "level": 4,
+        "icon": "💌"
+    },
+    {
+        "id": "visit",
+        "word": "besuchen",
+        "level": 4,
+        "icon": "🏠"
+    },
+    {
+        "id": "meet",
+        "word": "sich treffen",
+        "level": 4,
+        "icon": "👋"
+    },
+    {
+        "id": "call",
+        "word": "anrufen",
+        "level": 4,
+        "icon": "📞"
+    },
+    {
+        "id": "explain",
+        "word": "erklären",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "describe",
+        "word": "beschreiben",
+        "level": 4,
+        "icon": "📝"
+    },
+    {
+        "id": "show",
+        "word": "zeigen",
+        "level": 4,
+        "icon": "👉"
+    },
+    {
+        "id": "choose",
+        "word": "auswählen",
+        "level": 4,
+        "icon": "☑️"
+    },
+    {
+        "id": "buy",
+        "word": "kaufen",
+        "level": 4,
+        "icon": "🛒"
+    },
+    {
+        "id": "pay",
+        "word": "bezahlen",
+        "level": 4,
+        "icon": "💳"
+    },
+    {
+        "id": "borrow",
+        "word": "ausleihen",
+        "level": 4,
+        "icon": "📚"
+    },
+    {
+        "id": "return-something",
+        "word": "etwas zurückgeben",
+        "level": 4,
+        "icon": "↩️"
+    },
+    {
+        "id": "think",
+        "word": "denken",
+        "level": 5,
+        "icon": "🤔"
+    },
+    {
+        "id": "know",
+        "word": "wissen",
+        "level": 5,
+        "image": "/illustrations/verbs/know.svg"
+    },
+    {
+        "id": "understand",
+        "word": "verstehen",
+        "level": 5,
+        "image": "/illustrations/verbs/understand.svg"
+    },
+    {
+        "id": "remember",
+        "word": "sich erinnern",
+        "level": 5,
+        "icon": "🧠"
+    },
+    {
+        "id": "forget",
+        "word": "vergessen",
+        "level": 5,
+        "icon": "❔"
+    },
+    {
+        "id": "imagine",
+        "word": "sich vorstellen",
+        "level": 5,
+        "image": "/illustrations/verbs/imagine.svg"
+    },
+    {
+        "id": "dream",
+        "word": "träumen",
+        "level": 5,
+        "image": "/illustrations/verbs/dream.svg"
+    },
+    {
+        "id": "hope",
+        "word": "hoffen",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "want",
+        "word": "wollen",
+        "level": 5,
+        "image": "/illustrations/verbs/want.svg"
+    },
+    {
+        "id": "need",
+        "word": "brauchen",
+        "level": 5,
+        "icon": "🤲"
+    },
+    {
+        "id": "prefer",
+        "word": "bevorzugen",
+        "level": 5,
+        "icon": "⭐"
+    },
+    {
+        "id": "decide",
+        "word": "entscheiden",
+        "level": 5,
+        "icon": "☑️"
+    },
+    {
+        "id": "plan",
+        "word": "planen",
+        "level": 5,
+        "icon": "📅"
+    },
+    {
+        "id": "try",
+        "word": "versuchen",
+        "level": 5,
+        "icon": "🎯"
+    },
+    {
+        "id": "succeed",
+        "word": "Erfolg haben",
+        "level": 5,
+        "icon": "🏆"
+    },
+    {
+        "id": "solve",
+        "word": "lösen",
+        "level": 5,
+        "icon": "🧩"
+    },
+    {
+        "id": "compare",
+        "word": "vergleichen",
+        "level": 5,
+        "icon": "⚖️"
+    },
+    {
+        "id": "prepare",
+        "word": "vorbereiten",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "improve",
+        "word": "verbessern",
+        "level": 5,
+        "icon": "📈"
+    },
+    {
+        "id": "create",
+        "word": "erschaffen",
+        "level": 5,
+        "icon": "🎨"
+    }
+]

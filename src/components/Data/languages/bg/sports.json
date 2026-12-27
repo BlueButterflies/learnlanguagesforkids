@@ -19,13 +19,13 @@
     },
     {
         "id": "swimming",
-        "word": "Плуване",
+        "word": "Спортно плуване",
         "level": 1,
         "icon": "🏊"
     },
     {
         "id": "running",
-        "word": "Бягане",
+        "word": "Бягане на състезания",
         "level": 1,
         "icon": "🏃"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "climbing",
-        "word": "Катерене",
+        "word": "Спортно катерене",
         "level": 3,
         "icon": "🧗"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "jump",
-        "word": "Скачам",
+        "word": "Скачам в спорта",
         "level": 5,
         "image": "/illustrations/sports/jump.svg"
     },
@@ -229,13 +229,13 @@
     },
     {
         "id": "throw",
-        "word": "Хвърлям топката",
+        "word": "Хвърлям спортна топка",
         "level": 5,
         "image": "/illustrations/sports/throw.svg"
     },
     {
         "id": "catch",
-        "word": "Хващам топката",
+        "word": "Хващам спортна топка",
         "level": 5,
         "image": "/illustrations/sports/catch.svg"
     },

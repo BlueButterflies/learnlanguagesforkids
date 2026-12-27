@@ -1,7 +1,7 @@
 [
     {
         "id": "pencil",
-        "word": "Bleistift",
+        "word": "Bleistift zum Schreiben",
         "level": 1,
         "icon": "✏️"
     },
@@ -31,7 +31,7 @@
     },
     {
         "id": "scissors",
-        "word": "Schere",
+        "word": "Schulschere",
         "level": 1,
         "icon": "✂️"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "glue",
-        "word": "Kleber",
+        "word": "Schulkleber",
         "level": 2,
         "image": "/illustrations/school/glue.svg"
     },
@@ -91,13 +91,13 @@
     },
     {
         "id": "reading",
-        "word": "Lesen",
+        "word": "Lesestunde",
         "level": 3,
         "icon": "📖"
     },
     {
         "id": "writing",
-        "word": "Schreiben",
+        "word": "Schreibstunde",
         "level": 3,
         "icon": "✍️"
     },
@@ -109,7 +109,7 @@
     },
     {
         "id": "music",
-        "word": "Musik",
+        "word": "Musikunterricht",
         "level": 3,
         "icon": "🎵"
     },
@@ -157,13 +157,13 @@
     },
     {
         "id": "draw",
-        "word": "Male ein Bild",
+        "word": "Male im Unterricht ein Bild.",
         "level": 4,
         "icon": "🎨🖼️"
     },
     {
         "id": "colour",
-        "word": "Male das Bild aus",
+        "word": "Male das Bild im Unterricht aus.",
         "level": 4,
         "icon": "🖍️🖼️"
     },
@@ -175,7 +175,7 @@
     },
     {
         "id": "count",
-        "word": "Zähle",
+        "word": "Zähle laut.",
         "level": 4,
         "icon": "🔢"
     },
@@ -187,13 +187,13 @@
     },
     {
         "id": "raise-hand",
-        "word": "Melde dich",
+        "word": "Melde dich im Unterricht.",
         "level": 4,
         "icon": "🙋"
     },
     {
         "id": "open-book",
-        "word": "Öffne dein Buch",
+        "word": "Öffne dein Schulbuch.",
         "level": 4,
         "icon": "📖"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "may-i-enter",
-        "word": "Darf ich hereinkommen?",
+        "word": "Darf ich ins Klassenzimmer kommen?",
         "level": 5,
         "icon": "🚪🙋"
     },
@@ -229,31 +229,31 @@
     },
     {
         "id": "help",
-        "word": "Kannst du mir helfen?",
+        "word": "Kannst du mir bei dieser Aufgabe helfen?",
         "level": 5,
         "icon": "🙋🤝"
     },
     {
         "id": "repeat",
-        "word": "Kannst du das wiederholen?",
+        "word": "Kannst du die Frage wiederholen?",
         "level": 5,
         "icon": "🗣️🔁"
     },
     {
         "id": "understand",
-        "word": "Ich verstehe.",
+        "word": "Ich verstehe den Unterrichtsstoff.",
         "level": 5,
         "icon": "💡👍"
     },
     {
         "id": "not-understand",
-        "word": "Ich verstehe nicht.",
+        "word": "Ich verstehe die Aufgabe nicht.",
         "level": 5,
         "icon": "🤔❓"
     },
     {
         "id": "finished",
-        "word": "Ich bin fertig.",
+        "word": "Ich bin mit meiner Aufgabe fertig.",
         "level": 5,
         "icon": "📝✅"
     },
@@ -283,7 +283,7 @@
     },
     {
         "id": "spell",
-        "word": "Wie schreibt man das?",
+        "word": "Wie schreibt man dieses Wort?",
         "level": 5,
         "icon": "🔤❓"
     },
@@ -295,7 +295,7 @@
     },
     {
         "id": "see-tomorrow",
-        "word": "Bis morgen!",
+        "word": "Bis morgen in der Schule!",
         "level": 5,
         "icon": "👋📅"
     }

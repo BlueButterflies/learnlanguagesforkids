@@ -109,13 +109,13 @@
     },
     {
         "id": "glass",
-        "word": "Glas",
+        "word": "Saftglas",
         "level": 4,
         "icon": "🥛"
     },
     {
         "id": "cup",
-        "word": "Tasse",
+        "word": "Teetasse",
         "level": 4,
         "icon": "☕"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "drink-water",
-        "word": "Wasser trinken",
+        "word": "Ein Glas Wasser trinken",
         "level": 5,
         "image": "/illustrations/drinks/drink-water.svg"
     },

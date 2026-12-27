@@ -1,0 +1,602 @@
+[
+    {
+        "id": "eat",
+        "word": "ям",
+        "level": 1,
+        "icon": "🍽️"
+    },
+    {
+        "id": "drink",
+        "word": "пия",
+        "level": 1,
+        "icon": "🥤"
+    },
+    {
+        "id": "sleep",
+        "word": "спя",
+        "level": 1,
+        "icon": "😴"
+    },
+    {
+        "id": "walk",
+        "word": "ходя пеша",
+        "level": 1,
+        "icon": "🚶"
+    },
+    {
+        "id": "run",
+        "word": "тичам",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "jump",
+        "word": "скачам",
+        "level": 1,
+        "icon": "🤸"
+    },
+    {
+        "id": "sit",
+        "word": "седя",
+        "level": 1,
+        "icon": "🪑"
+    },
+    {
+        "id": "stand",
+        "word": "стоя прав",
+        "level": 1,
+        "icon": "🧍"
+    },
+    {
+        "id": "look",
+        "word": "гледам",
+        "level": 1,
+        "icon": "👀"
+    },
+    {
+        "id": "listen",
+        "word": "слушам",
+        "level": 1,
+        "icon": "👂"
+    },
+    {
+        "id": "speak",
+        "word": "говоря",
+        "level": 1,
+        "icon": "🗣️"
+    },
+    {
+        "id": "read",
+        "word": "чета",
+        "level": 1,
+        "icon": "📖"
+    },
+    {
+        "id": "write",
+        "word": "пиша",
+        "level": 1,
+        "icon": "✍️"
+    },
+    {
+        "id": "play",
+        "word": "играя",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "laugh",
+        "word": "смея се",
+        "level": 1,
+        "icon": "😂"
+    },
+    {
+        "id": "cry",
+        "word": "плача",
+        "level": 1,
+        "icon": "😢"
+    },
+    {
+        "id": "smile",
+        "word": "усмихвам се",
+        "level": 1,
+        "icon": "😊"
+    },
+    {
+        "id": "sing",
+        "word": "пея",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dance",
+        "word": "танцувам",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "swim",
+        "word": "плувам",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "wake-up",
+        "word": "събуждам се",
+        "level": 2,
+        "icon": "⏰"
+    },
+    {
+        "id": "wash",
+        "word": "мия",
+        "level": 2,
+        "icon": "🧼"
+    },
+    {
+        "id": "brush",
+        "word": "четкам",
+        "level": 2,
+        "icon": "🪥"
+    },
+    {
+        "id": "get-dressed",
+        "word": "обличам се",
+        "level": 2,
+        "icon": "👕"
+    },
+    {
+        "id": "cook",
+        "word": "готвя",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "bake",
+        "word": "пека",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "clean",
+        "word": "почиствам",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "open",
+        "word": "отварям",
+        "level": 2,
+        "image": "/illustrations/verbs/open.svg"
+    },
+    {
+        "id": "close",
+        "word": "затварям",
+        "level": 2,
+        "image": "/illustrations/verbs/close.svg"
+    },
+    {
+        "id": "carry",
+        "word": "нося",
+        "level": 2,
+        "icon": "📦"
+    },
+    {
+        "id": "push",
+        "word": "бутам",
+        "level": 2,
+        "image": "/illustrations/verbs/push.svg"
+    },
+    {
+        "id": "pull",
+        "word": "дърпам",
+        "level": 2,
+        "image": "/illustrations/verbs/pull.svg"
+    },
+    {
+        "id": "throw",
+        "word": "хвърлям",
+        "level": 2,
+        "icon": "🥎"
+    },
+    {
+        "id": "catch",
+        "word": "хващам",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "kick",
+        "word": "ритам",
+        "level": 2,
+        "icon": "⚽"
+    },
+    {
+        "id": "climb",
+        "word": "катеря се",
+        "level": 2,
+        "icon": "🧗"
+    },
+    {
+        "id": "ride-a-bike",
+        "word": "карам колело",
+        "level": 2,
+        "icon": "🚴"
+    },
+    {
+        "id": "drive",
+        "word": "шофирам",
+        "level": 2,
+        "icon": "🚗"
+    },
+    {
+        "id": "shop",
+        "word": "пазарувам",
+        "level": 2,
+        "icon": "🛍️"
+    },
+    {
+        "id": "wait",
+        "word": "чакам",
+        "level": 2,
+        "icon": "⏳"
+    },
+    {
+        "id": "draw",
+        "word": "рисувам",
+        "level": 3,
+        "icon": "✏️"
+    },
+    {
+        "id": "paint",
+        "word": "рисувам с бои",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "cut",
+        "word": "режа",
+        "level": 3,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "лепя",
+        "level": 3,
+        "icon": "🧴"
+    },
+    {
+        "id": "fold",
+        "word": "сгъвам",
+        "level": 3,
+        "icon": "📄"
+    },
+    {
+        "id": "build",
+        "word": "строя",
+        "level": 3,
+        "icon": "🧱"
+    },
+    {
+        "id": "count",
+        "word": "броя",
+        "level": 3,
+        "icon": "🔢"
+    },
+    {
+        "id": "measure",
+        "word": "измервам",
+        "level": 3,
+        "icon": "📏"
+    },
+    {
+        "id": "learn",
+        "word": "уча",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "teach",
+        "word": "преподавам",
+        "level": 3,
+        "icon": "🧑‍🏫"
+    },
+    {
+        "id": "study",
+        "word": "уча уроците си",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "practise",
+        "word": "упражнявам се",
+        "level": 3,
+        "icon": "🎹"
+    },
+    {
+        "id": "repeat",
+        "word": "повтарям",
+        "level": 3,
+        "icon": "🔁"
+    },
+    {
+        "id": "spell",
+        "word": "казвам буква по буква",
+        "level": 3,
+        "icon": "🔤"
+    },
+    {
+        "id": "calculate",
+        "word": "пресмятам",
+        "level": 3,
+        "icon": "🧮"
+    },
+    {
+        "id": "colour-in",
+        "word": "оцветявам",
+        "level": 3,
+        "icon": "🖍️"
+    },
+    {
+        "id": "plant",
+        "word": "засаждам",
+        "level": 3,
+        "icon": "🌱"
+    },
+    {
+        "id": "water",
+        "word": "поливам",
+        "level": 3,
+        "image": "/illustrations/verbs/water.svg"
+    },
+    {
+        "id": "collect",
+        "word": "събирам",
+        "level": 3,
+        "icon": "🐚"
+    },
+    {
+        "id": "repair",
+        "word": "поправям",
+        "level": 3,
+        "icon": "🔧"
+    },
+    {
+        "id": "ask",
+        "word": "питам",
+        "level": 4,
+        "icon": "❓"
+    },
+    {
+        "id": "answer",
+        "word": "отговарям",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "help",
+        "word": "помагам",
+        "level": 4,
+        "icon": "🤝"
+    },
+    {
+        "id": "share",
+        "word": "споделям",
+        "level": 4,
+        "icon": "🤲"
+    },
+    {
+        "id": "give",
+        "word": "давам",
+        "level": 4,
+        "icon": "🎁"
+    },
+    {
+        "id": "receive",
+        "word": "получавам",
+        "level": 4,
+        "icon": "📬"
+    },
+    {
+        "id": "thank",
+        "word": "благодаря",
+        "level": 4,
+        "icon": "🙏"
+    },
+    {
+        "id": "apologise",
+        "word": "извинявам се",
+        "level": 4,
+        "icon": "😔"
+    },
+    {
+        "id": "invite",
+        "word": "каня",
+        "level": 4,
+        "icon": "💌"
+    },
+    {
+        "id": "visit",
+        "word": "посещавам",
+        "level": 4,
+        "icon": "🏠"
+    },
+    {
+        "id": "meet",
+        "word": "срещам се",
+        "level": 4,
+        "icon": "👋"
+    },
+    {
+        "id": "call",
+        "word": "обаждам се",
+        "level": 4,
+        "icon": "📞"
+    },
+    {
+        "id": "explain",
+        "word": "обяснявам",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "describe",
+        "word": "описвам",
+        "level": 4,
+        "icon": "📝"
+    },
+    {
+        "id": "show",
+        "word": "показвам",
+        "level": 4,
+        "icon": "👉"
+    },
+    {
+        "id": "choose",
+        "word": "избирам",
+        "level": 4,
+        "icon": "☑️"
+    },
+    {
+        "id": "buy",
+        "word": "купувам",
+        "level": 4,
+        "icon": "🛒"
+    },
+    {
+        "id": "pay",
+        "word": "плащам",
+        "level": 4,
+        "icon": "💳"
+    },
+    {
+        "id": "borrow",
+        "word": "вземам назаем",
+        "level": 4,
+        "icon": "📚"
+    },
+    {
+        "id": "return-something",
+        "word": "връщам нещо",
+        "level": 4,
+        "icon": "↩️"
+    },
+    {
+        "id": "think",
+        "word": "мисля",
+        "level": 5,
+        "icon": "🤔"
+    },
+    {
+        "id": "know",
+        "word": "знам",
+        "level": 5,
+        "image": "/illustrations/verbs/know.svg"
+    },
+    {
+        "id": "understand",
+        "word": "разбирам",
+        "level": 5,
+        "image": "/illustrations/verbs/understand.svg"
+    },
+    {
+        "id": "remember",
+        "word": "помня",
+        "level": 5,
+        "icon": "🧠"
+    },
+    {
+        "id": "forget",
+        "word": "забравям",
+        "level": 5,
+        "icon": "❔"
+    },
+    {
+        "id": "imagine",
+        "word": "представям си",
+        "level": 5,
+        "image": "/illustrations/verbs/imagine.svg"
+    },
+    {
+        "id": "dream",
+        "word": "мечтая",
+        "level": 5,
+        "image": "/illustrations/verbs/dream.svg"
+    },
+    {
+        "id": "hope",
+        "word": "надявам се",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "want",
+        "word": "искам",
+        "level": 5,
+        "image": "/illustrations/verbs/want.svg"
+    },
+    {
+        "id": "need",
+        "word": "нуждая се",
+        "level": 5,
+        "icon": "🤲"
+    },
+    {
+        "id": "prefer",
+        "word": "предпочитам",
+        "level": 5,
+        "icon": "⭐"
+    },
+    {
+        "id": "decide",
+        "word": "решавам",
+        "level": 5,
+        "icon": "☑️"
+    },
+    {
+        "id": "plan",
+        "word": "планирам",
+        "level": 5,
+        "icon": "📅"
+    },
+    {
+        "id": "try",
+        "word": "опитвам се",
+        "level": 5,
+        "icon": "🎯"
+    },
+    {
+        "id": "succeed",
+        "word": "успявам",
+        "level": 5,
+        "icon": "🏆"
+    },
+    {
+        "id": "solve",
+        "word": "решавам задача",
+        "level": 5,
+        "icon": "🧩"
+    },
+    {
+        "id": "compare",
+        "word": "сравнявам",
+        "level": 5,
+        "icon": "⚖️"
+    },
+    {
+        "id": "prepare",
+        "word": "подготвям",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "improve",
+        "word": "подобрявам",
+        "level": 5,
+        "icon": "📈"
+    },
+    {
+        "id": "create",
+        "word": "създавам",
+        "level": 5,
+        "icon": "🎨"
+    }
+]

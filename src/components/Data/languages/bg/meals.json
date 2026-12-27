@@ -25,31 +25,31 @@
     },
     {
         "id": "plate",
-        "word": "Чиния",
+        "word": "Чиния за основно ястие",
         "level": 2,
         "icon": "🍽️"
     },
     {
         "id": "bowl",
-        "word": "Купа",
+        "word": "Купа за супа",
         "level": 2,
         "icon": "🥣"
     },
     {
         "id": "fork",
-        "word": "Вилица",
+        "word": "Вилица за основно ястие",
         "level": 2,
         "image": "/illustrations/meals/fork.svg"
     },
     {
         "id": "knife",
-        "word": "Нож",
+        "word": "Нож за хранене",
         "level": 2,
         "image": "/illustrations/meals/knife.svg"
     },
     {
         "id": "spoon",
-        "word": "Лъжица",
+        "word": "Лъжица за супа",
         "level": 2,
         "icon": "🥄"
     },
@@ -79,7 +79,7 @@
     },
     {
         "id": "family-meal",
-        "word": "Семейно хранене",
+        "word": "Хранене заедно със семейството",
         "level": 3,
         "icon": "👨‍👩‍👧‍👦🍽️"
     },
@@ -91,7 +91,7 @@
     },
     {
         "id": "full",
-        "word": "Сит",
+        "word": "Наядох се.",
         "level": 3,
         "icon": "😊🍽️"
     },
@@ -103,13 +103,13 @@
     },
     {
         "id": "portion",
-        "word": "Порция",
+        "word": "Порция храна",
         "level": 3,
         "image": "/illustrations/meals/portion.svg"
     },
     {
         "id": "restaurant",
-        "word": "Ресторант",
+        "word": "Хранене в ресторант",
         "level": 4,
         "icon": "🍽️🏠"
     },
@@ -139,7 +139,7 @@
     },
     {
         "id": "waiter",
-        "word": "Сервитьор",
+        "word": "Сервитьорът поднася храната.",
         "level": 4,
         "icon": "🧑‍🍳"
     },
@@ -157,19 +157,19 @@
     },
     {
         "id": "set-table",
-        "word": "Подреждам масата",
+        "word": "Подреждам масата за вечеря",
         "level": 4,
         "image": "/illustrations/meals/table.svg"
     },
     {
         "id": "clear-table",
-        "word": "Разчиствам масата",
+        "word": "Разчиствам масата след вечеря",
         "level": 4,
         "image": "/illustrations/meals/clear.svg"
     },
     {
         "id": "wash-hands",
-        "word": "Измий си ръцете",
+        "word": "Измий си ръцете преди хранене.",
         "level": 5,
         "icon": "🧼👐"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "share-food",
-        "word": "Нека си поделим храната.",
+        "word": "Нека споделим храната си.",
         "level": 5,
         "image": "/illustrations/meals/share.svg"
     },

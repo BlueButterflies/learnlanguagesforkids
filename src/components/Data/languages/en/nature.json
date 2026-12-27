@@ -25,7 +25,7 @@
     },
     {
         "id": "water",
-        "word": "Water",
+        "word": "Water in nature",
         "level": 1,
         "icon": "💧"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "plant",
-        "word": "Plant",
+        "word": "Potted plant",
         "level": 1,
         "icon": "🪴"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "rose",
-        "word": "Rose",
+        "word": "Rose flower",
         "level": 4,
         "icon": "🌹"
     },
@@ -349,7 +349,7 @@
     },
     {
         "id": "lavender",
-        "word": "Lavender",
+        "word": "Lavender plant",
         "level": 4,
         "image": "/illustrations/nature/lavender.svg"
     },
@@ -433,7 +433,7 @@
     },
     {
         "id": "landscape",
-        "word": "Landscape",
+        "word": "Natural landscape",
         "level": 5,
         "image": "/illustrations/nature/landscape.svg"
     },

@@ -16,16 +16,26 @@ const PhraseCard = ({
     return (
 
         <PronunciationCard
-    text={item.pronunciation ?? item.phrase}
-    displayText={item.phrase}
-    locale={locale}
-    direction={direction}
-    color={color}
-    className="learning-phrase-card"
-    hoverEnabled={hoverEnabled}
->
+            text={item.pronunciation ?? item.phrase}
+            displayText={item.phrase}
+            locale={locale}
+            direction={direction}
+            color={color}
+            className="learning-phrase-card"
+            hoverEnabled={hoverEnabled}
+        >
 
-            {item.icon && (
+            {item.image ? (
+
+                <img
+                    className="learning-phrase-image"
+                    src={item.image}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                />
+
+            ) : item.icon ? (
 
                 <div
                     className="learning-phrase-icon"
@@ -34,7 +44,7 @@ const PhraseCard = ({
                     {item.icon}
                 </div>
 
-            )}
+            ) : null}
 
             <h2
                 className="learning-phrase-text"

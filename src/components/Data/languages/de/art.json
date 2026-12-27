@@ -7,7 +7,7 @@
     },
     {
         "id": "paintbrush",
-        "word": "Pinsel",
+        "word": "Malerpinsel",
         "level": 1,
         "icon": "🖌️"
     },
@@ -31,13 +31,13 @@
     },
     {
         "id": "glue",
-        "word": "Kleber",
+        "word": "Bastelkleber",
         "level": 1,
         "image": "/illustrations/art/glue.svg"
     },
     {
         "id": "paint",
-        "word": "Farbe",
+        "word": "Malfarbe",
         "level": 1,
         "image": "/illustrations/art/paint.svg"
     },
@@ -49,31 +49,31 @@
     },
     {
         "id": "draw",
-        "word": "Zeichnen",
+        "word": "Mit einem Bleistift zeichnen",
         "level": 2,
         "image": "/illustrations/art/draw.svg"
     },
     {
         "id": "paint-action",
-        "word": "Malen",
+        "word": "Ein Bild malen",
         "level": 2,
         "image": "/illustrations/art/paint-action.svg"
     },
     {
         "id": "cut",
-        "word": "Schneiden",
+        "word": "Papier schneiden",
         "level": 2,
         "image": "/illustrations/art/cut.svg"
     },
     {
         "id": "fold",
-        "word": "Falten",
+        "word": "Papier falten",
         "level": 2,
         "image": "/illustrations/art/fold.svg"
     },
     {
         "id": "colour-in",
-        "word": "Ausmalen",
+        "word": "Ein Bild ausmalen",
         "level": 2,
         "image": "/illustrations/art/colour-in.svg"
     },
@@ -169,7 +169,7 @@
     },
     {
         "id": "photograph",
-        "word": "Foto",
+        "word": "Fotografisches Bild",
         "level": 4,
         "icon": "📷"
     },

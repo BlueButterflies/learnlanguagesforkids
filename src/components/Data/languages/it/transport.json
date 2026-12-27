@@ -127,7 +127,7 @@
     },
     {
         "id": "door",
-        "word": "Portiera",
+        "word": "Portiera del veicolo",
         "level": 3,
         "icon": "🚪"
     },
@@ -139,19 +139,19 @@
     },
     {
         "id": "brake",
-        "word": "Freno",
+        "word": "Freno del veicolo",
         "level": 3,
         "image": "/illustrations/transport/brake.svg"
     },
     {
         "id": "road",
-        "word": "Strada",
+        "word": "Strada principale",
         "level": 3,
         "icon": "🛣️"
     },
     {
         "id": "bridge",
-        "word": "Ponte",
+        "word": "Ponte stradale",
         "level": 3,
         "image": "/illustrations/transport/bridge.svg"
     },
@@ -169,13 +169,13 @@
     },
     {
         "id": "bus-stop",
-        "word": "Fermata dell’autobus",
+        "word": "Fermata del bus urbano",
         "level": 3,
         "icon": "🚏"
     },
     {
         "id": "airport",
-        "word": "Aeroporto",
+        "word": "Aeroporto internazionale",
         "level": 3,
         "icon": "🛫"
     },
@@ -193,13 +193,13 @@
     },
     {
         "id": "map",
-        "word": "Mappa",
+        "word": "Mappa del percorso",
         "level": 4,
         "icon": "🗺️"
     },
     {
         "id": "traffic-light",
-        "word": "Semaforo",
+        "word": "Semaforo stradale",
         "level": 4,
         "icon": "🚦"
     },
@@ -211,13 +211,13 @@
     },
     {
         "id": "pedestrian-crossing",
-        "word": "Strisce pedonali",
+        "word": "Attraversamento pedonale segnalato",
         "level": 4,
         "image": "/illustrations/transport/pedestrian-crossing.svg"
     },
     {
         "id": "helmet",
-        "word": "Casco",
+        "word": "Casco da bicicletta",
         "level": 4,
         "icon": "⛑️"
     },
@@ -229,7 +229,7 @@
     },
     {
         "id": "parking",
-        "word": "Parcheggio",
+        "word": "Parcheggio dei veicoli",
         "level": 4,
         "icon": "🅿️"
     },
@@ -241,7 +241,7 @@
     },
     {
         "id": "station",
-        "word": "Stazione",
+        "word": "Stazione ferroviaria",
         "level": 4,
         "icon": "🚉"
     },
@@ -265,19 +265,19 @@
     },
     {
         "id": "to-walk",
-        "word": "Andare a piedi",
+        "word": "Spostarsi a piedi",
         "level": 5,
         "icon": "🚶"
     },
     {
         "id": "to-cycle",
-        "word": "Andare in bicicletta",
+        "word": "Spostarsi in bicicletta",
         "level": 5,
         "icon": "🚴"
     },
     {
         "id": "to-drive",
-        "word": "Guidare",
+        "word": "Guidare un veicolo",
         "level": 5,
         "icon": "🚗"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "where-is-the-station",
-        "word": "Dov’è la stazione?",
+        "word": "Come arrivo alla stazione?",
         "level": 5,
         "icon": "🚉❓"
     },
@@ -337,25 +337,25 @@
     },
     {
         "id": "turn-left",
-        "word": "Gira a sinistra",
+        "word": "Gira a sinistra all'incrocio.",
         "level": 5,
         "icon": "⬅️"
     },
     {
         "id": "turn-right",
-        "word": "Gira a destra",
+        "word": "Gira a destra all'incrocio.",
         "level": 5,
         "icon": "➡️"
     },
     {
         "id": "go-straight-ahead",
-        "word": "Vai sempre dritto",
+        "word": "Prosegui dritto lungo la strada.",
         "level": 5,
         "icon": "⬆️"
     },
     {
         "id": "have-a-good-trip",
-        "word": "Buon viaggio!",
+        "word": "Ti auguro un buon viaggio!",
         "level": 5,
         "icon": "🧳"
     }

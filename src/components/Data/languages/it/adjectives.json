@@ -1,0 +1,482 @@
+[
+    {
+        "id": "fluffy",
+        "word": "soffice",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "tiny",
+        "word": "minuto",
+        "level": 1,
+        "icon": "🐜"
+    },
+    {
+        "id": "tall",
+        "word": "alto",
+        "level": 1,
+        "icon": "🦒"
+    },
+    {
+        "id": "bald",
+        "word": "calvo",
+        "level": 1,
+        "icon": "👨‍🦲"
+    },
+    {
+        "id": "curly",
+        "word": "riccio",
+        "level": 1,
+        "icon": "👩‍🦱"
+    },
+    {
+        "id": "wide",
+        "word": "largo",
+        "level": 1,
+        "image": "/illustrations/adjectives/wide.svg"
+    },
+    {
+        "id": "narrow",
+        "word": "stretto",
+        "level": 1,
+        "image": "/illustrations/adjectives/narrow.svg"
+    },
+    {
+        "id": "round",
+        "word": "rotondo",
+        "level": 1,
+        "icon": "⚪"
+    },
+    {
+        "id": "square",
+        "word": "quadrato",
+        "level": 1,
+        "icon": "🟦"
+    },
+    {
+        "id": "wooden",
+        "word": "di legno",
+        "level": 1,
+        "icon": "🪵"
+    },
+    {
+        "id": "woollen",
+        "word": "di lana",
+        "level": 1,
+        "icon": "🧶"
+    },
+    {
+        "id": "frozen",
+        "word": "congelato",
+        "level": 1,
+        "icon": "🧊"
+    },
+    {
+        "id": "snowy",
+        "word": "innevato",
+        "level": 1,
+        "icon": "🏔️"
+    },
+    {
+        "id": "hairy",
+        "word": "peloso",
+        "level": 1,
+        "icon": "🐻"
+    },
+    {
+        "id": "muddy",
+        "word": "fangoso",
+        "level": 1,
+        "icon": "🥾"
+    },
+    {
+        "id": "sandy",
+        "word": "sabbioso",
+        "level": 1,
+        "icon": "🏖️"
+    },
+    {
+        "id": "dusty",
+        "word": "polveroso",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "silky",
+        "word": "setoso",
+        "level": 2,
+        "icon": "🎀"
+    },
+    {
+        "id": "crunchy",
+        "word": "croccante",
+        "level": 2,
+        "icon": "🥨"
+    },
+    {
+        "id": "smooth",
+        "word": "liscio",
+        "level": 2,
+        "image": "/illustrations/adjectives/smooth.svg"
+    },
+    {
+        "id": "rough",
+        "word": "ruvido",
+        "level": 2,
+        "image": "/illustrations/adjectives/rough.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "dolce",
+        "level": 2,
+        "icon": "🍬"
+    },
+    {
+        "id": "sour",
+        "word": "aspro",
+        "level": 2,
+        "icon": "🍋"
+    },
+    {
+        "id": "salty",
+        "word": "salato",
+        "level": 2,
+        "icon": "🧂"
+    },
+    {
+        "id": "bitter",
+        "word": "amaro",
+        "level": 2,
+        "image": "/illustrations/adjectives/bitter.svg"
+    },
+    {
+        "id": "spicy",
+        "word": "piccante",
+        "level": 2,
+        "icon": "🌶️"
+    },
+    {
+        "id": "bright",
+        "word": "luminoso",
+        "level": 2,
+        "icon": "☀️"
+    },
+    {
+        "id": "dark",
+        "word": "buio",
+        "level": 2,
+        "icon": "🌑"
+    },
+    {
+        "id": "colourful",
+        "word": "colorato",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "striped",
+        "word": "a righe",
+        "level": 2,
+        "icon": "🦓"
+    },
+    {
+        "id": "spotted",
+        "word": "a macchie",
+        "level": 2,
+        "icon": "🐆"
+    },
+    {
+        "id": "shiny",
+        "word": "lucido",
+        "level": 2,
+        "icon": "✨"
+    },
+    {
+        "id": "kind",
+        "word": "gentile",
+        "level": 3,
+        "icon": "💐"
+    },
+    {
+        "id": "helpful",
+        "word": "disponibile",
+        "level": 3,
+        "icon": "🤝"
+    },
+    {
+        "id": "polite",
+        "word": "educato",
+        "level": 3,
+        "icon": "🙇"
+    },
+    {
+        "id": "friendly",
+        "word": "amichevole",
+        "level": 3,
+        "icon": "👋"
+    },
+    {
+        "id": "brave",
+        "word": "coraggioso",
+        "level": 3,
+        "icon": "🛡️"
+    },
+    {
+        "id": "careful",
+        "word": "prudente",
+        "level": 3,
+        "image": "/illustrations/adjectives/careful.svg"
+    },
+    {
+        "id": "curious",
+        "word": "curioso",
+        "level": 3,
+        "icon": "🔍"
+    },
+    {
+        "id": "patient",
+        "word": "paziente",
+        "level": 3,
+        "icon": "⏳"
+    },
+    {
+        "id": "quiet",
+        "word": "silenzioso",
+        "level": 3,
+        "icon": "🤫"
+    },
+    {
+        "id": "loud",
+        "word": "rumoroso",
+        "level": 3,
+        "icon": "📢"
+    },
+    {
+        "id": "funny",
+        "word": "divertente",
+        "level": 3,
+        "icon": "🤡"
+    },
+    {
+        "id": "serious",
+        "word": "serio",
+        "level": 3,
+        "icon": "😐"
+    },
+    {
+        "id": "honest",
+        "word": "onesto",
+        "level": 3,
+        "image": "/illustrations/adjectives/honest.svg"
+    },
+    {
+        "id": "generous",
+        "word": "generoso",
+        "level": 3,
+        "icon": "🎁"
+    },
+    {
+        "id": "creative",
+        "word": "creativo",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "active",
+        "word": "attivo",
+        "level": 3,
+        "icon": "🤸"
+    },
+    {
+        "id": "folded",
+        "word": "piegato",
+        "level": 4,
+        "icon": "👕"
+    },
+    {
+        "id": "transparent",
+        "word": "trasparente",
+        "level": 4,
+        "icon": "🪟"
+    },
+    {
+        "id": "pointed",
+        "word": "appuntito",
+        "level": 4,
+        "icon": "✏️"
+    },
+    {
+        "id": "locked",
+        "word": "chiuso a chiave",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "cracked",
+        "word": "crepato",
+        "level": 4,
+        "icon": "🥚"
+    },
+    {
+        "id": "new",
+        "word": "nuovo",
+        "level": 4,
+        "icon": "🆕"
+    },
+    {
+        "id": "old",
+        "word": "vecchio",
+        "level": 4,
+        "image": "/illustrations/adjectives/old.svg"
+    },
+    {
+        "id": "fresh",
+        "word": "fresco",
+        "level": 4,
+        "icon": "🥬"
+    },
+    {
+        "id": "ripe",
+        "word": "maturo",
+        "level": 4,
+        "icon": "🍓"
+    },
+    {
+        "id": "healthy",
+        "word": "sano",
+        "level": 4,
+        "icon": "🍎"
+    },
+    {
+        "id": "sick",
+        "word": "malato",
+        "level": 4,
+        "icon": "🤒"
+    },
+    {
+        "id": "strong",
+        "word": "forte",
+        "level": 4,
+        "icon": "💪"
+    },
+    {
+        "id": "weak",
+        "word": "debole",
+        "level": 4,
+        "image": "/illustrations/adjectives/weak.svg"
+    },
+    {
+        "id": "wrinkled",
+        "word": "rugoso",
+        "level": 4,
+        "icon": "👵"
+    },
+    {
+        "id": "slippery",
+        "word": "scivoloso",
+        "level": 4,
+        "icon": "🍌"
+    },
+    {
+        "id": "safe",
+        "word": "sicuro",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "dangerous",
+        "word": "pericoloso",
+        "level": 5,
+        "icon": "⚠️"
+    },
+    {
+        "id": "easy",
+        "word": "facile",
+        "level": 5,
+        "image": "/illustrations/adjectives/easy.svg"
+    },
+    {
+        "id": "difficult",
+        "word": "difficile",
+        "level": 5,
+        "image": "/illustrations/adjectives/difficult.svg"
+    },
+    {
+        "id": "reusable",
+        "word": "riutilizzabile",
+        "level": 5,
+        "icon": "♻️"
+    },
+    {
+        "id": "waterproof",
+        "word": "impermeabile",
+        "level": 5,
+        "icon": "☔"
+    },
+    {
+        "id": "important",
+        "word": "importante",
+        "level": 5,
+        "icon": "❗"
+    },
+    {
+        "id": "useful",
+        "word": "utile",
+        "level": 5,
+        "icon": "🧰"
+    },
+    {
+        "id": "necessary",
+        "word": "necessario",
+        "level": 5,
+        "image": "/illustrations/adjectives/necessary.svg"
+    },
+    {
+        "id": "expensive",
+        "word": "costoso",
+        "level": 5,
+        "image": "/illustrations/adjectives/expensive.svg"
+    },
+    {
+        "id": "cheap",
+        "word": "economico",
+        "level": 5,
+        "image": "/illustrations/adjectives/cheap.svg"
+    },
+    {
+        "id": "similar",
+        "word": "simile",
+        "level": 5,
+        "image": "/illustrations/adjectives/similar.svg"
+    },
+    {
+        "id": "adjustable",
+        "word": "regolabile",
+        "level": 5,
+        "icon": "🔧"
+    },
+    {
+        "id": "correct",
+        "word": "corretto",
+        "level": 5,
+        "icon": "✅"
+    },
+    {
+        "id": "wrong",
+        "word": "sbagliato",
+        "level": 5,
+        "icon": "❌"
+    },
+    {
+        "id": "ready",
+        "word": "pronto",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "comfortable",
+        "word": "comodo",
+        "level": 5,
+        "icon": "🛋️"
+    }
+]

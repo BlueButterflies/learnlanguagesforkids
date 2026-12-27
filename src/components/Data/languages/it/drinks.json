@@ -109,13 +109,13 @@
     },
     {
         "id": "glass",
-        "word": "Bicchiere",
+        "word": "Bicchiere da succo",
         "level": 4,
         "icon": "🥛"
     },
     {
         "id": "cup",
-        "word": "Tazza",
+        "word": "Tazza da tè",
         "level": 4,
         "icon": "☕"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "drink-water",
-        "word": "Bere acqua",
+        "word": "Bere un bicchiere d’acqua",
         "level": 5,
         "image": "/illustrations/drinks/drink-water.svg"
     },

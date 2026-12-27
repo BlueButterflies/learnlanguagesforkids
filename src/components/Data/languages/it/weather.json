@@ -37,13 +37,13 @@
     },
     {
         "id": "hot",
-        "word": "Caldo",
+        "word": "Tempo caldo",
         "level": 2,
         "icon": "🥵"
     },
     {
         "id": "cold",
-        "word": "Freddo",
+        "word": "Tempo freddo",
         "level": 2,
         "icon": "🥶"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "cool",
-        "word": "Fresco",
+        "word": "Tempo fresco",
         "level": 2,
         "icon": "🌡️"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "shower",
-        "word": "Rovescio",
+        "word": "Rovescio di pioggia",
         "level": 3,
         "icon": "🌦️"
     },
@@ -151,7 +151,7 @@
     },
     {
         "id": "sunshine",
-        "word": "Luce del sole",
+        "word": "Luce solare intensa",
         "level": 3,
         "icon": "☀️"
     },
@@ -247,7 +247,7 @@
     },
     {
         "id": "shade",
-        "word": "Ombra",
+        "word": "Ombra dal sole",
         "level": 4,
         "image": "/illustrations/weather/shade.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "it-s-raining",
-        "word": "Piove.",
+        "word": "Sta piovendo.",
         "level": 5,
         "icon": "🌧️"
     },
@@ -319,7 +319,7 @@
     },
     {
         "id": "the-sun-is-shining",
-        "word": "Il sole splende.",
+        "word": "Il sole splende luminoso.",
         "level": 5,
         "icon": "☀️"
     },

@@ -127,7 +127,7 @@
     },
     {
         "id": "door",
-        "word": "Autotür",
+        "word": "Fahrzeugtür",
         "level": 3,
         "icon": "🚪"
     },
@@ -139,19 +139,19 @@
     },
     {
         "id": "brake",
-        "word": "Bremse",
+        "word": "Fahrzeugbremse",
         "level": 3,
         "image": "/illustrations/transport/brake.svg"
     },
     {
         "id": "road",
-        "word": "Straße",
+        "word": "Hauptstraße",
         "level": 3,
         "icon": "🛣️"
     },
     {
         "id": "bridge",
-        "word": "Brücke",
+        "word": "Straßenbrücke",
         "level": 3,
         "image": "/illustrations/transport/bridge.svg"
     },
@@ -169,13 +169,13 @@
     },
     {
         "id": "bus-stop",
-        "word": "Bushaltestelle",
+        "word": "Stadtbushaltestelle",
         "level": 3,
         "icon": "🚏"
     },
     {
         "id": "airport",
-        "word": "Flughafen",
+        "word": "Internationaler Flughafen",
         "level": 3,
         "icon": "🛫"
     },
@@ -193,13 +193,13 @@
     },
     {
         "id": "map",
-        "word": "Karte",
+        "word": "Streckenkarte",
         "level": 4,
         "icon": "🗺️"
     },
     {
         "id": "traffic-light",
-        "word": "Ampel",
+        "word": "Verkehrsampel",
         "level": 4,
         "icon": "🚦"
     },
@@ -211,13 +211,13 @@
     },
     {
         "id": "pedestrian-crossing",
-        "word": "Zebrastreifen",
+        "word": "Markierter Fußgängerüberweg",
         "level": 4,
         "image": "/illustrations/transport/pedestrian-crossing.svg"
     },
     {
         "id": "helmet",
-        "word": "Helm",
+        "word": "Fahrradhelm",
         "level": 4,
         "icon": "⛑️"
     },
@@ -229,7 +229,7 @@
     },
     {
         "id": "parking",
-        "word": "Parkplatz",
+        "word": "Parken von Fahrzeugen",
         "level": 4,
         "icon": "🅿️"
     },
@@ -241,7 +241,7 @@
     },
     {
         "id": "station",
-        "word": "Bahnhof",
+        "word": "Eisenbahnstation",
         "level": 4,
         "icon": "🚉"
     },
@@ -265,19 +265,19 @@
     },
     {
         "id": "to-walk",
-        "word": "Zu Fuß gehen",
+        "word": "Zu Fuß unterwegs sein",
         "level": 5,
         "icon": "🚶"
     },
     {
         "id": "to-cycle",
-        "word": "Rad fahren",
+        "word": "Mit dem Fahrrad unterwegs sein",
         "level": 5,
         "icon": "🚴"
     },
     {
         "id": "to-drive",
-        "word": "Auto fahren",
+        "word": "Ein Fahrzeug fahren",
         "level": 5,
         "icon": "🚗"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "where-is-the-station",
-        "word": "Wo ist der Bahnhof?",
+        "word": "Wie komme ich zum Bahnhof?",
         "level": 5,
         "icon": "🚉❓"
     },
@@ -337,25 +337,25 @@
     },
     {
         "id": "turn-left",
-        "word": "Bieg links ab",
+        "word": "Bieg an der Kreuzung links ab.",
         "level": 5,
         "icon": "⬅️"
     },
     {
         "id": "turn-right",
-        "word": "Bieg rechts ab",
+        "word": "Bieg an der Kreuzung rechts ab.",
         "level": 5,
         "icon": "➡️"
     },
     {
         "id": "go-straight-ahead",
-        "word": "Geh geradeaus",
+        "word": "Fahr geradeaus weiter.",
         "level": 5,
         "icon": "⬆️"
     },
     {
         "id": "have-a-good-trip",
-        "word": "Gute Reise!",
+        "word": "Ich wünsche dir eine gute Reise!",
         "level": 5,
         "icon": "🧳"
     }

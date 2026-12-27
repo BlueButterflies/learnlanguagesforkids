@@ -79,7 +79,7 @@
     },
     {
         "id": "viola",
-        "word": "Viola",
+        "word": "Viola (strumento)",
         "level": 3,
         "image": "/illustrations/instruments/viola.svg"
     },
@@ -133,7 +133,7 @@
     },
     {
         "id": "triangle",
-        "word": "Triangolo",
+        "word": "Triangolo musicale",
         "level": 4,
         "image": "/illustrations/instruments/triangle.svg"
     },

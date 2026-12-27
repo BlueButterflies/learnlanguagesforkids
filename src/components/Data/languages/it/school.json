@@ -1,7 +1,7 @@
 [
     {
         "id": "pencil",
-        "word": "Matita",
+        "word": "Matita per scrivere",
         "level": 1,
         "icon": "✏️"
     },
@@ -31,7 +31,7 @@
     },
     {
         "id": "scissors",
-        "word": "Forbici",
+        "word": "Forbici scolastiche",
         "level": 1,
         "icon": "✂️"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "glue",
-        "word": "Colla",
+        "word": "Colla scolastica",
         "level": 2,
         "image": "/illustrations/school/glue.svg"
     },
@@ -91,13 +91,13 @@
     },
     {
         "id": "reading",
-        "word": "Lettura",
+        "word": "Lezione di lettura",
         "level": 3,
         "icon": "📖"
     },
     {
         "id": "writing",
-        "word": "Scrittura",
+        "word": "Lezione di scrittura",
         "level": 3,
         "icon": "✍️"
     },
@@ -109,7 +109,7 @@
     },
     {
         "id": "music",
-        "word": "Musica",
+        "word": "Lezione di musica",
         "level": 3,
         "icon": "🎵"
     },
@@ -157,13 +157,13 @@
     },
     {
         "id": "draw",
-        "word": "Fai un disegno",
+        "word": "Fai un disegno in classe.",
         "level": 4,
         "icon": "🎨🖼️"
     },
     {
         "id": "colour",
-        "word": "Colora il disegno",
+        "word": "Colora il disegno in classe.",
         "level": 4,
         "icon": "🖍️🖼️"
     },
@@ -175,7 +175,7 @@
     },
     {
         "id": "count",
-        "word": "Conta",
+        "word": "Conta ad alta voce.",
         "level": 4,
         "icon": "🔢"
     },
@@ -187,13 +187,13 @@
     },
     {
         "id": "raise-hand",
-        "word": "Alza la mano",
+        "word": "Alza la mano in classe.",
         "level": 4,
         "icon": "🙋"
     },
     {
         "id": "open-book",
-        "word": "Apri il libro",
+        "word": "Apri il tuo libro di scuola.",
         "level": 4,
         "icon": "📖"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "may-i-enter",
-        "word": "Posso entrare?",
+        "word": "Posso entrare in aula?",
         "level": 5,
         "icon": "🚪🙋"
     },
@@ -229,31 +229,31 @@
     },
     {
         "id": "help",
-        "word": "Puoi aiutarmi?",
+        "word": "Puoi aiutarmi con questo esercizio?",
         "level": 5,
         "icon": "🙋🤝"
     },
     {
         "id": "repeat",
-        "word": "Puoi ripetere?",
+        "word": "Puoi ripetere la domanda?",
         "level": 5,
         "icon": "🗣️🔁"
     },
     {
         "id": "understand",
-        "word": "Ho capito.",
+        "word": "Capisco la lezione.",
         "level": 5,
         "icon": "💡👍"
     },
     {
         "id": "not-understand",
-        "word": "Non capisco.",
+        "word": "Non capisco l'esercizio.",
         "level": 5,
         "icon": "🤔❓"
     },
     {
         "id": "finished",
-        "word": "Ho finito.",
+        "word": "Ho finito il mio lavoro.",
         "level": 5,
         "icon": "📝✅"
     },
@@ -283,7 +283,7 @@
     },
     {
         "id": "spell",
-        "word": "Come si scrive?",
+        "word": "Come si scrive questa parola?",
         "level": 5,
         "icon": "🔤❓"
     },
@@ -295,7 +295,7 @@
     },
     {
         "id": "see-tomorrow",
-        "word": "A domani!",
+        "word": "Ci vediamo domani a scuola!",
         "level": 5,
         "icon": "👋📅"
     }

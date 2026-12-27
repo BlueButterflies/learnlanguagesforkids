@@ -31,7 +31,7 @@
     },
     {
         "id": "fish",
-        "word": "Fisch",
+        "word": "Speisefisch",
         "level": 1,
         "icon": "🐟"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "ice-cream",
-        "word": "Eis",
+        "word": "Speiseeis",
         "level": 3,
         "icon": "🍨"
     },
@@ -361,43 +361,43 @@
     },
     {
         "id": "sweet",
-        "word": "Süß",
+        "word": "Süßer Geschmack",
         "level": 4,
         "image": "/illustrations/food/sweet.svg"
     },
     {
         "id": "salty",
-        "word": "Salzig",
+        "word": "Salziger Geschmack",
         "level": 4,
         "image": "/illustrations/food/salty.svg"
     },
     {
         "id": "sour",
-        "word": "Sauer",
+        "word": "Saurer Geschmack",
         "level": 4,
         "image": "/illustrations/food/sour.svg"
     },
     {
         "id": "bitter",
-        "word": "Bitter",
+        "word": "Bitterer Geschmack",
         "level": 4,
         "image": "/illustrations/food/bitter.svg"
     },
     {
         "id": "spicy",
-        "word": "Scharf",
+        "word": "Scharfes Essen",
         "level": 4,
         "image": "/illustrations/food/spicy.svg"
     },
     {
         "id": "crispy",
-        "word": "Knusprig",
+        "word": "Knuspriges Essen",
         "level": 4,
         "image": "/illustrations/food/crispy.svg"
     },
     {
         "id": "soft",
-        "word": "Weich",
+        "word": "Weiches Essen",
         "level": 4,
         "image": "/illustrations/food/soft.svg"
     },
@@ -409,25 +409,25 @@
     },
     {
         "id": "fresh",
-        "word": "Frisch",
+        "word": "Frische Lebensmittel",
         "level": 4,
         "image": "/illustrations/food/fresh.svg"
     },
     {
         "id": "frozen",
-        "word": "Tiefgekühlt",
+        "word": "Tiefkühlkost",
         "level": 4,
         "image": "/illustrations/food/frozen.svg"
     },
     {
         "id": "cook",
-        "word": "Kochen",
+        "word": "Eine Mahlzeit kochen",
         "level": 5,
         "image": "/illustrations/food/cook.svg"
     },
     {
         "id": "bake",
-        "word": "Backen",
+        "word": "Im Ofen backen",
         "level": 5,
         "image": "/illustrations/food/bake.svg"
     },
@@ -511,7 +511,7 @@
     },
     {
         "id": "measure",
-        "word": "Abmessen",
+        "word": "Zutaten abmessen",
         "level": 5,
         "image": "/illustrations/food/measure.svg"
     },
@@ -529,7 +529,7 @@
     },
     {
         "id": "taste",
-        "word": "Probieren",
+        "word": "Essen probieren",
         "level": 5,
         "image": "/illustrations/food/taste.svg"
     },

@@ -145,13 +145,13 @@
     },
     {
         "id": "sweet",
-        "word": "Dolce",
+        "word": "Frutta dolce",
         "level": 4,
         "image": "/illustrations/fruits/sweet.svg"
     },
     {
         "id": "sour",
-        "word": "Aspro",
+        "word": "Frutta aspra",
         "level": 4,
         "image": "/illustrations/fruits/sour.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "ripe",
-        "word": "Maturo",
+        "word": "Frutta matura",
         "level": 4,
         "image": "/illustrations/fruits/ripe.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "like-apples",
-        "word": "Mi piacciono le mele.",
+        "word": "Mi piace mangiare le mele.",
         "level": 5,
         "image": "/illustrations/fruits/like-apples.svg"
     },

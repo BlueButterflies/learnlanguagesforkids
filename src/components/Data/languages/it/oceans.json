@@ -1,19 +1,19 @@
 [
     {
         "id": "sea",
-        "word": "Mare",
+        "word": "Acque marine",
         "level": 1,
         "image": "/illustrations/oceans/sea.svg"
     },
     {
         "id": "beach",
-        "word": "Spiaggia",
+        "word": "Spiaggia sul mare",
         "level": 1,
         "image": "/illustrations/oceans/beach.svg"
     },
     {
         "id": "wave",
-        "word": "Onda",
+        "word": "Onda marina",
         "level": 1,
         "image": "/illustrations/oceans/wave.svg"
     },
@@ -25,7 +25,7 @@
     },
     {
         "id": "island",
-        "word": "Isola",
+        "word": "Isola oceanica",
         "level": 1,
         "image": "/illustrations/oceans/island.svg"
     },
@@ -61,25 +61,25 @@
     },
     {
         "id": "coast",
-        "word": "Costa",
+        "word": "Costa marina",
         "level": 3,
         "image": "/illustrations/oceans/coast.svg"
     },
     {
         "id": "bay",
-        "word": "Baia",
+        "word": "Baia marina",
         "level": 3,
         "image": "/illustrations/oceans/bay.svg"
     },
     {
         "id": "peninsula",
-        "word": "Penisola",
+        "word": "Penisola costiera",
         "level": 3,
         "image": "/illustrations/oceans/peninsula.svg"
     },
     {
         "id": "strait",
-        "word": "Stretto",
+        "word": "Stretto marino",
         "level": 3,
         "image": "/illustrations/oceans/strait.svg"
     },
@@ -121,7 +121,7 @@
     },
     {
         "id": "coral-reef",
-        "word": "Barriera corallina",
+        "word": "Barriera corallina marina",
         "level": 5,
         "image": "/illustrations/oceans/coral-reef.svg"
     },

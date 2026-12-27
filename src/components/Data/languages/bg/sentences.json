@@ -1,0 +1,602 @@
+[
+    {
+        "id": "sentence-001",
+        "phrase": "Котката спи на килима.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-001.svg"
+    },
+    {
+        "id": "sentence-002",
+        "phrase": "Една птица пее в градината.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-002.svg"
+    },
+    {
+        "id": "sentence-003",
+        "phrase": "Анна яде круша.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-003.svg"
+    },
+    {
+        "id": "sentence-004",
+        "phrase": "Том пие чаша мляко.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-004.svg"
+    },
+    {
+        "id": "sentence-005",
+        "phrase": "Сестра ми кара колело.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-005.svg"
+    },
+    {
+        "id": "sentence-006",
+        "phrase": "Книгите са на рафта.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-006.svg"
+    },
+    {
+        "id": "sentence-007",
+        "phrase": "Кучето ни има дълга опашка.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-007.svg"
+    },
+    {
+        "id": "sentence-008",
+        "phrase": "До портата има дърво.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-008.svg"
+    },
+    {
+        "id": "sentence-009",
+        "phrase": "Лео носи синя шапка.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-009.svg"
+    },
+    {
+        "id": "sentence-010",
+        "phrase": "Две риби плуват в езерцето.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-010.svg"
+    },
+    {
+        "id": "sentence-011",
+        "phrase": "Татко реже хляба.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-011.svg"
+    },
+    {
+        "id": "sentence-012",
+        "phrase": "Цветята ухаят приятно.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-012.svg"
+    },
+    {
+        "id": "sentence-013",
+        "phrase": "Плюшеното мече е меко.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-013.svg"
+    },
+    {
+        "id": "sentence-014",
+        "phrase": "Автобусът спира тук.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-014.svg"
+    },
+    {
+        "id": "sentence-015",
+        "phrase": "Мама отваря прозореца.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-015.svg"
+    },
+    {
+        "id": "sentence-016",
+        "phrase": "Един заек яде морков.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-016.svg"
+    },
+    {
+        "id": "sentence-017",
+        "phrase": "Чантата ми е под чина.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-017.svg"
+    },
+    {
+        "id": "sentence-018",
+        "phrase": "Звездите светят нощем.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-018.svg"
+    },
+    {
+        "id": "sentence-019",
+        "phrase": "Рисуваме цветни къщи.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-019.svg"
+    },
+    {
+        "id": "sentence-020",
+        "phrase": "Костенурката върви бавно.",
+        "level": 1,
+        "image": "/illustrations/sentences/sentence-020.svg"
+    },
+    {
+        "id": "sentence-021",
+        "phrase": "Не вали всеки ден.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-021.svg"
+    },
+    {
+        "id": "sentence-022",
+        "phrase": "Тези чорапи не си подхождат.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-022.svg"
+    },
+    {
+        "id": "sentence-023",
+        "phrase": "Баба прави супа в неделя.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-023.svg"
+    },
+    {
+        "id": "sentence-024",
+        "phrase": "Пчелите събират нектар от цветята.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-024.svg"
+    },
+    {
+        "id": "sentence-025",
+        "phrase": "Ледът се топи на слънце.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-025.svg"
+    },
+    {
+        "id": "sentence-026",
+        "phrase": "Братовчед ми свири добре на цигулка.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-026.svg"
+    },
+    {
+        "id": "sentence-027",
+        "phrase": "Совите често ловуват нощем.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-027.svg"
+    },
+    {
+        "id": "sentence-028",
+        "phrase": "Никога не слагаме захар в салатата.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-028.svg"
+    },
+    {
+        "id": "sentence-029",
+        "phrase": "Тези ръкавици топлят ръцете ми.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-029.svg"
+    },
+    {
+        "id": "sentence-030",
+        "phrase": "Училището започва в осем часа.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-030.svg"
+    },
+    {
+        "id": "sentence-031",
+        "phrase": "Лимоните имат кисел вкус.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-031.svg"
+    },
+    {
+        "id": "sentence-032",
+        "phrase": "Слоновете нямат крила.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-032.svg"
+    },
+    {
+        "id": "sentence-033",
+        "phrase": "Това растение се нуждае от повече светлина.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-033.svg"
+    },
+    {
+        "id": "sentence-034",
+        "phrase": "Обикновено метем пода след обяд.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-034.svg"
+    },
+    {
+        "id": "sentence-035",
+        "phrase": "Влакът тръгва от втори коловоз.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-035.svg"
+    },
+    {
+        "id": "sentence-036",
+        "phrase": "Пеперудите имат нежни крила.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-036.svg"
+    },
+    {
+        "id": "sentence-037",
+        "phrase": "Този пъзел има дванадесет части.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-037.svg"
+    },
+    {
+        "id": "sentence-038",
+        "phrase": "Медът е по-гъст от водата.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-038.svg"
+    },
+    {
+        "id": "sentence-039",
+        "phrase": "Луната не излъчва собствена светлина.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-039.svg"
+    },
+    {
+        "id": "sentence-040",
+        "phrase": "В кошницата има чисти кърпи.",
+        "level": 2,
+        "image": "/illustrations/sentences/sentence-040.svg"
+    },
+    {
+        "id": "sentence-041",
+        "phrase": "Намерихме три мидени черупки на плажа.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-041.svg"
+    },
+    {
+        "id": "sentence-042",
+        "phrase": "Вчера Мия изпече торта.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-042.svg"
+    },
+    {
+        "id": "sentence-043",
+        "phrase": "Жирафът е по-висок от коня.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-043.svg"
+    },
+    {
+        "id": "sentence-044",
+        "phrase": "В купата имаше пет ябълки.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-044.svg"
+    },
+    {
+        "id": "sentence-045",
+        "phrase": "Прибрахме се пеша след концерта.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-045.svg"
+    },
+    {
+        "id": "sentence-046",
+        "phrase": "Червената кула е най-високата.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-046.svg"
+    },
+    {
+        "id": "sentence-047",
+        "phrase": "Сара нарисува картина на морето.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-047.svg"
+    },
+    {
+        "id": "sentence-048",
+        "phrase": "Перото е по-леко от камъка.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-048.svg"
+    },
+    {
+        "id": "sentence-049",
+        "phrase": "Купихме половин дузина яйца.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-049.svg"
+    },
+    {
+        "id": "sentence-050",
+        "phrase": "Семената поникнаха през пролетта.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-050.svg"
+    },
+    {
+        "id": "sentence-051",
+        "phrase": "Оставих шала си вкъщи.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-051.svg"
+    },
+    {
+        "id": "sentence-052",
+        "phrase": "Охлювът се движи по-бавно от мишката.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-052.svg"
+    },
+    {
+        "id": "sentence-053",
+        "phrase": "Снощи прочетохме две глави.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-053.svg"
+    },
+    {
+        "id": "sentence-054",
+        "phrase": "Вчера вятърът беше по-силен.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-054.svg"
+    },
+    {
+        "id": "sentence-055",
+        "phrase": "Останаха само няколко ягоди.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-055.svg"
+    },
+    {
+        "id": "sentence-056",
+        "phrase": "Миналото лято посетиха стар замък.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-056.svg"
+    },
+    {
+        "id": "sentence-057",
+        "phrase": "Има достатъчно сок за всички.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-057.svg"
+    },
+    {
+        "id": "sentence-058",
+        "phrase": "Птицата сви гнездо на дървото.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-058.svg"
+    },
+    {
+        "id": "sentence-059",
+        "phrase": "Урокът продължи четиридесет минути.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-059.svg"
+    },
+    {
+        "id": "sentence-060",
+        "phrase": "Този мъфин е по-малко сладък от онзи.",
+        "level": 3,
+        "image": "/illustrations/sentences/sentence-060.svg"
+    },
+    {
+        "id": "sentence-061",
+        "phrase": "Утре ще засадим слънчогледи.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-061.svg"
+    },
+    {
+        "id": "sentence-062",
+        "phrase": "Взех чадър, защото валеше.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-062.svg"
+    },
+    {
+        "id": "sentence-063",
+        "phrase": "Ще опаковаме подаръка преди вечеря.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-063.svg"
+    },
+    {
+        "id": "sentence-064",
+        "phrase": "Кучето излая, когато звънецът звънна.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-064.svg"
+    },
+    {
+        "id": "sentence-065",
+        "phrase": "Избрах зеления конец, защото подхождаше на плата.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-065.svg"
+    },
+    {
+        "id": "sentence-066",
+        "phrase": "Ще отидем с колела до парка, ако времето е хубаво.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-066.svg"
+    },
+    {
+        "id": "sentence-067",
+        "phrase": "Супата е гореща, затова трябва да изчакаме.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-067.svg"
+    },
+    {
+        "id": "sentence-068",
+        "phrase": "След като сгънем дрехите, можем да играем.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-068.svg"
+    },
+    {
+        "id": "sentence-069",
+        "phrase": "Нина пее, докато брат ѝ свири на пиано.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-069.svg"
+    },
+    {
+        "id": "sentence-070",
+        "phrase": "Останахме на брега, защото вълните бяха високи.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-070.svg"
+    },
+    {
+        "id": "sentence-071",
+        "phrase": "Следващата седмица класът ни ще посети музей.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-071.svg"
+    },
+    {
+        "id": "sentence-072",
+        "phrase": "Макар че пъзелът беше труден, го наредихме.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-072.svg"
+    },
+    {
+        "id": "sentence-073",
+        "phrase": "Добави малко вода, за да не е толкова кисела лимонадата.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-073.svg"
+    },
+    {
+        "id": "sentence-074",
+        "phrase": "Наблюдавахме патиците, докато слънцето залезе.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-074.svg"
+    },
+    {
+        "id": "sentence-075",
+        "phrase": "Ще следваме пътеката, която води до езерото.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-075.svg"
+    },
+    {
+        "id": "sentence-076",
+        "phrase": "Обуй ботушите си, преди да излезеш навън.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-076.svg"
+    },
+    {
+        "id": "sentence-077",
+        "phrase": "Дъждът спря и се появи дъга.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-077.svg"
+    },
+    {
+        "id": "sentence-078",
+        "phrase": "Кутията беше тежка, но я пренесохме заедно.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-078.svg"
+    },
+    {
+        "id": "sentence-079",
+        "phrase": "Поливам растението, за да расте добре.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-079.svg"
+    },
+    {
+        "id": "sentence-080",
+        "phrase": "Когато представлението свърши, ще се срещнем отвън.",
+        "level": 4,
+        "image": "/illustrations/sentences/sentence-080.svg"
+    },
+    {
+        "id": "sentence-081",
+        "phrase": "Ако поемем по по-кратката пътека, можем да пристигнем по-рано.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-081.svg"
+    },
+    {
+        "id": "sentence-082",
+        "phrase": "Бих искал да взема назаем книга за китовете.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-082.svg"
+    },
+    {
+        "id": "sentence-083",
+        "phrase": "Можеш да украсиш сладкишите както пожелаеш.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-083.svg"
+    },
+    {
+        "id": "sentence-084",
+        "phrase": "Ключът, който намери, е на пазача.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-084.svg"
+    },
+    {
+        "id": "sentence-085",
+        "phrase": "Може да завали по-късно, затова вземи яке.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-085.svg"
+    },
+    {
+        "id": "sentence-086",
+        "phrase": "Трябва да измерим водата, преди да я смесим със солта.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-086.svg"
+    },
+    {
+        "id": "sentence-087",
+        "phrase": "Ако няма цветя, пчелите трудно намират храна.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-087.svg"
+    },
+    {
+        "id": "sentence-088",
+        "phrase": "Предпочитам да рисувам животни, вместо да рисувам пейзажи.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-088.svg"
+    },
+    {
+        "id": "sentence-089",
+        "phrase": "Къщата, в която живее баба ми, има малка градина.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-089.svg"
+    },
+    {
+        "id": "sentence-090",
+        "phrase": "Трябва да носиш ръкавици, когато работиш в градината.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-090.svg"
+    },
+    {
+        "id": "sentence-091",
+        "phrase": "Ако вятърът се усили, ще приберем хвърчилото.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-091.svg"
+    },
+    {
+        "id": "sentence-092",
+        "phrase": "Забравих да сложа в чантата тетрадката, която ми трябваше за часа.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-092.svg"
+    },
+    {
+        "id": "sentence-093",
+        "phrase": "Вместо да купуваме нова играчка, можем да поправим старата.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-093.svg"
+    },
+    {
+        "id": "sentence-094",
+        "phrase": "Папагалът може да повтаря думи, въпреки че не може да чете.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-094.svg"
+    },
+    {
+        "id": "sentence-095",
+        "phrase": "Надявам се филмът да е толкова забавен, колкото книгата.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-095.svg"
+    },
+    {
+        "id": "sentence-096",
+        "phrase": "Можем да пестим вода, като спираме крана, докато си мием зъбите.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-096.svg"
+    },
+    {
+        "id": "sentence-097",
+        "phrase": "Ако автобусът не закъснее, ще пристигнем преди обяд.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-097.svg"
+    },
+    {
+        "id": "sentence-098",
+        "phrase": "Колкото повече се упражнявам, толкова по-добре свиря.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-098.svg"
+    },
+    {
+        "id": "sentence-099",
+        "phrase": "Чудя се защо листата променят цвета си през есента.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-099.svg"
+    },
+    {
+        "id": "sentence-100",
+        "phrase": "Всеки може да допринесе с нещо, дори да има малко опит.",
+        "level": 5,
+        "image": "/illustrations/sentences/sentence-100.svg"
+    }
+]

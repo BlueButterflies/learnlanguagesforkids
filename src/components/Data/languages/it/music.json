@@ -13,7 +13,7 @@
     },
     {
         "id": "singing",
-        "word": "Canto",
+        "word": "Musica vocale",
         "level": 1,
         "icon": "🎤"
     },
@@ -31,7 +31,7 @@
     },
     {
         "id": "dance",
-        "word": "Danza",
+        "word": "Ballare a ritmo di musica",
         "level": 1,
         "icon": "💃"
     },
@@ -61,13 +61,13 @@
     },
     {
         "id": "loud",
-        "word": "Forte",
+        "word": "Musica ad alto volume",
         "level": 2,
         "image": "/illustrations/music/loud.svg"
     },
     {
         "id": "soft",
-        "word": "Piano",
+        "word": "Musica a basso volume",
         "level": 2,
         "image": "/illustrations/music/soft.svg"
     },

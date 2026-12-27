@@ -1,19 +1,19 @@
 [
     {
         "id": "sun",
-        "word": "Sole",
+        "word": "La nostra stella, il Sole",
         "level": 1,
         "image": "/illustrations/space/sun.svg"
     },
     {
         "id": "moon",
-        "word": "Luna",
+        "word": "La Luna della Terra",
         "level": 1,
         "image": "/illustrations/space/moon.svg"
     },
     {
         "id": "star",
-        "word": "Stella",
+        "word": "Stella nello spazio",
         "level": 1,
         "image": "/illustrations/space/star.svg"
     },
@@ -109,13 +109,13 @@
     },
     {
         "id": "rocket",
-        "word": "Razzo",
+        "word": "Razzo spaziale",
         "level": 4,
         "image": "/illustrations/space/rocket.svg"
     },
     {
         "id": "astronaut",
-        "word": "Astronauta",
+        "word": "Astronauta in tuta spaziale",
         "level": 4,
         "image": "/illustrations/space/astronaut.svg"
     },

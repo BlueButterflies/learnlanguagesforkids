@@ -1,0 +1,602 @@
+[
+    {
+        "id": "eat",
+        "word": "eat",
+        "level": 1,
+        "icon": "🍽️"
+    },
+    {
+        "id": "drink",
+        "word": "drink",
+        "level": 1,
+        "icon": "🥤"
+    },
+    {
+        "id": "sleep",
+        "word": "sleep",
+        "level": 1,
+        "icon": "😴"
+    },
+    {
+        "id": "walk",
+        "word": "walk",
+        "level": 1,
+        "icon": "🚶"
+    },
+    {
+        "id": "run",
+        "word": "run",
+        "level": 1,
+        "icon": "🏃"
+    },
+    {
+        "id": "jump",
+        "word": "jump",
+        "level": 1,
+        "icon": "🤸"
+    },
+    {
+        "id": "sit",
+        "word": "sit",
+        "level": 1,
+        "icon": "🪑"
+    },
+    {
+        "id": "stand",
+        "word": "stand",
+        "level": 1,
+        "icon": "🧍"
+    },
+    {
+        "id": "look",
+        "word": "look",
+        "level": 1,
+        "icon": "👀"
+    },
+    {
+        "id": "listen",
+        "word": "listen",
+        "level": 1,
+        "icon": "👂"
+    },
+    {
+        "id": "speak",
+        "word": "speak",
+        "level": 1,
+        "icon": "🗣️"
+    },
+    {
+        "id": "read",
+        "word": "read",
+        "level": 1,
+        "icon": "📖"
+    },
+    {
+        "id": "write",
+        "word": "write",
+        "level": 1,
+        "icon": "✍️"
+    },
+    {
+        "id": "play",
+        "word": "play",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "laugh",
+        "word": "laugh",
+        "level": 1,
+        "icon": "😂"
+    },
+    {
+        "id": "cry",
+        "word": "cry",
+        "level": 1,
+        "icon": "😢"
+    },
+    {
+        "id": "smile",
+        "word": "smile",
+        "level": 1,
+        "icon": "😊"
+    },
+    {
+        "id": "sing",
+        "word": "sing",
+        "level": 1,
+        "icon": "🎤"
+    },
+    {
+        "id": "dance",
+        "word": "dance",
+        "level": 1,
+        "icon": "💃"
+    },
+    {
+        "id": "swim",
+        "word": "swim",
+        "level": 1,
+        "icon": "🏊"
+    },
+    {
+        "id": "wake-up",
+        "word": "wake up",
+        "level": 2,
+        "icon": "⏰"
+    },
+    {
+        "id": "wash",
+        "word": "wash",
+        "level": 2,
+        "icon": "🧼"
+    },
+    {
+        "id": "brush",
+        "word": "brush",
+        "level": 2,
+        "icon": "🪥"
+    },
+    {
+        "id": "get-dressed",
+        "word": "get dressed",
+        "level": 2,
+        "icon": "👕"
+    },
+    {
+        "id": "cook",
+        "word": "cook",
+        "level": 2,
+        "icon": "🍳"
+    },
+    {
+        "id": "bake",
+        "word": "bake",
+        "level": 2,
+        "icon": "🧁"
+    },
+    {
+        "id": "clean",
+        "word": "clean",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "open",
+        "word": "open",
+        "level": 2,
+        "image": "/illustrations/verbs/open.svg"
+    },
+    {
+        "id": "close",
+        "word": "close",
+        "level": 2,
+        "image": "/illustrations/verbs/close.svg"
+    },
+    {
+        "id": "carry",
+        "word": "carry",
+        "level": 2,
+        "icon": "📦"
+    },
+    {
+        "id": "push",
+        "word": "push",
+        "level": 2,
+        "image": "/illustrations/verbs/push.svg"
+    },
+    {
+        "id": "pull",
+        "word": "pull",
+        "level": 2,
+        "image": "/illustrations/verbs/pull.svg"
+    },
+    {
+        "id": "throw",
+        "word": "throw",
+        "level": 2,
+        "icon": "🥎"
+    },
+    {
+        "id": "catch",
+        "word": "catch",
+        "level": 2,
+        "icon": "🧤"
+    },
+    {
+        "id": "kick",
+        "word": "kick",
+        "level": 2,
+        "icon": "⚽"
+    },
+    {
+        "id": "climb",
+        "word": "climb",
+        "level": 2,
+        "icon": "🧗"
+    },
+    {
+        "id": "ride-a-bike",
+        "word": "ride a bike",
+        "level": 2,
+        "icon": "🚴"
+    },
+    {
+        "id": "drive",
+        "word": "drive",
+        "level": 2,
+        "icon": "🚗"
+    },
+    {
+        "id": "shop",
+        "word": "shop",
+        "level": 2,
+        "icon": "🛍️"
+    },
+    {
+        "id": "wait",
+        "word": "wait",
+        "level": 2,
+        "icon": "⏳"
+    },
+    {
+        "id": "draw",
+        "word": "draw",
+        "level": 3,
+        "icon": "✏️"
+    },
+    {
+        "id": "paint",
+        "word": "paint",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "cut",
+        "word": "cut",
+        "level": 3,
+        "icon": "✂️"
+    },
+    {
+        "id": "glue",
+        "word": "glue",
+        "level": 3,
+        "icon": "🧴"
+    },
+    {
+        "id": "fold",
+        "word": "fold",
+        "level": 3,
+        "icon": "📄"
+    },
+    {
+        "id": "build",
+        "word": "build",
+        "level": 3,
+        "icon": "🧱"
+    },
+    {
+        "id": "count",
+        "word": "count",
+        "level": 3,
+        "icon": "🔢"
+    },
+    {
+        "id": "measure",
+        "word": "measure",
+        "level": 3,
+        "icon": "📏"
+    },
+    {
+        "id": "learn",
+        "word": "learn",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "teach",
+        "word": "teach",
+        "level": 3,
+        "icon": "🧑‍🏫"
+    },
+    {
+        "id": "study",
+        "word": "study",
+        "level": 3,
+        "icon": "📚"
+    },
+    {
+        "id": "practise",
+        "word": "practise",
+        "level": 3,
+        "icon": "🎹"
+    },
+    {
+        "id": "repeat",
+        "word": "repeat",
+        "level": 3,
+        "icon": "🔁"
+    },
+    {
+        "id": "spell",
+        "word": "spell",
+        "level": 3,
+        "icon": "🔤"
+    },
+    {
+        "id": "calculate",
+        "word": "calculate",
+        "level": 3,
+        "icon": "🧮"
+    },
+    {
+        "id": "colour-in",
+        "word": "colour in",
+        "level": 3,
+        "icon": "🖍️"
+    },
+    {
+        "id": "plant",
+        "word": "plant",
+        "level": 3,
+        "icon": "🌱"
+    },
+    {
+        "id": "water",
+        "word": "water",
+        "level": 3,
+        "image": "/illustrations/verbs/water.svg"
+    },
+    {
+        "id": "collect",
+        "word": "collect",
+        "level": 3,
+        "icon": "🐚"
+    },
+    {
+        "id": "repair",
+        "word": "repair",
+        "level": 3,
+        "icon": "🔧"
+    },
+    {
+        "id": "ask",
+        "word": "ask",
+        "level": 4,
+        "icon": "❓"
+    },
+    {
+        "id": "answer",
+        "word": "answer",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "help",
+        "word": "help",
+        "level": 4,
+        "icon": "🤝"
+    },
+    {
+        "id": "share",
+        "word": "share",
+        "level": 4,
+        "icon": "🤲"
+    },
+    {
+        "id": "give",
+        "word": "give",
+        "level": 4,
+        "icon": "🎁"
+    },
+    {
+        "id": "receive",
+        "word": "receive",
+        "level": 4,
+        "icon": "📬"
+    },
+    {
+        "id": "thank",
+        "word": "thank",
+        "level": 4,
+        "icon": "🙏"
+    },
+    {
+        "id": "apologise",
+        "word": "apologise",
+        "level": 4,
+        "icon": "😔"
+    },
+    {
+        "id": "invite",
+        "word": "invite",
+        "level": 4,
+        "icon": "💌"
+    },
+    {
+        "id": "visit",
+        "word": "visit",
+        "level": 4,
+        "icon": "🏠"
+    },
+    {
+        "id": "meet",
+        "word": "meet",
+        "level": 4,
+        "icon": "👋"
+    },
+    {
+        "id": "call",
+        "word": "call",
+        "level": 4,
+        "icon": "📞"
+    },
+    {
+        "id": "explain",
+        "word": "explain",
+        "level": 4,
+        "icon": "💬"
+    },
+    {
+        "id": "describe",
+        "word": "describe",
+        "level": 4,
+        "icon": "📝"
+    },
+    {
+        "id": "show",
+        "word": "show",
+        "level": 4,
+        "icon": "👉"
+    },
+    {
+        "id": "choose",
+        "word": "choose",
+        "level": 4,
+        "icon": "☑️"
+    },
+    {
+        "id": "buy",
+        "word": "buy",
+        "level": 4,
+        "icon": "🛒"
+    },
+    {
+        "id": "pay",
+        "word": "pay",
+        "level": 4,
+        "icon": "💳"
+    },
+    {
+        "id": "borrow",
+        "word": "borrow",
+        "level": 4,
+        "icon": "📚"
+    },
+    {
+        "id": "return-something",
+        "word": "return something",
+        "level": 4,
+        "icon": "↩️"
+    },
+    {
+        "id": "think",
+        "word": "think",
+        "level": 5,
+        "icon": "🤔"
+    },
+    {
+        "id": "know",
+        "word": "know",
+        "level": 5,
+        "image": "/illustrations/verbs/know.svg"
+    },
+    {
+        "id": "understand",
+        "word": "understand",
+        "level": 5,
+        "image": "/illustrations/verbs/understand.svg"
+    },
+    {
+        "id": "remember",
+        "word": "remember",
+        "level": 5,
+        "icon": "🧠"
+    },
+    {
+        "id": "forget",
+        "word": "forget",
+        "level": 5,
+        "icon": "❔"
+    },
+    {
+        "id": "imagine",
+        "word": "imagine",
+        "level": 5,
+        "image": "/illustrations/verbs/imagine.svg"
+    },
+    {
+        "id": "dream",
+        "word": "dream",
+        "level": 5,
+        "image": "/illustrations/verbs/dream.svg"
+    },
+    {
+        "id": "hope",
+        "word": "hope",
+        "level": 5,
+        "icon": "🌈"
+    },
+    {
+        "id": "want",
+        "word": "want",
+        "level": 5,
+        "image": "/illustrations/verbs/want.svg"
+    },
+    {
+        "id": "need",
+        "word": "need",
+        "level": 5,
+        "icon": "🤲"
+    },
+    {
+        "id": "prefer",
+        "word": "prefer",
+        "level": 5,
+        "icon": "⭐"
+    },
+    {
+        "id": "decide",
+        "word": "decide",
+        "level": 5,
+        "icon": "☑️"
+    },
+    {
+        "id": "plan",
+        "word": "plan",
+        "level": 5,
+        "icon": "📅"
+    },
+    {
+        "id": "try",
+        "word": "try",
+        "level": 5,
+        "icon": "🎯"
+    },
+    {
+        "id": "succeed",
+        "word": "succeed",
+        "level": 5,
+        "icon": "🏆"
+    },
+    {
+        "id": "solve",
+        "word": "solve",
+        "level": 5,
+        "icon": "🧩"
+    },
+    {
+        "id": "compare",
+        "word": "compare",
+        "level": 5,
+        "icon": "⚖️"
+    },
+    {
+        "id": "prepare",
+        "word": "prepare",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "improve",
+        "word": "improve",
+        "level": 5,
+        "icon": "📈"
+    },
+    {
+        "id": "create",
+        "word": "create",
+        "level": 5,
+        "icon": "🎨"
+    }
+]

@@ -37,13 +37,13 @@
     },
     {
         "id": "hot",
-        "word": "Hot",
+        "word": "Hot weather",
         "level": 2,
         "icon": "🥵"
     },
     {
         "id": "cold",
-        "word": "Cold",
+        "word": "Cold weather",
         "level": 2,
         "icon": "🥶"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "cool",
-        "word": "Cool",
+        "word": "Cool weather",
         "level": 2,
         "icon": "🌡️"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "frost",
-        "word": "Frost",
+        "word": "Hoarfrost",
         "level": 3,
         "image": "/illustrations/weather/frost.svg"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "shower",
-        "word": "Shower",
+        "word": "Rain shower",
         "level": 3,
         "icon": "🌦️"
     },
@@ -151,7 +151,7 @@
     },
     {
         "id": "sunshine",
-        "word": "Sunshine",
+        "word": "Bright sunshine",
         "level": 3,
         "icon": "☀️"
     },
@@ -247,7 +247,7 @@
     },
     {
         "id": "shade",
-        "word": "Shade",
+        "word": "Shade from the sun",
         "level": 4,
         "image": "/illustrations/weather/shade.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "it-s-raining",
-        "word": "It's raining.",
+        "word": "Rain is falling.",
         "level": 5,
         "icon": "🌧️"
     },
@@ -319,7 +319,7 @@
     },
     {
         "id": "the-sun-is-shining",
-        "word": "The sun is shining.",
+        "word": "The sun is shining brightly.",
         "level": 5,
         "icon": "☀️"
     },

@@ -19,13 +19,13 @@
     },
     {
         "id": "swimming",
-        "word": "Schwimmen",
+        "word": "Schwimmsport",
         "level": 1,
         "icon": "🏊"
     },
     {
         "id": "running",
-        "word": "Laufen",
+        "word": "Wettlauf",
         "level": 1,
         "icon": "🏃"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "climbing",
-        "word": "Klettern",
+        "word": "Sportklettern",
         "level": 3,
         "icon": "🧗"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "jump",
-        "word": "Springen",
+        "word": "Beim Sport springen",
         "level": 5,
         "image": "/illustrations/sports/jump.svg"
     },
@@ -229,13 +229,13 @@
     },
     {
         "id": "throw",
-        "word": "Den Ball werfen",
+        "word": "Einen Spielball werfen",
         "level": 5,
         "image": "/illustrations/sports/throw.svg"
     },
     {
         "id": "catch",
-        "word": "Den Ball fangen",
+        "word": "Einen Spielball fangen",
         "level": 5,
         "image": "/illustrations/sports/catch.svg"
     },

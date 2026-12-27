@@ -31,13 +31,13 @@
     },
     {
         "id": "fish",
-        "word": "Fish",
+        "word": "Fish to eat",
         "level": 1,
         "icon": "🐟"
     },
     {
         "id": "chicken",
-        "word": "Chicken",
+        "word": "Chicken meat",
         "level": 1,
         "icon": "🍗"
     },
@@ -73,7 +73,7 @@
     },
     {
         "id": "cream",
-        "word": "Cream",
+        "word": "Dairy cream",
         "level": 2,
         "image": "/illustrations/food/cream.svg"
     },
@@ -361,43 +361,43 @@
     },
     {
         "id": "sweet",
-        "word": "Sweet",
+        "word": "Sweet taste",
         "level": 4,
         "image": "/illustrations/food/sweet.svg"
     },
     {
         "id": "salty",
-        "word": "Salty",
+        "word": "Salty taste",
         "level": 4,
         "image": "/illustrations/food/salty.svg"
     },
     {
         "id": "sour",
-        "word": "Sour",
+        "word": "Sour taste",
         "level": 4,
         "image": "/illustrations/food/sour.svg"
     },
     {
         "id": "bitter",
-        "word": "Bitter",
+        "word": "Bitter taste",
         "level": 4,
         "image": "/illustrations/food/bitter.svg"
     },
     {
         "id": "spicy",
-        "word": "Spicy",
+        "word": "Spicy food",
         "level": 4,
         "image": "/illustrations/food/spicy.svg"
     },
     {
         "id": "crispy",
-        "word": "Crispy",
+        "word": "Crispy food",
         "level": 4,
         "image": "/illustrations/food/crispy.svg"
     },
     {
         "id": "soft",
-        "word": "Soft",
+        "word": "Soft food",
         "level": 4,
         "image": "/illustrations/food/soft.svg"
     },
@@ -409,25 +409,25 @@
     },
     {
         "id": "fresh",
-        "word": "Fresh",
+        "word": "Fresh food",
         "level": 4,
         "image": "/illustrations/food/fresh.svg"
     },
     {
         "id": "frozen",
-        "word": "Frozen",
+        "word": "Frozen food",
         "level": 4,
         "image": "/illustrations/food/frozen.svg"
     },
     {
         "id": "cook",
-        "word": "To cook",
+        "word": "To cook a meal",
         "level": 5,
         "image": "/illustrations/food/cook.svg"
     },
     {
         "id": "bake",
-        "word": "To bake",
+        "word": "To bake in the oven",
         "level": 5,
         "image": "/illustrations/food/bake.svg"
     },
@@ -511,7 +511,7 @@
     },
     {
         "id": "measure",
-        "word": "To measure",
+        "word": "To measure ingredients",
         "level": 5,
         "image": "/illustrations/food/measure.svg"
     },
@@ -529,7 +529,7 @@
     },
     {
         "id": "taste",
-        "word": "To taste",
+        "word": "To taste food",
         "level": 5,
         "image": "/illustrations/food/taste.svg"
     },

@@ -19,7 +19,7 @@
     },
     {
         "id": "square",
-        "word": "Platz",
+        "word": "Stadtplatz",
         "level": 1,
         "icon": "⛲"
     },
@@ -61,7 +61,7 @@
     },
     {
         "id": "bench",
-        "word": "Bank",
+        "word": "Parkbank",
         "level": 3,
         "image": "/illustrations/city/bench.svg"
     },
@@ -109,13 +109,13 @@
     },
     {
         "id": "left",
-        "word": "Links",
+        "word": "Auf der linken Seite",
         "level": 4,
         "icon": "⬅️"
     },
     {
         "id": "right",
-        "word": "Rechts",
+        "word": "Auf der rechten Seite",
         "level": 4,
         "icon": "➡️"
     },
@@ -127,13 +127,13 @@
     },
     {
         "id": "near",
-        "word": "In der Nähe",
+        "word": "Ganz in der Nähe",
         "level": 4,
         "icon": "📍👣"
     },
     {
         "id": "far",
-        "word": "Weit weg",
+        "word": "Weit von hier",
         "level": 4,
         "icon": "📍↔️📍"
     },
@@ -145,13 +145,13 @@
     },
     {
         "id": "opposite",
-        "word": "Gegenüber",
+        "word": "Auf der anderen Straßenseite",
         "level": 4,
         "icon": "🏠↔️🏠"
     },
     {
         "id": "next-to",
-        "word": "Neben",
+        "word": "Direkt nebenan",
         "level": 4,
         "icon": "🏠🏠"
     },
@@ -175,19 +175,19 @@
     },
     {
         "id": "turn-left",
-        "word": "Bieg links ab.",
+        "word": "Bieg hier links ab.",
         "level": 5,
         "icon": "↰"
     },
     {
         "id": "turn-right",
-        "word": "Bieg rechts ab.",
+        "word": "Bieg hier rechts ab.",
         "level": 5,
         "icon": "↱"
     },
     {
         "id": "go-straight",
-        "word": "Geh geradeaus.",
+        "word": "Geh weiter geradeaus.",
         "level": 5,
         "icon": "🚶⬆️"
     },
@@ -205,13 +205,13 @@
     },
     {
         "id": "lost",
-        "word": "Ich habe mich verlaufen.",
+        "word": "Ich habe mich verirrt.",
         "level": 5,
         "icon": "🗺️❓"
     },
     {
         "id": "help",
-        "word": "Können Sie mir helfen?",
+        "word": "Kannst du mir den Weg zeigen?",
         "level": 5,
         "icon": "🙋❓"
     },

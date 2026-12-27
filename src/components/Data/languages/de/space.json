@@ -1,19 +1,19 @@
 [
     {
         "id": "sun",
-        "word": "Sonne",
+        "word": "Unser Stern, die Sonne",
         "level": 1,
         "image": "/illustrations/space/sun.svg"
     },
     {
         "id": "moon",
-        "word": "Mond",
+        "word": "Der Erdmond",
         "level": 1,
         "image": "/illustrations/space/moon.svg"
     },
     {
         "id": "star",
-        "word": "Stern",
+        "word": "Stern im Weltraum",
         "level": 1,
         "image": "/illustrations/space/star.svg"
     },
@@ -109,13 +109,13 @@
     },
     {
         "id": "rocket",
-        "word": "Rakete",
+        "word": "Weltraumrakete",
         "level": 4,
         "image": "/illustrations/space/rocket.svg"
     },
     {
         "id": "astronaut",
-        "word": "Astronaut",
+        "word": "Astronaut im Raumanzug",
         "level": 4,
         "image": "/illustrations/space/astronaut.svg"
     },

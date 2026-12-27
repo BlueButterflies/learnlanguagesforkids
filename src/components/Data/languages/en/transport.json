@@ -127,7 +127,7 @@
     },
     {
         "id": "door",
-        "word": "Door",
+        "word": "Vehicle door",
         "level": 3,
         "icon": "🚪"
     },
@@ -139,19 +139,19 @@
     },
     {
         "id": "brake",
-        "word": "Brake",
+        "word": "Vehicle brake",
         "level": 3,
         "image": "/illustrations/transport/brake.svg"
     },
     {
         "id": "road",
-        "word": "Road",
+        "word": "Main road",
         "level": 3,
         "icon": "🛣️"
     },
     {
         "id": "bridge",
-        "word": "Bridge",
+        "word": "Road bridge",
         "level": 3,
         "image": "/illustrations/transport/bridge.svg"
     },
@@ -169,13 +169,13 @@
     },
     {
         "id": "bus-stop",
-        "word": "Bus stop",
+        "word": "Local bus stop",
         "level": 3,
         "icon": "🚏"
     },
     {
         "id": "airport",
-        "word": "Airport",
+        "word": "International airport",
         "level": 3,
         "icon": "🛫"
     },
@@ -193,13 +193,13 @@
     },
     {
         "id": "map",
-        "word": "Map",
+        "word": "Route map",
         "level": 4,
         "icon": "🗺️"
     },
     {
         "id": "traffic-light",
-        "word": "Traffic light",
+        "word": "Road traffic light",
         "level": 4,
         "icon": "🚦"
     },
@@ -211,13 +211,13 @@
     },
     {
         "id": "pedestrian-crossing",
-        "word": "Pedestrian crossing",
+        "word": "Marked pedestrian crossing",
         "level": 4,
         "image": "/illustrations/transport/pedestrian-crossing.svg"
     },
     {
         "id": "helmet",
-        "word": "Helmet",
+        "word": "Cycling helmet",
         "level": 4,
         "icon": "⛑️"
     },
@@ -229,7 +229,7 @@
     },
     {
         "id": "parking",
-        "word": "Parking",
+        "word": "Vehicle parking",
         "level": 4,
         "icon": "🅿️"
     },
@@ -241,7 +241,7 @@
     },
     {
         "id": "station",
-        "word": "Station",
+        "word": "Railway station",
         "level": 4,
         "icon": "🚉"
     },
@@ -265,19 +265,19 @@
     },
     {
         "id": "to-walk",
-        "word": "To walk",
+        "word": "To travel on foot",
         "level": 5,
         "icon": "🚶"
     },
     {
         "id": "to-cycle",
-        "word": "To cycle",
+        "word": "To travel by bicycle",
         "level": 5,
         "icon": "🚴"
     },
     {
         "id": "to-drive",
-        "word": "To drive",
+        "word": "To drive a vehicle",
         "level": 5,
         "icon": "🚗"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "where-is-the-station",
-        "word": "Where is the station?",
+        "word": "How do I get to the station?",
         "level": 5,
         "icon": "🚉❓"
     },
@@ -337,25 +337,25 @@
     },
     {
         "id": "turn-left",
-        "word": "Turn left",
+        "word": "Turn left at the junction.",
         "level": 5,
         "icon": "⬅️"
     },
     {
         "id": "turn-right",
-        "word": "Turn right",
+        "word": "Turn right at the junction.",
         "level": 5,
         "icon": "➡️"
     },
     {
         "id": "go-straight-ahead",
-        "word": "Go straight ahead",
+        "word": "Continue straight along the road.",
         "level": 5,
         "icon": "⬆️"
     },
     {
         "id": "have-a-good-trip",
-        "word": "Have a good trip!",
+        "word": "Enjoy your journey!",
         "level": 5,
         "icon": "🧳"
     }

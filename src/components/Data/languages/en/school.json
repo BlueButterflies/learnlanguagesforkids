@@ -1,7 +1,7 @@
 [
     {
         "id": "pencil",
-        "word": "Pencil",
+        "word": "Writing pencil",
         "level": 1,
         "icon": "✏️"
     },
@@ -31,7 +31,7 @@
     },
     {
         "id": "scissors",
-        "word": "Scissors",
+        "word": "School scissors",
         "level": 1,
         "icon": "✂️"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "glue",
-        "word": "Glue",
+        "word": "School glue",
         "level": 2,
         "image": "/illustrations/school/glue.svg"
     },
@@ -79,7 +79,7 @@
     },
     {
         "id": "playground",
-        "word": "Playground",
+        "word": "School playground",
         "level": 2,
         "icon": "🛝"
     },
@@ -91,13 +91,13 @@
     },
     {
         "id": "reading",
-        "word": "Reading",
+        "word": "Reading lesson",
         "level": 3,
         "icon": "📖"
     },
     {
         "id": "writing",
-        "word": "Writing",
+        "word": "Writing lesson",
         "level": 3,
         "icon": "✍️"
     },
@@ -109,7 +109,7 @@
     },
     {
         "id": "music",
-        "word": "Music",
+        "word": "Music lesson",
         "level": 3,
         "icon": "🎵"
     },
@@ -157,13 +157,13 @@
     },
     {
         "id": "draw",
-        "word": "Draw a picture",
+        "word": "Draw a picture in class.",
         "level": 4,
         "icon": "🎨🖼️"
     },
     {
         "id": "colour",
-        "word": "Colour the picture",
+        "word": "Colour the picture in class.",
         "level": 4,
         "icon": "🖍️🖼️"
     },
@@ -175,7 +175,7 @@
     },
     {
         "id": "count",
-        "word": "Count",
+        "word": "Count aloud.",
         "level": 4,
         "icon": "🔢"
     },
@@ -187,13 +187,13 @@
     },
     {
         "id": "raise-hand",
-        "word": "Raise your hand",
+        "word": "Raise your hand in class.",
         "level": 4,
         "icon": "🙋"
     },
     {
         "id": "open-book",
-        "word": "Open your book",
+        "word": "Open your schoolbook.",
         "level": 4,
         "icon": "📖"
     },
@@ -217,7 +217,7 @@
     },
     {
         "id": "may-i-enter",
-        "word": "May I come in?",
+        "word": "May I enter the classroom?",
         "level": 5,
         "icon": "🚪🙋"
     },
@@ -229,31 +229,31 @@
     },
     {
         "id": "help",
-        "word": "Can you help me?",
+        "word": "Can you help me with this exercise?",
         "level": 5,
         "icon": "🙋🤝"
     },
     {
         "id": "repeat",
-        "word": "Can you repeat that?",
+        "word": "Can you repeat the question?",
         "level": 5,
         "icon": "🗣️🔁"
     },
     {
         "id": "understand",
-        "word": "I understand.",
+        "word": "I understand the lesson.",
         "level": 5,
         "icon": "💡👍"
     },
     {
         "id": "not-understand",
-        "word": "I don't understand.",
+        "word": "I don't understand the exercise.",
         "level": 5,
         "icon": "🤔❓"
     },
     {
         "id": "finished",
-        "word": "I've finished.",
+        "word": "I've finished my work.",
         "level": 5,
         "icon": "📝✅"
     },
@@ -283,7 +283,7 @@
     },
     {
         "id": "spell",
-        "word": "How do you spell it?",
+        "word": "How do you spell this word?",
         "level": 5,
         "icon": "🔤❓"
     },
@@ -295,7 +295,7 @@
     },
     {
         "id": "see-tomorrow",
-        "word": "See you tomorrow!",
+        "word": "See you at school tomorrow!",
         "level": 5,
         "icon": "👋📅"
     }

@@ -37,13 +37,13 @@
     },
     {
         "id": "hot",
-        "word": "Heiß",
+        "word": "Heißes Wetter",
         "level": 2,
         "icon": "🥵"
     },
     {
         "id": "cold",
-        "word": "Kalt",
+        "word": "Kaltes Wetter",
         "level": 2,
         "icon": "🥶"
     },
@@ -55,7 +55,7 @@
     },
     {
         "id": "cool",
-        "word": "Kühl",
+        "word": "Kühles Wetter",
         "level": 2,
         "icon": "🌡️"
     },
@@ -115,7 +115,7 @@
     },
     {
         "id": "frost",
-        "word": "Reif",
+        "word": "Raureif",
         "level": 3,
         "image": "/illustrations/weather/frost.svg"
     },
@@ -151,7 +151,7 @@
     },
     {
         "id": "sunshine",
-        "word": "Sonnenschein",
+        "word": "Heller Sonnenschein",
         "level": 3,
         "icon": "☀️"
     },
@@ -247,7 +247,7 @@
     },
     {
         "id": "shade",
-        "word": "Schatten",
+        "word": "Schatten vor der Sonne",
         "level": 4,
         "image": "/illustrations/weather/shade.svg"
     },
@@ -259,7 +259,7 @@
     },
     {
         "id": "it-s-raining",
-        "word": "Es regnet.",
+        "word": "Regen fällt.",
         "level": 5,
         "icon": "🌧️"
     },
@@ -319,7 +319,7 @@
     },
     {
         "id": "the-sun-is-shining",
-        "word": "Die Sonne scheint.",
+        "word": "Die Sonne scheint hell.",
         "level": 5,
         "icon": "☀️"
     },

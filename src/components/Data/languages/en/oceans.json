@@ -1,19 +1,19 @@
 [
     {
         "id": "sea",
-        "word": "Sea",
+        "word": "Sea waters",
         "level": 1,
         "image": "/illustrations/oceans/sea.svg"
     },
     {
         "id": "beach",
-        "word": "Beach",
+        "word": "Seaside beach",
         "level": 1,
         "image": "/illustrations/oceans/beach.svg"
     },
     {
         "id": "wave",
-        "word": "Wave",
+        "word": "Ocean wave",
         "level": 1,
         "image": "/illustrations/oceans/wave.svg"
     },
@@ -25,7 +25,7 @@
     },
     {
         "id": "island",
-        "word": "Island",
+        "word": "Ocean island",
         "level": 1,
         "image": "/illustrations/oceans/island.svg"
     },
@@ -61,25 +61,25 @@
     },
     {
         "id": "coast",
-        "word": "Coast",
+        "word": "Sea coast",
         "level": 3,
         "image": "/illustrations/oceans/coast.svg"
     },
     {
         "id": "bay",
-        "word": "Bay",
+        "word": "Sea bay",
         "level": 3,
         "image": "/illustrations/oceans/bay.svg"
     },
     {
         "id": "peninsula",
-        "word": "Peninsula",
+        "word": "Coastal peninsula",
         "level": 3,
         "image": "/illustrations/oceans/peninsula.svg"
     },
     {
         "id": "strait",
-        "word": "Strait",
+        "word": "Sea strait",
         "level": 3,
         "image": "/illustrations/oceans/strait.svg"
     },
@@ -121,7 +121,7 @@
     },
     {
         "id": "coral-reef",
-        "word": "Coral reef",
+        "word": "Marine coral reef",
         "level": 5,
         "image": "/illustrations/oceans/coral-reef.svg"
     },

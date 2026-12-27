@@ -1,0 +1,482 @@
+[
+    {
+        "id": "fluffy",
+        "word": "пухкав",
+        "level": 1,
+        "icon": "🧸"
+    },
+    {
+        "id": "tiny",
+        "word": "миниатюрен",
+        "level": 1,
+        "icon": "🐜"
+    },
+    {
+        "id": "tall",
+        "word": "висок",
+        "level": 1,
+        "icon": "🦒"
+    },
+    {
+        "id": "bald",
+        "word": "плешив",
+        "level": 1,
+        "icon": "👨‍🦲"
+    },
+    {
+        "id": "curly",
+        "word": "къдрав",
+        "level": 1,
+        "icon": "👩‍🦱"
+    },
+    {
+        "id": "wide",
+        "word": "широк",
+        "level": 1,
+        "image": "/illustrations/adjectives/wide.svg"
+    },
+    {
+        "id": "narrow",
+        "word": "тесен",
+        "level": 1,
+        "image": "/illustrations/adjectives/narrow.svg"
+    },
+    {
+        "id": "round",
+        "word": "кръгъл",
+        "level": 1,
+        "icon": "⚪"
+    },
+    {
+        "id": "square",
+        "word": "квадратен",
+        "level": 1,
+        "icon": "🟦"
+    },
+    {
+        "id": "wooden",
+        "word": "дървен",
+        "level": 1,
+        "icon": "🪵"
+    },
+    {
+        "id": "woollen",
+        "word": "вълнен",
+        "level": 1,
+        "icon": "🧶"
+    },
+    {
+        "id": "frozen",
+        "word": "замръзнал",
+        "level": 1,
+        "icon": "🧊"
+    },
+    {
+        "id": "snowy",
+        "word": "заснежен",
+        "level": 1,
+        "icon": "🏔️"
+    },
+    {
+        "id": "hairy",
+        "word": "космат",
+        "level": 1,
+        "icon": "🐻"
+    },
+    {
+        "id": "muddy",
+        "word": "кален",
+        "level": 1,
+        "icon": "🥾"
+    },
+    {
+        "id": "sandy",
+        "word": "пясъчен",
+        "level": 1,
+        "icon": "🏖️"
+    },
+    {
+        "id": "dusty",
+        "word": "прашен",
+        "level": 2,
+        "icon": "🧹"
+    },
+    {
+        "id": "silky",
+        "word": "копринен",
+        "level": 2,
+        "icon": "🎀"
+    },
+    {
+        "id": "crunchy",
+        "word": "хрупкав",
+        "level": 2,
+        "icon": "🥨"
+    },
+    {
+        "id": "smooth",
+        "word": "гладък",
+        "level": 2,
+        "image": "/illustrations/adjectives/smooth.svg"
+    },
+    {
+        "id": "rough",
+        "word": "грапав",
+        "level": 2,
+        "image": "/illustrations/adjectives/rough.svg"
+    },
+    {
+        "id": "sweet",
+        "word": "сладък",
+        "level": 2,
+        "icon": "🍬"
+    },
+    {
+        "id": "sour",
+        "word": "кисел",
+        "level": 2,
+        "icon": "🍋"
+    },
+    {
+        "id": "salty",
+        "word": "солен",
+        "level": 2,
+        "icon": "🧂"
+    },
+    {
+        "id": "bitter",
+        "word": "горчив",
+        "level": 2,
+        "image": "/illustrations/adjectives/bitter.svg"
+    },
+    {
+        "id": "spicy",
+        "word": "лютив",
+        "level": 2,
+        "icon": "🌶️"
+    },
+    {
+        "id": "bright",
+        "word": "светъл",
+        "level": 2,
+        "icon": "☀️"
+    },
+    {
+        "id": "dark",
+        "word": "тъмен",
+        "level": 2,
+        "icon": "🌑"
+    },
+    {
+        "id": "colourful",
+        "word": "цветен",
+        "level": 2,
+        "icon": "🌈"
+    },
+    {
+        "id": "striped",
+        "word": "раиран",
+        "level": 2,
+        "icon": "🦓"
+    },
+    {
+        "id": "spotted",
+        "word": "на петна",
+        "level": 2,
+        "icon": "🐆"
+    },
+    {
+        "id": "shiny",
+        "word": "лъскав",
+        "level": 2,
+        "icon": "✨"
+    },
+    {
+        "id": "kind",
+        "word": "мил",
+        "level": 3,
+        "icon": "💐"
+    },
+    {
+        "id": "helpful",
+        "word": "отзивчив",
+        "level": 3,
+        "icon": "🤝"
+    },
+    {
+        "id": "polite",
+        "word": "учтив",
+        "level": 3,
+        "icon": "🙇"
+    },
+    {
+        "id": "friendly",
+        "word": "дружелюбен",
+        "level": 3,
+        "icon": "👋"
+    },
+    {
+        "id": "brave",
+        "word": "смел",
+        "level": 3,
+        "icon": "🛡️"
+    },
+    {
+        "id": "careful",
+        "word": "внимателен",
+        "level": 3,
+        "image": "/illustrations/adjectives/careful.svg"
+    },
+    {
+        "id": "curious",
+        "word": "любопитен",
+        "level": 3,
+        "icon": "🔍"
+    },
+    {
+        "id": "patient",
+        "word": "търпелив",
+        "level": 3,
+        "icon": "⏳"
+    },
+    {
+        "id": "quiet",
+        "word": "тих",
+        "level": 3,
+        "icon": "🤫"
+    },
+    {
+        "id": "loud",
+        "word": "шумен",
+        "level": 3,
+        "icon": "📢"
+    },
+    {
+        "id": "funny",
+        "word": "забавен",
+        "level": 3,
+        "icon": "🤡"
+    },
+    {
+        "id": "serious",
+        "word": "сериозен",
+        "level": 3,
+        "icon": "😐"
+    },
+    {
+        "id": "honest",
+        "word": "честен",
+        "level": 3,
+        "image": "/illustrations/adjectives/honest.svg"
+    },
+    {
+        "id": "generous",
+        "word": "щедър",
+        "level": 3,
+        "icon": "🎁"
+    },
+    {
+        "id": "creative",
+        "word": "творчески",
+        "level": 3,
+        "icon": "🎨"
+    },
+    {
+        "id": "active",
+        "word": "активен",
+        "level": 3,
+        "icon": "🤸"
+    },
+    {
+        "id": "folded",
+        "word": "сгънат",
+        "level": 4,
+        "icon": "👕"
+    },
+    {
+        "id": "transparent",
+        "word": "прозрачен",
+        "level": 4,
+        "icon": "🪟"
+    },
+    {
+        "id": "pointed",
+        "word": "заострен",
+        "level": 4,
+        "icon": "✏️"
+    },
+    {
+        "id": "locked",
+        "word": "заключен",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "cracked",
+        "word": "напукан",
+        "level": 4,
+        "icon": "🥚"
+    },
+    {
+        "id": "new",
+        "word": "нов",
+        "level": 4,
+        "icon": "🆕"
+    },
+    {
+        "id": "old",
+        "word": "стар",
+        "level": 4,
+        "image": "/illustrations/adjectives/old.svg"
+    },
+    {
+        "id": "fresh",
+        "word": "пресен",
+        "level": 4,
+        "icon": "🥬"
+    },
+    {
+        "id": "ripe",
+        "word": "узрял",
+        "level": 4,
+        "icon": "🍓"
+    },
+    {
+        "id": "healthy",
+        "word": "здрав",
+        "level": 4,
+        "icon": "🍎"
+    },
+    {
+        "id": "sick",
+        "word": "болен",
+        "level": 4,
+        "icon": "🤒"
+    },
+    {
+        "id": "strong",
+        "word": "силен",
+        "level": 4,
+        "icon": "💪"
+    },
+    {
+        "id": "weak",
+        "word": "слаб",
+        "level": 4,
+        "image": "/illustrations/adjectives/weak.svg"
+    },
+    {
+        "id": "wrinkled",
+        "word": "набръчкан",
+        "level": 4,
+        "icon": "👵"
+    },
+    {
+        "id": "slippery",
+        "word": "хлъзгав",
+        "level": 4,
+        "icon": "🍌"
+    },
+    {
+        "id": "safe",
+        "word": "безопасен",
+        "level": 4,
+        "icon": "🔒"
+    },
+    {
+        "id": "dangerous",
+        "word": "опасен",
+        "level": 5,
+        "icon": "⚠️"
+    },
+    {
+        "id": "easy",
+        "word": "лесен",
+        "level": 5,
+        "image": "/illustrations/adjectives/easy.svg"
+    },
+    {
+        "id": "difficult",
+        "word": "труден",
+        "level": 5,
+        "image": "/illustrations/adjectives/difficult.svg"
+    },
+    {
+        "id": "reusable",
+        "word": "за многократна употреба",
+        "level": 5,
+        "icon": "♻️"
+    },
+    {
+        "id": "waterproof",
+        "word": "водоустойчив",
+        "level": 5,
+        "icon": "☔"
+    },
+    {
+        "id": "important",
+        "word": "важен",
+        "level": 5,
+        "icon": "❗"
+    },
+    {
+        "id": "useful",
+        "word": "полезен",
+        "level": 5,
+        "icon": "🧰"
+    },
+    {
+        "id": "necessary",
+        "word": "необходим",
+        "level": 5,
+        "image": "/illustrations/adjectives/necessary.svg"
+    },
+    {
+        "id": "expensive",
+        "word": "скъп",
+        "level": 5,
+        "image": "/illustrations/adjectives/expensive.svg"
+    },
+    {
+        "id": "cheap",
+        "word": "евтин",
+        "level": 5,
+        "image": "/illustrations/adjectives/cheap.svg"
+    },
+    {
+        "id": "similar",
+        "word": "подобен",
+        "level": 5,
+        "image": "/illustrations/adjectives/similar.svg"
+    },
+    {
+        "id": "adjustable",
+        "word": "регулируем",
+        "level": 5,
+        "icon": "🔧"
+    },
+    {
+        "id": "correct",
+        "word": "правилен",
+        "level": 5,
+        "icon": "✅"
+    },
+    {
+        "id": "wrong",
+        "word": "грешен",
+        "level": 5,
+        "icon": "❌"
+    },
+    {
+        "id": "ready",
+        "word": "готов",
+        "level": 5,
+        "icon": "🎒"
+    },
+    {
+        "id": "comfortable",
+        "word": "удобен",
+        "level": 5,
+        "icon": "🛋️"
+    }
+]

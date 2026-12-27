@@ -31,7 +31,7 @@
     },
     {
         "id": "fish",
-        "word": "Риба",
+        "word": "Риба за ядене",
         "level": 1,
         "icon": "🐟"
     },
@@ -73,7 +73,7 @@
     },
     {
         "id": "cream",
-        "word": "Сметана",
+        "word": "Млечна сметана",
         "level": 2,
         "image": "/illustrations/food/cream.svg"
     },
@@ -361,43 +361,43 @@
     },
     {
         "id": "sweet",
-        "word": "Сладък",
+        "word": "Сладък вкус",
         "level": 4,
         "image": "/illustrations/food/sweet.svg"
     },
     {
         "id": "salty",
-        "word": "Солен",
+        "word": "Солен вкус",
         "level": 4,
         "image": "/illustrations/food/salty.svg"
     },
     {
         "id": "sour",
-        "word": "Кисел",
+        "word": "Кисел вкус",
         "level": 4,
         "image": "/illustrations/food/sour.svg"
     },
     {
         "id": "bitter",
-        "word": "Горчив",
+        "word": "Горчив вкус",
         "level": 4,
         "image": "/illustrations/food/bitter.svg"
     },
     {
         "id": "spicy",
-        "word": "Лют",
+        "word": "Люта храна",
         "level": 4,
         "image": "/illustrations/food/spicy.svg"
     },
     {
         "id": "crispy",
-        "word": "Хрупкав",
+        "word": "Хрупкава храна",
         "level": 4,
         "image": "/illustrations/food/crispy.svg"
     },
     {
         "id": "soft",
-        "word": "Мек",
+        "word": "Мека храна",
         "level": 4,
         "image": "/illustrations/food/soft.svg"
     },
@@ -409,25 +409,25 @@
     },
     {
         "id": "fresh",
-        "word": "Пресен",
+        "word": "Прясна храна",
         "level": 4,
         "image": "/illustrations/food/fresh.svg"
     },
     {
         "id": "frozen",
-        "word": "Замразен",
+        "word": "Замразена храна",
         "level": 4,
         "image": "/illustrations/food/frozen.svg"
     },
     {
         "id": "cook",
-        "word": "Готвя",
+        "word": "Приготвям ястие",
         "level": 5,
         "image": "/illustrations/food/cook.svg"
     },
     {
         "id": "bake",
-        "word": "Пека във фурна",
+        "word": "Пека във фурната",
         "level": 5,
         "image": "/illustrations/food/bake.svg"
     },
@@ -511,7 +511,7 @@
     },
     {
         "id": "measure",
-        "word": "Измервам",
+        "word": "Измервам съставките",
         "level": 5,
         "image": "/illustrations/food/measure.svg"
     },
@@ -529,7 +529,7 @@
     },
     {
         "id": "taste",
-        "word": "Опитвам",
+        "word": "Опитвам храната",
         "level": 5,
         "image": "/illustrations/food/taste.svg"
     },

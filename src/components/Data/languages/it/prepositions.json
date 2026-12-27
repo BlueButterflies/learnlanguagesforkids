@@ -1,0 +1,182 @@
+[
+    {
+        "id": "in",
+        "word": "in",
+        "level": 1,
+        "image": "/illustrations/prepositions/in.svg"
+    },
+    {
+        "id": "on",
+        "word": "sulla superficie di",
+        "level": 1,
+        "image": "/illustrations/prepositions/on.svg"
+    },
+    {
+        "id": "under",
+        "word": "sotto",
+        "level": 1,
+        "image": "/illustrations/prepositions/under.svg"
+    },
+    {
+        "id": "above",
+        "word": "al di sopra di",
+        "level": 1,
+        "image": "/illustrations/prepositions/above.svg"
+    },
+    {
+        "id": "behind",
+        "word": "dietro",
+        "level": 1,
+        "image": "/illustrations/prepositions/behind.svg"
+    },
+    {
+        "id": "in-front-of",
+        "word": "davanti a",
+        "level": 1,
+        "image": "/illustrations/prepositions/in-front-of.svg"
+    },
+    {
+        "id": "beside",
+        "word": "accanto a",
+        "level": 2,
+        "image": "/illustrations/prepositions/beside.svg"
+    },
+    {
+        "id": "between",
+        "word": "tra",
+        "level": 2,
+        "image": "/illustrations/prepositions/between.svg"
+    },
+    {
+        "id": "among",
+        "word": "in mezzo a",
+        "level": 2,
+        "image": "/illustrations/prepositions/among.svg"
+    },
+    {
+        "id": "opposite",
+        "word": "di fronte a",
+        "level": 2,
+        "image": "/illustrations/prepositions/opposite.svg"
+    },
+    {
+        "id": "near",
+        "word": "vicino a",
+        "level": 2,
+        "image": "/illustrations/prepositions/near.svg"
+    },
+    {
+        "id": "far-from",
+        "word": "lontano da",
+        "level": 2,
+        "image": "/illustrations/prepositions/far-from.svg"
+    },
+    {
+        "id": "into",
+        "word": "all’interno di",
+        "level": 3,
+        "image": "/illustrations/prepositions/into.svg"
+    },
+    {
+        "id": "out-of",
+        "word": "fuori da",
+        "level": 3,
+        "image": "/illustrations/prepositions/out-of.svg"
+    },
+    {
+        "id": "through",
+        "word": "attraverso",
+        "level": 3,
+        "image": "/illustrations/prepositions/through.svg"
+    },
+    {
+        "id": "across",
+        "word": "da un lato all'altro di",
+        "level": 3,
+        "image": "/illustrations/prepositions/across.svg"
+    },
+    {
+        "id": "along",
+        "word": "lungo il bordo di",
+        "level": 3,
+        "image": "/illustrations/prepositions/along.svg"
+    },
+    {
+        "id": "around",
+        "word": "intorno a",
+        "level": 3,
+        "image": "/illustrations/prepositions/around.svg"
+    },
+    {
+        "id": "before",
+        "word": "prima di",
+        "level": 4,
+        "image": "/illustrations/prepositions/before.svg"
+    },
+    {
+        "id": "after",
+        "word": "dopo",
+        "level": 4,
+        "image": "/illustrations/prepositions/after.svg"
+    },
+    {
+        "id": "during",
+        "word": "durante",
+        "level": 4,
+        "image": "/illustrations/prepositions/during.svg"
+    },
+    {
+        "id": "until",
+        "word": "fino a",
+        "level": 4,
+        "image": "/illustrations/prepositions/until.svg"
+    },
+    {
+        "id": "since",
+        "word": "a partire da",
+        "level": 4,
+        "image": "/illustrations/prepositions/since.svg"
+    },
+    {
+        "id": "within",
+        "word": "entro",
+        "level": 4,
+        "image": "/illustrations/prepositions/within.svg"
+    },
+    {
+        "id": "with",
+        "word": "con",
+        "level": 5,
+        "image": "/illustrations/prepositions/with.svg"
+    },
+    {
+        "id": "without",
+        "word": "senza",
+        "level": 5,
+        "image": "/illustrations/prepositions/without.svg"
+    },
+    {
+        "id": "because-of",
+        "word": "a causa di",
+        "level": 5,
+        "image": "/illustrations/prepositions/because-of.svg"
+    },
+    {
+        "id": "despite",
+        "word": "nonostante",
+        "level": 5,
+        "image": "/illustrations/prepositions/despite.svg"
+    },
+    {
+        "id": "instead-of",
+        "word": "invece di",
+        "level": 5,
+        "image": "/illustrations/prepositions/instead-of.svg"
+    },
+    {
+        "id": "according-to",
+        "word": "secondo",
+        "level": 5,
+        "image": "/illustrations/prepositions/according-to.svg"
+    }
+]

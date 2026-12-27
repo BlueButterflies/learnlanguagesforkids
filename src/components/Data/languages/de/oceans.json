@@ -1,19 +1,19 @@
 [
     {
         "id": "sea",
-        "word": "Meer",
+        "word": "Meeresgewässer",
         "level": 1,
         "image": "/illustrations/oceans/sea.svg"
     },
     {
         "id": "beach",
-        "word": "Strand",
+        "word": "Meeresstrand",
         "level": 1,
         "image": "/illustrations/oceans/beach.svg"
     },
     {
         "id": "wave",
-        "word": "Welle",
+        "word": "Meereswelle",
         "level": 1,
         "image": "/illustrations/oceans/wave.svg"
     },
@@ -25,7 +25,7 @@
     },
     {
         "id": "island",
-        "word": "Insel",
+        "word": "Ozeaninsel",
         "level": 1,
         "image": "/illustrations/oceans/island.svg"
     },
@@ -61,19 +61,19 @@
     },
     {
         "id": "coast",
-        "word": "Küste",
+        "word": "Meeresküste",
         "level": 3,
         "image": "/illustrations/oceans/coast.svg"
     },
     {
         "id": "bay",
-        "word": "Bucht",
+        "word": "Meeresbucht",
         "level": 3,
         "image": "/illustrations/oceans/bay.svg"
     },
     {
         "id": "peninsula",
-        "word": "Halbinsel",
+        "word": "Küstenhalbinsel",
         "level": 3,
         "image": "/illustrations/oceans/peninsula.svg"
     },
@@ -121,7 +121,7 @@
     },
     {
         "id": "coral-reef",
-        "word": "Korallenriff",
+        "word": "Korallenriff im Meer",
         "level": 5,
         "image": "/illustrations/oceans/coral-reef.svg"
     },

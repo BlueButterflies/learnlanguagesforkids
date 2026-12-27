@@ -127,7 +127,7 @@
     },
     {
         "id": "door",
-        "word": "Врата",
+        "word": "Врата на превозно средство",
         "level": 3,
         "icon": "🚪"
     },
@@ -139,19 +139,19 @@
     },
     {
         "id": "brake",
-        "word": "Спирачка",
+        "word": "Спирачка на превозно средство",
         "level": 3,
         "image": "/illustrations/transport/brake.svg"
     },
     {
         "id": "road",
-        "word": "Път",
+        "word": "Главен път",
         "level": 3,
         "icon": "🛣️"
     },
     {
         "id": "bridge",
-        "word": "Мост",
+        "word": "Пътен мост",
         "level": 3,
         "image": "/illustrations/transport/bridge.svg"
     },
@@ -169,13 +169,13 @@
     },
     {
         "id": "bus-stop",
-        "word": "Автобусна спирка",
+        "word": "Спирка на градски автобус",
         "level": 3,
         "icon": "🚏"
     },
     {
         "id": "airport",
-        "word": "Летище",
+        "word": "Международно летище",
         "level": 3,
         "icon": "🛫"
     },
@@ -193,13 +193,13 @@
     },
     {
         "id": "map",
-        "word": "Карта",
+        "word": "Карта на маршрута",
         "level": 4,
         "icon": "🗺️"
     },
     {
         "id": "traffic-light",
-        "word": "Светофар",
+        "word": "Светофар на пътя",
         "level": 4,
         "icon": "🚦"
     },
@@ -211,13 +211,13 @@
     },
     {
         "id": "pedestrian-crossing",
-        "word": "Пешеходна пътека",
+        "word": "Обозначена пешеходна пътека",
         "level": 4,
         "image": "/illustrations/transport/pedestrian-crossing.svg"
     },
     {
         "id": "helmet",
-        "word": "Каска",
+        "word": "Велосипедна каска",
         "level": 4,
         "icon": "⛑️"
     },
@@ -229,7 +229,7 @@
     },
     {
         "id": "parking",
-        "word": "Паркинг",
+        "word": "Паркиране на превозни средства",
         "level": 4,
         "icon": "🅿️"
     },
@@ -241,7 +241,7 @@
     },
     {
         "id": "station",
-        "word": "Гара",
+        "word": "Железопътна гара",
         "level": 4,
         "icon": "🚉"
     },
@@ -265,19 +265,19 @@
     },
     {
         "id": "to-walk",
-        "word": "Вървя пеша",
+        "word": "Пътувам пеша",
         "level": 5,
         "icon": "🚶"
     },
     {
         "id": "to-cycle",
-        "word": "Карам велосипед",
+        "word": "Пътувам с велосипед",
         "level": 5,
         "icon": "🚴"
     },
     {
         "id": "to-drive",
-        "word": "Шофирам",
+        "word": "Управлявам превозно средство",
         "level": 5,
         "icon": "🚗"
     },
@@ -325,7 +325,7 @@
     },
     {
         "id": "where-is-the-station",
-        "word": "Къде е гарата?",
+        "word": "Как да стигна до гарата?",
         "level": 5,
         "icon": "🚉❓"
     },
@@ -337,25 +337,25 @@
     },
     {
         "id": "turn-left",
-        "word": "Завий наляво",
+        "word": "Завий наляво на кръстовището.",
         "level": 5,
         "icon": "⬅️"
     },
     {
         "id": "turn-right",
-        "word": "Завий надясно",
+        "word": "Завий надясно на кръстовището.",
         "level": 5,
         "icon": "➡️"
     },
     {
         "id": "go-straight-ahead",
-        "word": "Продължи направо",
+        "word": "Продължи направо по пътя.",
         "level": 5,
         "icon": "⬆️"
     },
     {
         "id": "have-a-good-trip",
-        "word": "Приятно пътуване!",
+        "word": "Приятно пътуване ти желая!",
         "level": 5,
         "icon": "🧳"
     }

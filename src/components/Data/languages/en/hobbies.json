@@ -1,61 +1,61 @@
 [
     {
         "id": "reading",
-        "word": "Reading",
+        "word": "Reading for pleasure",
         "level": 1,
         "icon": "📚"
     },
     {
         "id": "drawing",
-        "word": "Drawing",
+        "word": "Drawing for fun",
         "level": 1,
         "icon": "✏️"
     },
     {
         "id": "singing",
-        "word": "Singing",
+        "word": "Singing for fun",
         "level": 1,
         "icon": "🎤"
     },
     {
         "id": "dancing",
-        "word": "Dancing",
+        "word": "Dancing for fun",
         "level": 1,
         "icon": "💃"
     },
     {
         "id": "playing",
-        "word": "Playing",
+        "word": "Playing games",
         "level": 1,
         "icon": "🧸"
     },
     {
         "id": "cycling",
-        "word": "Cycling",
+        "word": "Going for a bike ride",
         "level": 1,
         "icon": "🚲"
     },
     {
         "id": "painting",
-        "word": "Painting",
+        "word": "Painting for fun",
         "level": 2,
         "icon": "🎨"
     },
     {
         "id": "cooking",
-        "word": "Cooking",
+        "word": "Cooking for fun",
         "level": 2,
         "icon": "🍳"
     },
     {
         "id": "baking",
-        "word": "Baking",
+        "word": "Baking cakes",
         "level": 2,
         "icon": "🧁"
     },
     {
         "id": "photography",
-        "word": "Photography",
+        "word": "Taking photographs",
         "level": 2,
         "icon": "📷"
     },
@@ -103,19 +103,19 @@
     },
     {
         "id": "fishing",
-        "word": "Fishing",
+        "word": "Going fishing",
         "level": 3,
         "icon": "🎣"
     },
     {
         "id": "swimming",
-        "word": "Swimming",
+        "word": "Swimming for fun",
         "level": 3,
         "icon": "🏊"
     },
     {
         "id": "skating",
-        "word": "Ice skating",
+        "word": "Going ice skating",
         "level": 3,
         "icon": "⛸️"
     },
@@ -127,7 +127,7 @@
     },
     {
         "id": "skateboarding",
-        "word": "Skateboarding",
+        "word": "Riding a skateboard",
         "level": 3,
         "icon": "🛹"
     },
@@ -139,13 +139,13 @@
     },
     {
         "id": "surfing",
-        "word": "Surfing",
+        "word": "Riding waves",
         "level": 3,
         "icon": "🏄"
     },
     {
         "id": "origami",
-        "word": "Origami",
+        "word": "Making origami",
         "level": 4,
         "image": "/illustrations/hobbies/origami.svg"
     },
@@ -163,7 +163,7 @@
     },
     {
         "id": "pottery",
-        "word": "Pottery",
+        "word": "Making pottery",
         "level": 4,
         "image": "/illustrations/hobbies/pottery.svg"
     },

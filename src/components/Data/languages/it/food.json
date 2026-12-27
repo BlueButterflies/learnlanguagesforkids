@@ -31,13 +31,13 @@
     },
     {
         "id": "fish",
-        "word": "Pesce",
+        "word": "Pesce da mangiare",
         "level": 1,
         "icon": "🐟"
     },
     {
         "id": "chicken",
-        "word": "Pollo",
+        "word": "Carne di pollo",
         "level": 1,
         "icon": "🍗"
     },
@@ -73,7 +73,7 @@
     },
     {
         "id": "cream",
-        "word": "Panna",
+        "word": "Panna da cucina",
         "level": 2,
         "image": "/illustrations/food/cream.svg"
     },
@@ -361,43 +361,43 @@
     },
     {
         "id": "sweet",
-        "word": "Dolce",
+        "word": "Sapore dolce",
         "level": 4,
         "image": "/illustrations/food/sweet.svg"
     },
     {
         "id": "salty",
-        "word": "Salato",
+        "word": "Sapore salato",
         "level": 4,
         "image": "/illustrations/food/salty.svg"
     },
     {
         "id": "sour",
-        "word": "Aspro",
+        "word": "Sapore aspro",
         "level": 4,
         "image": "/illustrations/food/sour.svg"
     },
     {
         "id": "bitter",
-        "word": "Amaro",
+        "word": "Sapore amaro",
         "level": 4,
         "image": "/illustrations/food/bitter.svg"
     },
     {
         "id": "spicy",
-        "word": "Piccante",
+        "word": "Cibo piccante",
         "level": 4,
         "image": "/illustrations/food/spicy.svg"
     },
     {
         "id": "crispy",
-        "word": "Croccante",
+        "word": "Cibo croccante",
         "level": 4,
         "image": "/illustrations/food/crispy.svg"
     },
     {
         "id": "soft",
-        "word": "Morbido",
+        "word": "Cibo morbido",
         "level": 4,
         "image": "/illustrations/food/soft.svg"
     },
@@ -409,25 +409,25 @@
     },
     {
         "id": "fresh",
-        "word": "Fresco",
+        "word": "Cibo fresco",
         "level": 4,
         "image": "/illustrations/food/fresh.svg"
     },
     {
         "id": "frozen",
-        "word": "Congelato",
+        "word": "Cibo congelato",
         "level": 4,
         "image": "/illustrations/food/frozen.svg"
     },
     {
         "id": "cook",
-        "word": "Cucinare",
+        "word": "Preparare un pasto",
         "level": 5,
         "image": "/illustrations/food/cook.svg"
     },
     {
         "id": "bake",
-        "word": "Cuocere al forno",
+        "word": "Cuocere nel forno",
         "level": 5,
         "image": "/illustrations/food/bake.svg"
     },
@@ -511,7 +511,7 @@
     },
     {
         "id": "measure",
-        "word": "Misurare",
+        "word": "Misurare gli ingredienti",
         "level": 5,
         "image": "/illustrations/food/measure.svg"
     },
@@ -529,7 +529,7 @@
     },
     {
         "id": "taste",
-        "word": "Assaggiare",
+        "word": "Assaggiare il cibo",
         "level": 5,
         "image": "/illustrations/food/taste.svg"
     },
